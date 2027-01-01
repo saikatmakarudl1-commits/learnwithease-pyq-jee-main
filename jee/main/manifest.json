@@ -3,9 +3,9 @@
   "exam": "JEE",
   "paper": "MAIN",
   "paperName": "JEE Main (Paper 1 — B.E./B.Tech)",
-  "updatedAt": "2027-01-01T20:38:39.482950+00:00",
-  "totalQuestions": 15825,
-  "totalGate2027Eligible": 15309,
+  "updatedAt": "2027-01-01T21:02:27.954445+00:00",
+  "totalQuestions": 16275,
+  "totalGate2027Eligible": 15759,
   "totalPdfs": 192,
   "yearRange": [
     2002,
@@ -22,10 +22,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2026_apr_02_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2026_apr_02_s1.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 2329,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2026_apr_02_s2",
@@ -37,10 +37,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2026_apr_02_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2026_apr_02_s2.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 2563,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2026_apr_04_s1",
@@ -52,10 +52,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2026_apr_04_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2026_apr_04_s1.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 2872,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2026_apr_04_s2",
@@ -67,10 +67,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2026_apr_04_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2026_apr_04_s2.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 2548,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2026_apr_05_s1",
@@ -82,10 +82,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2026_apr_05_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2026_apr_05_s1.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 2639,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2026_apr_05_s2",
@@ -97,10 +97,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2026_apr_05_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2026_apr_05_s2.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 2154,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2026_apr_06_s1",
@@ -2898,33 +2898,33 @@
       "subjectId": "jee-physics",
       "subjectName": "Physics (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-physics.json",
-      "questionCount": 5275,
-      "gate2027EligibleCount": 5096,
+      "questionCount": 5425,
+      "gate2027EligibleCount": 5246,
       "yearSpan": [
         2002,
-        2025
+        2026
       ]
     },
     {
       "subjectId": "jee-chemistry",
       "subjectName": "Chemistry (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-chemistry.json",
-      "questionCount": 5275,
-      "gate2027EligibleCount": 5092,
+      "questionCount": 5425,
+      "gate2027EligibleCount": 5242,
       "yearSpan": [
         2002,
-        2025
+        2026
       ]
     },
     {
       "subjectId": "jee-mathematics",
       "subjectName": "Mathematics (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-mathematics.json",
-      "questionCount": 5275,
-      "gate2027EligibleCount": 5121,
+      "questionCount": 5425,
+      "gate2027EligibleCount": 5271,
       "yearSpan": [
         2002,
-        2025
+        2026
       ]
     }
   ],

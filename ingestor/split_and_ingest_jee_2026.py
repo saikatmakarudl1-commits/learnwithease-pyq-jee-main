@@ -404,7 +404,8 @@ def ingest_2026_paper(
     print(f"\n>>> Ingesting {pid} ({n_content} content pages, {expected_n} verified keys, workers={workers})")
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         for c_imgs, parsed in ex.map(lambda t: (t[0], pool.call_multimodal_json(JEE_2026_SYSTEM_PROMPT, t[1], t[0])), tasks):
-            absorb(c_imgs, parsed.get("questions", []))
+            q_list = parsed.get("questions", []) if isinstance(parsed, dict) else (parsed if isinstance(parsed, list) else [])
+            absorb(c_imgs, q_list)
 
     # Pass 2 & 3: Zero-Drop Gap Recovery
     for hp in range(1, 3):

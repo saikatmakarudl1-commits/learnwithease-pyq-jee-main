@@ -214,19 +214,52 @@ def parse_json_safely(raw: str) -> Dict[str, Any]:
     cleaned = strip_think_tags(raw)
     cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.I)
     cleaned = re.sub(r"\s*```$", "", cleaned).strip()
-    cleaned = re.sub(
-        r'(?<!\\)\\(?=(?:frac|dfrac|tfrac|forall|theta|times|tan|tau|text|textbf|to|neq|nu|nabla|neg|beta|binom|bar|rho|right|rightarrow|Rightarrow|mathrm)(?![a-zA-Z]))',
-        r"\\\\",
-        cleaned,
-    )
-    cleaned = re.sub(r'\\(?!["\\/bfnrt]|u[0-9a-fA-F]{4})', r"\\\\", cleaned)
-    try:
-        return json.loads(cleaned)
-    except json.JSONDecodeError:
-        a, b = cleaned.find("{"), cleaned.rfind("}")
-        if a != -1 and b > a:
-            return json.loads(cleaned[a : b + 1])
-        raise
+
+    # Fast path: valid JSON returned directly by response_mime_type="application/json"
+    candidates = [cleaned]
+    a, b = cleaned.find("{"), cleaned.rfind("}")
+    if a != -1 and b > a:
+        candidates.append(cleaned[a : b + 1])
+
+    def normalize(val: Any) -> Dict[str, Any]:
+        if isinstance(val, dict):
+            return val
+        if isinstance(val, list):
+            return {"questions": val}
+        return {"questions": []}
+
+    for cand in candidates:
+        try:
+            return normalize(json.loads(cand))
+        except json.JSONDecodeError:
+            pass
+
+    # Fallback repair: consume valid escape pairs (`\\`, `\"`, `\n`, `\uXXXX`, etc.) FIRST
+    # so already-double-escaped `\\alpha` or `\\mathbf` is NEVER corrupted into `\\\alpha`!
+    def repair_backslashes(s: str) -> str:
+        s1 = re.sub(
+            r'\\(\\|"|/|b|f|n|r|t|u[0-9a-fA-F]{4})|\\',
+            lambda m: m.group(0) if m.group(1) else r"\\",
+            s,
+        )
+        return s1
+
+    last_err: Optional[Exception] = None
+    for cand in candidates:
+        repaired = repair_backslashes(cand)
+        try:
+            return normalize(json.loads(repaired))
+        except json.JSONDecodeError as e:
+            last_err = e
+            # Try relaxing control chars (literal newlines/tabs inside strings)
+            try:
+                return normalize(json.loads(repaired, strict=False))
+            except json.JSONDecodeError as e2:
+                last_err = e2
+
+    if last_err:
+        raise last_err
+    raise ValueError("Empty or unparseable JSON response")
 
 
 class MultiProviderKeyPool:
@@ -291,8 +324,13 @@ class MultiProviderKeyPool:
         if not providers:
             raise RuntimeError("Set at least one key in GEMINI_API_KEYS or NVIDIA_API_KEYS!")
 
-        for attempt in range(4):
-            provider = providers[attempt % len(providers)]
+        last_err = ""
+        for attempt in range(5):
+            # Prefer Gemini first while healthy; fall back to NVIDIA if Gemini is exhausted or on later retries
+            if attempt < 3 and "gemini" in providers:
+                provider = "gemini"
+            else:
+                provider = providers[attempt % len(providers)]
             key = self._next_key(provider)
             if not key:
                 continue
@@ -309,7 +347,7 @@ class MultiProviderKeyPool:
                             max_output_tokens=16384,
                         ),
                     )
-                    parsed = parse_json_safely(resp.text)
+                    parsed = parse_json_safely(resp.text or "")
                     with self.lock:
                         self.stats["gemini_ok"] += 1
                     return parsed
@@ -334,9 +372,9 @@ class MultiProviderKeyPool:
                         },
                         timeout=(15, 65),
                     )
-                    if r.status_code == 429:
-                        self._mark_limited(key)
-                        raise RuntimeError("NVIDIA_429")
+                    if r.status_code in (429, 503):
+                        self._mark_limited(key, 60.0 if r.status_code == 503 else 45.0)
+                        raise RuntimeError(f"NVIDIA_{r.status_code}")
                     r.raise_for_status()
                     txt = r.json()["choices"][0]["message"]["content"]
                     parsed = parse_json_safely(txt)
@@ -344,11 +382,13 @@ class MultiProviderKeyPool:
                         self.stats["nvidia_ok"] += 1
                     return parsed
             except Exception as exc:
+                last_err = f"{provider}: {type(exc).__name__}: {str(exc)[:140]}"
                 if "429" in str(exc) or "RESOURCE_EXHAUSTED" in str(exc):
                     self._mark_limited(key)
                 with self.lock:
                     self.stats["retries"] += 1
-                time.sleep((1.6 ** attempt) + random.uniform(0.3, 1.0))
+                time.sleep((1.5 ** attempt) + random.uniform(0.2, 0.8))
+        print(f"    [WARN] call_multimodal_json exhausted retries: {last_err}")
         return {"questions": []}
 
 
