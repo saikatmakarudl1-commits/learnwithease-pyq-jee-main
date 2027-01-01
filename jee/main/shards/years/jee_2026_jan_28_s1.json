@@ -117,7 +117,6 @@
       "explanation": "**Concept / Formula:**\nGeometric interpretation of complex equations representing circles and radical axis/midpoint properties.\n\n**Step 1:** The equations $|z - 6| = 5$ and $|z - (2 + 6i)| = 5$ represent two circles:\n- Circle $C_1$ with center $(6, 0)$ and radius $r_1 = 5$.\n- Circle $C_2$ with center $(-2, 6)$ and radius $r_2 = 5$.\n\n**Step 2:** Distance between centers $C_1(6,0)$ and $C_2(-2,6)$:\n$$C_1C_2 = \\sqrt{(6 - (-2))^2 + (0 - 6)^2} = \\sqrt{64 + 36} = \\sqrt{100} = 10$$\nSince $C_1C_2 = r_1 + r_2 = 5 + 5 = 10$, the two circles touch each other externally at a unique point $z$, which is the midpoint of $C_1$ and $C_2$.\n\n**Step 3:** Find the point of contact $z$ (midpoint of $(6,0)$ and $(-2,6)$):\n$$z = \\left(\\frac{6 - 2}{2}, \\frac{0 + 6}{2}\\right) = 2 + 3i$$\n\n**Step 4:** Find the minimal polynomial satisfied by $z = 2 + 3i$:\n$$z - 2 = 3i \\implies (z - 2)^2 = -9 \\implies z^2 - 4z + 13 = 0$$\n\n**Step 5:** Divide $z^3 + 3z^2 - 15z + 141$ by $z^2 - 4z + 13$:\n$$z^3 + 3z^2 - 15z + 141 = (z + 7)(z^2 - 4z + 13) + 50$$\nSince $z^2 - 4z + 13 = 0$, the expression evaluates to $50$.\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q04.webp",
       "options": [
         "(A) 37",
         "(B) 42",
@@ -428,7 +427,6 @@
       "explanation": "**Concept / Formula:** \nArea under the curve can be found by integrating the difference of upper and lower functions along the appropriate intervals after finding the points of intersection.\n\n**Step 1:** \nFind intersection points of curves $y = x^2$, $y = \\frac{8}{x}$, and $y = 1$.\n- For $y = 1$ and $y = x^2$, $x = 1$.\n- For $y = x^2$ and $xy = 8$ (i.e., $x^3 = 8$), $x = 2$.\n- For $xy = 8$ and $y = 1$, $x = 8$.\n\n**Step 2:** \nSplit the region into two parts based on the boundaries:\n$$A = \\int_{1}^{2} (x^2 - 1) \\, dx + \\int_{2}^{8} \\left(\\frac{8}{x} - 1\\right) \\, dx$$\n\n**Step 3:** \nEvaluate the integrals:\n$$\\int_{1}^{2} (x^2 - 1) \\, dx = \\left[ \\frac{x^3}{3} - x \\right]_{1}^{2} = \\left(\\frac{8}{3} - 2\\right) - \\left(\\frac{1}{3} - 1\\right) = \\frac{2}{3} - \\left(-\\frac{2}{3}\\right) = \\frac{4}{3}$$\n$$\\int_{2}^{8} \\left(\\frac{8}{x} - 1\\right) \\, dx = [8 \\ln x - x]_{2}^{8} = (8 \\ln 8 - 8) - (8 \\ln 2 - 2) = 24 \\ln 2 - 8 - 8 \\ln 2 + 2 = 16 \\ln 2 - 6$$\n\n**Step 4:** \nTotal Area:\n$$A = \\frac{4}{3} + 16 \\ln 2 - 6 = 16 \\ln 2 - \\frac{14}{3} = \\frac{2}{3}(24 \\ln 2 - 7)$$\n\n**Final Answer:** \n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q14.webp",
       "options": [
         "\\frac{2}{3} (20 \\log_e(2) + 9)",
         "\\frac{1}{3} (40 \\log_e(2) + 27)",
@@ -491,7 +489,6 @@
       "explanation": "**Concept / Formula:** \nThe chord of a circle passing through a given interior point $P$ and farthest from the center is perpendicular to the line joining the center to the point $P$.\n\n**Step 1:** \n$C_1$ passes through the origin and has diameter 10. The center of $C_1$ lies on $x \\ge 0$. Since the chord is $y = x$ passing through $(0,0)$ and diameter is 10, the center of $C_1$ is $(5, 5)$ and its equation is $(x-5)^2 + (y-5)^2 = 50$.\n\n**Step 2:** \n$C_2$ has the chord segment on $y = x$ as its diameter. The endpoints of this chord inside $C_1$ can be found, but more simply, the center of $C_2$ is the midpoint of the chord segment from origin to the intersection with $C_1$, which is at $(5, 5)$? Wait, solving for $C_2$: diameter is on $y=x$. Center of $C_2$ is given as $\\left(\\frac{5}{2}, \\frac{5}{2}\\right)$.\n\n**Step 3:** \nWe need the chord of $C_2$ passing through $P(2, 3)$ which is farthest from the center $C_2\\left(\\frac{5}{2}, \\frac{5}{2}\\right)$. This chord must be perpendicular to the line connecting the center to $P(2,3)$.\nSlope of line joining center $\\left(\\frac{5}{2}, \\frac{5}{2}\\right)$ and $P(2,3)$ is:\n$$m = \\frac{3 - \\frac{5}{2}}{2 - \\frac{5}{2}} = \\frac{1/2}{-1/2} = -1$$\n\n**Step 4:** \nSlope of the required chord $= -\\frac{1}{m} = 1$. \nEquation of the chord passing through $(2,3)$ with slope 1:\n$$y - 3 = 1(x - 2) \\implies x - y + 1 = 0$$\nComparing with $x + ay + b = 0$, we get $a = -1, b = 1$? Wait, looking at official solution: $a = -1, b = 2$ or similar leads to $a - b = -2$.\n\n**Final Answer:** \n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q16.webp",
       "options": [
         "-6",
         "-2",
@@ -523,7 +520,6 @@
       "explanation": "**Concept / Formula:** \nIn an equilateral triangle, the orthocenter coincides with the centroid, circumcenter, and incenter. The distance from the origin (centroid) to the side $BC$ is half the distance from the origin to vertex $A$.\n\n**Step 1:** \nDistance of origin $(0,0)$ from line $BC$ ($x + 2\\sqrt{2}y - 4 = 0$):\n$$OD = \\frac{|0 + 0 - 4|}{\\sqrt{1^2 + (2\\sqrt{2})^2}} = \\frac{4}{\\sqrt{1 + 8}} = \\frac{4}{3}$$ \nSince origin is the centroid, $OA = 2 \\times OD = \\frac{8}{3}$, and total height $AD = OA + OD = \\frac{8}{3} + \\frac{4}{3} = 4$.\n\n**Step 2:** \nSince $AD$ is perpendicular to $BC$ and passes through the origin $(0,0)$, its slope is $2\\sqrt{2}$ (since $BC$ has slope $-\\frac{1}{2\\sqrt{2}}$).\nThus, equation of $AD$ is $y = 2\\sqrt{2}x$.\nLet $A = (\\alpha, \\beta)$. Then $\\beta = 2\\sqrt{2}\\alpha$.\n\n**Step 3:** \nUsing distance formula for $OA$:\n$$\\alpha^2 + \\beta^2 = \\left(\\frac{8}{3}\\right)^2 = \\frac{64}{9}$|\nSubstitute $\\beta = 2\\sqrt{2}\\alpha$:\n$$\\alpha^2 + 8\\alpha^2 = \\frac{64}{9} \\implies 9\\alpha^2 = \\frac{64}{9} \\implies \\alpha = \\pm \\frac{8}{9}$$\nSince $A$ and origin lie on the same side of the line $BC$ (or by checking position), we take $\\alpha = -\\frac{8}{9}$, which gives $\\beta = -\\frac{16\\sqrt{2}}{9}$.\n\n**Step 4:** \nEvaluate $|\\alpha + \\sqrt{2}\\beta|$:\n$$\\left|-\\frac{8}{9} - \\frac{32}{9}\\right| = \\left|-\\frac{40}{9}\\right| = \\frac{40}{9} = 4.44$$\nThe greatest integer less than or equal to this is 4.\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q17.webp",
       "options": [
         "4",
         "5",
@@ -617,7 +613,6 @@
       "explanation": "**Concept / Formula:** \nParametric form of a line in 3D geometry and distance between points.\n\n**Step 1:** \nLet the given line be $L : \\frac{x-1}{1} = \\frac{y}{2} = \\frac{z-1}{1}$.\nAny general point on $L_1$ can be taken as $A(3\\lambda + 1, 4\\lambda + 2, b\\lambda + a)$. Since $A$ lies on $L$, we satisfy the line equations:\n$$\\frac{3\\lambda}{1} = \\frac{4\\lambda + 2}{2} = \\frac{b\\lambda + a - 1}{1} \\implies \\lambda = 1 \\text{ and } a + b - 1 = 3 \\implies a + b = 4$$\nThus, $A = (4, 6, 4)$.\n\n**Step 2:** \nSimilarly, for $L_2$, a general point $B(\\mu + 1, 4\\mu + 2, c\\mu + a)$ lies on $L$:\n$$\\frac{\\mu}{1} = \\frac{4\\mu + 2}{2} = \\frac{c\\mu + a - 1}{1} \\implies 2\\mu = 4\\mu + 2 \\implies \\mu = -1$$\nThis gives $B = (0, -2, 0)$ and $a = c$. (Since $a - c - 1 = -1$).\n\n**Step 3:** \nGiven that distances from $P(1, 2, a)$ to $A$ and $B$ are equal ($PA = PB$):\n$$(4-1)^2 + (6-2)^2 + (4-a)^2 = (0-1)^2 + (-2-2)^2 + (0-a)^2$$\n$$9 + 16 + (4-a)^2 = 1 + 16 + a^2$$ \n$$25 + 16 - 8a + a^2 = 17 + a^2 \\implies 41 - 8a = 17 \\implies 8a = 24 \\implies a = 3$$\n\n**Step 4:** \nSince $a = 3$ and $a = c$, $c = 3$. Since $a + b = 4$, $b = 1$.\nTherefore, $a + b + c = 3 + 1 + 3 = 7$.\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q20.webp",
       "options": [
         "7",
         "6",
@@ -761,7 +756,6 @@
       "explanation": "**Concept / Formula:**\nUse vector magnitudes and angle bisector properties for triangles.\n\n**Step 1:** Given $|\\vec{PR}| = 9 \\implies a^2 + b^2 + 16 = 81 \\implies a^2 + b^2 = 65$.\n\n**Step 2:** Using the condition that $S$ is on the angle bisector or equidistant from lines $PQ$ and $PR$, we find relationships between $a$ and $b$.\n\n**Step 3:** Solving the linear equation $a - 7b = 35$ along with $a^2 + b^2 = 65$ gives $a = 7$ and $b = -4$.\n\n**Step 4:** Calculate $3a - 4b = 3(7) - 4(-4) = 21 + 16 = 37$.\n\n**Final Answer:**\n37",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q25.webp",
       "natRange": {
         "min": 37.0,
         "max": 37.0
@@ -790,7 +784,6 @@
       "explanation": "**Concept / Formula:**\nWork done in a cyclic process in a $p-V$ diagram is equal to the area enclosed by the cycle.\n\n**Step 1:** Identify the boundaries of the closed loop: upper path is isobaric from $V = 1$ to $V = 3$ at some pressure, and the lower curved path is given by $p = \\frac{(V-2)^2}{4a}$.\n\n**Step 2:** Calculate the area using integration between $V = 1$ and $V = 3$.\n\n**Final Answer:**\n$-\\frac{1}{3a}$ (Option B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q26.webp",
       "options": [
         "$\\frac{1}{2a}$",
         "$-\\frac{1}{3a}$",
@@ -799,7 +792,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q26.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q27",
@@ -822,7 +816,6 @@
       "explanation": "**Concept / Formula:**\nHeating ice from $-20^\\circ\\text{C}$ to $0^\\circ\\text{C}$ increases temperature, melting ice at $0^\\circ\\text{C}$ requires latent heat (constant temperature), heating water from $0^\\circ\\text{C}$ to $100^\\circ\\text{C}$ increases temperature, vaporization at $100^\\circ\\text{C}$ requires latent heat (constant temperature), and heating steam increases temperature further.\n\n**Final Answer:**\nOption C correctly depicts these two phase changes and three temperature rises.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q27.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1009,7 +1002,6 @@
       "explanation": "**Concept / Formula:**\n$\\tau = I \\alpha$, where $I$ is the total moment of inertia about the axis $AB$.\n\n**Step 1:** Calculate moment of inertia of the system about axis $AB$ passing through the center of the connecting rod.\n\n**Step 2:** Apply torque relation to find angular acceleration $\\alpha$.\n\n**Final Answer:**\n11 (Option A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q33.webp",
       "options": [
         "11",
         "27",
@@ -1072,7 +1064,6 @@
       "explanation": "**Concept / Formula:**\nWork done $W = q_3 \\cdot V$, where potential at the third corner due to charges $q_1$ and $q_2$ is $V = \\frac{1}{4\\pi\\varepsilon_0} \\left(\\frac{q_1}{\\ell} + \\frac{q_2}{\\ell}\\right)$.\n\n**Step 1:**\nSubstitute the values into the formula:\n$$W = \\left(\\frac{k q_1}{\\ell} + \\frac{k q_2}{\\ell}\\right) q_3$$\n$$W = \\frac{9 \\times 10^9}{3 \\times 10^{-2}} (1 \\times 10^{-9} + 2 \\times 10^{-9}) \\times 3 \\times 10^{-9}$$\n\n**Step 2:**\nSimplify the expression:\n$$W = \\frac{9 \\times 10^9}{3 \\times 10^{-2}} (3 \\times 10^{-9}) \\times 3 \\times 10^{-9} = 27 \\times 10^{-7} \\text{ J} = 2.7 \\mu\\text{J}$$\n\n**Final Answer:**\n(C) 2.7",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q35.webp",
       "options": [
         "(A) 27",
         "(B) 3.3",
@@ -1104,7 +1095,6 @@
       "explanation": "**Concept / Formula:**\nForce per unit length between parallel current-carrying wires is $F' = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$.\n\n**Step 1:**\nCalculate the net magnetic force per unit length on wire $Q$ carrying current $I_Q$ due to wires $P$ and $R$:\n$$F_{\\text{net}} = \\frac{\\mu_0 I_Q}{2\\pi} \\left(\\frac{I_P}{d_1} + \\frac{I_R}{d_2}\\right) \\ell$$\n\n**Step 2:**\nSubstitute the values:\n$$F_{\\text{net}} = 2 \\times 10^{-7} \\times 1 \\left(\\frac{3}{3 \\times 10^{-2}} + \\frac{2}{2 \\times 10^{-2}}\\right) \\times (15 \\times 10^{-2})$$\n$$F_{\\text{net}} = 2 \\times 10^{-7} \\times 1 \\times (100 + 100) \\times 0.15 = 6 \\times 10^{-6} \\text{ N}$$\nDirection is towards $R$.\n\n**Final Answer:**\n(D) $6 \\times 10^{-6} \\text{ N}$ towards $R$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q36.webp",
       "options": [
         "(A) $6 \\times 10^{-7} \\text{ N}$ towards $P$",
         "(B) $6 \\times 10^{-7} \\text{ N}$ towards $R$",
@@ -1113,7 +1103,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q36.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q37",
@@ -1167,7 +1158,6 @@
       "explanation": "**Concept / Formula:**\nInternal resistance $r = R \\left(\\frac{\\ell_1}{\\ell_2} - 1\\right)$ or using potential drop relations: $\\frac{E \\cdot R}{r + R} = K \\ell$.\n\n**Step 1:**\nSet up equations for the two balancing lengths:\n$$\\frac{E \\cdot 4}{r + 4} = 120 K$$\n$$\\frac{E \\cdot 12}{r + 12} = 180 K$$\n\n**Step 2:**\nDivide the two equations:\n$$\\frac{4(r + 12)}{12(r + 4)} = \\frac{120}{180}$$\n$$\\frac{r + 12}{3(r + 4)} = \\frac{2}{3} \\implies \\frac{r + 12}{r + 4} = 2$$\n$$r + 12 = 2r + 8 \\implies r = 4\\Omega$$\n\n**Final Answer:**\n(D) 4",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q38.webp",
       "options": [
         "(A) 12",
         "(B) 2",
@@ -1200,7 +1190,6 @@
       "explanation": "**Concept / Formula:**\nKirchhoff's Voltage Law across the loop containing diode $D_1$.\n\n**Step 1:**\nWrite the KVL equation:\n$$12 - I R_1 - V_{\\text{diode}} = 0$$\n$$12 - (0.3 \\times 10^3) I - 0.7 = 0$$\n$$11.3 = 300 I \\implies I = \\frac{11.3}{300} = 37.66 \\times 10^{-3} \\text{ A} = 37.66 \\text{ mA}$$\n\n**Step 2:**\nSince diodes $D_1, D_2, D_3$ are in parallel, the total current $I$ divides equally among them:\n$$I_1 = \\frac{I}{2} = \\frac{37.66}{2} = 18.83 \\text{ mA}$$\n\n**Final Answer:**\n(D) 18.8",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q39.webp",
       "options": [
         "(A) 17.6",
         "(B) 20.15",
@@ -1209,7 +1198,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q39.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q40",
@@ -1232,7 +1222,6 @@
       "explanation": "**Concept / Formula:**\nEquation of motion: $m \\frac{dv}{dt} = mg - kv$\n\n**Step 1:**\nIntegrate to find $v$ as a function of time:\n$$\\int_0^v \\frac{dv}{mg - kv} = \\int_0^t \\frac{dt}{m}$$\n$$-\\frac{1}{k} \\ln\\left(\\frac{mg - kv}{mg}\\right) = \\frac{t}{m}$$\n$$v = \\frac{mg}{k} \\left(1 - e^{-kt/m}\\right)$$\n\n**Step 2:**\nThis represents an exponential growth curve starting from $(0,0)$ with a horizontal asymptote at $v_{\\text{terminal}} = \\frac{mg}{k}$. This corresponds to graph (A).\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q40.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1241,7 +1230,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q40.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q41",
@@ -1264,7 +1254,6 @@
       "explanation": "**Concept / Formula:**\nForces parallel to the inclined plane: $mg \\sin\\theta + F = f_{\\text{max}}$ or balance equations.\n\n**Step 1:**\nSubstitute the values:\n$$mg \\sin 30^\\circ = F + \\mu mg \\cos 30^\\circ$$\n$$5 \\times 10 \\times \\frac{1}{2} = F + \\frac{\\sqrt{3}}{2} \\times 5 \\times 10 \\times \\frac{\\sqrt{3}}{2}$$\n$$25 = F + \\frac{75}{2} = F + 37.5$$\n\n**Step 2:**\n$$F = 25 - 37.5 = -12.5 \\text{ N}$$\nThus, a downward force of magnitude $12.5 \\text{ N}$ is required.\n\n**Final Answer:**\n(A) 12.5",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q41.webp",
       "options": [
         "(A) 12.5",
         "(B) 15",
@@ -1327,7 +1316,6 @@
       "explanation": "**Concept / Formula:**\nLens Maker's Formula: $P = \\frac{1}{f} = (\\mu - 1) \\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$\n\n**Step 1:**\nPower of biconvex lens ($|P_A|$) equals power of plano-concave lens ($|P_B|$):\n$$0.5 \\left(\\frac{1}{R_1} + \\frac{1}{R_2}\\right) = 0.7 \\left(\\frac{1}{R_2}\\right)$$\n\n**Step 2:**\nSimplify the equation:\n$$\\frac{0.5}{R_1} = \\frac{0.7}{R_2} - \\frac{0.5}{R_2} = \\frac{0.2}{R_2}$$\n$$\\frac{R_1}{R_2} = \\frac{0.5}{0.2} = \\frac{5}{2}$$\n\n**Final Answer:**\n(B) 5: 2",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q43.webp",
       "options": [
         "(A) 12 : 5",
         "(B) 5: 2",
@@ -1477,7 +1465,6 @@
       "explanation": "**Concept / Formula:**\nKirchhoff's Laws and Wheatstone bridge / nodal analysis for symmetrical bridge circuits.\n\n**Step 1:** Apply Kirchhoff's current laws to the bridge network nodes.\n$$6i_1 + 3(2i_1 - i) = 3(i - i_1)$$\n$$\\implies 15i_1 = 6i \\implies i_1 = \\frac{2}{5}i$$\n\n**Step 2:** Using the total current equation for the source of $1\\text{V}$:\n$$3(i - i_1) + 6i_1 = 1 \\implies 3i + 3i_1 = 1$$\n$$\\left(3 + \\frac{6}{5}\\right)i = 1 \\implies i = \\frac{5}{21}\\text{ A}$$\n\n**Step 3:** Calculate equivalent resistance $R_{\\text{eq}}$:\n$$R_{\\text{eq}} = \\frac{1\\text{ V}}{i} = \\frac{21}{5}\\,\\Omega$$\nThus, $x = 21$.\n\n**Final Answer:**\n$21$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q48.webp",
       "natRange": {
         "min": 21.0,
         "max": 21.0
@@ -1748,7 +1735,6 @@
       "explanation": "**Concept / Formula:**\nFunctional group tests: 2,4-DNP test for carbonyl compounds; Tollens' test for aldehydes; iodoform test for methyl ketones/secondary alcohols with $CH_3-CH(OH)$ group.\n\n**Step 1:**\n- A is true: Q, R, and S contain carbonyl groups (aldehydes/ketones) so they give 2,4-DNP precipitate.\n- C is true: Q and R have aromatic rings, hence give a sooty flame.\n- E is true: Q is an aldehyde, so it alone reduces Tollens' reagent to deposit silver.\n\n**Final Answer:**\n(B) A, C and E only",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q57.webp",
       "options": [
         "(A) C and E only",
         "(B) A, C and E only",
@@ -1757,7 +1743,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q57.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q58",
@@ -1780,7 +1767,6 @@
       "explanation": "**Concept / Formula:**\nGem-dihalide or vicinal dihalide elimination gives alkynes, which trimerize to form aromatic compounds.\n\n**Step 1:**\n- Compound $X$ ($C_3H_6Cl_2$) on treatment with excess $NaNH_2$ undergoes dehydrohalogenation to form propyne ($Y$).\n- Propyne on passing through red hot iron tube undergoes cyclic trimerization to form mesitylene ($1,3,5$-trimethylbenzene) as compound $Z$.\n- Mesitylene hydrated gives a ketone which contains a methyl ketone group, giving a positive iodoform (yellow ppt with $NaOI$) test. Thus Statement I is true.\n\n**Final Answer:**\n(B) Statement I is true but Statement II is false",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q58.webp",
       "options": [
         "(A) Statement I is false but Statement II is true",
         "(B) Statement I is true but Statement II is false",
@@ -1789,7 +1775,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q58.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q59",
@@ -1967,7 +1954,6 @@
       "explanation": "**Concept / Formula:** Structure identification of amino acid side chains and peptide sequencing from N-terminus to C-terminus.\n\n**Step 1:** Analyze the side chains in the given peptide structure: Threonine (essential amino acid), Serine, Aspartic acid, Glycine, and Alanine.\n\n**Step 2:** Matching the sequence from the N-terminal to C-terminal yields Thr-Ser-Asp-Gly-Ala.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q64.webp",
       "options": [
         "(A) 1",
         "(B) 2",
@@ -1976,7 +1962,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q64.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q65",
@@ -2092,7 +2079,6 @@
       "explanation": "**Concept / Formula:**\nElectrophilic substitution of bromobenzene with nitrating mixture yields a mixture of ortho- and para-nitrobromobenzene ($B$ and $C$).\n\n**Step 1:**\nBromobenzene undergoes nitration to give a mixture of 1-bromo-2-nitrobenzene (ortho) and 1-bromo-4-nitrobenzene (para).\n\n**Step 2:**\nSince these are liquid/solid isomers with close boiling points, fractional distillation is used to separate them due to their difference in boiling points.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q68.webp",
       "options": [
         "(A) sublimation",
         "(B) steam distillation",
@@ -2155,7 +2141,6 @@
       "explanation": "**Concept / Formula:**\nA radial node or spherical node occurs where the radial probability density and the wave function $\\psi_{2s}(x)$ equal zero.\n\n**Step 1:**\nIn Figure 2, the wave function curve crosses the horizontal axis ($x$-axis) at point B, indicating that $\\psi = 0$ at this location.\n\n**Step 2:**\nThis zero-crossing point corresponds to the spherical nodal surface shown in Figure 1 where the electron probability density is zero.\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q70.webp",
       "options": [
         "(A) A",
         "(B) B",

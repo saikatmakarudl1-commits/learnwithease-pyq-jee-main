@@ -1009,7 +1009,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s1_q33.webp"
     },
     {
       "id": "JEE_2026_APR_06_S1_Q34",
@@ -1409,7 +1410,8 @@
         "max": 3477.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s1_q46.webp"
     },
     {
       "id": "JEE_2026_APR_06_S1_Q47",

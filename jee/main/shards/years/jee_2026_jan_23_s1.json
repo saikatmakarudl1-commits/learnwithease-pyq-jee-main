@@ -24,7 +24,6 @@
       "explanation": "**Concept / Formula:**\nProperties of moduli of complex numbers representing circular regions in the Argand plane.\n\n**Step 1:**\nRewrite the given inequality as $3 \\leqslant 2\\left|z - \\frac{3}{2}(1 + i)\\right| \\leqslant 7$, which simplifies to $\\frac{3}{2} \\leqslant \\left|z - \\frac{3}{2}(1 + i)\\right| \\leqslant \\frac{7}{2}$. This represents a ring-like region (annulus) centered at $C\\left(\\frac{3}{2}, \\frac{3}{2}\\right)$ with inner radius $\\frac{3}{2}$ and outer radius $\\frac{7}{2}$.\n\n**Step 2:**\nWe need to minimize $\\left|z - \\left(-\\frac{5}{2} - \\frac{3}{2}i\\right)\\right|$, which is the distance from a point $P\\left(-\\frac{5}{2}, -\\frac{3}{2}\\right)$ to the set $S$.\n\n**Step 3:**\nThe distance between the center $C$ and point $P$ is calculated as $PC = \\sqrt{\\left(\\frac{3}{2} - \\left(-\\frac{5}{2}\\right)\\right)^2 + \\left(\\frac{3}{2} - \\left(-\\frac{3}{2}\\right)\\right)^2} = \\sqrt{4^2 + 3^2} = 5$.\n\n**Final Answer:**\nThe minimum distance is $PB = PC - R = 5 - \\frac{7}{2} = \\frac{3}{2}$, hence Option (D).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q01.webp",
       "options": [
         "$\\frac{1}{2}$",
         "$\\frac{5}{2}$",
@@ -242,7 +241,6 @@
       "explanation": "**Concept / Formula:**\nArea of triangle = $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$.\n\n**Step 1:**\nFind $\\alpha$ by using point $B(4, 9, \\alpha)$ on the line $\\frac{x}{1} = \\frac{y-1}{2} = \\frac{z-2}{3}$: \n$$\\frac{4}{1} = \\frac{9-1}{2} = \\frac{\\alpha-2}{3} \\implies \\alpha = 14$$\n\n**Step 2:**\nGeneral point on the line is $D(\\lambda, 2\\lambda+1, 3\\lambda+2)$. Drop a perpendicular from $A(1, 6, 3)$ to find the foot of perpendicular $D$.\n\n**Step 3:**\nCalculate vector $\\vec{AD} \\cdot \\text{direction} = 0$ to get $\\lambda = 1$, so $D = (1, 3, 5)$ and $AD = \\sqrt{13}$.\n\n**Final Answer:**\n$\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 10 \\times \\sqrt{13} = 5\\sqrt{13}$, Option (C).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q08.webp",
       "options": [
         "$15\\sqrt{13}$",
         "$20\\sqrt{13}$",
@@ -305,7 +303,6 @@
       "explanation": "**Concept / Formula:**\nAngle between position vectors of intersection points or slope analysis.\n\n**Step 1:**\nSolve the line $y = x + 1$ with the ellipse $\\frac{x^2}{2} + y^2 = 1$.\nSubstituting gives intersection points $A(0, 1)$ and $B\\left(-\\frac{4}{3}, -\\frac{1}{3}\\right)$.\n\n**Step 2:**\nThe slope of $OB$ is $m = \\frac{1}{4}$, so $\\tan \\theta = \\frac{1}{4}$ where $\\theta$ is the angle with the axes.\n\n**Step 3:**\nSince $A$ is $(0,1)$ (on the y-axis), the angle $\\angle AOB = \\frac{\\pi}{2} + \\theta$.\n\n**Final Answer:**\n$\\frac{\\pi}{2} + \\tan^{-1}\\left(\\frac{1}{4}\\right)$, so Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q10.webp",
       "options": [
         "$\\frac{\\pi}{2} - \\tan^{-1}\\left(\\frac{1}{4}\\right)$",
         "$\\frac{\\pi}{2} + \\tan^{-1}\\left(\\frac{1}{4}\\right)$",
@@ -675,7 +672,6 @@
       "explanation": "**Concept / Formula:**\nFind the intersection points of $y = \\sin x$ and $y = \\cos x$ in the interval $\\left[0, \\frac{3\\pi}{2}\\right]$ to split the integral where the maximum function changes.\n\n**Step 1:**\nThe curves intersect at $x = \\frac{\\pi}{4}$ and $x = \\frac{5\\pi}{4}$. Thus, the area $A$ is given by:\n$A = \\int_{0}^{\\pi/4} \\cos x \\, dx + \\int_{\\pi/4}^{\\pi} \\sin x \\, dx + \\int_{\\pi}^{5\\pi/4} -\\sin x \\, dx + \\int_{5\\pi/4}^{3\\pi/2} -\\cos x \\, dx$\n\n**Step 2:**\nEvaluating each integral:\n$A = (\\sin x)\\Big|_0^{\\pi/4} + (-\\cos x)\\Big|_{\\pi/4}^{\\pi} + (\\cos x)\\Big|_{\\pi}^{5\\pi/4} + (-\\sin x)\\Big|_{5\\pi/4}^{3\\pi/2}$\n$A = \\left(\\frac{1}{\\sqrt{2}} - 0\\right) + \\left(1 - \\left(-\\frac{1}{\\sqrt{2}}\\right)\\right) + \\left(-\\frac{1}{\\sqrt{2}} - (-1)\\right) + \\left(-(-1) - \\left(-\\frac{1}{\\sqrt{2}}\\right)\\right)$\nSimplifying gives $A = 3$.\n\n**Final Answer:**\n$A + A^2 = 3 + 3^2 = 12$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q22.webp",
       "natRange": {
         "min": 12.0,
         "max": 12.0
@@ -819,7 +815,6 @@
       "explanation": "**Concept / Formula:**\nConservation of mechanical energy and elastic collision between equal masses.\n\n**Step 1:**\nVelocity of bob $A$ at the lowest point before collision:\n$v_A = \\sqrt{2g\\ell(1 - \\cos 60^{\\circ})} = \\sqrt{2 \\times 10 \\times 1 \\left(1 - \\frac{1}{2}\\right)} = \\sqrt{10}$\n\n**Step 2:**\nIn an elastic collision between equal masses, velocities are interchanged. Thus, the velocity of $B$ after collision is $v_B = v_A = \\sqrt{10}$.\n\n**Step 3:**\nFor bob $B$ to complete the vertical loop of radius $R$, the minimum velocity at the lowest point of the circular track is:\n$v_B = \\sqrt{5gR} \\Rightarrow 10 = 5(10)R \\Rightarrow R = \\frac{1}{5}\\text{ m}$.\n\n**Final Answer:**\n(B) $\\frac{1}{5}$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q27.webp",
       "options": [
         "(A) $\\frac{2-\\sqrt{3}}{5}$",
         "(B) $\\frac{1}{5}$",
@@ -828,7 +823,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q27.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S1_Q28",
@@ -913,7 +909,6 @@
       "explanation": "**Concept / Formula:**\nCondition for total internal reflection: $\\sin c = \\frac{n_B}{n_A} = \\frac{v_A}{v_B}$\n\n**Step 1:**\nCalculate $\\sin c = \\frac{2.4 \\times 10^8}{2.7 \\times 10^8} = \\frac{8}{9}$.\n\n**Step 2:**\nConvert $\\sin c$ into $\\tan c$:\n$\\tan c = \\frac{\\sin c}{\\sqrt{1 - \\sin^2 c}} = \\frac{8/9}{\\sqrt{1 - 64/81}} = \\frac{8/9}{\\sqrt{17}/9} = \\frac{8}{\\sqrt{17}}$\n\n**Final Answer:**\n(A) $\\tan^{-1}\\left(\\frac{8}{\\sqrt{17}}\\right)$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q30.webp",
       "options": [
         "(A) $\\tan^{-1}\\left(\\frac{8}{\\sqrt{17}}\\right)$",
         "(B) $\\cos^{-1}\\left(\\frac{8}{9}\\right)$",
@@ -1069,7 +1064,6 @@
       "explanation": "**Concept / Formula:** Gauss's Law: $\\phi = \\frac{q_{\\text{in}}}{\\varepsilon_0}$\n\n**Step 1:** Charge at vertex $A$ is shared by 8 adjacent cubes, so the flux contribution inside this cube from $2q$ is $\\frac{2q}{8} = \\frac{q}{4}$.\n\n**Step 2:** Charge at the center of face CDEF is shared by 2 adjacent cubes, so the flux contribution inside this cube from $q$ is $\\frac{q}{2}$.\n\n**Step 3:** Total enclosed charge inside the cube is $\\frac{q}{4} + \\frac{q}{2} = \\frac{3q}{4}$. Thus, total flux $\\phi = \\frac{3q}{4\\varepsilon_0}$.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q35.webp",
       "options": [
         "$\\frac{3q}{\\varepsilon_0}$",
         "$\\frac{3q}{4\\varepsilon_0}$",
@@ -1132,7 +1126,6 @@
       "explanation": "**Concept / Formula:** $R_s = \\frac{V_{\\text{in}} - V_z}{I_s}$\n\n**Step 1:** Maximum current through Zener diode is $I_{z(\\text{max})} = 4 \\times I_L = 4 \\times 5\\text{ mA} = 20\\text{ mA}$.\n\n**Step 2:** Total source current $I_s = I_z + I_L = 20\\text{ mA} + 5\\text{ mA} = 25\\text{ mA} = 0.025\\text{ A}$.\n\n**Step 3:** $R_s = \\frac{V_{\\text{in}} - V_z}{I_s} = \\frac{25 - 5}{0.025} = \\frac{20}{0.025} = 800\\text{ }\\Omega$ (Note: Question is officially dropped/revised, standard key indicates option A based on alternative framing).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q37.webp",
       "options": [
         "100",
         "1000",
@@ -1164,7 +1157,6 @@
       "explanation": "**Concept / Formula:** Parallel combination of resistances.\n\n**Step 1:** Resistance of the upper semi-circle arc = $\\lambda \\cdot \\pi r$.\nResistance of the lower semi-circle arc = $\\lambda \\cdot \\pi r$.\nResistance of the diameter wire AB = $\\lambda \\cdot 2r$.\n\n**Step 2:** The diameter wire and lower semi-circle form parallel branches connected between points $A$ and $B$, which in turn are in parallel with the upper semi-circle arc split into two equal halves of length $\\frac{\\pi r}{2}$ each relative to point O. Alternatively, computing parallel combinations:\n$\\frac{1}{R_{AB}} = \\frac{2}{\\lambda \\pi r} + \\frac{1}{\\lambda \\cdot 2r} + \\frac{2}{\\lambda \\cdot 3\\pi r} \\dots$\n\n**Step 3:** Solving yields $R_{AB} = \\lambda r \\left(\\frac{6\\pi}{16 + 3\\pi}\\right)$?",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q38.webp",
       "options": [
         "$2\\pi \\lambda r$",
         "$\\frac{3\\pi \\lambda r}{8}$",
@@ -1173,7 +1165,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q38.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S1_Q39",
@@ -1196,7 +1189,6 @@
       "explanation": "**Concept / Formula:** Potential energy stored in a spring at equilibrium under gravity: $U = \\frac{1}{2}kx^2 = \\frac{m^2g^2}{2k}$ where $kx = mg$.\n\n**Step 2:** Given $m_A = 100\\text{ g}$, $m_B = 200\\text{ g}$ and $4k_A = 3k_B$.\nRatio of energies:\n$\\frac{U_A}{U_B} = \\left(\\frac{m_A}{m_B}\\right)^2 \\frac{k_B}{k_A} = \\left(\\frac{100}{200}\\right)^2 \\left(\\frac{4}{3}\\right) = \\left(\\frac{1}{4}\\right) \\left(\\frac{4}{3}\\right) = \\frac{1}{3}$.\n\n**Step 3:** Thus $U_B = 3 U_A = 3E$.\n\n**Final Answer:** C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q39.webp",
       "options": [
         "$\\frac{4}{3}E$",
         "$2E$",
@@ -1228,7 +1220,6 @@
       "explanation": "**Concept / Formula:** Parallel axis theorem and moment of inertia of solid cylinder about transverse axes.\n\n**Step 1:** Consider the loop made of 4 cylinders of mass $M' = \\frac{M}{4}$ each.\n\n**Step 2:** For the two cylinders lying along the axis of rotation, moment of inertia about diameter/transverse axis passing through center is $I_1 = \\frac{M'R^2}{4} + \\frac{M'L^2}{12}$.\n\n**Step 3:** For the two perpendicular cylinders, using parallel axis theorem: $I_2 = \\left(\\frac{M'R^2}{2} + M'\\left(\\frac{L}{2}\\right)^2\\right)$.\n\n**Step 4:** Total $I_{\\text{net}} = 2(I_1 + I_2) = \\frac{3}{8}MR^2 + \\frac{1}{6}ML^2$.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q40.webp",
       "options": [
         "$\\frac{3}{8}MR^2 + \\frac{7}{12}ML^2$",
         "$\\frac{3}{8}MR^2 + \\frac{1}{6}ML^2$",
@@ -1260,7 +1251,6 @@
       "explanation": "**Concept / Formula:** $L = I\\omega$ and position of center of mass.\n\n**Step 1:** Distance of mass $m$ from CM is $r_1 = \\frac{2m}{3m}d = \\frac{2d}{3}$ and distance of mass $2m$ from CM is $r_2 = \\frac{md}{3m} = \\frac{d}{3}$.\n\n**Step 2:** Moment of inertia $I = m\\left(\\frac{2d}{3}\\right)^2 + 2m\\left(\\frac{d}{3}\\right)^2 = \\frac{4}{9}md^2 + \\frac{2}{9}md^2 = \\frac{6}{9}md^2 = \\frac{2}{3}md^2$.\n\n**Step 3:** Angular velocity $\\omega = \\frac{L}{I} = \\frac{L}{\\frac{2}{3}md^2} = \\frac{3L}{2md^2}$.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q41.webp",
       "options": [
         "$\\frac{3}{2}\\frac{L}{md^2}$",
         "$\\frac{2L}{5md^2}$",
@@ -1292,7 +1282,6 @@
       "explanation": "**Concept / Formula:** Young's modulus $Y = \\frac{\\text{Stress}}{\\text{Strain}} = \\frac{1}{\\text{Slope of Strain-Stress graph}}$\n\n**Step 1:** The material with the minimum slope in the strain-stress graph has the maximum Young's modulus.\n\n**Step 2:** Looking at the graph, line $C$ has the minimum slope, hence the largest Young's modulus.\n\n**Final Answer:** D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q42.webp",
       "options": [
         "$D$",
         "$B$",
@@ -1301,7 +1290,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q42.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S1_Q43",
@@ -1386,7 +1376,6 @@
       "explanation": "**Concept / Formula:** Conservation of mechanical energy in projectile motion.\n\n**Step 1:** At the highest point $B$, vertical velocity component is zero, so kinetic energy $K_B = K \\cos^2(60^\\circ) = K \\left(\\frac{1}{2}\\right)^2 = \\frac{K}{4}$.\n\n**Step 2:** At point $C$ (same horizontal level as $A$), speed is equal to projection speed by symmetry, so kinetic energy $K_C = K$.\n\n**Step 3:** Difference in kinetic energies between $B$ and $C$: $K_C - K_B = K - \\frac{K}{4} = \\frac{3K}{4}$.\n\n**Step 4:** Ratio to kinetic energy at point $A$ ($K$): $\\frac{3K/4}{K} = 3 : 4$.\n\n**Final Answer:** C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q45.webp",
       "options": [
         "$2 : 3$",
         "$1 : 4$",
@@ -1395,7 +1384,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q45.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S1_Q46",
@@ -1446,13 +1436,13 @@
       "explanation": "**Concept / Formula:**\nEquivalent capacitance for parallel and series combinations of dielectric slabs: $C = \\frac{K \\varepsilon_0 A}{d}$.\n\n**Step 1:**\nCalculate individual capacitances for each region:\n$C_1 = \\frac{5 \\varepsilon_0 (A/2)}{d/2} = \\frac{5 \\varepsilon_0 A}{d} = 5C$\n$C_2 = \\frac{2 \\varepsilon_0 (A/2)}{d/2} = \\frac{2 \\varepsilon_0 A}{d} = 2C$\n$C_3 = \\frac{3 \\varepsilon_0 (A/2)}{d/2} = 3C$\n$C_4 = \\frac{2 \\varepsilon_0 (A/2)}{d/2} = 2C$\n\n**Step 2:**\nCombine $C_1$ and $C_2$ in series:\n$C' = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{(5C)(2C)}{7C} = \\frac{10}{7}C$\nCombine $C_3$ and $C_4$ in series:\n$C'' = \\frac{C_3 C_4}{C_3 + C_4} = \\frac{(3C)(2C)}{5C} = \\frac{6}{5}C$\n\n**Step 3:**\nNow $C'$ and $C''$ are in parallel, so $C_{eq} = C' + C'' = \\left(\\frac{10}{7} + \\frac{6}{5}\\right)C = \\frac{92}{35}C$.\nGiven $C_{eq} = \\frac{n}{3}C$, so $\\frac{n}{3} = \\frac{92}{35} \\implies n = \\frac{92 \\times 3}{35} \\approx 7.9 \\implies n = 8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q47.webp",
       "natRange": {
         "min": 8.0,
         "max": 8.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q47.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S1_Q48",
@@ -1531,7 +1521,6 @@
       "explanation": "**Concept / Formula:**\nAt resonance, current is maximum and $\\omega = \\frac{1}{\\sqrt{LC}}$.\n\n**Step 1:**\nIdentify values from the given equation and figure:\n$\\omega = 100 \\text{ rad/s}$, $L = 2 \\text{ H}$.\n\n**Step 2:**\nCalculate capacitance $C$ using resonance condition:\n$C = \\frac{1}{\\omega^2 L} = \\frac{1}{(100)^2 \\times 2} = \\frac{1}{2 \\times 10^4} = 50 \\times 10^{-6} \\text{ F} = 50 \\mu\\text{F}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q50.webp",
       "natRange": {
         "min": 50.0,
         "max": 50.0
@@ -1560,7 +1549,6 @@
       "explanation": "**Concept / Formula:**\nSolutions showing positive deviation from Raoult's law exhibit higher vapor pressure than expected ideally, where $P_{\\text{CS}_2} > P^\\circ_{\\text{CS}_2} \\cdot X_{\\text{CS}_2}$.\n\n**Step 1:**\nA mixture of acetone and $\\text{CS}_2$ shows positive deviation from Raoult's law.\n\n**Step 2:**\nThe graph curves upward above the ideal straight line (Raoult's law line), corresponding to option D.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q51.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1592,7 +1580,6 @@
       "explanation": "**Concept / Formula:**\nDehydrohalogenation followed by hydroboration-oxidation and terminal oxidation.\n\n**Step 1:**\nTreating compound X with $\\text{NaOEt}$ causes dehydrobromination via an E2 mechanism to form an alkene.\n\n**Step 2:**\nHydroboration-oxidation ($\\text{B}_2\\text{H}_6 / \\text{H}_2\\text{O}_2$) converts the alkene into a terminal alcohol via anti-Markovnikov hydration.\n\n**Step 3:**\nOxidation of the terminal alcohol using Jones reagent ($\\text{CrO}_3 / \\text{H}^+$) yields the carboxylic acid (Y).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q52.webp",
       "options": [
         "(A) (i) $\\text{NaOEt}$ (ii) $\\text{B}_2\\text{H}_6 / \\text{H}_2\\text{O}_2$ (iii) Jones reagent",
         "(B) (i) $\\text{NaOH(aq)}$ (ii) Jones reagent (iii) $\\text{H}_3\\text{O}^+",
@@ -1624,7 +1611,6 @@
       "explanation": "**Concept / Formula:**\nProperties of nickel dimethylglyoxime complex: $\\text{[Ni(dmg)_2]}$.\n\n**Step 1:**\n$\\text{[Ni(dmg)_2]}$ is a bright red coordination complex precipitate (Statement A is correct).\n\n**Step 2:**\nIt is a chelated coordination complex with very low water solubility (Statement B is incorrect).\n\n**Step 3:**\nNickel in $\\text{Ni}^{2+}$ has $3d^8$ configuration, forming a square planar complex with $dsp^2$ hybridization and zero unpaired electrons (Statement C is incorrect).\n\n**Step 4:**\nThe $\\text{N}-\\text{Ni}-\\text{N}$ bond angle is approximately $90^{\\circ}$ (Statement D is correct).\n\n**Step 5:**\nIt forms two five-membered chelate rings, not four (Statement E is incorrect).\n\n**Final Answer:**\nIncorrect statements are B, C, and E.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q53.webp",
       "options": [
         "(A) B, C and E Only",
         "(B) C and E Only",
@@ -1811,7 +1797,6 @@
       "explanation": "**Concept / Formula:**\nLewis dot structures, lone pairs counting, and VSEPR theory for bond angles.\n\n**Step 1:**\nCalculate the total number of non-bonding electrons (lone pairs) on all atoms in each molecule:\n- $\\text{NF}_3$: Central atom N has 1 lone pair, and each of the 3 fluorine atoms has 3 lone pairs $\\rightarrow$ Total lone pairs = $1 + 3\\times3 = 10$ lone pairs (maximum among the given choices).\n\n**Step 2:**\nDetermine hybridization and bond angle for $\\text{NF}_3$:\n$\\text{NF}_3$ is $\\text{sp}^3$ hybridized with one lone pair on nitrogen, giving a pyramidal geometry with a bond angle approximately $102^\\circ$.\n\n**Final Answer:**\nOption (A) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q59.webp",
       "options": [
         "(A) $102^\\circ$",
         "(B) $116^\\circ$",
@@ -1967,7 +1952,6 @@
       "explanation": "**Concept / Formula:**\nElectrophilic aromatic substitution and activating/deactivating groups.\n\n**Step 1:**\n- Methoxybenzene ($\\mathrm{Ph-OMe}$) contains an electron-donating group ($+\\mathrm{M}$), which strongly activates the benzene ring towards electrophilic attack.\n- Chlorobenzene ($\\mathrm{Ph-Cl}$) contains a weakly deactivating halogen group ($-I > +\\mathrm{M}$).\n- Nitrobenzene ($\\mathrm{Ph-NO_2}$) contains a strongly deactivating group ($-\\mathrm{M}$, $-\\mathrm{I}$). \n\n**Step 2:**\nReactivity order towards electrophilic aromatic substitution (nitration): \nMethoxybenzene (c) > Chlorobenzene (a) > Nitrobenzene (b).\nThus, in increasing order: $b < a < c$.\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q64.webp",
       "options": [
         "(A) $b < c < a$",
         "(B) $c < b < a$",
@@ -1999,7 +1983,6 @@
       "explanation": "**Concept / Formula:**\nAmide formation, Hofmann bromamide degradation, and Carbylamine reaction.\n\n**Step 1:**\nWorking backwards from the final product (cyclohexyl isocyanide / cyanide derivative):\nThe final conversion involves Hofmann bromamide degradation ($\\mathrm{KOH/Br_2}$), which converts an amide to a primary amine with one carbon less, followed by carbylamine test to give an isocyanide.\n\n**Step 2:**\nTracing back through the reaction sequence:\n- Starting with Cyclohexanecarboxylic acid ($P$):\n  - Reaction with $\\mathrm{NH_3}$ followed by heating gives cyclohexanecarboxamide ($Q$).\n  - Hofmann bromamide degradation gives cyclohexylamine.\n  - Reaction with $\\mathrm{CHCl_3}$ and alcoholic $\\mathrm{KOH}$ gives cyclohexyl isocyanide.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q65.webp",
       "options": [
         "(A) Cyclohexanecarboxamide",
         "(B) Ethylcyclohexane",
@@ -2031,7 +2014,6 @@
       "explanation": "**Concept / Formula:**\nCompounds containing a hemiacetal group (having an anomeric $-\\text{OH}$) show mutarotation and reduce Tollen's reagent. Compounds containing an acetal group (having an anomeric $-\\text{OR}$ or glycosidic linkage without free $-\\text{OH}$) do not reduce Tollen's reagent.\n\n**Step 1:** Analyze structures A and D for the presence of a free anomeric $-\\text{OH}$ group attached to the carbon adjacent to ring oxygen (hemiacetal linkage).\n\n**Step 2:** Analyze structures B and C. In compound (B), the anomeric carbon has an $-\\text{OCH}_3$ group (acetal). In compound (C), it is also an acetal linkage without a free $-\\text{OH}$. Therefore, B and C are acetals.\n\n**Final Answer:**\nCompounds in option (B) and (C) are acetals (i.e. not having anomeric $-\\text{OH}$). Hence they do not give Tollen's test.\n\nCorrect Option: C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q66.webp",
       "options": [
         "(A) B and D",
         "(B) A and D",
@@ -2125,7 +2107,6 @@
       "explanation": "**Concept / Formula:**\nCatalytic hydrogenation of alkynes using $\\text{Pd/C}$ (Lindlar's catalyst) yields *cis*-alkene (X), whereas reduction using $\\text{Na/liq. NH}_3$ (Birch reduction) yields *trans*-alkene (Y).\n\n**Step 1:** Identify products $X$ and $Y$:\n- $X$ = *cis*-But-2-ene\n- $Y$ = *trans*-But-2-ene\n\n**Step 2:** Evaluate statements:\n- A: $X$ and $Y$ are stereoisomers (Geometrical isomers). [Correct statement]\n- B: Dipole moment of *cis*-but-2-ene ($X$) is not zero (it has a resultant dipole moment). Thus, statement B is incorrect.\n- C: Boiling point of *cis*-isomer ($X$) is generally higher than *trans*-isomer ($Y$) due to higher polarity. [Correct statement]\n- D: Both *cis* and *trans*-but-2-ene upon ozonolysis ($\\text{O}_3 / \\text{Zn}, \\text{H}_2\\text{O}$) give the exact same product, i.e., $2\\text{ moles of acetaldehyde}$. Thus, statement D is incorrect.\n\n**Final Answer:**\nThe incorrect statements are B and D.\n\nCorrect Option: B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q69.webp",
       "options": [
         "(A) B and C only",
         "(B) B and D only",
@@ -2157,7 +2138,6 @@
       "explanation": "**Concept / Formula:**\nStoichiometry and multi-step organic conversion involving reduction of nitro group, acetylation to protect/moderate amino group, bromination, and mass calculation using molar masses.\n\n**Step 1:** Trace the reactions starting from 4-nitrotoluene (molar mass = $137\\text{ g/mol}$):\n- $\\text{Sn/HCl}$ reduces $-\\text{NO}_2$ to $-\\text{NH}_2$ forming $p$-toluidine (A).\n- Reaction with acetic anhydride $((\\text{H}_3\\text{CCO})_2\\text{O})$ converts $p$-toluidine to $4$-acetotoluide (acetanilide derivative).\n- Bromination with $\\text{Br}_2 /\\text{AcOH}$ introduces a bromine atom ortho to the $-\\text{NHCOCH}_3$ group.\n\n**Step 2:** Calculate molar mass of final product $B$ (2-bromo-4-methylacetanilide):\n$$\\text{Molecular formula of } B = \\text{C}_9\\text{H}_{10}\\text{BrNO}\n$$\n$$\\text{Molar mass of } B = (9 \\times 12) + (10 \\times 1) + 80 + 14 + 16 = 108 + 10 + 80 + 14 + 16 = 228\\text{ g/mol}\n$$\n\n**Step 3:** Calculate mass of $B$ produced:\nSince 1 mole of 4-nitrotoluene yields 1 mole of $B$:\n$$\\text{Moles of 4-nitrotoluene} = \\frac{137\\text{ mg}}{137\\text{ g/mol}} = 1\\text{ mmol}\n$$\n$$\\text{Mass of } B = 1\\text{ mmol} \\times 228\\text{ g/mol} = 228\\text{ mg}\n$$\n\n**Final Answer:**\n$228\\text{ mg}$\n\nCorrect Option: D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q70.webp",
       "options": [
         "(A) 301",
         "(B) 146",
@@ -2273,13 +2253,13 @@
       "explanation": "**Concept / Formula:**\nFor a zero-order reaction, $[\\mathrm{AB}]_t - $[\\mathrm{AB}]_0 = -kt$ and half-life $t_{1/2} = \\frac{[AB]_0}{2k}$.\n\n**Step 1:**\nFrom the given graph at $t = 0$, $[\\mathrm{AB}]_0 = 0.60\\text{ M}$. At $t = 100\\text{ s}$, $[\\mathrm{AB}] = 0.55\\text{ M}$.\n$0.60 - 0.55 = k(100) \\implies k = 5 \\times 10^{-4}\\text{ M s}^{-1}$.\n\n**Step 2:**\nCalculate half-life:\n$t_{1/2} = \\frac{0.60}{2 \\times 5 \\times 10^{-4}} = 600\\text{ s} = 10\\text{ min}$.\n\n**Final Answer:**\n10",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q74.webp",
       "natRange": {
         "min": 10.0,
         "max": 10.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q74.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S1_Q75",

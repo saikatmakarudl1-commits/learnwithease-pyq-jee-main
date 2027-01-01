@@ -427,7 +427,6 @@
       "explanation": "**Concept / Formula:**\nGeometric interpretation of complex numbers: $A$ represents a disk with center $(2,0)$ and radius $4$. $B$ represents an ellipse with foci at $(\\pm 2, 0)$ and $2a = 5$, so $a = 5/2$.\n\n**Step 1:** Maximum distance between a point on the circle $|z-2|=4$ and an ellipse occurs along the line joining their farthest extremities along the real axis.\n\n**Step 2:** The center of the circle is at $x=2$ and its rightmost point is at $x = 2 + 4 = 6$. The leftmost vertex of the ellipse is at $x = -a = -5/2$.\n\n**Step 3:** Maximum distance = $6 - \\left(-\\frac{5}{2}\\right) = 6 + \\frac{5}{2} = \\frac{17}{2}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q14.webp",
       "options": [
         "(A) $\\frac{17}{2}$",
         "(B) $8$",
@@ -459,7 +458,6 @@
       "explanation": "**Concept / Formula:**\nFor parabola $y^2 = 4ax$ (here $a=2$), points can be taken as $(at_1^2, 2at_1)$ and $(at_2^2, 2at_2)$. Focus $A = (2,0)$.\n\n**Step 1:** Centroid of $\\triangle ABC$ is given by:\n$x_c = \\frac{2 + 2t_1^2 + 2t_2^2}{3} = \\frac{7}{3} \\implies 2(t_1^2 + t_2^2 + 1) = 7 \\implies t_1^2 + t_2^2 = \\frac{5}{2}$.\n$y_c = \\frac{0 + 4t_1 + 4t_2}{3} = \\frac{4}{3} \\implies t_1 + t_2 = 1$.\n\n**Step 2:** Find $t_1 t_2$:\n$(t_1+t_2)^2 = t_1^2 + t_2^2 + 2t_1t_2 \\implies 1 = \\frac{5}{2} + 2t_1t_2 \\implies t_1t_2 = -\\frac{3}{4}$.\n\n**Step 3:** Calculate $(BC)^2$: \n$(BC)^2 = 16(t_1^2 - t_2^2)^2 + 4(t_1^2 - t_2^2)^2$ using distance formula, which simplifies to $80$.\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q15.webp",
       "options": [
         "(A) $41$",
         "(B) $89$",
@@ -879,7 +877,6 @@
       "explanation": "**Concept / Formula:**\nFor a two-body spring-mass system, the angular frequency is given by $\\omega = \\sqrt{\\frac{k}{\\mu}}$, where $\\mu$ is the reduced mass: $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$.\n\n**Step 1:**\nCalculate the reduced mass $\\mu$:\n$$m_1 = 1\\text{ kg}, \\quad m_2 = 0.2\\text{ kg} = \\frac{1}{5}\\text{ kg}$$\n$$\\mu = \\frac{1 \\times 0.2}{1 + 0.2} = \\frac{0.2}{1.2} = \\frac{1}{6}~\\text{kg}$|\n\n**Step 2:**\nSubstitute $k = 150\\text{ N/m}$ and $\\mu = \\frac{1}{6}\\text{ kg}$ into the formula for $\\omega$:\n$$\\omega = \\sqrt{\\frac{150}{1/6}} = \\sqrt{900} = 30~\\text{rad/s}$$\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q29.webp",
       "options": [
         "5",
         "27",
@@ -1066,7 +1063,6 @@
       "explanation": "**Concept / Formula:**\nEffective acceleration in non-inertial frame and kinematics along the inclined plane.\n\n**Step 1:**\nForces acting on the block in the frame of the accelerating wedge include pseudo force $ma_0$ directed to the right.\nComponent of forces parallel to the incline downwards:\n$$a_{\\text{down}} = g\\sin\\theta - a_0\\cos\\theta$$\n\n**Step 2:**\nThe distance along the incline is $S = \\frac{L}{\\cos\\theta}$.\nUsing the equation of motion $S = \\frac{1}{2} a_{\\text{down}} t^2$:\n$$\\frac{L}{\\cos\\theta} = \\frac{1}{2} (g\\sin\\theta - a_0\\cos\\theta) t^2$$\n\n**Step 3:**\nSolve for $t$:\n$$t^2 = \\frac{2L}{\\cos\\theta(g\\sin\\theta - a_0\\cos\\theta)} = \\frac{4L}{2g\\sin\\theta\\cos\\theta - 2a_0\\cos^2\\theta} = \\frac{4L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}$$\n$$t = \\sqrt{\\frac{4L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}}$$\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q35.webp",
       "options": [
         "$\\sqrt{\\frac{4L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}}$",
         "$\\sqrt{\\frac{2L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}}$",
@@ -1129,7 +1125,6 @@
       "explanation": "**Concept / Formula:**\nWheatstone bridge potential divider principle with source voltage $V = 40\\text{ V}$.\n\n**Step 1:**\nInitially, $R_1 = R_2 = R_3 = R_4 = R$, so $V_a = V_b = \\frac{V}{2} = 20\\text{ V}$.\n\n**Step 2:**\nWhen $R_3$ is heated, its new resistance is $R_3' = R + 0.10R = 1.1R$.\nPotential at node $a$:\n$$V_a = \\frac{R_2}{R_1 + R_2} V = \\frac{R}{R + R} \\times 40 = 20\\text{ V}$$\nPotential at node $b$:\n$$V_b = \\frac{R_4}{R_3' + R_4} V = \\frac{R}{1.1R + R} \\times 40 = \\frac{40}{2.1} = \\frac{400}{21} \\approx 19.047\\text{ V}$$\n\n**Step 3:**\nCalculate $V_a - V_b$:\n$$V_a - V_b = 20 - 19.047 = 0.953\\text{ V} \\approx 0.95\\text{ V}$$\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q37.webp",
       "options": [
         "0.95",
         "1.05",
@@ -1223,7 +1218,6 @@
       "explanation": "**Concept / Formula:**\nLogic gates using diodes and resistors.\n\n**Step 1:** Observe the configuration: the anodes of diodes $D_1$ and $D_2$ are connected to inputs $A$ and $B$ respectively, and their cathodes are tied together to the output node $C$, which is connected to $V_{dc} = 5\\text{V}$ via resistor $R$.\n\n**Step 2:** If either input $A$ or $B$ is low ($0$), the respective diode becomes forward biased, pulling the output $C$ to near $0\\text{V}$ (LOW).\n\n**Step 3:** Only when both inputs $A$ and $B$ are high ($1$), both diodes are reverse biased, so output $C$ is pulled high ($1$) by $V_{dc}$. This is the characteristic of an AND gate.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q40.webp",
       "options": [
         "(A) NAND Gate",
         "(B) AND Gate",
@@ -1232,7 +1226,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q40.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q41",
@@ -1255,7 +1250,6 @@
       "explanation": "**Concept / Formula:**\nLens maker's formula: $\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$\n\n**Step 1:** Combine the two thin plano-convex lenses:\n$$\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{15} - \\frac{1}{\\infty}\\right) + (1.2 - 1)\\left(\\frac{1}{\\infty} - \\frac{1}{-12}\\right)$$\n$$\\frac{1}{f} = \\frac{0.5}{15} + \\frac{0.2}{12} = \\frac{1}{30} + \\frac{1}{60} = \\frac{3}{60} = \\frac{1}{20} \\implies f = 20\\text{ cm}$$\n\n**Step 2:** Using lens formula with $u = -30\\text{ cm}$ and $f = +20\\text{ cm}$:\n$$\\frac{1}{v} - \\frac{1}{-30} = \\frac{1}{20} \\implies \\frac{1}{v} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60} \\implies v = +60\\text{ cm}$$\n\n**Step 3:** Magnification $m = \\frac{v}{u} = \\frac{60}{-30} = -2$.\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q41.webp",
       "options": [
         "(A) +2.5",
         "(B) +2",
@@ -1264,7 +1258,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q41.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q42",
@@ -1287,7 +1282,6 @@
       "explanation": "**Concept / Formula:**\nAmpere's Circuital Law for a solid cylindrical wire of radius $R$.\n\n**Step 1:** For $r < R$ (inside), magnetic field $B = \\frac{\\mu_0 I r}{2\\pi R^2}$. At the axis ($r = 0$), $B = 0$ (minimum).\n\n**Step 2:** For $r \\ge R$ (outside), $B = \\frac{\\mu_0 I}{2\\pi r}$, which is maximum at the surface ($r = R$).\n\n**Step 3:** Therefore, magnetic field is minimum at the axis of the conductor (Statement D only).\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q42.webp",
       "options": [
         "(A) D Only",
         "(B) A, D Only",
@@ -1412,7 +1406,6 @@
       "explanation": "**Concept / Formula:**\nWork done in a cyclic process equals the area enclosed by the cycle on the $P-V$ diagram.\n\n**Step 1:** The shape of cycle $ABC$ is a right-angled triangle.\nBase $\\Delta V = V_C - V_A = 5 - 2 = 3\\text{ m}^3$.\nHeight $\\Delta P = P_B - P_A = 300 - 100 = 200\\text{ Pa}$.\n\n**Step 2:** Calculate area of triangle:\n$$\\text{Work Done} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 3 \\times 200 = 300\\text{ J}$$\n\n**Final Answer:** 300",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q46.webp",
       "natRange": {
         "min": 300.0,
         "max": 300.0
@@ -1497,7 +1490,6 @@
       "explanation": "**Concept / Formula:**\nConservation of Mechanical Energy: Loss in gravitational potential energy = Gain in kinetic energy of system.\n\n**Step 1:** Loss in potential energy of hanging mass:\n$$\\Delta U = m g h = 3 \\times 10 \\times 3 = 90\\text{ J}$$\n\n**Step 2:** Total kinetic energy gained:\n$$mg h = \\frac{1}{2} I \\omega^2 + \\frac{1}{2} m v^2$$\nSince $I = \\frac{1}{2} M R^2$ (for disc/flywheel) and $v = \\omega R$:\n$$mg h = \\frac{1}{4} M v^2 + \\frac{1}{2} m v^2 = \\left(\\frac{3}{4} + \\frac{1}{2}\\right) m v^2 = \\frac{3}{4} m v^2$$\n\n**Step 3:** Kinetic energy of the wheel alone:\n$$\\text{K.E.}_{\\text{wheel}} = \\frac{1}{2} I \\omega^2 = \\frac{1}{4} M v^2 = \\frac{1}{4} \\times 3 \\times (40) = 30\\text{ J}$$\n\n**Final Answer:** 30",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q49.webp",
       "natRange": {
         "min": 30.0,
         "max": 30.0
@@ -1554,7 +1546,6 @@
       "explanation": "**Concept / Formula:** Stability of carbocations depends on hyperconjugation, inductive effect, and resonance.\n\n**Step 1:** Analyze the structures given in the options.\n\n**Step 2:** Statements A and C correctly represent stable carbocation arrangements.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q51.webp",
       "options": [
         "A and B only",
         "A and C only",
@@ -1679,7 +1670,6 @@
       "explanation": "**Concept / Formula:** Halogenation of alkanes and aromatic rings.\n\n**Step 1:** Allylic/benzylic bromination with $\\text{Br}_2 / h\\nu$ occurs at the $sp^3$ carbon adjacent to the double bond or aromatic ring.\n\n**Step 2:** In option (C), methylcyclohexane reacts with $\\text{Br}_2 / h\\nu$, but the drawing incorrectly shows substitution on the ring double bond instead of free-radical substitution at the tertiary carbon or methyl group.\n\n**Final Answer:** C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q55.webp",
       "options": [
         "(A) Diazonium salt to bromobenzene using $\\text{Cu}_2\\text{Br}_2/\\text{HBr}$",
         "(B) Toluene to benzyl bromide using $\\text{Br}_2, h\\nu$",
@@ -1688,7 +1678,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q55.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q56",
@@ -1866,7 +1857,6 @@
       "explanation": "**Concept / Formula:** Non-reducing sugars have both anomeric carbons involved in glycosidic linkages (e.g., sucrose).\n\n**Step 1:** Examine the options for disaccharide linkages.\n\n**Step 2:** Structure (D) represents a linkage between two anomeric carbons, making it a non-reducing sugar.\n\n**Final Answer:** D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q61.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1929,7 +1919,6 @@
       "explanation": "**Concept / Formula:** Amine reactions with $\\text{HNO}_2$ and Iodoform test.\n\n**Step 1:** Empirical formula calculation based on percentages yields $\\text{C}_3\\text{H}_9\\text{N}$ (isopropylamine or propylamine).\n\n**Step 2:** Since compound '$Z$' responds to the iodoform test, '$Y$' must be a secondary alcohol or a methyl secondary alcohol precursor, meaning '$X$' is isopropylamine $(\\text{CH}_3)_2\\text{CHNH}_2$.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q63.webp",
       "options": [
         "(A) $(\\text{CH}_3)_2\\text{CH}-\\text{NH}_2$",
         "(B) $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{NH}_2$",
@@ -2147,13 +2136,13 @@
       "explanation": "**Concept / Formula:** de Broglie wavelength formula: $\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}} = \\frac{h}{\\sqrt{2mqV}}$.\n\n**Step 1:** For particles accelerated through the same potential difference $V$, the wavelength is inversely proportional to the square root of the product of mass and charge:\n$$\\lambda \\propto \\frac{1}{\\sqrt{mq}}$$\n\n**Step 2:** Taking the ratio for two particles assuming equal charges ($q_1 = q_2$):\n$$\\frac{\\lambda_1}{\\lambda_2} = \\sqrt{\\frac{m_2}{m_1}} = \\sqrt{\\frac{4}{1}} = 2$$\n\n**Step 3:** Since $\\lambda_1 = x \\lambda_2$, we obtain $x = 2$.\n\n**Final Answer:** 2",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q71.webp",
       "natRange": {
         "min": 2.0,
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q71.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q72",

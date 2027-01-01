@@ -1350,7 +1350,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s2_q44.webp"
     },
     {
       "id": "JEE_2026_APR_06_S2_Q45",
@@ -1381,7 +1382,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s2_q45.webp"
     },
     {
       "id": "JEE_2026_APR_06_S2_Q46",
@@ -1924,7 +1926,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s2_q63.webp"
     },
     {
       "id": "JEE_2026_APR_06_S2_Q64",

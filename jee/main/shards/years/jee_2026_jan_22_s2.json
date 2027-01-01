@@ -55,7 +55,6 @@
       "explanation": "**Concept / Formula:**\n1. Orthocentre properties: The altitude from a vertex to the opposite side is perpendicular to that side.\n2. Concurrency of lines: Lines $ax + by + c = 0$ are concurrent if they pass through a fixed point determined by varying parameters in arithmetic progression.\n\n**Step 1:** For $(S_1)$, let the third vertex be $C(h, k)$. Since $(0, 0)$ is the orthocentre, the slope of $AO \\times \\text{slope of } BC = -1$ and slope of $BO \\times \\text{slope of } AC = -1$.\nUsing $m_{AO} = \\frac{-1-0}{5-0} = -\\frac{1}{5}$, the slope of $BC$ is $5$.\nThus, $\\frac{k-3}{h+2} = 5 \\implies 5h - k + 13 = 0$.\nSimilarly, using $m_{BO} = \\frac{3}{-2}$ and $m_{AC} = \\frac{k+1}{h-5}$, we get $7h - 4k = 0$.\nSolving these gives $h = -4, k = -7$. Thus, $(S_1)$ is correct.\n\n**Step 2:** For $(S_2)$, since $2a, b, c$ are in A.P., $2b = 2a + c \\implies 2a - 2b + c = 0$.\nComparing with $ax + by + c = 0$, we get $x = 2, y = -2$.\nThus, the lines are concurrent at $(2, -2)$. Statement $(S_2)$ is correct.\n\n**Final Answer:**\nBoth statements are correct. Hence, option (D) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q02.webp",
       "options": [
         "(A) only $(S_2)$ is correct",
         "(B) only $(S_1)$ is correct",
@@ -366,7 +365,6 @@
       "explanation": "**Concept / Formula:**\nParametric coordinates of a parabola and section formula.\n\n**Step 1:**\nFor the parabola $y^2 = 4x$, any chord through the origin can be considered using point $P(t^2, 2t)$. Let $M(h, k)$ be the mid-point of $OP$:\n$$h = \\frac{t^2}{2}, \\quad k = t \\implies k^2 = 2h \\implies y^2 = 2x$$\nThus, the curve $S$ is $y^2 = 2x$.\n\n**Step 2:**\nLet $P$ on $S$ be represented as $P\\left(\\frac{t^2}{2}, t\\right)$. Let $R(h, k)$ be the point which divides $OP$ internally in the ratio $3:1$:\n$$h = \\frac{3 \\cdot \\frac{t^2}{2} + 1 \\cdot 0}{3+1} = \\frac{3t^2}{8}, \\quad k = \\frac{3(t) + 1(0)}{4} = \\frac{3t}{4}$$\n\n**Step 3:**\nEliminating $t$:\n$$t = \\frac{4k}{3} \\implies h = \\frac{3}{8} \\left(\\frac{16k^2}{9}\\right) = \\frac{2k^2}{3} \\implies 2y^2 = 3x$$\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q12.webp",
       "options": [
         "(A) $2x^2 = 3y$",
         "(B) $2y^2 = 3x$",
@@ -522,7 +520,6 @@
       "explanation": "**Concept / Formula:** Area enclosed by curves using definite integration.\n\n**Step 1:** Find the points of intersection of the ellipse $4x^2 + y^2 = 8$ and the parabola $y^2 = 4x$.\nSubstituting $y^2 = 4x$ in the ellipse equation gives $4x^2 + 4x - 8 = 0 \\implies x^2 + x - 2 = 0 \\implies x = 1$ (since $x \\ge 0$). Thus intersection occurs at $x = 1$.\n\n**Step 2:** Set up the integral for area:\n$A = \\int_{0}^{1} 2\\sqrt{x}\\,dx + \\int_{1}^{\\sqrt{2}} \\sqrt{8 - 4x^2}\\,dx$.\n\n**Step 3:** Evaluate the integrals to get $\\pi + \\frac{2}{3}$ sq. units.\n\n**Final Answer:** \\text{Option (C)}",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q17.webp",
       "options": [
         "$(A) \\frac{\\pi}{2} + 2$",
         "$(B) \\pi + 4$",
@@ -787,7 +784,6 @@
       "explanation": "**Concept / Formula:**\nTime period of a simple pendulum: $T = 2\\pi \\sqrt{\\frac{L}{g}} \\implies \\frac{1}{T^2} = \\frac{g}{4\\pi^2} L$.\n\n**Step 1:** Analyze the equation $\\frac{1}{T^2} = \\left(\\frac{g}{4\\pi^2}\\right) L$, which is of the form $y = mx$, representing a straight line passing through the origin.\n\n**Final Answer:**\nOption (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q26.webp",
       "options": [
         "(A)",
         "(B)",
@@ -819,7 +815,6 @@
       "explanation": "**Concept / Formula:**\nAt $t = 0$ (just after closing the switch), inductors act as open circuits (infinite resistance).\n\n**Step 1:** Replace inductors with open circuits. The branches with inductors carry zero current.\n\n**Step 2:** The remaining active branch contains a $9\\Omega$ resistor connected across the $9\\text{V}$ source.\n$$I = \\frac{V}{R} = \\frac{9\\text{V}}{9\\Omega} = 1\\text{ A}$$\n\n**Final Answer:**\nOption (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q27.webp",
       "options": [
         "(A) zero",
         "(B) 2",
@@ -828,7 +823,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q27.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q28",
@@ -944,7 +940,6 @@
       "explanation": "**Concept / Formula:** \nElectric potential is a scalar quantity and electric field is a vector quantity.\n\n**Step 1:** \nTotal electric potential $V$ at the center is the algebraic sum of potentials due to all five charges: $V = 5 \\times \\left(\\frac{1}{4\\pi\\varepsilon_0} \\frac{q}{r}\\right) = \\frac{5q}{4\\pi\\varepsilon_0 r}$.\n\n**Step 2:** \nDue to the symmetry of a regular pentagon, the electric fields at the center due to individual charges cancel each other out vectorially, resulting in a net electric field $\\vec{E} = 0$.\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q31.webp",
       "options": [
         "$V = \\frac{5q}{4\\pi\\varepsilon_0 r}$ and $\\vec{E} = 0$",
         "$V = 0$ and $\\vec{E} = 0$",
@@ -1255,7 +1250,6 @@
       "explanation": "**Concept / Formula:** \nConservation of angular momentum about the center of mass (COM) of the rod.\n\n**Step 1:** \nInitial angular momentum about COM:\n$$L_i = m v (4) + 2m v (2) = 4mv + 4mv = 8mv$$\n\n**Step 2:** \nMoment of inertia of the system about COM after collision:\n$$I = \\frac{(20m)(12)^2}{12} + m(4)^2 + (2m)(2)^2 = 240m + 16m + 8m = 264m$$\n\n**Step 3:** \nEquate $L_i = L_f$ to find $\\omega$:\n$$8mv = 264m \\omega \\implies \\frac{v}{\\omega} = \\frac{264}{8} = 33$$\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q41.webp",
       "options": [
         "(A) 33",
         "(B) 66",
@@ -1737,7 +1731,6 @@
       "explanation": "**Concept / Formula:** Elimination of vicinal dibromides using strong base followed by alkylation of alkynide ion.\n\n**Step 1:** Dehydrohalogenation of the dibromide with $2\\text{NaNH}_2$ yields an alkyne (terminal alkyne with a $-\\text{C}\\equiv\\text{C}-\\text{H}$ group).\n\n**Step 2:** Deprotonation by $\\text{NaNH}_2$ gives a sodium alkynide, which undergoes $\\text{S}_N2$ nucleophilic substitution with 2-bromopropane (isopropyl bromide) to form 2-methylhex-3-yne.\n\n**Final Answer:** (B) 2-methylhex-3-yne",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q57.webp",
       "options": [
         "(A) 5-methylhex-2-yne",
         "(B) 2-methylhex-3-yne",
@@ -1862,7 +1855,6 @@
       "explanation": "**Concept / Formula:** IUPAC nomenclature rules for esters.\n\n**Step 1:** Identify the alkyl group attached to oxygen (propyl group).\n\n**Step 2:** Identify the principal functional group (ester) and number the acyl chain starting from the carbonyl carbon as C-1.\n- Substituents: bromo at C-2, methyl at C-5.\n- Chain length: 7 carbons (heptanoate).\n\n**Step 3:** Combine name: propyl 2-bromo-5-methylheptanoate.\n\n**Final Answer:** (D) n-propyl-2-bromo-5-methylheptanoate",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q61.webp",
       "options": [
         "(A) 2-bromo-5-methylhexylpropanoate",
         "(B) 2-bromo-5-methylpropanoate",
@@ -1894,7 +1886,6 @@
       "explanation": "**Concept / Formula:** Chemical reactions of D-glucose.\n\n**Step 1:** Match each reagent with its product:\n- Hydroxylamine (A) forms Glucoxime (IV).\n- $\\text{Br}_2$ water (B) oxidizes aldehyde to carboxylic acid, forming Gluconic acid (I).\n- Excess acetic anhydride (C) acetylates all hydroxyl groups to form Glucose pentaacetate (II).\n- Concentrated $\\text{HNO}_3$ (D) oxidizes both ends to form Saccharic acid (icarboxylic acid) (III).\n\n**Step 2:** Matching: A-IV, B-I, C-II, D-III.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q62.webp",
       "options": [
         "(A) A-IV, B-III, C-II, D-I",
         "(B) A-IV, B-I, C-II, D-III",
@@ -2143,7 +2134,6 @@
       "explanation": "**Concept / Formula:**\nMolecular dipole moment depends on polar bonds and molecular geometry. Lone pairs on the central atom contribute significantly.\n\n**Step 1:**\nDipole moments of given molecules:\n- $\\text{H}_2\\text{S} = 0.95\\text{ D}$\n- $\\text{H}_2\\text{O} = 1.85\\text{ D}$\n- $\\text{NF}_3 = 0.23\\text{ D}$ (Minimum)\n- $\\text{NH}_3 = 1.47\\text{ D}$\nThus, $X = \\text{NF}_3$.\n\n**Step 2:**\nIn $\\text{NF}_3$, the central atom is Nitrogen ($\\text{N}$), which has 5 valence electrons and forms 3 single bonds with fluorine, leaving 1 lone pair on the nitrogen atom.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q70.webp",
       "options": [
         "(A) 0",
         "(B) 3",
@@ -2175,7 +2165,6 @@
       "explanation": "**Concept / Formula:**\nMixed oxides are combinations of two different oxides of the same metal (typically in different oxidation states).\n\n**Step 1:**\nIdentify mixed oxides from the given list:\n- $\\text{Mn}_3\\text{O}_4$ ($\\text{MnO}\\cdot\\text{Mn}_2\\text{O}_3$)\n- $\\text{Fe}_3\\text{O}_4$ ($\\text{FeO}\\cdot\\text{Fe}_2\\text{O}_3$)\n- $\\text{Co}_3\\text{O}_4$ ($\\text{CoO}\\cdot\\text{Co}_2\\text{O}_3$)\n\n**Step 2:**\nTotal number of mixed oxides = 3.\n\n**Final Answer:**\n3",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q71.webp",
       "natRange": {
         "min": 3.0,
         "max": 3.0
@@ -2204,7 +2193,6 @@
       "explanation": "**Concept / Formula:**\nBorn-Haber Cycle:\n$\\Delta_f H^\\circ(\\text{LiF}) = \\Delta_{\\text{sub}}H(\\text{Li}) + \\text{IE}(\\text{Li}) + \\frac{1}{2}\\text{Dis}(F_2) + \\Delta_{\\text{eg}}H(F) + \\text{L.E.}$\n\n**Step 1:**\nSubstitute the given values into the Born-Haber relation:\n$-594 = 155 + 520 + \\frac{150}{2} - 313 + \\text{L.E.}$\n\n**Step 2:**\n$-594 = 675 + 75 - 313 + \\text{L.E.}$  \n$-594 = 437 + \\text{L.E.}$  \n$\\text{L.E.} = -594 - 437 = -1031 \\text{ kJ mol}^{-1}$.\n\n**Final Answer:**\n1031",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q72.webp",
       "natRange": {
         "min": 1031.0,
         "max": 1031.0
@@ -2233,7 +2221,6 @@
       "explanation": "**Concept / Formula:** Stoichiometry of benzoylation of aniline.\n\n**Step 1:** Molar mass of aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) $= 6 \\times 12 + 7 \\times 1 + 14 = 93\\text{ g mol}^{-1}$.\nMoles of aniline $= \\frac{5.8}{93} = 0.0623\\text{ mol}$.\n\n**Step 2:** Aniline reacts with benzoyl chloride to form benzanilide ($\\text{C}_6\\text{H}_5\\text{NHCOC}_6\\text{H}_5$, Molar mass $= 197\\text{ g mol}^{-1}$). \nTheoretical mass of benzanilide $= 0.0623 \\times 197 = 12.27\\text{ g}$.\n\n**Step 3:** Since the yield is $82\\%$, actual mass $= 12.27 \\times \\frac{82}{100} \\approx 10.06\\text{ g}$.\n\n**Final Answer:** 10",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q73.webp",
       "natRange": {
         "min": 10.0,
         "max": 10.0

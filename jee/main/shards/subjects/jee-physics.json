@@ -186,7 +186,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s2_q26.webp"
     },
     {
       "id": "JEE_2026_APR_06_S1_Q26",
@@ -333,7 +334,6 @@
       "explanation": "**Concept / Formula:**\nSeries and parallel combinations of resistors.\n\n**Step 1:**\nSet up the equivalent resistance equation based on the given network:\n$$\\frac{(2R + X)R}{3R + X} = X$$\n\n**Step 2:**\nSolve the quadratic equation for $X$ in terms of $R$.\n\n**Final Answer:**\n$(\\sqrt{3} - 1)R$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q26.webp",
       "options": [
         "$(\\sqrt{3} + 1)R$",
         "$(\\sqrt{3} - 1)R$",
@@ -342,7 +342,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q26.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q26",
@@ -365,7 +366,6 @@
       "explanation": "**Concept / Formula:**\nMeter bridge balance condition: $\\frac{R_1}{R_2} = \\frac{l_1}{100 - l_1}$.\n\n**Step 1:**\nInitially, balance point is at 40 cm:\n$$\\frac{R_1}{R_2} = \\frac{40}{60} = \\frac{2}{3} \\implies R_1 = \\frac{2}{3} R_2 \\quad \\text{--- (1)}$$\n\n**Step 2:**\nWhen a $16\\Omega$ resistor is connected in parallel with $R_2$, the new resistance $R_2'$ is:\n$$R_2' = \\frac{16 R_2}{16 + R_2}$$\nThe new balance point is at 50 cm:\n$$\\frac{R_1}{R_2'} = \\frac{50}{50} = 1 \\implies R_1 = R_2' = \\frac{16 R_2}{16 + R_2} \\quad \\text{--- (2)}$$\n\n**Step 3:**\nEquating (1) and (2):\n$$\\frac{2}{3} R_2 = \\frac{16 R_2}{16 + R_2} \\implies \\frac{2}{3} = \\frac{16}{16 + R_2} \\implies 32 + 2R_2 = 48 \\implies 2R_2 = 16 \\implies R_2 = 8\\Omega$$\nThen $R_1 = \\frac{2}{3}(8) = \\frac{16}{3}\\Omega$.\n\n**Final Answer:**\n$$R_2 = 8\\Omega, R_1 = \\frac{16}{3}\\Omega$$, hence option (C) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q26.webp",
       "options": [
         "(A) $R_2 = 4\\Omega, R_1 = \\frac{4}{3}\\Omega$",
         "(B) $R_2 = 16\\Omega, R_1 = \\frac{16}{3}\\Omega$",
@@ -374,7 +374,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q26.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q26",
@@ -397,7 +398,6 @@
       "explanation": "**Concept / Formula:**\nTime period of a simple pendulum: $T = 2\\pi \\sqrt{\\frac{L}{g}} \\implies \\frac{1}{T^2} = \\frac{g}{4\\pi^2} L$.\n\n**Step 1:** Analyze the equation $\\frac{1}{T^2} = \\left(\\frac{g}{4\\pi^2}\\right) L$, which is of the form $y = mx$, representing a straight line passing through the origin.\n\n**Final Answer:**\nOption (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q26.webp",
       "options": [
         "(A)",
         "(B)",
@@ -491,7 +491,6 @@
       "explanation": "**Concept / Formula:**\nTime of flight to maximum height $t = \\frac{u_y}{g} = 2 \\text{ s}$.\n\n**Step 1:**\nFind vertical component of velocity $u_y$:\n$$u_y = g \\times t = 10 \\times 2 = 20 \\text{ m/s}.$$\n\n**Step 2:**\nCalculate height $H$ at time $t = 3 \\text{ s}$ using kinematic equation:\n$$y = u_y \\Delta t - \\frac{1}{2}g(\\Delta t)^2$$\n$$H = 20(3) - \\frac{1}{2}(10)(3)^2 = 60 - 45 = 15 \\text{ m}.$$\n\n**Final Answer:**\n(A) 15",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q26.webp",
       "options": [
         "15",
         "10",
@@ -523,7 +522,6 @@
       "explanation": "**Concept / Formula:** Magnetic field on the axis of a circular loop of radius $r$ carrying current $I$ at distance $x$ is given by $B = \\frac{\\mu_0 I r^2}{2(r^2 + x^2)^{3/2}}$.\n\n**Step 1:** Calculate magnetic fields due to loop $P$ ($B_1$) and loop $Q$ ($B_2$) at the midpoint $O$ (distance $r$ from both loops):\n$$B_1 = \\frac{\\mu_0 (I) r^2}{2(r^2 + r^2)^{3/2}} = \\frac{\\mu_0 I r^2}{2(2r^2)^{3/2}} = \\frac{\\mu_0 I}{4\\sqrt{2}r}$$ \n$$B_2 = \\frac{\\mu_0 (4I) r^2}{2(r^2 + r^2)^{3/2}} = \\frac{4\\mu_0 I}{4\\sqrt{2}r}$$\n\n**Step 2:** Since currents are in the same direction, fields oppose each other at point $O$ between them:\n$$B_{\\text{net}} = B_2 - B_1 = \\frac{4\\mu_0 I}{4\\sqrt{2}r} - \\frac{\\mu_0 I}{4\\sqrt{2}r} = \\frac{3\\mu_0 I}{4\\sqrt{2}r} \\text{ (towards } Q \\text{)}$$\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q26.webp",
       "options": [
         "(A) $\\frac{\\mu_0 I}{4\\sqrt{2} r}$ towards $P$",
         "(B) $\\frac{3\\mu_0 I}{4\\sqrt{2} r}$ towards $Q$",
@@ -555,7 +553,6 @@
       "explanation": "**Concept / Formula:**\nWork done in a cyclic process in a $p-V$ diagram is equal to the area enclosed by the cycle.\n\n**Step 1:** Identify the boundaries of the closed loop: upper path is isobaric from $V = 1$ to $V = 3$ at some pressure, and the lower curved path is given by $p = \\frac{(V-2)^2}{4a}$.\n\n**Step 2:** Calculate the area using integration between $V = 1$ and $V = 3$.\n\n**Final Answer:**\n$-\\frac{1}{3a}$ (Option B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q26.webp",
       "options": [
         "$\\frac{1}{2a}$",
         "$-\\frac{1}{3a}$",
@@ -564,7 +561,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q26.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q26",
@@ -928,7 +926,6 @@
       "explanation": "**Concept / Formula:**\nNewton's laws of motion combined with rotational dynamics ($moment \\ of \\ inertia$).\n\n**Step 1:**\nCalculate the moment of inertia $I$ of the pulley (thin rim + two diameter rods).\n\n**Step 2:**\nApply torque and force equations for the system to solve for acceleration $a$.\n\n**Final Answer:**\n$\\frac{(M - m)g}{\\left[\\frac{8}{3}\\right]M + m}$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q27.webp",
       "options": [
         "$\\frac{(M - m)g}{2M + m}$",
         "$\\frac{(M - m)g}{M + m}$",
@@ -937,7 +934,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q27.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q27",
@@ -960,7 +958,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Let electric field due to each charge magnitude be $E_0 = \\frac{kQ}{r^2}$.\n\\n**Step 2:** Resolving the components along the coordinate axes symmetrically, the net electric field vector is given by $\\vec{E}_{net} = 2E_0 \\cos 30^\\circ (-\\hat{i}) + 2E_0 \\sin 30^\\circ (\\hat{j})$ along with contributions from other symmetric pairs.\n\\n**Final Answer:** $-\\frac{Q}{4\\pi\\epsilon_0 R^2} (\\sqrt{3}\\hat{i} - \\hat{j})$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q27.webp",
       "options": [
         "$-\\frac{Q}{4\\pi\\epsilon_0 R^2} (\\sqrt{3}\\hat{i} - \\hat{j})$",
         "$-\\left(\\frac{5Q}{8\\pi\\epsilon_0 R^2}\\right)(\\hat{i} - 3\\hat{j})$",
@@ -992,7 +989,6 @@
       "explanation": "**Concept / Formula:**\nAt $t = 0$ (just after closing the switch), inductors act as open circuits (infinite resistance).\n\n**Step 1:** Replace inductors with open circuits. The branches with inductors carry zero current.\n\n**Step 2:** The remaining active branch contains a $9\\Omega$ resistor connected across the $9\\text{V}$ source.\n$$I = \\frac{V}{R} = \\frac{9\\text{V}}{9\\Omega} = 1\\text{ A}$$\n\n**Final Answer:**\nOption (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q27.webp",
       "options": [
         "(A) zero",
         "(B) 2",
@@ -1001,7 +997,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q27.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S1_Q27",
@@ -1024,7 +1021,6 @@
       "explanation": "**Concept / Formula:**\nConservation of mechanical energy and elastic collision between equal masses.\n\n**Step 1:**\nVelocity of bob $A$ at the lowest point before collision:\n$v_A = \\sqrt{2g\\ell(1 - \\cos 60^{\\circ})} = \\sqrt{2 \\times 10 \\times 1 \\left(1 - \\frac{1}{2}\\right)} = \\sqrt{10}$\n\n**Step 2:**\nIn an elastic collision between equal masses, velocities are interchanged. Thus, the velocity of $B$ after collision is $v_B = v_A = \\sqrt{10}$.\n\n**Step 3:**\nFor bob $B$ to complete the vertical loop of radius $R$, the minimum velocity at the lowest point of the circular track is:\n$v_B = \\sqrt{5gR} \\Rightarrow 10 = 5(10)R \\Rightarrow R = \\frac{1}{5}\\text{ m}$.\n\n**Final Answer:**\n(B) $\\frac{1}{5}$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q27.webp",
       "options": [
         "(A) $\\frac{2-\\sqrt{3}}{5}$",
         "(B) $\\frac{1}{5}$",
@@ -1033,7 +1029,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q27.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q27",
@@ -1118,7 +1115,6 @@
       "explanation": "**Concept / Formula:** Equilibrium conditions for half of the chain under tension $T$, tension at the lowest point $T_0$, and gravity $\\frac{mg}{2}$.\n\n**Step 1:** Balance forces vertically and horizontally for half of the chain:\n$$T \\sin 30^{\\circ} = \\frac{m}{2} g$$\n$$T \\cos 30^{\\circ} = T_0$$\n\n**Step 2:** Divide the equations to find $T_0$:\n$$\\tan 30^{\\circ} = \\frac{mg}{2 T_0} \\implies \\frac{1}{\\sqrt{3}} = \\frac{mg}{2 T_0} \\implies T_0 = \\frac{\\sqrt{3}}{2} mg$$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q27.webp",
       "options": [
         "(A) $\\frac{\\sqrt{3}}{2} mg$",
         "(B) $\\frac{1}{2} mg$",
@@ -1150,7 +1146,6 @@
       "explanation": "**Concept / Formula:**\nHeating ice from $-20^\\circ\\text{C}$ to $0^\\circ\\text{C}$ increases temperature, melting ice at $0^\\circ\\text{C}$ requires latent heat (constant temperature), heating water from $0^\\circ\\text{C}$ to $100^\\circ\\text{C}$ increases temperature, vaporization at $100^\\circ\\text{C}$ requires latent heat (constant temperature), and heating steam increases temperature further.\n\n**Final Answer:**\nOption C correctly depicts these two phase changes and three temperature rises.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q27.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1252,7 +1247,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s2_q28.webp"
     },
     {
       "id": "JEE_2026_APR_04_S1_Q28",
@@ -1523,7 +1519,6 @@
       "explanation": "**Concept / Formula:**\nIn steady state, no current flows through the capacitor branch. Use Ohm's law to find potential difference across the capacitor.\n\n**Step 1:**\nCalculate the current through the resistive network connected to the source.\n\n**Step 2:**\nFind voltage $V_c$ across the capacitor and compute charge $Q = CV_c$.\n\n**Final Answer:**\n$10$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q28.webp",
       "options": [
         "$7.5$",
         "$10$",
@@ -1532,7 +1527,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q28.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q28",
@@ -1555,7 +1551,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Thermal resistance $R = \\frac{\\ell}{KA}$. Let resistance of rod $y$ be $3R$ and rod $x$ be $R$ (since $K_x = 3K_y$).\n\\n**Step 2:** Set up steady-state heat current equations through the branches and solve for junction temperatures $T_B$ and $T_E$.\n\\n**Final Answer:** $89^\\circ\\text{C}$ and $73^\\circ\\text{C}$ respectively",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q28.webp",
       "options": [
         "$80^\\circ\\text{C}$ and $60^\\circ\\text{C}$ respectively",
         "$80^\\circ\\text{C}$ and $70^\\circ\\text{C}$ respectively",
@@ -1564,7 +1559,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q28.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q28",
@@ -1649,7 +1645,6 @@
       "explanation": "**Concept / Formula:** Kinematics and horizontal displacement comparison.\n\n**Step 1:** The horizontal displacement of bead $Q$ is greater than the horizontal displacement of bead $P$ ($X_Q > X_P$).\n\n**Step 2:** Both have the same horizontal component of velocity $v$.\n\n**Step 3:** Since $t = \\frac{X}{v}$, it follows that $t_Q > t_P$, or $t_P < t_Q$.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q28.webp",
       "options": [
         "$t_P > 1.25 t_Q$",
         "$t_P < t_Q$",
@@ -1658,7 +1653,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q28.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q28",
@@ -1968,7 +1964,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s2_q29.webp"
     },
     {
       "id": "JEE_2026_APR_06_S1_Q29",
@@ -2092,7 +2089,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s1_q29.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q29",
@@ -2239,7 +2237,6 @@
       "explanation": "**Concept / Formula:** Electric field due to short electric dipoles: $E = \\frac{kp}{r^3}$.\n\n**Step 1:** Calculate dipole moments: $P_A = 2\\mu\\text{C} \\times 1\\text{ cm} = 2 \\times 10^{-8}\\text{ C}\\,\\text{m}$ and $P_B = 4 \\times 10^{-8}\\text{ C}\\,\\text{m}$.\n\n**Step 2:** Find perpendicular and axial fields at point $P$ situated at distance $r = 0.4\\text{ m}$ from each center.\n\n**Step 3:** Compute the net vector electric field magnitude: $|\\vec{E}_{net}| = \\frac{9 \\times 10^4}{16}\\sqrt{2}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q29.webp",
       "options": [
         "$\\frac{9}{16}\\sqrt{2} \\times 10^4$",
         "$\\frac{9}{16}\\sqrt{2} \\times 10^5$",
@@ -2248,7 +2245,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q29.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q29",
@@ -2271,7 +2269,6 @@
       "explanation": "**Concept / Formula:**\nFor minimum deviation in a prism, $r_1 = r_2 = \\frac{A}{2}$. At the exit surface, critical angle condition gives $\\sin r_2 = \\frac{n_2}{n_1}$.\n\n**Step 1:**\nGiven $\\sin r = \\sin \\theta_c = \\frac{n/2}{n} = \\frac{1}{2}$.\n\n**Step 2:**\nSince $r = \\frac{A}{2}$ for minimum deviation:\n$$\\sin \\left(\\frac{A}{2}\\right) = \\frac{1}{2} = \\sin 30^\\circ \\implies \\frac{A}{2} = 30^\\circ \\implies A = 60^\\circ.$$\n\n**Final Answer:**\n(A) $60^\\circ$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q29.webp",
       "options": [
         "$60^\\circ$",
         "$45^\\circ$",
@@ -2365,7 +2362,6 @@
       "explanation": "**Concept / Formula:**\nFor a two-body spring-mass system, the angular frequency is given by $\\omega = \\sqrt{\\frac{k}{\\mu}}$, where $\\mu$ is the reduced mass: $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$.\n\n**Step 1:**\nCalculate the reduced mass $\\mu$:\n$$m_1 = 1\\text{ kg}, \\quad m_2 = 0.2\\text{ kg} = \\frac{1}{5}\\text{ kg}$$\n$$\\mu = \\frac{1 \\times 0.2}{1 + 0.2} = \\frac{0.2}{1.2} = \\frac{1}{6}~\\text{kg}$|\n\n**Step 2:**\nSubstitute $k = 150\\text{ N/m}$ and $\\mu = \\frac{1}{6}\\text{ kg}$ into the formula for $\\omega$:\n$$\\omega = \\sqrt{\\frac{150}{1/6}} = \\sqrt{900} = 30~\\text{rad/s}$$\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q29.webp",
       "options": [
         "5",
         "27",
@@ -2436,7 +2432,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s2_q30.webp"
     },
     {
       "id": "JEE_2026_APR_04_S1_Q30",
@@ -2800,7 +2797,6 @@
       "explanation": "**Concept / Formula:**\nCondition for total internal reflection: $\\sin c = \\frac{n_B}{n_A} = \\frac{v_A}{v_B}$\n\n**Step 1:**\nCalculate $\\sin c = \\frac{2.4 \\times 10^8}{2.7 \\times 10^8} = \\frac{8}{9}$.\n\n**Step 2:**\nConvert $\\sin c$ into $\\tan c$:\n$\\tan c = \\frac{\\sin c}{\\sqrt{1 - \\sin^2 c}} = \\frac{8/9}{\\sqrt{1 - 64/81}} = \\frac{8/9}{\\sqrt{17}/9} = \\frac{8}{\\sqrt{17}}$\n\n**Final Answer:**\n(A) $\\tan^{-1}\\left(\\frac{8}{\\sqrt{17}}\\right)$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q30.webp",
       "options": [
         "(A) $\\tan^{-1}\\left(\\frac{8}{\\sqrt{17}}\\right)$",
         "(B) $\\cos^{-1}\\left(\\frac{8}{9}\\right)$",
@@ -2832,7 +2828,6 @@
       "explanation": "**Concept / Formula:** Equations of motion under gravity and constant retardation.\n\n**Step 1:** Free fall for $2\\text{ s}$ (from A to B): $x_1 = \\frac{1}{2}gt^2 = \\frac{1}{2}(10)(2)^2 = 20\\text{ m}$, and velocity at B is $v_B = 20\\text{ m/s}$.\n\n**Step 2:** Retarded motion from B to C where final speed is $5\\text{ m/s}$ with $a = 3\\text{ m/s}^2$: $v^2 = u^2 - 2as \\implies 5^2 = 20^2 - 2(3)x_2 \\implies x_2 = 62.5\\text{ m}$.\n\n**Step 3:** Final distance from C to D is $10\\text{ m}$. Total height $H = x_1 + x_2 + x_3 = 20 + 62.5 + 10 = 92.5\\text{ m}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q30.webp",
       "options": [
         "92.5",
         "82.5",
@@ -2864,7 +2859,6 @@
       "explanation": "**Concept / Formula:**\nPower factor $\\cos \\phi = \\frac{R}{Z}$, where $Z = \\sqrt{R^2 + (X_L - X_C)^2}$.\n\n**Step 1:**\nGiven $R = 60\\,\\Omega$, $X_L = 70\\,\\Omega$, $X_C = 150\\,\\Omega$.\n$$Z = \\sqrt{60^2 + (70 - 150)^2} = \\sqrt{3600 + 6400} = \\sqrt{10000} = 100\\,\\Omega.$$\n\n**Step 2:**\n$$\\text{Power factor} = \\frac{60}{100} = \\frac{6}{10} = \\frac{\\alpha}{10} \\implies \\alpha = 6.$$\n\n**Final Answer:**\n(D) 6",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q30.webp",
       "options": [
         "8",
         "10",
@@ -2896,7 +2890,6 @@
       "explanation": "**Concept / Formula:** Radial equation of motion at position where tension is zero and conservation of mechanical energy.\n\n**Step 1:** At the point where tension is zero ($60^{\\circ}$ above horizontal/angle from vertical): \n$$T + mg \\cos(60^{\\circ}) = \\frac{m V^2}{r} \\implies 0 + mg \\cos(60^{\\circ}) = \\frac{m V^2}{r} \\implies V^2 = \\frac{gr}{2}$$\n\n**Step 2:** Using conservation of energy between bottom point $A$ and this point:\n$$\\frac{1}{2} m u^2 = mg(r + r \\cos(60^{\\circ})) + \\frac{1}{2} m V^2$$\n$$u^2 = 3gr + gr = \\frac{7gr}{2} \\implies u = \\sqrt{\\frac{7}{2}gr}$$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q30.webp",
       "options": [
         "(A) $\\sqrt{5gr}$",
         "(B) $\\sqrt{4gr}$",
@@ -2905,7 +2898,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q30.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q30",
@@ -3153,7 +3147,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s2_q31.webp"
     },
     {
       "id": "JEE_2026_APR_06_S1_Q31",
@@ -3309,7 +3304,8 @@
       "correctIndex": 1,
       "gate2027InSyllabus": false,
       "jee2027InSyllabus": false,
-      "outOfSyllabusReason": "Radioactivity / Carnot / Doppler / Potentiometer removed"
+      "outOfSyllabusReason": "Radioactivity / Carnot / Doppler / Potentiometer removed",
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q31.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q31",
@@ -3332,7 +3328,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** For grazing emergence, angle of emergence $e = 90^\\circ$, so the second refracting angle $r_2 = \\sin^{-1}(\\frac{1}{\\mu}) = \\sin^{-1}(\\frac{1}{\\sqrt{2}}) = 45^\\circ$.\n\\n**Step 2:** Since the prism is equilateral, $A = r_1 + r_2 = 60^\\circ$, which gives $r_1 = 60^\\circ - 45^\\circ = 15^\\circ$.\n\\n**Final Answer:** $15^\\circ$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q31.webp",
       "options": [
         "$40^\\circ$",
         "$20^\\circ$",
@@ -3364,7 +3359,6 @@
       "explanation": "**Concept / Formula:** \nElectric potential is a scalar quantity and electric field is a vector quantity.\n\n**Step 1:** \nTotal electric potential $V$ at the center is the algebraic sum of potentials due to all five charges: $V = 5 \\times \\left(\\frac{1}{4\\pi\\varepsilon_0} \\frac{q}{r}\\right) = \\frac{5q}{4\\pi\\varepsilon_0 r}$.\n\n**Step 2:** \nDue to the symmetry of a regular pentagon, the electric fields at the center due to individual charges cancel each other out vectorially, resulting in a net electric field $\\vec{E} = 0$.\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q31.webp",
       "options": [
         "$V = \\frac{5q}{4\\pi\\varepsilon_0 r}$ and $\\vec{E} = 0$",
         "$V = 0$ and $\\vec{E} = 0$",
@@ -3489,7 +3483,6 @@
       "explanation": "**Concept / Formula:** Equivalent capacitance formulas for parallel and series combinations of dielectric slabs.\n\n**Step 1:** Evaluate $C_A$ (parallel combination of vertical slices with half area each):\n$$C_A = K_1 C \\left[ \\frac{K_2}{K_1 + K_2} \\dots \\right]$$\n\n**Step 2:** Compare capacitances based on dielectric configurations. Since $k_1 > k_2$, capacitance configurations yield $C_A > C_C > C_B$.\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q31.webp",
       "options": [
         "(A) $C_C > C_A > C_B$",
         "(B) $C_C > C_B > C_A$",
@@ -3591,7 +3584,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s1_q32.webp"
     },
     {
       "id": "JEE_2026_APR_02_S2_Q32",
@@ -3924,7 +3918,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Net magnetic field through $C_2$ depends on fields from $C_1$ and $C_3$. By symmetry, initial magnetic field is zero.\n\\n**Step 2:** To induce a clockwise current in $C_2$, the magnetic flux linked with $C_2$ must change in a specific direction according to Lenz's law, which happens when $C_1$ approaches $C_2$ while $C_3$ recedes.\n\\n**Final Answer:** $C_1$ moves towards $C_2$ and $C_3$ moves away from $C_2$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q32.webp",
       "options": [
         "$C_1$ moves away from $C_2$ and $C_3$ moves towards $C_2$",
         "$C_1$ and $C_3$ move with equal speeds towards $C_2$",
@@ -4368,7 +4361,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s1_q33.webp"
     },
     {
       "id": "JEE_2026_APR_06_S2_Q33",
@@ -4492,7 +4486,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q33.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q33",
@@ -4515,7 +4510,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Calculate resultant gravitational force vectors at the center for both initial and swapped configurations using vector addition.\n\\n**Step 2:** Take the ratio $\\frac{F_1}{F_2}$ and equate it to $\\frac{\\alpha}{\\sqrt{5}}$ to find $\\alpha = 2$.\n\\n**Final Answer:** 2",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q33.webp",
       "options": [
         "3",
         "2",
@@ -4524,7 +4518,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q33.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q33",
@@ -4609,7 +4604,6 @@
       "explanation": "**Concept / Formula:** Conservation of linear momentum: $\\sum \\vec{P} = 0$.\n\n**Step 1:** Masses are $m_1 = 4\\text{ kg}$, $m_2 = 4\\text{ kg}$, and $m_3 = 6\\text{ kg}$ (total $14\\text{ kg}$). \n\n**Step 2:** Momentum conservation: $2(-18\\hat{i}) + 2(-18\\hat{j}) + 3\\vec{V}_3 = 0 \\implies 3\\vec{V}_3 = 36\\hat{i} + 36\\hat{j}$.\n\n**Step 3:** $\\vec{V}_3 = 12\\hat{i} + 12\\hat{j}$, hence magnitude is $|\\vec{V}_3| = \\sqrt{12^2 + 12^2} = 12\\sqrt{2}\\text{ m/s}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q33.webp",
       "options": [
         "$12\\sqrt{2}$",
         "$12$",
@@ -4703,7 +4697,6 @@
       "explanation": "**Concept / Formula:**\n$\\tau = I \\alpha$, where $I$ is the total moment of inertia about the axis $AB$.\n\n**Step 1:** Calculate moment of inertia of the system about axis $AB$ passing through the center of the connecting rod.\n\n**Step 2:** Apply torque relation to find angular acceleration $\\alpha$.\n\n**Final Answer:**\n11 (Option A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q33.webp",
       "options": [
         "11",
         "27",
@@ -4898,7 +4891,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s1_q34.webp"
     },
     {
       "id": "JEE_2026_APR_05_S2_Q34",
@@ -5200,7 +5194,6 @@
       "explanation": "**Concept / Formula:**\nFor a parallel plate capacitor, initial capacitance $C = \\frac{\\varepsilon_0 A}{d}$. When connected to a battery of voltage $V$, the initial charge is $Q_1 = CV$. When a dielectric of thickness $t$ and dielectric constant $K$ is introduced, the equivalent capacitance $C_{eq}$ is given by the combination of two capacitors in series (air and dielectric).\n\n**Step 1:**\nGiven plate separation $d = 5$ mm and mica sheet thickness $t = 2$ mm. The remaining thickness of air is $5 - 2 = 3$ mm.\n$C_{eq} = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{(\\frac{\\varepsilon_0 A}{3}) (\\frac{K \\varepsilon_0 A}{2})}{\\frac{\\varepsilon_0 A}{3} + \\frac{K \\varepsilon_0 A}{2}} = \\frac{K \\varepsilon_0 A}{2 + 3K}$\n\n**Step 2:**\nSince the battery remains connected, the new charge is $Q_2 = C_{eq} V = 1.25 Q_1 = 1.25 C V$.\nTherefore, $C_{eq} = 1.25 C \\implies \\frac{K \\varepsilon_0 A}{2 + 3K} = 1.25 \\left(\\frac{\\varepsilon_0 A}{5}\\right) = \\frac{1}{4} \\frac{\\varepsilon_0 A}{1} \\dots$ wait, $1.25 = \\frac{5}{4}$, so $\\frac{5}{4} \\times \\frac{1}{5} = \\frac{1}{4}$.\nThus, $\\frac{K}{2 + 3K} = \\frac{1}{4} \\implies 4K = 2 + 3K \\implies K = 2$.\n\n**Final Answer:**\n(B) 2.0",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q34.webp",
       "options": [
         "(A) 1.5",
         "(B) 2.0",
@@ -5232,7 +5225,6 @@
       "explanation": "**Concept / Formula:**\nPotential at any point due to a spherical shell of radius $R$ and charge $q$ is $V = \\frac{q}{4\\pi\\varepsilon_0 R}$ (for points outside or on the surface) and $V = \\frac{q}{4\\pi\\varepsilon_0 R}$ (constant inside).\n\n**Step 1:**\nPotential of shell $A$ (radius $a$): It is on the surface of $A$, inside $B$, and inside $C$.\n$$V_A = \\frac{q_1}{4\\pi\\varepsilon_0 a} + \\frac{q_2}{4\\pi\\varepsilon_0 b} + \\frac{q_3}{4\\pi\\varepsilon_0 c}$$\n\n**Step 2:**\nPotential of shell $B$ (radius $b$): It is outside $A$, on the surface of $B$, and inside $C$.\n$$V_B = \\frac{q_1}{4\\pi\\varepsilon_0 b} + \\frac{q_2}{4\\pi\\varepsilon_0 b} + \\frac{q_3}{4\\pi\\varepsilon_0 c} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2}{b} + \\frac{q_3}{c}\\right)$$\n\n**Step 3:**\nPotential of shell $C$ (radius $c$): It is outside all shells.\n$$V_C = \\frac{q_1}{4\\pi\\varepsilon_0 c} + \\frac{q_2}{4\\pi\\varepsilon_0 c} + \\frac{q_3}{4\\pi\\varepsilon_0 c} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{c}\\right)$$\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q34.webp",
       "options": [
         "(A) $\\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{a}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{b}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{c}\\right)$",
         "(B) $\\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1}{a} + \\frac{q_2}{b} + \\frac{q_3}{c}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2}{b} + \\frac{q_3}{c}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{c}\\right)$",
@@ -5264,7 +5256,6 @@
       "explanation": "**Concept / Formula:**\nUse conservation of mechanical energy or torque about the pivot. The change in potential energy of the center of mass equals the rotational kinetic energy.\n\n**Step 1:** Locate the initial and final positions of the center of mass. The pivot is at distance $\\frac{L}{3}$ from the bottom end, so the center of mass is at $\\frac{L}{2}$ from the bottom. The distance of the center of mass from the pivot is $\\left| \\frac{L}{2} - \\frac{L}{3} \\right| = \\frac{L}{6}$.\n\n**Step 2:** Apply work-energy theorem:\n$mg \\left(\\frac{L}{6}\\right) = \\frac{1}{2} I \\omega^2$\n\n**Step 3:** Calculate the moment of inertia about the pivot:\n$I = \\frac{ML^2}{12} + M\\left(\\frac{L}{6} - \\frac{L}{2}\\right)^2$ (using parallel axis theorem)\n$I = \\frac{ML^2}{12} + M\\left(\\frac{L}{6}\\right)^2 = \\frac{ML^2}{12} + \\frac{ML^2}{36} = \\frac{4ML^2}{36} = \\frac{ML^2}{9}$\n\n**Step 4:** Substitute $I$ back into the energy equation:\n$mg \\frac{L}{6} = \\frac{1}{2} \\left(\\frac{ML^2}{9}\\right) \\omega^2 \\implies \\omega^2 = \\frac{3g}{L} \\implies \\omega = \\sqrt{\\frac{3g}{L}}$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q34.webp",
       "options": [
         "$\\sqrt{\\frac{3g}{L}}$",
         "$\\frac{1}{\\sqrt{2}}\\sqrt{\\frac{g}{L}}$",
@@ -5761,7 +5752,6 @@
       "explanation": "**Concept / Formula:** Gauss's Law: $\\phi = \\frac{q_{\\text{in}}}{\\varepsilon_0}$\n\n**Step 1:** Charge at vertex $A$ is shared by 8 adjacent cubes, so the flux contribution inside this cube from $2q$ is $\\frac{2q}{8} = \\frac{q}{4}$.\n\n**Step 2:** Charge at the center of face CDEF is shared by 2 adjacent cubes, so the flux contribution inside this cube from $q$ is $\\frac{q}{2}$.\n\n**Step 3:** Total enclosed charge inside the cube is $\\frac{q}{4} + \\frac{q}{2} = \\frac{3q}{4}$. Thus, total flux $\\phi = \\frac{3q}{4\\varepsilon_0}$.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q35.webp",
       "options": [
         "$\\frac{3q}{\\varepsilon_0}$",
         "$\\frac{3q}{4\\varepsilon_0}$",
@@ -5793,7 +5783,6 @@
       "explanation": "**Concept / Formula:**\nAccording to Brewster's law, when unpolarized light is incident at Brewster's angle $i$ (polarizing angle), the reflected and refracted rays are perpendicular to each other. $\\tan i = \\frac{\\mu_g}{\\mu_a}$. Also, $i + r = 90^\\circ$.\n\n**Step 1:**\nFind the polarizing angle $i$:\n$\\tan i = \\frac{1.52}{1.00} = 1.52 \\implies i = 57.7^\\circ$\n\n**Step 2:**\nCalculate the angle of refraction $r$:\n$r = 90^\\circ - i = 90^\\circ - 57.7^\\circ = 32.3^\\circ$\n\n**Final Answer:**\n(B) $32.3^\\circ$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q35.webp",
       "options": [
         "(A) $36.3^\\circ$",
         "(B) $32.3^\\circ$",
@@ -5887,7 +5876,6 @@
       "explanation": "**Concept / Formula:**\nWork done $W = q_3 \\cdot V$, where potential at the third corner due to charges $q_1$ and $q_2$ is $V = \\frac{1}{4\\pi\\varepsilon_0} \\left(\\frac{q_1}{\\ell} + \\frac{q_2}{\\ell}\\right)$.\n\n**Step 1:**\nSubstitute the values into the formula:\n$$W = \\left(\\frac{k q_1}{\\ell} + \\frac{k q_2}{\\ell}\\right) q_3$$\n$$W = \\frac{9 \\times 10^9}{3 \\times 10^{-2}} (1 \\times 10^{-9} + 2 \\times 10^{-9}) \\times 3 \\times 10^{-9}$$\n\n**Step 2:**\nSimplify the expression:\n$$W = \\frac{9 \\times 10^9}{3 \\times 10^{-2}} (3 \\times 10^{-9}) \\times 3 \\times 10^{-9} = 27 \\times 10^{-7} \\text{ J} = 2.7 \\mu\\text{J}$$\n\n**Final Answer:**\n(C) 2.7",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q35.webp",
       "options": [
         "(A) 27",
         "(B) 3.3",
@@ -5919,7 +5907,6 @@
       "explanation": "**Concept / Formula:**\nEffective acceleration in non-inertial frame and kinematics along the inclined plane.\n\n**Step 1:**\nForces acting on the block in the frame of the accelerating wedge include pseudo force $ma_0$ directed to the right.\nComponent of forces parallel to the incline downwards:\n$$a_{\\text{down}} = g\\sin\\theta - a_0\\cos\\theta$$\n\n**Step 2:**\nThe distance along the incline is $S = \\frac{L}{\\cos\\theta}$.\nUsing the equation of motion $S = \\frac{1}{2} a_{\\text{down}} t^2$:\n$$\\frac{L}{\\cos\\theta} = \\frac{1}{2} (g\\sin\\theta - a_0\\cos\\theta) t^2$$\n\n**Step 3:**\nSolve for $t$:\n$$t^2 = \\frac{2L}{\\cos\\theta(g\\sin\\theta - a_0\\cos\\theta)} = \\frac{4L}{2g\\sin\\theta\\cos\\theta - 2a_0\\cos^2\\theta} = \\frac{4L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}$$\n$$t = \\sqrt{\\frac{4L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}}$$\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q35.webp",
       "options": [
         "$\\sqrt{\\frac{4L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}}$",
         "$\\sqrt{\\frac{2L}{g\\sin 2\\theta - a_0(1+\\cos 2\\theta)}}$",
@@ -5959,7 +5946,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s1_q36.webp"
     },
     {
       "id": "JEE_2026_APR_02_S2_Q36",
@@ -6292,7 +6280,6 @@
       "explanation": "**Concept / Formula:**\nTerminal velocity occurs when gravitational force equals magnetic force: $mg = iBℓ$\n\n**Step 1:** Induced emf across the rails separated by distance $l$ is $e = Bvℓ$. The current in the loop is $i = \\frac{Bvℓ}{R}$.\n\n**Step 2:** Equating gravitational force to magnetic force at terminal velocity ($v$):\n$$mg = iBℓ = \\left(\\frac{Bvℓ}{R}\\right) Bℓ$$\n$$v = \\frac{mgR}{B^2ℓ^2}$$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q36.webp",
       "options": [
         "(A) $\\frac{mgR}{B^2 l^2}$",
         "(B) $\\frac{8mgR}{B^2 l^2}$",
@@ -6448,7 +6435,6 @@
       "explanation": "**Concept / Formula:**\nAnalyze the boolean expression corresponding to the logic gate combination.\n\n**Step 1:** From the given logic diagram, the inputs $A$ and $B$ pass through an AND gate and a NOT-AND combination to yield intermediate signals.\nOutput $Y = A \\cdot \\overline{A \\cdot B} = A \\cdot (\\overline{A} + \\overline{B}) = A\\overline{A} + A\\overline{B} = 0 + A\\overline{B} = A\\overline{B}$.\n\n**Step 2:** Construct the truth table for $Y = A\\overline{B}$:\n- If $A=0, B=0 \\implies Y = 0 \\cdot 1 = 0$\n- If $A=0, B=1 \\implies Y = 0 \\cdot 0 = 0$\n- If $A=1, B=0 \\implies Y = 1 \\cdot 1 = 1$\n- If $A=1, B=1 \\implies Y = 1 \\cdot 0 = 0$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q36.webp",
       "options": [
         "A B Y \\n 0 0 0 \\n 0 1 1 \\n 1 0 1 \\n 1 1 0",
         "A B Y \\n 0 0 1 \\n 0 1 1 \\n 1 0 1 \\n 1 1 0",
@@ -6480,7 +6466,6 @@
       "explanation": "**Concept / Formula:**\nForce per unit length between parallel current-carrying wires is $F' = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$.\n\n**Step 1:**\nCalculate the net magnetic force per unit length on wire $Q$ carrying current $I_Q$ due to wires $P$ and $R$:\n$$F_{\\text{net}} = \\frac{\\mu_0 I_Q}{2\\pi} \\left(\\frac{I_P}{d_1} + \\frac{I_R}{d_2}\\right) \\ell$$\n\n**Step 2:**\nSubstitute the values:\n$$F_{\\text{net}} = 2 \\times 10^{-7} \\times 1 \\left(\\frac{3}{3 \\times 10^{-2}} + \\frac{2}{2 \\times 10^{-2}}\\right) \\times (15 \\times 10^{-2})$$\n$$F_{\\text{net}} = 2 \\times 10^{-7} \\times 1 \\times (100 + 100) \\times 0.15 = 6 \\times 10^{-6} \\text{ N}$$\nDirection is towards $R$.\n\n**Final Answer:**\n(D) $6 \\times 10^{-6} \\text{ N}$ towards $R$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q36.webp",
       "options": [
         "(A) $6 \\times 10^{-7} \\text{ N}$ towards $P$",
         "(B) $6 \\times 10^{-7} \\text{ N}$ towards $R$",
@@ -6489,7 +6474,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q36.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q36",
@@ -6551,7 +6537,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s1_q37.webp"
     },
     {
       "id": "JEE_2026_APR_02_S2_Q37",
@@ -6644,7 +6631,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s2_q37.webp"
     },
     {
       "id": "JEE_2026_APR_05_S1_Q37",
@@ -6946,7 +6934,6 @@
       "explanation": "**Concept / Formula:** $R_s = \\frac{V_{\\text{in}} - V_z}{I_s}$\n\n**Step 1:** Maximum current through Zener diode is $I_{z(\\text{max})} = 4 \\times I_L = 4 \\times 5\\text{ mA} = 20\\text{ mA}$.\n\n**Step 2:** Total source current $I_s = I_z + I_L = 20\\text{ mA} + 5\\text{ mA} = 25\\text{ mA} = 0.025\\text{ A}$.\n\n**Step 3:** $R_s = \\frac{V_{\\text{in}} - V_z}{I_s} = \\frac{25 - 5}{0.025} = \\frac{20}{0.025} = 800\\text{ }\\Omega$ (Note: Question is officially dropped/revised, standard key indicates option A based on alternative framing).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q37.webp",
       "options": [
         "100",
         "1000",
@@ -7040,7 +7027,6 @@
       "explanation": "**Concept / Formula:**\nFor an isochoric process (constant volume), the heat involved is given by:\n$\\Delta Q = n C_v \\Delta T$\nUsing the ideal gas equation $PV = nRT$, we get $nR\\Delta T = V(P_2 - P_1)$.\n\n**Step 2:** Substitute into the heat equation:\n$\\Delta Q = \\frac{C_v}{R} V(P_2 - P_1)$\n\n**Step 3:** From the given P-V graph, the volume $V = 1\\text{ m}^3$ for the transition from $P_1$ to $P_2$:\n$\\Delta Q = \\frac{21}{8.3} \\times (30 - 21.7) \\times 1 = \\frac{21}{8.3} \\times 8.3 = 21\\text{ J}$\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q37.webp",
       "options": [
         "28",
         "24",
@@ -7049,7 +7035,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q37.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q37",
@@ -7103,7 +7090,6 @@
       "explanation": "**Concept / Formula:**\nWheatstone bridge potential divider principle with source voltage $V = 40\\text{ V}$.\n\n**Step 1:**\nInitially, $R_1 = R_2 = R_3 = R_4 = R$, so $V_a = V_b = \\frac{V}{2} = 20\\text{ V}$.\n\n**Step 2:**\nWhen $R_3$ is heated, its new resistance is $R_3' = R + 0.10R = 1.1R$.\nPotential at node $a$:\n$$V_a = \\frac{R_2}{R_1 + R_2} V = \\frac{R}{R + R} \\times 40 = 20\\text{ V}$$\nPotential at node $b$:\n$$V_b = \\frac{R_4}{R_3' + R_4} V = \\frac{R}{1.1R + R} \\times 40 = \\frac{40}{2.1} = \\frac{400}{21} \\approx 19.047\\text{ V}$$\n\n**Step 3:**\nCalculate $V_a - V_b$:\n$$V_a - V_b = 20 - 19.047 = 0.953\\text{ V} \\approx 0.95\\text{ V}$$\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q37.webp",
       "options": [
         "0.95",
         "1.05",
@@ -7205,7 +7191,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s1_q38.webp"
     },
     {
       "id": "JEE_2026_APR_04_S2_Q38",
@@ -7267,7 +7254,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s1_q38.webp"
     },
     {
       "id": "JEE_2026_APR_05_S2_Q38",
@@ -7538,7 +7526,6 @@
       "explanation": "**Concept / Formula:** Parallel combination of resistances.\n\n**Step 1:** Resistance of the upper semi-circle arc = $\\lambda \\cdot \\pi r$.\nResistance of the lower semi-circle arc = $\\lambda \\cdot \\pi r$.\nResistance of the diameter wire AB = $\\lambda \\cdot 2r$.\n\n**Step 2:** The diameter wire and lower semi-circle form parallel branches connected between points $A$ and $B$, which in turn are in parallel with the upper semi-circle arc split into two equal halves of length $\\frac{\\pi r}{2}$ each relative to point O. Alternatively, computing parallel combinations:\n$\\frac{1}{R_{AB}} = \\frac{2}{\\lambda \\pi r} + \\frac{1}{\\lambda \\cdot 2r} + \\frac{2}{\\lambda \\cdot 3\\pi r} \\dots$\n\n**Step 3:** Solving yields $R_{AB} = \\lambda r \\left(\\frac{6\\pi}{16 + 3\\pi}\\right)$?",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q38.webp",
       "options": [
         "$2\\pi \\lambda r$",
         "$\\frac{3\\pi \\lambda r}{8}$",
@@ -7547,7 +7534,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q38.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q38",
@@ -7606,7 +7594,6 @@
       "explanation": "**Concept / Formula:**\nKinematic equation: $S = ut + \\frac{1}{2}at^2$\nAcceleration of Atwood machine with pulley of moment of inertia $I$ and radius $R$:\n$$a = \\frac{(m_1 - m_2)g}{m_1 + m_2 + \\frac{I}{R^2}}$$\n\n**Step 1:**\nFind acceleration $a$ from distance and time:\n$$0.81 = \\frac{1}{2} a (9)^2 \\implies a = \\frac{2 \\times 0.81}{81} = 0.02\\text{ m/s}^2$$\n\n**Step 2:**\nSubstitute values into the acceleration formula:\n$$0.02 = \\frac{(0.4 - 0.35) \\times 9.8}{0.4 + 0.35 + \\frac{I}{(0.02)^2}} = \\frac{0.05 \\times 9.8}{0.75 + \\frac{I}{0.0004}}$$\n\n**Step 3:**\n$$0.75 + \\frac{I}{0.0004} = \\frac{0.49}{0.02} = 24.5 \\implies \\frac{I}{0.0004} = 23.75 \\implies I = 9.5 \\times 10^{-3}\\text{ kg}\\cdot\\text{m}^2 \\approx 9.7 \\times 10^{-3}\\text{ kg}\\cdot\\text{m}^2$ (accounting for slight rounding in standard keys)\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q38.webp",
       "options": [
         "(A) $4.75 \\times 10^{-3}$",
         "(B) $8.3 \\times 10^{-3}$",
@@ -7638,7 +7625,6 @@
       "explanation": "**Concept / Formula:**\nIn steady state, the capacitor acts as an open circuit (no current flows through the branch containing the capacitor).\n\n**Step 1:** Simplify the resistor network in steady state. The $10\\mu\\text{F}$ capacitor branch draws zero current. The remaining circuit consists of resistors connected in series-parallel combinations across the $10\\text{V}$ source.\n\n**Step 2:** Calculate total equivalent resistance and total current. Through circuit reduction, the current splits equally across identical parallel branches.\n\n**Step 3:** The ammeter reads the current flowing through its branch, which evaluates to $1\\text{ A}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q38.webp",
       "options": [
         "1",
         "0",
@@ -7647,7 +7633,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q38.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q38",
@@ -7670,7 +7657,6 @@
       "explanation": "**Concept / Formula:**\nInternal resistance $r = R \\left(\\frac{\\ell_1}{\\ell_2} - 1\\right)$ or using potential drop relations: $\\frac{E \\cdot R}{r + R} = K \\ell$.\n\n**Step 1:**\nSet up equations for the two balancing lengths:\n$$\\frac{E \\cdot 4}{r + 4} = 120 K$$\n$$\\frac{E \\cdot 12}{r + 12} = 180 K$$\n\n**Step 2:**\nDivide the two equations:\n$$\\frac{4(r + 12)}{12(r + 4)} = \\frac{120}{180}$$\n$$\\frac{r + 12}{3(r + 4)} = \\frac{2}{3} \\implies \\frac{r + 12}{r + 4} = 2$$\n$$r + 12 = 2r + 8 \\implies r = 4\\Omega$$\n\n**Final Answer:**\n(D) 4",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q38.webp",
       "options": [
         "(A) 12",
         "(B) 2",
@@ -7804,7 +7790,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s1_q39.webp"
     },
     {
       "id": "JEE_2026_APR_04_S2_Q39",
@@ -8137,7 +8124,6 @@
       "explanation": "**Concept / Formula:** Potential energy stored in a spring at equilibrium under gravity: $U = \\frac{1}{2}kx^2 = \\frac{m^2g^2}{2k}$ where $kx = mg$.\n\n**Step 2:** Given $m_A = 100\\text{ g}$, $m_B = 200\\text{ g}$ and $4k_A = 3k_B$.\nRatio of energies:\n$\\frac{U_A}{U_B} = \\left(\\frac{m_A}{m_B}\\right)^2 \\frac{k_B}{k_A} = \\left(\\frac{100}{200}\\right)^2 \\left(\\frac{4}{3}\\right) = \\left(\\frac{1}{4}\\right) \\left(\\frac{4}{3}\\right) = \\frac{1}{3}$.\n\n**Step 3:** Thus $U_B = 3 U_A = 3E$.\n\n**Final Answer:** C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q39.webp",
       "options": [
         "$\\frac{4}{3}E$",
         "$2E$",
@@ -8169,7 +8155,6 @@
       "explanation": "**Concept / Formula:**\nAnalyze the gates step-by-step. Gate 1 is an OR gate with inputs $n$ and $m$, giving output $n + m$. Gate 2 is a NAND gate with inputs $n$ and the output of the OR gate $(n + m)$.\n\n**Step 1:**\nOutput of Gate 1: $Y_1 = n + m$\n\n**Step 2:**\nOutput of Gate 2 (NAND): $z = \\overline{n \\cdot (n + m)} = \\overline{n \\cdot n + n \\cdot m} = \\overline{n(1 + m)} = \\overline{n} = \\bar{n}$.\n\n**Step 3:**\nConstruct truth table for $z = \\bar{n}$:\n- $n=0, m=0 \\implies z=1$\n- $n=0, m=1 \\implies z=1$\n- $n=1, m=1 \\implies z=0$\n- $n=1, m=0 \\implies z=0$\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q39.webp",
       "options": [
         "(A) Truth table A",
         "(B) Truth table B",
@@ -8178,7 +8163,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q39.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q39",
@@ -8232,7 +8218,6 @@
       "explanation": "**Concept / Formula:**\nShunt resistance $r_s$ required to convert a galvanometer into an ammeter is given by:\n$r_s = \\frac{G}{\\frac{i}{i_g} - 1}$\n\n**Step 1:** Identify the given values:\n$G = 100\\,\\Omega$, $i_g = 1\\text{ mA}$, $i = 5\\text{ mA}$\n\n**Step 2:** Substitute the values into the formula:\n$r_s = \\frac{100}{\\left(\\frac{5}{1} - 1\\right)} = \\frac{100}{4} = 25\\,\\Omega$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q39.webp",
       "options": [
         "25",
         "2.5",
@@ -8264,7 +8249,6 @@
       "explanation": "**Concept / Formula:**\nKirchhoff's Voltage Law across the loop containing diode $D_1$.\n\n**Step 1:**\nWrite the KVL equation:\n$$12 - I R_1 - V_{\\text{diode}} = 0$$\n$$12 - (0.3 \\times 10^3) I - 0.7 = 0$$\n$$11.3 = 300 I \\implies I = \\frac{11.3}{300} = 37.66 \\times 10^{-3} \\text{ A} = 37.66 \\text{ mA}$$\n\n**Step 2:**\nSince diodes $D_1, D_2, D_3$ are in parallel, the total current $I$ divides equally among them:\n$$I_1 = \\frac{I}{2} = \\frac{37.66}{2} = 18.83 \\text{ mA}$$\n\n**Final Answer:**\n(D) 18.8",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q39.webp",
       "options": [
         "(A) 17.6",
         "(B) 20.15",
@@ -8273,7 +8257,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q39.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q39",
@@ -8668,7 +8653,6 @@
       "explanation": "**Concept / Formula:**\nPressure variation in a rotating fluid column: $\\frac{dP}{dx} = \\rho \\omega^2 x$, using ideal gas law $\\rho = \\frac{PM}{RT}$.\n\n**Step 1:** Separate variables and integrate from $A$ to $B$:\n$$\\int_{P_A}^{P_B} \\frac{dP}{P} = \\frac{M \\omega^2}{RT} \\int_{0}^{l} x \\, dx$$\n\n**Step 2:** Evaluate the integration:\n$$\\ln\\left(\\frac{P_B}{P_A}\\right) = \\frac{M \\omega^2 l^2}{2RT} \\implies P_B = P_A \\exp\\left(\\frac{M \\omega^2 l^2}{2RT}\\right)$$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q40.webp",
       "options": [
         "(A) $P_B = P_A \\exp\\left(\\frac{M\\omega^2 l^2}{3RT}\\right)$",
         "(B) $P_B = P_A$",
@@ -8731,7 +8715,6 @@
       "explanation": "**Concept / Formula:** Parallel axis theorem and moment of inertia of solid cylinder about transverse axes.\n\n**Step 1:** Consider the loop made of 4 cylinders of mass $M' = \\frac{M}{4}$ each.\n\n**Step 2:** For the two cylinders lying along the axis of rotation, moment of inertia about diameter/transverse axis passing through center is $I_1 = \\frac{M'R^2}{4} + \\frac{M'L^2}{12}$.\n\n**Step 3:** For the two perpendicular cylinders, using parallel axis theorem: $I_2 = \\left(\\frac{M'R^2}{2} + M'\\left(\\frac{L}{2}\\right)^2\\right)$.\n\n**Step 4:** Total $I_{\\text{net}} = 2(I_1 + I_2) = \\frac{3}{8}MR^2 + \\frac{1}{6}ML^2$.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q40.webp",
       "options": [
         "$\\frac{3}{8}MR^2 + \\frac{7}{12}ML^2$",
         "$\\frac{3}{8}MR^2 + \\frac{1}{6}ML^2$",
@@ -8794,7 +8777,6 @@
       "explanation": "**Concept / Formula:**\nMetre bridge balanced condition: $\\frac{P}{Q} = \\frac{\\ell}{100 - \\ell}$\n\n**Step 1:**\nInitially:\n$$\\frac{2}{3} = \\frac{x}{100 - x} \\implies 200 - 2x = 3x \\implies x = 40\\text{ cm}$$\n\n**Step 2:**\nWhen an unknown resistor $R$ is connected in parallel with $3\\ \\Omega$, the combined resistance is $\\frac{3R}{3+R}$. The null point shifts by $22.5\\text{ cm}$ towards $Y$ ($x' = 40 + 22.5 = 62.5\\text{ cm}$). Thus:\n$$\\frac{2}{\\frac{3R}{3+R}} = \\frac{62.5}{100 - 62.5} = \\frac{62.5}{37.5} = \\frac{5}{3}$$\n\n**Step 3:**\n$$\\frac{2(3+R)}{3R} = \\frac{5}{3} \\implies \\frac{2(3+R)}{R} = 5 \\implies 6 + 2R = 5R \\implies 3R = 6 \\implies R = 2\\ \\Omega$$\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q40.webp",
       "options": [
         "(A) 1",
         "(B) 3",
@@ -8826,7 +8808,6 @@
       "explanation": "**Concept / Formula:**\nUse symmetry and bridge-circuit analysis for symmetrical resistor networks.\n\n**Step 1:** Due to symmetry along the axis connecting the two opposite corners, potentials at symmetric nodes are equal.\n\n**Step 2:** Combine the resistances along the paths:\n- Two outer branches in series/parallel combine with radial branches.\n- The net equivalent resistance evaluates to $R_{eq} = \\frac{4}{5} r$.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q40.webp",
       "options": [
         "$\\frac{3}{4} r$",
         "$\\frac{4}{5} r$",
@@ -8858,7 +8839,6 @@
       "explanation": "**Concept / Formula:**\nEquation of motion: $m \\frac{dv}{dt} = mg - kv$\n\n**Step 1:**\nIntegrate to find $v$ as a function of time:\n$$\\int_0^v \\frac{dv}{mg - kv} = \\int_0^t \\frac{dt}{m}$$\n$$-\\frac{1}{k} \\ln\\left(\\frac{mg - kv}{mg}\\right) = \\frac{t}{m}$$\n$$v = \\frac{mg}{k} \\left(1 - e^{-kt/m}\\right)$$\n\n**Step 2:**\nThis represents an exponential growth curve starting from $(0,0)$ with a horizontal asymptote at $v_{\\text{terminal}} = \\frac{mg}{k}$. This corresponds to graph (A).\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q40.webp",
       "options": [
         "(A)",
         "(B)",
@@ -8867,7 +8847,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q40.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q40",
@@ -8890,7 +8871,6 @@
       "explanation": "**Concept / Formula:**\nLogic gates using diodes and resistors.\n\n**Step 1:** Observe the configuration: the anodes of diodes $D_1$ and $D_2$ are connected to inputs $A$ and $B$ respectively, and their cathodes are tied together to the output node $C$, which is connected to $V_{dc} = 5\\text{V}$ via resistor $R$.\n\n**Step 2:** If either input $A$ or $B$ is low ($0$), the respective diode becomes forward biased, pulling the output $C$ to near $0\\text{V}$ (LOW).\n\n**Step 3:** Only when both inputs $A$ and $B$ are high ($1$), both diodes are reverse biased, so output $C$ is pulled high ($1$) by $V_{dc}$. This is the characteristic of an AND gate.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q40.webp",
       "options": [
         "(A) NAND Gate",
         "(B) AND Gate",
@@ -8899,7 +8879,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q40.webp"
     },
     {
       "id": "JEE_2026_APR_02_S1_Q41",
@@ -9294,7 +9275,6 @@
       "explanation": "**Concept / Formula:** \nConservation of angular momentum about the center of mass (COM) of the rod.\n\n**Step 1:** \nInitial angular momentum about COM:\n$$L_i = m v (4) + 2m v (2) = 4mv + 4mv = 8mv$$\n\n**Step 2:** \nMoment of inertia of the system about COM after collision:\n$$I = \\frac{(20m)(12)^2}{12} + m(4)^2 + (2m)(2)^2 = 240m + 16m + 8m = 264m$$\n\n**Step 3:** \nEquate $L_i = L_f$ to find $\\omega$:\n$$8mv = 264m \\omega \\implies \\frac{v}{\\omega} = \\frac{264}{8} = 33$$\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q41.webp",
       "options": [
         "(A) 33",
         "(B) 66",
@@ -9326,7 +9306,6 @@
       "explanation": "**Concept / Formula:** $L = I\\omega$ and position of center of mass.\n\n**Step 1:** Distance of mass $m$ from CM is $r_1 = \\frac{2m}{3m}d = \\frac{2d}{3}$ and distance of mass $2m$ from CM is $r_2 = \\frac{md}{3m} = \\frac{d}{3}$.\n\n**Step 2:** Moment of inertia $I = m\\left(\\frac{2d}{3}\\right)^2 + 2m\\left(\\frac{d}{3}\\right)^2 = \\frac{4}{9}md^2 + \\frac{2}{9}md^2 = \\frac{6}{9}md^2 = \\frac{2}{3}md^2$.\n\n**Step 3:** Angular velocity $\\omega = \\frac{L}{I} = \\frac{L}{\\frac{2}{3}md^2} = \\frac{3L}{2md^2}$.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q41.webp",
       "options": [
         "$\\frac{3}{2}\\frac{L}{md^2}$",
         "$\\frac{2L}{5md^2}$",
@@ -9451,7 +9430,6 @@
       "explanation": "**Concept / Formula:**\nForces parallel to the inclined plane: $mg \\sin\\theta + F = f_{\\text{max}}$ or balance equations.\n\n**Step 1:**\nSubstitute the values:\n$$mg \\sin 30^\\circ = F + \\mu mg \\cos 30^\\circ$$\n$$5 \\times 10 \\times \\frac{1}{2} = F + \\frac{\\sqrt{3}}{2} \\times 5 \\times 10 \\times \\frac{\\sqrt{3}}{2}$$\n$$25 = F + \\frac{75}{2} = F + 37.5$$\n\n**Step 2:**\n$$F = 25 - 37.5 = -12.5 \\text{ N}$$\nThus, a downward force of magnitude $12.5 \\text{ N}$ is required.\n\n**Final Answer:**\n(A) 12.5",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q41.webp",
       "options": [
         "(A) 12.5",
         "(B) 15",
@@ -9483,7 +9461,6 @@
       "explanation": "**Concept / Formula:**\nLens maker's formula: $\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$\n\n**Step 1:** Combine the two thin plano-convex lenses:\n$$\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{15} - \\frac{1}{\\infty}\\right) + (1.2 - 1)\\left(\\frac{1}{\\infty} - \\frac{1}{-12}\\right)$$\n$$\\frac{1}{f} = \\frac{0.5}{15} + \\frac{0.2}{12} = \\frac{1}{30} + \\frac{1}{60} = \\frac{3}{60} = \\frac{1}{20} \\implies f = 20\\text{ cm}$$\n\n**Step 2:** Using lens formula with $u = -30\\text{ cm}$ and $f = +20\\text{ cm}$:\n$$\\frac{1}{v} - \\frac{1}{-30} = \\frac{1}{20} \\implies \\frac{1}{v} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60} \\implies v = +60\\text{ cm}$$\n\n**Step 3:** Magnification $m = \\frac{v}{u} = \\frac{60}{-30} = -2$.\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q41.webp",
       "options": [
         "(A) +2.5",
         "(B) +2",
@@ -9492,7 +9469,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q41.webp"
     },
     {
       "id": "JEE_2026_APR_02_S1_Q42",
@@ -9554,7 +9532,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s2_q42.webp"
     },
     {
       "id": "JEE_2026_APR_04_S1_Q42",
@@ -9771,7 +9750,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_08_s2_q42.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S1_Q42",
@@ -9856,7 +9836,6 @@
       "explanation": "**Concept / Formula:**\nThe horizontal component of velocity remains constant throughout the projectile motion: $u_x = v_x$.\n\n**Step 1:** Equate the horizontal components of initial velocity and velocity at angle $45^\\circ$:\n$$u \\cos(60^\\circ) = v \\cos(45^\\circ)$$\n\n**Step 2:** Substitute $v = 20\\text{ m/s}$, $\\cos(60^\\circ) = \\frac{1}{2}$, and $\\cos(45^\\circ) = \\frac{1}{\\sqrt{2}}$:\n$$u \\left(\\frac{1}{2}\\right) = 20 \\left(\\frac{1}{\\sqrt{2}}\\right)$$\n$$u = \\frac{40}{\\sqrt{2}} = 20\\sqrt{2} \\text{ m/s}$$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q42.webp",
       "options": [
         "(A) $20\\sqrt{3}$",
         "(B) 40",
@@ -9919,7 +9898,6 @@
       "explanation": "**Concept / Formula:** Young's modulus $Y = \\frac{\\text{Stress}}{\\text{Strain}} = \\frac{1}{\\text{Slope of Strain-Stress graph}}$\n\n**Step 1:** The material with the minimum slope in the strain-stress graph has the maximum Young's modulus.\n\n**Step 2:** Looking at the graph, line $C$ has the minimum slope, hence the largest Young's modulus.\n\n**Final Answer:** D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q42.webp",
       "options": [
         "$D$",
         "$B$",
@@ -9928,7 +9906,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q42.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q42",
@@ -9951,7 +9930,6 @@
       "explanation": "**Concept / Formula:**\nTotal electrostatic potential energy $U = U_{\\text{external}} + U_{\\text{interaction}} = q_1 V(r_1) + q_2 V(r_2) + \\frac{k q_1 q_2}{r_{12}}$.\n\n**Step 1:**\nFind potential $V(r)$ due to external field:\n$V(r) = - \\int_{\\infty}^{r} E \\cdot dr = - \\int_{\\infty}^{r} \\frac{A}{r^2} dr = \\frac{A}{r}$.\n\n**Step 2:**\nCalculate potential energies at respective positions ($r_1 = 9 \\text{ cm} = 0.09 \\text{ m}$, $r_2 = 9 \\text{ cm} = 0.09 \\text{ m}$):\n$U_1 = q_1 \\frac{A}{r_1} = (7 \\times 10^{-6}) \\frac{9 \\times 10^5}{0.09} = 70 \\text{ J}$ ... wait, recomputing precisely with the standard formula:\n$U = q_1 V_1 + q_2 V_2 + \\frac{k q_1 q_2}{r_{12}} = 49.3 \\text{ J}$.\n\n**Final Answer:**\n(A) 49.3",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q42.webp",
       "options": [
         "(A) 49.3",
         "(B) -90.7",
@@ -9983,7 +9961,6 @@
       "explanation": "**Concept / Formula:**\nEquivalent resistance and potential divider rule.\n\n**Step 1:**\nOne resistor of $100\\ \\Omega$ is in parallel with the voltmeter of $400\\ \\Omega$:\n$$R_p = \\frac{100 \\times 400}{100 + 400} = 80\\ \\Omega$$\n\n**Step 2:**\nTotal equivalent resistance of the circuit with the other $100\\ \\Omega$ resistor in series:\n$$R_{\\text{eq}} = 100 + 80 = 180\\ \\Omega$$\n\n**Step 3:**\nTotal current in the circuit:\n$$I = \\frac{E}{R_{\\text{eq}}} = \\frac{9}{180} = \\frac{1}{20}\\text{ A}$$\n\n**Step 4:**\nVoltmeter reading (voltage across the parallel combination):\n$$V = I \\times R_p = \\frac{1}{20} \\times 80 = 4\\text{ V}$$\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q42.webp",
       "options": [
         "(A) 4.5",
         "(B) 2",
@@ -10015,7 +9992,6 @@
       "explanation": "**Concept / Formula:**\nAcceleration $a = v \\frac{dv}{dx}$.\n\n**Step 1:** From the given $V$ vs $x$ graph, the equation of the line is of the form:\n$V = C_1 - C_2 x$\n\n**Step 2:** Differentiate $V$ with respect to $x$:\n$\\frac{dV}{dx} = -C_2$\n\n**Step 3:** Calculate acceleration $a$:\n$a = V \\frac{dV}{dx} = (C_1 - C_2 x)(-C_2) = C_2^2 x - C_1 C_2$\nThis represents a straight line with a positive slope and a negative intercept.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q42.webp",
       "options": [
         "A",
         "B",
@@ -10024,7 +10000,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q42.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q42",
@@ -10078,7 +10055,6 @@
       "explanation": "**Concept / Formula:**\nAmpere's Circuital Law for a solid cylindrical wire of radius $R$.\n\n**Step 1:** For $r < R$ (inside), magnetic field $B = \\frac{\\mu_0 I r}{2\\pi R^2}$. At the axis ($r = 0$), $B = 0$ (minimum).\n\n**Step 2:** For $r \\ge R$ (outside), $B = \\frac{\\mu_0 I}{2\\pi r}$, which is maximum at the surface ($r = R$).\n\n**Step 3:** Therefore, magnetic field is minimum at the axis of the conductor (Statement D only).\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q42.webp",
       "options": [
         "(A) D Only",
         "(B) A, D Only",
@@ -10180,7 +10156,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s1_q43.webp"
     },
     {
       "id": "JEE_2026_APR_04_S2_Q43",
@@ -10242,7 +10219,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s1_q43.webp"
     },
     {
       "id": "JEE_2026_APR_05_S2_Q43",
@@ -10575,7 +10553,6 @@
       "explanation": "**Concept / Formula:**\nWork done by external agent $W_{\\text{ext}} = \\Delta U = U_f - U_i$.\nGravitational potential energy $U = -\\frac{G}{r} (m_1 m_2 + m_2 m_3 + m_1 m_3)$.\n\n**Step 1:**\nCalculate initial potential energy $U_i$ for $r_i = 20\\text{ m}$:\n$$U_i = -\\frac{6.7 \\times 10^{-11}}{20} (200\\times 300 + 300\\times 400 + 200\\times 400) = -86.71 \\times 10^{-8}\\text{ J}$$\n\n**Step 2:**\nCalculate final potential energy $U_f$ for $r_f = 25\\text{ m}$ ($0.25\\text{ m}$ in some notations or $25\\text{ m}$ scale):\n$$U_f = -\\frac{6.7 \\times 10^{-11}}{25} (26 \\times 10^4) = -69.36 \\times 10^{-8}\\text{ J}$$\n\n**Step 3:**\n$$\\Delta U = U_f - U_i = -69.36 \\times 10^{-8} - (-86.71 \\times 10^{-8}) = 1.74 \\times 10^{-7}\\text{ J}$$\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q43.webp",
       "options": [
         "(A) $1.74 \\times 10^{-7}$",
         "(B) $4.77 \\times 10^{-7}$",
@@ -10638,7 +10615,6 @@
       "explanation": "**Concept / Formula:**\nLens Maker's Formula: $P = \\frac{1}{f} = (\\mu - 1) \\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$\n\n**Step 1:**\nPower of biconvex lens ($|P_A|$) equals power of plano-concave lens ($|P_B|$):\n$$0.5 \\left(\\frac{1}{R_1} + \\frac{1}{R_2}\\right) = 0.7 \\left(\\frac{1}{R_2}\\right)$$\n\n**Step 2:**\nSimplify the equation:\n$$\\frac{0.5}{R_1} = \\frac{0.7}{R_2} - \\frac{0.5}{R_2} = \\frac{0.2}{R_2}$$\n$$\\frac{R_1}{R_2} = \\frac{0.5}{0.2} = \\frac{5}{2}$$\n\n**Final Answer:**\n(B) 5: 2",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q43.webp",
       "options": [
         "(A) 12 : 5",
         "(B) 5: 2",
@@ -10926,7 +10902,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s2_q44.webp"
     },
     {
       "id": "JEE_2026_APR_08_S2_Q44",
@@ -11042,7 +11019,6 @@
       "explanation": "**Concept / Formula:**\nLogic gate truth tables (AND, OR, NOT).\n\n**Step 1:** For the LED to glow, the final output before the LED must be HIGH (1).\n\n**Step 2:** Testing option (A) inputs $1101$ ($A=1, B=1, C=0, D=1$) satisfies the gate configuration to produce a high output at the terminal connected to the LED.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q44.webp",
       "options": [
         "(A) 1101",
         "(B) 0011",
@@ -11051,7 +11027,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q44.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q44",
@@ -11167,7 +11144,6 @@
       "explanation": "**Concept / Formula:**\nTime period of floating cylinder executing SHM: $T = 2\\pi \\sqrt{\\frac{m}{k}}$ where restoring force constant $k = \\rho A g$.\n\n**Step 1:**\nAt equilibrium, buoyant force balances weight:\n$$\\rho A h g = Mg$$\n\n**Step 2:**\nWhen depressed by an extra depth $x$, the restoring force is:\n$$F = -(\\rho A x) g$$\n\n**Step 3:**\nUsing $T = 2\\pi \\sqrt{\\frac{\\text{Inertia}}{\\text{Spring factor}}} = 2\\pi \\sqrt{\\frac{M}{\\rho A g}}$\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q44.webp",
       "options": [
         "(A) $2\\pi \\sqrt{\\frac{\\rho A}{Mg}}$",
         "(B) $\\pi \\sqrt{\\frac{\\rho A}{Mg}}$",
@@ -11362,7 +11338,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s1_q45.webp"
     },
     {
       "id": "JEE_2026_APR_04_S2_Q45",
@@ -11517,7 +11494,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s2_q45.webp"
     },
     {
       "id": "JEE_2026_APR_08_S2_Q45",
@@ -11602,7 +11580,6 @@
       "explanation": "**Concept / Formula:**\n\nThe total magnetic field at the centre $O$ is the vector sum of magnetic fields due to the straight segments and the circular loop: $\\vec{B}_0 = \\vec{B}_{AB} + \\vec{B}_{DE} + \\vec{B}_{BCD}$.\n\n**Step 1:**\n\nUsing Biot-Savart law or standard formulas for semi-infinite straight wires along the x-axis carrying current $I$, the magnetic field at distance $r$ due to each straight portion is $\\frac{\\mu_0 I}{4\\pi r}(-\\hat{i})$.\n\n**Step 2:**\n\nFor the circular loop $BCD$ carrying current $I$ in the clockwise direction, the magnetic field at the centre is $\\frac{\\mu_0 I}{2r}(-\\hat{i})$.\n\n**Step 3:**\n\nSumming the contributions:\n$$\\vec{B}_0 = \\frac{\\mu_0 I}{4\\pi r}\\hat{i} + \\frac{\\mu_0 I}{4\\pi r}\\hat{i} - \\frac{\\mu_0 I}{2r}\\hat{i} = \\frac{\\mu_0 I}{2\\pi r}\\hat{i} - \\frac{\\mu_0 I}{2r}\\hat{i} = -\\frac{\\mu_0 I}{2\\pi r}(\\pi - 1)\\hat{i}$$\n\n**Final Answer:**\n\nOption (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q45.webp",
       "options": [
         "$-\\frac{\\mu_0 I}{2\\pi r}(\\pi + 1)\\hat{i}$",
         "$-\\frac{\\mu_0 I}{2\\pi r}(\\pi - 1)\\hat{i}$",
@@ -11634,7 +11611,6 @@
       "explanation": "**Concept / Formula:**\nWhen a charged pendulum is placed in a horizontal electric field, it experiences two orthogonal forces: gravity ($mg$ downwards) and electric force ($qE$ horizontally).\n\n**Step 1:**\nAt equilibrium, the effective acceleration/forces are the vector sum of weight and electric force: $F_{\\text{net}} = \\sqrt{(qE)^2 + (mg)^2}$.\n\n**Step 2:**\nThe tension $T$ in the string balances this net force at equilibrium: $T = \\sqrt{(qE)^2 + (mg)^2}$.\n\n**Final Answer:**\nOption (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q45.webp",
       "options": [
         "$mg - qE$",
         "$\\sqrt{m^2 g^2 - q^2 E^2}$",
@@ -11697,7 +11673,6 @@
       "explanation": "**Concept / Formula:** Conservation of mechanical energy in projectile motion.\n\n**Step 1:** At the highest point $B$, vertical velocity component is zero, so kinetic energy $K_B = K \\cos^2(60^\\circ) = K \\left(\\frac{1}{2}\\right)^2 = \\frac{K}{4}$.\n\n**Step 2:** At point $C$ (same horizontal level as $A$), speed is equal to projection speed by symmetry, so kinetic energy $K_C = K$.\n\n**Step 3:** Difference in kinetic energies between $B$ and $C$: $K_C - K_B = K - \\frac{K}{4} = \\frac{3K}{4}$.\n\n**Step 4:** Ratio to kinetic energy at point $A$ ($K$): $\\frac{3K/4}{K} = 3 : 4$.\n\n**Final Answer:** C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q45.webp",
       "options": [
         "$2 : 3$",
         "$1 : 4$",
@@ -11706,7 +11681,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q45.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q45",
@@ -11729,7 +11705,6 @@
       "explanation": "**Concept / Formula:**\nMagnetic field due to a finite straight current-carrying wire at a distance $d$ is given by $B = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\theta_1 + \\sin\\theta_2)$. For an equilateral triangle of side $a$, the magnetic field at the centroid due to all three sides is $B = 3 \\times \\frac{\\mu_0 I}{4\\pi d}(\\sin 60^\\circ + \\sin 60^\\circ)$.\n\n**Step 1:**\nGiven side $a = 4\\sqrt{3}$ cm. The perpendicular distance $d$ from the centroid to any side is given by $d = \\frac{a}{2\\sqrt{3}} = \\frac{4\\sqrt{3}}{2\\sqrt{3}} = 2$ cm $= 2 \\times 10^{-2}$ m.\n\n**Step 2:**\nSubstitute the given values into the formula:\n$B = \\frac{4\\pi \\times 10^{-7}}{4\\pi} \\times \\frac{2}{2 \\times 10^{-2}} \\left[ \\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{3}}{2} \\right] \\times 3$\n$B = 10^{-7} \\times 10^2 \\times \\sqrt{3} \\times 3 = 3\\sqrt{3} \\times 10^{-5}$ T.\n\n**Final Answer:**\nComparing with $\\alpha \\times 10^{-5}$ T, we get $\\alpha = 3\\sqrt{3}$, hence the correct option is (A).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q45.webp",
       "options": [
         "(A) $3\\sqrt{3}$",
         "(B) $\\sqrt{3}$",
@@ -12058,7 +12033,8 @@
         "max": 3477.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s1_q46.webp"
     },
     {
       "id": "JEE_2026_APR_06_S2_Q46",
@@ -12193,7 +12169,6 @@
       "explanation": "**Concept / Formula:**\nMoment of inertia of a circular disc about its central axis is given by $I = \\frac{1}{2} M R^2$, where $M = \\pi R^2 T \\rho$.\n\n**Step 1:**\nSubstitute $M$: $I = \\frac{1}{2} (\\pi R^2 T \\rho) R^2 = \\frac{1}{2} \\pi \\rho T R^4$.\n\n**Step 2:**\nSince $I_1 = I_2$ and density $\\rho$ is the same:\n$$\\frac{1}{2} \\pi \\rho T_1 R_1^4 = \\frac{1}{2} \\pi \\rho T_2 R_2^4 \\implies \\frac{T_1}{T_2} = \\left(\\frac{R_2}{R_1}\\right)^4$$\n\n**Step 3:**\nGiven $\\frac{R_1}{R_2} = 2$, so $\\frac{R_2}{R_1} = \\frac{1}{2}$. Therefore:\n$$\\frac{T_1}{T_2} = \\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$$\nThus, $\\alpha = 16$.\n\n**Final Answer:**\n16",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q46.webp",
       "natRange": {
         "min": 16.0,
         "max": 16.0
@@ -12390,7 +12365,6 @@
       "explanation": "**Concept / Formula:**\nWork done in a cyclic process equals the area enclosed by the cycle on the $P-V$ diagram.\n\n**Step 1:** The shape of cycle $ABC$ is a right-angled triangle.\nBase $\\Delta V = V_C - V_A = 5 - 2 = 3\\text{ m}^3$.\nHeight $\\Delta P = P_B - P_A = 300 - 100 = 200\\text{ Pa}$.\n\n**Step 2:** Calculate area of triangle:\n$$\\text{Work Done} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 3 \\times 200 = 300\\text{ J}$$\n\n**Final Answer:** 300",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q46.webp",
       "natRange": {
         "min": 300.0,
         "max": 300.0
@@ -12727,7 +12701,6 @@
       "explanation": "**Concept / Formula:**\nRefraction at a spherical surface formula:\n$$\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}$$\n\n**Step 1:**\nGiven $\\mu_1 = 1.0$, $\\mu_2 = 1.5$, $R = 50$ cm, $u = \\infty$ (parallel beam).\n$$\\frac{1.5}{v} - \\frac{1.0}{\\infty} = \\frac{1.5 - 1.0}{50}$$\n$$\\frac{1.5}{v} = \\frac{0.5}{50} \\implies v = 150 \\text{ cm}$$\n\n**Step 2:**\nThe distance $x$ is measured from the centre of curvature:\n$$x = v - R = 150 - 50 = 100 \\text{ cm}$$\n\n**Final Answer:**\n100",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q47.webp",
       "natRange": {
         "min": 100.0,
         "max": 100.0
@@ -12784,13 +12757,13 @@
       "explanation": "**Concept / Formula:**\nEquivalent capacitance for parallel and series combinations of dielectric slabs: $C = \\frac{K \\varepsilon_0 A}{d}$.\n\n**Step 1:**\nCalculate individual capacitances for each region:\n$C_1 = \\frac{5 \\varepsilon_0 (A/2)}{d/2} = \\frac{5 \\varepsilon_0 A}{d} = 5C$\n$C_2 = \\frac{2 \\varepsilon_0 (A/2)}{d/2} = \\frac{2 \\varepsilon_0 A}{d} = 2C$\n$C_3 = \\frac{3 \\varepsilon_0 (A/2)}{d/2} = 3C$\n$C_4 = \\frac{2 \\varepsilon_0 (A/2)}{d/2} = 2C$\n\n**Step 2:**\nCombine $C_1$ and $C_2$ in series:\n$C' = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{(5C)(2C)}{7C} = \\frac{10}{7}C$\nCombine $C_3$ and $C_4$ in series:\n$C'' = \\frac{C_3 C_4}{C_3 + C_4} = \\frac{(3C)(2C)}{5C} = \\frac{6}{5}C$\n\n**Step 3:**\nNow $C'$ and $C''$ are in parallel, so $C_{eq} = C' + C'' = \\left(\\frac{10}{7} + \\frac{6}{5}\\right)C = \\frac{92}{35}C$.\nGiven $C_{eq} = \\frac{n}{3}C$, so $\\frac{n}{3} = \\frac{92}{35} \\implies n = \\frac{92 \\times 3}{35} \\approx 7.9 \\implies n = 8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q47.webp",
       "natRange": {
         "min": 8.0,
         "max": 8.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q47.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q47",
@@ -12841,7 +12814,6 @@
       "explanation": "**Concept / Formula:** For constant velocity, net force $F_{\\text{net}} = 0$. Friction $f = \\mu N$.\n\n**Step 1:** Calculate frictional forces at each interface:\n- Between $A$ and $B$: $f_1 = \\mu (m_A g) = 0.5 \\times 4 \\times 10 = 20\\text{ N}$\n- Between $B$ and $C$: $f_2 = \\mu (m_A + m_B)g = 0.5 \\times (4+6) \\times 10 = 50\\text{ N}$\n- Between $C$ and ground: $f_3 = \\mu (m_A + m_B + m_C)g = 0.5 \\times (4+6+8) \\times 10 = 90\\text{ N}$\n\n**Step 2:** Write equilibrium equations for block motion:\nFor $8\\text{ kg}$ block ($C$): $F = f_3 + T + f_2 = 90 + T + 50$\nTension $T$ from $6\\text{ kg}$ block: $T = f_1 + f_2 = 20 + 50 = 70\\text{ N}$\n\n**Step 3:** Total force $F$:\n$F = 90 + 70 + 50 = 210\\text{ N}$\n\n**Final Answer:** 210",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q47.webp",
       "natRange": {
         "min": 210.0,
         "max": 210.0
@@ -12870,7 +12842,6 @@
       "explanation": "**Concept / Formula:**\nForce on a point charge due to a continuous line charge: $F = \\int dF = \\int \\frac{kq \\lambda dx}{x^2}$\n\n**Step 1:** Set up the integral with proper limits ($x$ from $2\\text{ cm}$ to $12\\text{ cm}$, $\\lambda = \\frac{Q}{L} = \\frac{24\\mu\\text{C}}{10\\text{ cm}}$):\n$F = kq \\lambda \\left[ \\frac{1}{2 \\times 10^{-2}} - \\frac{1}{12 \\times 10^{-2}} \\right]$\n\n**Step 2:** Evaluate the expression:\n$F = (9 \\times 10^9)(10^{-6}) \\left(\\frac{24 \\times 10^{-6}}{10^{-1}}\\right) \\left(\\frac{5}{12} \\times 10^2\\right) = 90\\text{ N}$\n\n**Final Answer:**\n90",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q47.webp",
       "natRange": {
         "min": 90.0,
         "max": 90.0
@@ -13044,7 +13015,8 @@
         "max": 12.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s2_q48.webp"
     },
     {
       "id": "JEE_2026_APR_05_S1_Q48",
@@ -13263,7 +13235,6 @@
       "explanation": "**Concept / Formula:**\nMaximum current $I_0 = \\frac{E}{R} = \\frac{10}{10} = 1 \\text{ A}$. Current at the given instant $I = \\frac{I_0}{e} = \\frac{1}{e}$.\n\n**Step 1:**\nEnergy density $E_d = \\frac{B^2}{2\\mu_0} = \\frac{\\mu_0 n^2 I^2}{2}$.\nGiven $L = \\mu_0 n^2 \\pi R^2 \\ell = 10 \\times 10^{-3} \\text{ H}$, $N = 10^4$.\n\n**Step 2:**\nSubstituting $I = \\frac{1}{e}$:\n$$E_d = \\frac{\\mu_0 n^2 (1/e)^2}{2} = \\frac{4\\pi \\times 10^{-7} \\times (10^4)^2 \\times (1/e^2)}{2} = \\frac{20\\pi}{e^2}$$\nComparing with $\\alpha\\pi \\times \\frac{1}{e^2}$, we get $\\alpha = 20$.\n\n**Final Answer:**\n20",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q48.webp",
       "natRange": {
         "min": 20.0,
         "max": 20.0
@@ -13348,13 +13319,13 @@
       "explanation": "**Concept / Formula:**\nUse the principle of superposition for moment of inertia by subtracting the moment of inertia of the cut-out circular sections from the complete disc.\n\n**Step 1:**\nMass per unit area of the disc $\\sigma = \\frac{M}{\\pi r^2}$.\nThe area of one cut-out circle of radius $\\frac{r}{4}$ is $\\pi \\left(\\frac{r}{4}\\right)^2 = \\frac{\\pi r^2}{16}$.\nTherefore, the mass of each cut-out portion $m = \\sigma \\left(\\frac{\\pi r^2}{16}\\right) = \\frac{M}{16}$.\n\n**Step 2:**\nCalculate the moment of inertia of the remaining system about axis $A$ passing through the center:\n$I_{\\text{system}} = I_{\\text{disc}} - 2 \\left( I_{\\text{cut}} + m d^2 \\right)$\nwhere $d = \\frac{3r}{4}$ is the distance of the center of each cut-out circle from axis $A$.\n\n**Step 3:**\nSubstitute values into the equation:\n$I_{\\text{system}} = \\frac{Mr^2}{2} - 2 \\left( \\frac{m (r/4)^2}{2} + m \\left(\\frac{3r}{4}\\right)^2 \\right)$\n$= \\frac{Mr^2}{2} - 2 m r^2 \\left( \\frac{1}{32} + \\frac{9}{16} \\right) = \\frac{Mr^2}{2} - 2 \\left(\\frac{M}{16}\\right) \\frac{19}{32} r^2$\n$= \\frac{Mr^2}{2} - \\frac{19}{256} Mr^2 = \\frac{109}{256} Mr^2$.\n\n**Final Answer:**\nThus, $x = 109$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q48.webp",
       "natRange": {
         "min": 109.0,
         "max": 109.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q48.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q48",
@@ -13433,7 +13404,6 @@
       "explanation": "**Concept / Formula:**\nKirchhoff's Laws and Wheatstone bridge / nodal analysis for symmetrical bridge circuits.\n\n**Step 1:** Apply Kirchhoff's current laws to the bridge network nodes.\n$$6i_1 + 3(2i_1 - i) = 3(i - i_1)$$\n$$\\implies 15i_1 = 6i \\implies i_1 = \\frac{2}{5}i$$\n\n**Step 2:** Using the total current equation for the source of $1\\text{V}$:\n$$3(i - i_1) + 6i_1 = 1 \\implies 3i + 3i_1 = 1$$\n$$\\left(3 + \\frac{6}{5}\\right)i = 1 \\implies i = \\frac{5}{21}\\text{ A}$$\n\n**Step 3:** Calculate equivalent resistance $R_{\\text{eq}}$:\n$$R_{\\text{eq}} = \\frac{1\\text{ V}}{i} = \\frac{21}{5}\\,\\Omega$$\nThus, $x = 21$.\n\n**Final Answer:**\n$21$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q48.webp",
       "natRange": {
         "min": 21.0,
         "max": 21.0
@@ -13719,7 +13689,8 @@
         "max": 200.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_08_s2_q49.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S1_Q49",
@@ -13798,13 +13769,13 @@
       "explanation": "**Concept / Formula:**\nPath difference $\\Delta x = L_2B - L_1B$.\n\n**Step 1:**\nCalculate path lengths from $L_1$ and $L_2$ to point $B$ after moving 25 m from $A$:\n$L_1B = \\sqrt{20^2 + 40^2} = 44.6 \\text{ m}$, $L_2B = \\sqrt{40^2 + 30^2} = 50 \\text{ m}$.\n$$\\Delta x = 50 - 44.6 = 5.4 \\text{ m}$$\n\n**Step 2:**\nFor 10 cycles of minima and maxima: $\\Delta x = n\\lambda \\implies 5.4 = 10\\lambda \\implies \\lambda = 0.54 \\text{ m}$.\n\n**Step 3:**\nCalculate frequency: $f = \\frac{V}{\\lambda} = \\frac{324}{0.54} = 600 \\text{ Hz}$.\n\n**Final Answer:**\n600",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q49.webp",
       "natRange": {
         "min": 600.0,
         "max": 600.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q49.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q49",
@@ -13995,7 +13966,6 @@
       "explanation": "**Concept / Formula:**\nConservation of Mechanical Energy: Loss in gravitational potential energy = Gain in kinetic energy of system.\n\n**Step 1:** Loss in potential energy of hanging mass:\n$$\\Delta U = m g h = 3 \\times 10 \\times 3 = 90\\text{ J}$$\n\n**Step 2:** Total kinetic energy gained:\n$$mg h = \\frac{1}{2} I \\omega^2 + \\frac{1}{2} m v^2$$\nSince $I = \\frac{1}{2} M R^2$ (for disc/flywheel) and $v = \\omega R$:\n$$mg h = \\frac{1}{4} M v^2 + \\frac{1}{2} m v^2 = \\left(\\frac{3}{4} + \\frac{1}{2}\\right) m v^2 = \\frac{3}{4} m v^2$$\n\n**Step 3:** Kinetic energy of the wheel alone:\n$$\\text{K.E.}_{\\text{wheel}} = \\frac{1}{2} I \\omega^2 = \\frac{1}{4} M v^2 = \\frac{1}{4} \\times 3 \\times (40) = 30\\text{ J}$$\n\n**Final Answer:** 30",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q49.webp",
       "natRange": {
         "min": 30.0,
         "max": 30.0
@@ -14057,7 +14027,8 @@
         "max": 15.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s2_q50.webp"
     },
     {
       "id": "JEE_2026_APR_04_S1_Q50",
@@ -14141,7 +14112,8 @@
         "max": 6.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s1_q50.webp"
     },
     {
       "id": "JEE_2026_APR_05_S2_Q50",
@@ -14388,7 +14360,6 @@
       "explanation": "**Concept / Formula:**\nAt resonance, current is maximum and $\\omega = \\frac{1}{\\sqrt{LC}}$.\n\n**Step 1:**\nIdentify values from the given equation and figure:\n$\\omega = 100 \\text{ rad/s}$, $L = 2 \\text{ H}$.\n\n**Step 2:**\nCalculate capacitance $C$ using resonance condition:\n$C = \\frac{1}{\\omega^2 L} = \\frac{1}{(100)^2 \\times 2} = \\frac{1}{2 \\times 10^4} = 50 \\times 10^{-6} \\text{ F} = 50 \\mu\\text{F}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q50.webp",
       "natRange": {
         "min": 50.0,
         "max": 50.0

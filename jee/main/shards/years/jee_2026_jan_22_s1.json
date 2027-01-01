@@ -784,7 +784,6 @@
       "explanation": "**Concept / Formula:**\nMeter bridge balance condition: $\\frac{R_1}{R_2} = \\frac{l_1}{100 - l_1}$.\n\n**Step 1:**\nInitially, balance point is at 40 cm:\n$$\\frac{R_1}{R_2} = \\frac{40}{60} = \\frac{2}{3} \\implies R_1 = \\frac{2}{3} R_2 \\quad \\text{--- (1)}$$\n\n**Step 2:**\nWhen a $16\\Omega$ resistor is connected in parallel with $R_2$, the new resistance $R_2'$ is:\n$$R_2' = \\frac{16 R_2}{16 + R_2}$$\nThe new balance point is at 50 cm:\n$$\\frac{R_1}{R_2'} = \\frac{50}{50} = 1 \\implies R_1 = R_2' = \\frac{16 R_2}{16 + R_2} \\quad \\text{--- (2)}$$\n\n**Step 3:**\nEquating (1) and (2):\n$$\\frac{2}{3} R_2 = \\frac{16 R_2}{16 + R_2} \\implies \\frac{2}{3} = \\frac{16}{16 + R_2} \\implies 32 + 2R_2 = 48 \\implies 2R_2 = 16 \\implies R_2 = 8\\Omega$$\nThen $R_1 = \\frac{2}{3}(8) = \\frac{16}{3}\\Omega$.\n\n**Final Answer:**\n$$R_2 = 8\\Omega, R_1 = \\frac{16}{3}\\Omega$$, hence option (C) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q26.webp",
       "options": [
         "(A) $R_2 = 4\\Omega, R_1 = \\frac{4}{3}\\Omega$",
         "(B) $R_2 = 16\\Omega, R_1 = \\frac{16}{3}\\Omega$",
@@ -793,7 +792,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q26.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q27",
@@ -816,7 +816,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Let electric field due to each charge magnitude be $E_0 = \\frac{kQ}{r^2}$.\n\\n**Step 2:** Resolving the components along the coordinate axes symmetrically, the net electric field vector is given by $\\vec{E}_{net} = 2E_0 \\cos 30^\\circ (-\\hat{i}) + 2E_0 \\sin 30^\\circ (\\hat{j})$ along with contributions from other symmetric pairs.\n\\n**Final Answer:** $-\\frac{Q}{4\\pi\\epsilon_0 R^2} (\\sqrt{3}\\hat{i} - \\hat{j})$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q27.webp",
       "options": [
         "$-\\frac{Q}{4\\pi\\epsilon_0 R^2} (\\sqrt{3}\\hat{i} - \\hat{j})$",
         "$-\\left(\\frac{5Q}{8\\pi\\epsilon_0 R^2}\\right)(\\hat{i} - 3\\hat{j})$",
@@ -848,7 +847,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Thermal resistance $R = \\frac{\\ell}{KA}$. Let resistance of rod $y$ be $3R$ and rod $x$ be $R$ (since $K_x = 3K_y$).\n\\n**Step 2:** Set up steady-state heat current equations through the branches and solve for junction temperatures $T_B$ and $T_E$.\n\\n**Final Answer:** $89^\\circ\\text{C}$ and $73^\\circ\\text{C}$ respectively",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q28.webp",
       "options": [
         "$80^\\circ\\text{C}$ and $60^\\circ\\text{C}$ respectively",
         "$80^\\circ\\text{C}$ and $70^\\circ\\text{C}$ respectively",
@@ -857,7 +855,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q28.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q29",
@@ -942,7 +941,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** For grazing emergence, angle of emergence $e = 90^\\circ$, so the second refracting angle $r_2 = \\sin^{-1}(\\frac{1}{\\mu}) = \\sin^{-1}(\\frac{1}{\\sqrt{2}}) = 45^\\circ$.\n\\n**Step 2:** Since the prism is equilateral, $A = r_1 + r_2 = 60^\\circ$, which gives $r_1 = 60^\\circ - 45^\\circ = 15^\\circ$.\n\\n**Final Answer:** $15^\\circ$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q31.webp",
       "options": [
         "$40^\\circ$",
         "$20^\\circ$",
@@ -974,7 +972,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Net magnetic field through $C_2$ depends on fields from $C_1$ and $C_3$. By symmetry, initial magnetic field is zero.\n\\n**Step 2:** To induce a clockwise current in $C_2$, the magnetic flux linked with $C_2$ must change in a specific direction according to Lenz's law, which happens when $C_1$ approaches $C_2$ while $C_3$ recedes.\n\\n**Final Answer:** $C_1$ moves towards $C_2$ and $C_3$ moves away from $C_2$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q32.webp",
       "options": [
         "$C_1$ moves away from $C_2$ and $C_3$ moves towards $C_2$",
         "$C_1$ and $C_3$ move with equal speeds towards $C_2$",
@@ -1006,7 +1003,6 @@
       "explanation": "**Concept / Formula:**\n\\n**Step 1:** Calculate resultant gravitational force vectors at the center for both initial and swapped configurations using vector addition.\n\\n**Step 2:** Take the ratio $\\frac{F_1}{F_2}$ and equate it to $\\frac{\\alpha}{\\sqrt{5}}$ to find $\\alpha = 2$.\n\\n**Final Answer:** 2",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q33.webp",
       "options": [
         "3",
         "2",
@@ -1015,7 +1011,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q33.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q34",
@@ -1100,7 +1097,6 @@
       "explanation": "**Concept / Formula:**\nTerminal velocity occurs when gravitational force equals magnetic force: $mg = iBℓ$\n\n**Step 1:** Induced emf across the rails separated by distance $l$ is $e = Bvℓ$. The current in the loop is $i = \\frac{Bvℓ}{R}$.\n\n**Step 2:** Equating gravitational force to magnetic force at terminal velocity ($v$):\n$$mg = iBℓ = \\left(\\frac{Bvℓ}{R}\\right) Bℓ$$\n$$v = \\frac{mgR}{B^2ℓ^2}$$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q36.webp",
       "options": [
         "(A) $\\frac{mgR}{B^2 l^2}$",
         "(B) $\\frac{8mgR}{B^2 l^2}$",
@@ -1225,7 +1221,6 @@
       "explanation": "**Concept / Formula:**\nPressure variation in a rotating fluid column: $\\frac{dP}{dx} = \\rho \\omega^2 x$, using ideal gas law $\\rho = \\frac{PM}{RT}$.\n\n**Step 1:** Separate variables and integrate from $A$ to $B$:\n$$\\int_{P_A}^{P_B} \\frac{dP}{P} = \\frac{M \\omega^2}{RT} \\int_{0}^{l} x \\, dx$$\n\n**Step 2:** Evaluate the integration:\n$$\\ln\\left(\\frac{P_B}{P_A}\\right) = \\frac{M \\omega^2 l^2}{2RT} \\implies P_B = P_A \\exp\\left(\\frac{M \\omega^2 l^2}{2RT}\\right)$$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q40.webp",
       "options": [
         "(A) $P_B = P_A \\exp\\left(\\frac{M\\omega^2 l^2}{3RT}\\right)$",
         "(B) $P_B = P_A$",
@@ -1288,7 +1283,6 @@
       "explanation": "**Concept / Formula:**\nThe horizontal component of velocity remains constant throughout the projectile motion: $u_x = v_x$.\n\n**Step 1:** Equate the horizontal components of initial velocity and velocity at angle $45^\\circ$:\n$$u \\cos(60^\\circ) = v \\cos(45^\\circ)$$\n\n**Step 2:** Substitute $v = 20\\text{ m/s}$, $\\cos(60^\\circ) = \\frac{1}{2}$, and $\\cos(45^\\circ) = \\frac{1}{\\sqrt{2}}$:\n$$u \\left(\\frac{1}{2}\\right) = 20 \\left(\\frac{1}{\\sqrt{2}}\\right)$$\n$$u = \\frac{40}{\\sqrt{2}} = 20\\sqrt{2} \\text{ m/s}$$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q42.webp",
       "options": [
         "(A) $20\\sqrt{3}$",
         "(B) 40",
@@ -1351,7 +1345,6 @@
       "explanation": "**Concept / Formula:**\nLogic gate truth tables (AND, OR, NOT).\n\n**Step 1:** For the LED to glow, the final output before the LED must be HIGH (1).\n\n**Step 2:** Testing option (A) inputs $1101$ ($A=1, B=1, C=0, D=1$) satisfies the gate configuration to produce a high output at the terminal connected to the LED.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q44.webp",
       "options": [
         "(A) 1101",
         "(B) 0011",
@@ -1360,7 +1353,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q44.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q45",
@@ -1383,7 +1377,6 @@
       "explanation": "**Concept / Formula:**\nWhen a charged pendulum is placed in a horizontal electric field, it experiences two orthogonal forces: gravity ($mg$ downwards) and electric force ($qE$ horizontally).\n\n**Step 1:**\nAt equilibrium, the effective acceleration/forces are the vector sum of weight and electric force: $F_{\\text{net}} = \\sqrt{(qE)^2 + (mg)^2}$.\n\n**Step 2:**\nThe tension $T$ in the string balances this net force at equilibrium: $T = \\sqrt{(qE)^2 + (mg)^2}$.\n\n**Final Answer:**\nOption (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q45.webp",
       "options": [
         "$mg - qE$",
         "$\\sqrt{m^2 g^2 - q^2 E^2}$",
@@ -1415,7 +1408,6 @@
       "explanation": "**Concept / Formula:**\nMoment of inertia of a circular disc about its central axis is given by $I = \\frac{1}{2} M R^2$, where $M = \\pi R^2 T \\rho$.\n\n**Step 1:**\nSubstitute $M$: $I = \\frac{1}{2} (\\pi R^2 T \\rho) R^2 = \\frac{1}{2} \\pi \\rho T R^4$.\n\n**Step 2:**\nSince $I_1 = I_2$ and density $\\rho$ is the same:\n$$\\frac{1}{2} \\pi \\rho T_1 R_1^4 = \\frac{1}{2} \\pi \\rho T_2 R_2^4 \\implies \\frac{T_1}{T_2} = \\left(\\frac{R_2}{R_1}\\right)^4$$\n\n**Step 3:**\nGiven $\\frac{R_1}{R_2} = 2$, so $\\frac{R_2}{R_1} = \\frac{1}{2}$. Therefore:\n$$\\frac{T_1}{T_2} = \\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$$\nThus, $\\alpha = 16$.\n\n**Final Answer:**\n16",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q46.webp",
       "natRange": {
         "min": 16.0,
         "max": 16.0
@@ -1444,7 +1436,6 @@
       "explanation": "**Concept / Formula:**\nRefraction at a spherical surface formula:\n$$\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}$$\n\n**Step 1:**\nGiven $\\mu_1 = 1.0$, $\\mu_2 = 1.5$, $R = 50$ cm, $u = \\infty$ (parallel beam).\n$$\\frac{1.5}{v} - \\frac{1.0}{\\infty} = \\frac{1.5 - 1.0}{50}$$\n$$\\frac{1.5}{v} = \\frac{0.5}{50} \\implies v = 150 \\text{ cm}$$\n\n**Step 2:**\nThe distance $x$ is measured from the centre of curvature:\n$$x = v - R = 150 - 50 = 100 \\text{ cm}$$\n\n**Final Answer:**\n100",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q47.webp",
       "natRange": {
         "min": 100.0,
         "max": 100.0
@@ -1473,7 +1464,6 @@
       "explanation": "**Concept / Formula:**\nMaximum current $I_0 = \\frac{E}{R} = \\frac{10}{10} = 1 \\text{ A}$. Current at the given instant $I = \\frac{I_0}{e} = \\frac{1}{e}$.\n\n**Step 1:**\nEnergy density $E_d = \\frac{B^2}{2\\mu_0} = \\frac{\\mu_0 n^2 I^2}{2}$.\nGiven $L = \\mu_0 n^2 \\pi R^2 \\ell = 10 \\times 10^{-3} \\text{ H}$, $N = 10^4$.\n\n**Step 2:**\nSubstituting $I = \\frac{1}{e}$:\n$$E_d = \\frac{\\mu_0 n^2 (1/e)^2}{2} = \\frac{4\\pi \\times 10^{-7} \\times (10^4)^2 \\times (1/e^2)}{2} = \\frac{20\\pi}{e^2}$$\nComparing with $\\alpha\\pi \\times \\frac{1}{e^2}$, we get $\\alpha = 20$.\n\n**Final Answer:**\n20",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q48.webp",
       "natRange": {
         "min": 20.0,
         "max": 20.0
@@ -1502,13 +1492,13 @@
       "explanation": "**Concept / Formula:**\nPath difference $\\Delta x = L_2B - L_1B$.\n\n**Step 1:**\nCalculate path lengths from $L_1$ and $L_2$ to point $B$ after moving 25 m from $A$:\n$L_1B = \\sqrt{20^2 + 40^2} = 44.6 \\text{ m}$, $L_2B = \\sqrt{40^2 + 30^2} = 50 \\text{ m}$.\n$$\\Delta x = 50 - 44.6 = 5.4 \\text{ m}$$\n\n**Step 2:**\nFor 10 cycles of minima and maxima: $\\Delta x = n\\lambda \\implies 5.4 = 10\\lambda \\implies \\lambda = 0.54 \\text{ m}$.\n\n**Step 3:**\nCalculate frequency: $f = \\frac{V}{\\lambda} = \\frac{324}{0.54} = 600 \\text{ Hz}$.\n\n**Final Answer:**\n600",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q49.webp",
       "natRange": {
         "min": 600.0,
         "max": 600.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q49.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q50",
@@ -1559,7 +1549,6 @@
       "explanation": "**Concept / Formula:**\nIdentification of standard named reactions and reagents in organic chemistry.\n\n**Step 1:**\n- A. $\\text{NH}_2-\\text{NH}_2, \\text{KOH}$ is used for Wolff-Kishner Reduction (III).\n- B. $\\text{Ag(NH}_3)_2\\text{OH}$ is Tollen's Reagent for Tollen's Test (I).\n- C. Alkaline $\\text{CuSO}_4$ with sodium potassium tartrate is Fehling's solution for Fehling's Test (IV).\n- D. $\\text{Zn-Hg}, \\text{HCl}$ is used for Clemmensen Reduction (II).\n\n**Final Answer:**\nOption (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q51.webp",
       "options": [
         "(A) A-III, B-I, C-IV, D-II",
         "(B) A-III, B-IV, C-I, D-II",
@@ -1870,7 +1859,6 @@
       "explanation": "**Concept / Formula:**\nRate of $S_N1$ reaction $\\propto$ Stability of carbocation formed.\n\n**Step 1:** Bridgehead carbocations (I and II) are extremely unstable due to Bredt's rule (inability to attain planar $sp^2$ geometry at the bridgehead position). Between I and II, structure I has more $+\\text{I}$ effect alkyl substitution stabilizing the bridgehead slightly more than II, so rate of II < I.\n\n**Step 2:** Tertiary butyl bromide (III) forms a stable tertiary carbocation. Triphenylmethyl bromide (IV) forms a triaryl-stabilized carbocation which is exceptionally stable due to extensive resonance.\n\n**Final Answer:**\n$\\text{II} < \\text{I} < \\text{III} < \\text{IV}$\nCorrect Option: B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q61.webp",
       "options": [
         "(A) $\\text{I} < \\text{II} < \\text{III} < \\text{IV}$",
         "(B) $\\text{II} < \\text{I} < \\text{III} < \\text{IV}$",
@@ -1879,7 +1867,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q61.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q62",
@@ -1902,7 +1891,6 @@
       "explanation": "**Concept / Formula:**\n$\\text{Formal Charge} = \\text{Valence electrons} - \\text{Non-bonding electrons} - \\frac{1}{2}(\\text{Bonding electrons})$\n\n**Step 1:** Atom (1): Oxygen attached to $\\text{H}$. Valence = 6, non-bonding = 4, bonding = 4. Formal charge = $6 - 4 - \\frac{4}{2} = 0$.\n\n**Step 2:** Atom (2): Central Nitrogen. Valence = 5, non-bonding = 0, bonding = 8. Formal charge = $5 - 0 - \\frac{8}{2} = +1$.\n\n**Step 3:** Atom (3): Double-bonded Oxygen. Valence = 6, non-bonding = 4, bonding = 4. Formal charge = $6 - 4 - \\frac{4}{2} = 0$.\n\n**Step 4:** Atom (4): Single-bonded Oxygen (with negative charge). Valence = 6, non-bonding = 6, bonding = 2. Formal charge = $6 - 6 - \\frac{2}{2} = -1$.\n\n**Final Answer:**\n$0, +1, 0, -1$\nCorrect Option: B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q62.webp",
       "options": [
         "(A) $+1, 0, 0, -1$",
         "(B) $0, +1, 0, -1$",
@@ -2027,7 +2015,6 @@
       "explanation": "**Concept / Formula:**\nHofmann bromamide degradation, diazotization, nitrile hydrolysis, and aromatic oxidation reactions.\n\n**Step 1:** Compound 'A' has molecular formula $\\text{C}_8\\text{H}_9\\text{ON}$ and is neutral, indicating it is an amide (likely a methylbenzamide derivative).\n\n**Step 2:** Treatment with $\\text{Br}_2 / \\text{OH}^-$ converts the amide 'A' to a primary amine 'B' via Hofmann bromamide degradation. Amine 'B' undergoes diazotization to form diazonium salt 'C', which with $\\text{CuCN}$ yields nitrile 'D'.\n\n**Step 3:** Hydrolysis of 'D' gives the carboxylic acid 'E', which on oxidation with $\\text{KMnO}_4$ gives terephthalic acid or a symmetrical dicarboxylic acid 'F' containing two different types of hydrogen atoms. Tracing back gives $p$-toluamide or related structures, matching option (C).\n\n**Final Answer:**\nStructure C\nCorrect Option: C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q66.webp",
       "options": [
         "(A) Structure A",
         "(B) Structure B",
@@ -2098,7 +2085,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q68.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q69",

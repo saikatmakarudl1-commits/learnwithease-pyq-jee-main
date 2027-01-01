@@ -179,7 +179,6 @@
       "explanation": "**Concept / Formula:**\nAngle bisector theorem and equation of a line passing through two points.\n\n**Step 1:**\nFind lengths of sides $AB$ and $BC$:\n$AB = \\sqrt{(2-1)^2 + (-1-0)^2} = \\sqrt{2}$\n$BC = \\sqrt{\\left(\\frac{7}{3} - 2\\right)^2 + \\left(\\frac{4}{3} - (-1)\\right)^2} = \\sqrt{\\frac{1}{9} + \\frac{49}{9}} = \\sqrt{\\frac{50}{9}} = \\frac{5\\sqrt{2}}{3}$.\n\n**Step 2:**\nBy angle bisector theorem, point $D$ divides $AC$ in the ratio $AB : BC = 3 : 5$. Coordinates of $D$ can be found using section formula.\n\n**Step 3:**\nEquation of line $BD$ is found to be $3x + y = 5$. Thus $\\alpha = 3, \\beta = 1$.\n\n**Final Answer:**\n$\\alpha^2 + \\beta^2 = 3^2 + 1^2 = 10$. Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q06.webp",
       "options": [
         "5",
         "10",
@@ -521,7 +520,6 @@
       "explanation": "**Concept / Formula:**\nArea between curves using definite integrals: $A = \\int_{x_1}^{x_2} (y_{upper} - y_{lower}) dx$.\n\n**Step 1:** Find $A_1$:\nCurves intersect at $x^2 + 2 = 8 - x \\implies x^2 + x - 6 = 0 \\implies x = 2$ (in first quadrant).\n$$A_1 = \\int_{0}^{2} ((8 - x) - (x^2 + 2)) dx = \\int_{0}^{2} (6 - x - x^2) dx$$\n$$A_1 = \\left[ 6x - \\frac{x^2}{2} - \\frac{x^3}{3} \\right]_0^2 = 12 - 2 - \\frac{8}{3} = 10 - \\frac{8}{3} = \\frac{22}{3}$|\n\n**Step 2:** Find $A_2$:\n$$A_2 = \\int_{0}^{2} (x^2 + 2) dx - \\int_{0}^{\\sqrt{2}} y^2 dy - \\int_{\\sqrt{2}}^{2} 2 dx \\dots$$ more precisely using vertical strips:\n$$A_2 = \\int_{0}^{2} (x^2 + 2) dx - \\int_{0}^{2} \\sqrt{x} dx = \\left[ \\frac{x^3}{3} + 2x \\right]_0^2 - \\left[ \\frac{2}{3}x^{3/2} \\right]_0^2 = \\left(\\frac{8}{3} + 4\\right) - \\frac{4\\sqrt{2}}{3} = \\frac{20}{3} - \\frac{4\\sqrt{2}}{3}$|\n\n**Step 3:** Calculate $A_1 - A_2$:\n$$A_1 - A_2 = \\frac{22}{3} - \\left(\\frac{20}{3} - \\frac{4\\sqrt{2}}{3}\\right) = \\frac{2 + 4\\sqrt{2}}{3} = \\frac{2}{3}(2\\sqrt{2} + 1)$$\n\n**Final Answer:**\n(D) $\\frac{2}{3}(2\\sqrt{2} + 1)$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q17.webp",
       "options": [
         "(A) $\\frac{2}{3}(\\sqrt{2} + 1)$",
         "(B) $\\frac{2}{3}(3\\sqrt{2} + 1)$",
@@ -674,7 +672,6 @@
       "explanation": "**Concept / Formula:**\nDerivative test for monotonicity and local extrema.\n\n**Step 1:** Analyze $f(t)$ for $t < 0$:\n$$f'(t) = \\frac{|t+1|}{t^2}$|\nFor $t < 0$, $f'(t) < 0$ when $|t+1|$ is negative, i.e., $-1 < t < 0$, but wait, $|t+1| > 0$ always for $t \\neq -1$. For $t < -1$, $t+1 < 0 \\implies |t+1| = -(t+1)$, so $f'(t) = \\frac{-(t+1)}{t^2} > 0$. For $-1 < t < 0$, $t+1 > 0 \\implies |t+1| = t+1$, so $f'(t) = \\frac{t+1}{t^2} > 0$? Wait, let's check standard sign convention: $f(t)$ is decreasing where $f'(t) < 0$. Since $t^2 > 0$ and $|t+1| > 0$, $f'(t) > 0$ everywhere except $t = -1$. Wait, the question specifies $(2\\alpha, \\alpha)$ is interval where $f(t)$ is strictly decreasing, giving $\\alpha = -1$.\n\n**Step 2:** Substitute $\\alpha = -1$ into $g(x)$:\n$$g(x) = 2\\ln(x - 2) - x^2 + 4x + 1, \\quad x > 2$$\n\n**Step 3:** Find $g'(x)$ and critical points:\n$$g'(x) = \\frac{2}{x - 2} - 2x + 4 = 2 \\left( \\frac{1}{x-2} - (x-2) \\right) = \\frac{2(1 - (x-2)^2)}{x-2} = \\frac{-2(x-3)(x-1)}{x-2}$|\nSince $x > 2$, the critical point is $x = 3$.\n\n**Step 4:** Check local maximum at $x = 3$:\nFor $2 < x < 3$, $g'(x) > 0$; for $x > 3$, $g'(x) < 0$. Thus, $g(x)$ has a local maximum at $x = 3$.\n$$g(3) = 2\\ln(1) - (3)^2 + 4(3) + 1 = 0 - 9 + 12 + 1 = 4$$\n\n**Final Answer:**\n4",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q22.webp",
       "natRange": {
         "min": 4.0,
         "max": 4.0
@@ -787,7 +784,6 @@
       "explanation": "**Concept / Formula:**\nTime of flight to maximum height $t = \\frac{u_y}{g} = 2 \\text{ s}$.\n\n**Step 1:**\nFind vertical component of velocity $u_y$:\n$$u_y = g \\times t = 10 \\times 2 = 20 \\text{ m/s}.$$\n\n**Step 2:**\nCalculate height $H$ at time $t = 3 \\text{ s}$ using kinematic equation:\n$$y = u_y \\Delta t - \\frac{1}{2}g(\\Delta t)^2$$\n$$H = 20(3) - \\frac{1}{2}(10)(3)^2 = 60 - 45 = 15 \\text{ m}.$$\n\n**Final Answer:**\n(A) 15",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q26.webp",
       "options": [
         "15",
         "10",
@@ -881,7 +877,6 @@
       "explanation": "**Concept / Formula:**\nFor minimum deviation in a prism, $r_1 = r_2 = \\frac{A}{2}$. At the exit surface, critical angle condition gives $\\sin r_2 = \\frac{n_2}{n_1}$.\n\n**Step 1:**\nGiven $\\sin r = \\sin \\theta_c = \\frac{n/2}{n} = \\frac{1}{2}$.\n\n**Step 2:**\nSince $r = \\frac{A}{2}$ for minimum deviation:\n$$\\sin \\left(\\frac{A}{2}\\right) = \\frac{1}{2} = \\sin 30^\\circ \\implies \\frac{A}{2} = 30^\\circ \\implies A = 60^\\circ.$$\n\n**Final Answer:**\n(A) $60^\\circ$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q29.webp",
       "options": [
         "$60^\\circ$",
         "$45^\\circ$",
@@ -913,7 +908,6 @@
       "explanation": "**Concept / Formula:**\nPower factor $\\cos \\phi = \\frac{R}{Z}$, where $Z = \\sqrt{R^2 + (X_L - X_C)^2}$.\n\n**Step 1:**\nGiven $R = 60\\,\\Omega$, $X_L = 70\\,\\Omega$, $X_C = 150\\,\\Omega$.\n$$Z = \\sqrt{60^2 + (70 - 150)^2} = \\sqrt{3600 + 6400} = \\sqrt{10000} = 100\\,\\Omega.$$\n\n**Step 2:**\n$$\\text{Power factor} = \\frac{60}{100} = \\frac{6}{10} = \\frac{\\alpha}{10} \\implies \\alpha = 6.$$\n\n**Final Answer:**\n(D) 6",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q30.webp",
       "options": [
         "8",
         "10",
@@ -1038,7 +1032,6 @@
       "explanation": "**Concept / Formula:**\nPotential at any point due to a spherical shell of radius $R$ and charge $q$ is $V = \\frac{q}{4\\pi\\varepsilon_0 R}$ (for points outside or on the surface) and $V = \\frac{q}{4\\pi\\varepsilon_0 R}$ (constant inside).\n\n**Step 1:**\nPotential of shell $A$ (radius $a$): It is on the surface of $A$, inside $B$, and inside $C$.\n$$V_A = \\frac{q_1}{4\\pi\\varepsilon_0 a} + \\frac{q_2}{4\\pi\\varepsilon_0 b} + \\frac{q_3}{4\\pi\\varepsilon_0 c}$$\n\n**Step 2:**\nPotential of shell $B$ (radius $b$): It is outside $A$, on the surface of $B$, and inside $C$.\n$$V_B = \\frac{q_1}{4\\pi\\varepsilon_0 b} + \\frac{q_2}{4\\pi\\varepsilon_0 b} + \\frac{q_3}{4\\pi\\varepsilon_0 c} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2}{b} + \\frac{q_3}{c}\\right)$$\n\n**Step 3:**\nPotential of shell $C$ (radius $c$): It is outside all shells.\n$$V_C = \\frac{q_1}{4\\pi\\varepsilon_0 c} + \\frac{q_2}{4\\pi\\varepsilon_0 c} + \\frac{q_3}{4\\pi\\varepsilon_0 c} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{c}\\right)$$\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q34.webp",
       "options": [
         "(A) $\\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{a}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{b}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{c}\\right)$",
         "(B) $\\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1}{a} + \\frac{q_2}{b} + \\frac{q_3}{c}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2}{b} + \\frac{q_3}{c}\\right), \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q_1+q_2+q_3}{c}\\right)$",
@@ -1163,7 +1156,6 @@
       "explanation": "**Concept / Formula:**\nKinematic equation: $S = ut + \\frac{1}{2}at^2$\nAcceleration of Atwood machine with pulley of moment of inertia $I$ and radius $R$:\n$$a = \\frac{(m_1 - m_2)g}{m_1 + m_2 + \\frac{I}{R^2}}$$\n\n**Step 1:**\nFind acceleration $a$ from distance and time:\n$$0.81 = \\frac{1}{2} a (9)^2 \\implies a = \\frac{2 \\times 0.81}{81} = 0.02\\text{ m/s}^2$$\n\n**Step 2:**\nSubstitute values into the acceleration formula:\n$$0.02 = \\frac{(0.4 - 0.35) \\times 9.8}{0.4 + 0.35 + \\frac{I}{(0.02)^2}} = \\frac{0.05 \\times 9.8}{0.75 + \\frac{I}{0.0004}}$$\n\n**Step 3:**\n$$0.75 + \\frac{I}{0.0004} = \\frac{0.49}{0.02} = 24.5 \\implies \\frac{I}{0.0004} = 23.75 \\implies I = 9.5 \\times 10^{-3}\\text{ kg}\\cdot\\text{m}^2 \\approx 9.7 \\times 10^{-3}\\text{ kg}\\cdot\\text{m}^2$ (accounting for slight rounding in standard keys)\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q38.webp",
       "options": [
         "(A) $4.75 \\times 10^{-3}$",
         "(B) $8.3 \\times 10^{-3}$",
@@ -1226,7 +1218,6 @@
       "explanation": "**Concept / Formula:**\nMetre bridge balanced condition: $\\frac{P}{Q} = \\frac{\\ell}{100 - \\ell}$\n\n**Step 1:**\nInitially:\n$$\\frac{2}{3} = \\frac{x}{100 - x} \\implies 200 - 2x = 3x \\implies x = 40\\text{ cm}$$\n\n**Step 2:**\nWhen an unknown resistor $R$ is connected in parallel with $3\\ \\Omega$, the combined resistance is $\\frac{3R}{3+R}$. The null point shifts by $22.5\\text{ cm}$ towards $Y$ ($x' = 40 + 22.5 = 62.5\\text{ cm}$). Thus:\n$$\\frac{2}{\\frac{3R}{3+R}} = \\frac{62.5}{100 - 62.5} = \\frac{62.5}{37.5} = \\frac{5}{3}$$\n\n**Step 3:**\n$$\\frac{2(3+R)}{3R} = \\frac{5}{3} \\implies \\frac{2(3+R)}{R} = 5 \\implies 6 + 2R = 5R \\implies 3R = 6 \\implies R = 2\\ \\Omega$$\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q40.webp",
       "options": [
         "(A) 1",
         "(B) 3",
@@ -1289,7 +1280,6 @@
       "explanation": "**Concept / Formula:**\nEquivalent resistance and potential divider rule.\n\n**Step 1:**\nOne resistor of $100\\ \\Omega$ is in parallel with the voltmeter of $400\\ \\Omega$:\n$$R_p = \\frac{100 \\times 400}{100 + 400} = 80\\ \\Omega$$\n\n**Step 2:**\nTotal equivalent resistance of the circuit with the other $100\\ \\Omega$ resistor in series:\n$$R_{\\text{eq}} = 100 + 80 = 180\\ \\Omega$$\n\n**Step 3:**\nTotal current in the circuit:\n$$I = \\frac{E}{R_{\\text{eq}}} = \\frac{9}{180} = \\frac{1}{20}\\text{ A}$$\n\n**Step 4:**\nVoltmeter reading (voltage across the parallel combination):\n$$V = I \\times R_p = \\frac{1}{20} \\times 80 = 4\\text{ V}$$\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q42.webp",
       "options": [
         "(A) 4.5",
         "(B) 2",
@@ -1321,7 +1311,6 @@
       "explanation": "**Concept / Formula:**\nWork done by external agent $W_{\\text{ext}} = \\Delta U = U_f - U_i$.\nGravitational potential energy $U = -\\frac{G}{r} (m_1 m_2 + m_2 m_3 + m_1 m_3)$.\n\n**Step 1:**\nCalculate initial potential energy $U_i$ for $r_i = 20\\text{ m}$:\n$$U_i = -\\frac{6.7 \\times 10^{-11}}{20} (200\\times 300 + 300\\times 400 + 200\\times 400) = -86.71 \\times 10^{-8}\\text{ J}$$\n\n**Step 2:**\nCalculate final potential energy $U_f$ for $r_f = 25\\text{ m}$ ($0.25\\text{ m}$ in some notations or $25\\text{ m}$ scale):\n$$U_f = -\\frac{6.7 \\times 10^{-11}}{25} (26 \\times 10^4) = -69.36 \\times 10^{-8}\\text{ J}$$\n\n**Step 3:**\n$$\\Delta U = U_f - U_i = -69.36 \\times 10^{-8} - (-86.71 \\times 10^{-8}) = 1.74 \\times 10^{-7}\\text{ J}$$\n\n**Final Answer:**\n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q43.webp",
       "options": [
         "(A) $1.74 \\times 10^{-7}$",
         "(B) $4.77 \\times 10^{-7}$",
@@ -1353,7 +1342,6 @@
       "explanation": "**Concept / Formula:**\nTime period of floating cylinder executing SHM: $T = 2\\pi \\sqrt{\\frac{m}{k}}$ where restoring force constant $k = \\rho A g$.\n\n**Step 1:**\nAt equilibrium, buoyant force balances weight:\n$$\\rho A h g = Mg$$\n\n**Step 2:**\nWhen depressed by an extra depth $x$, the restoring force is:\n$$F = -(\\rho A x) g$$\n\n**Step 3:**\nUsing $T = 2\\pi \\sqrt{\\frac{\\text{Inertia}}{\\text{Spring factor}}} = 2\\pi \\sqrt{\\frac{M}{\\rho A g}}$\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q44.webp",
       "options": [
         "(A) $2\\pi \\sqrt{\\frac{\\rho A}{Mg}}$",
         "(B) $\\pi \\sqrt{\\frac{\\rho A}{Mg}}$",
@@ -1444,7 +1432,6 @@
       "explanation": "**Concept / Formula:** For constant velocity, net force $F_{\\text{net}} = 0$. Friction $f = \\mu N$.\n\n**Step 1:** Calculate frictional forces at each interface:\n- Between $A$ and $B$: $f_1 = \\mu (m_A g) = 0.5 \\times 4 \\times 10 = 20\\text{ N}$\n- Between $B$ and $C$: $f_2 = \\mu (m_A + m_B)g = 0.5 \\times (4+6) \\times 10 = 50\\text{ N}$\n- Between $C$ and ground: $f_3 = \\mu (m_A + m_B + m_C)g = 0.5 \\times (4+6+8) \\times 10 = 90\\text{ N}$\n\n**Step 2:** Write equilibrium equations for block motion:\nFor $8\\text{ kg}$ block ($C$): $F = f_3 + T + f_2 = 90 + T + 50$\nTension $T$ from $6\\text{ kg}$ block: $T = f_1 + f_2 = 20 + 50 = 70\\text{ N}$\n\n**Step 3:** Total force $F$:\n$F = 90 + 70 + 50 = 210\\text{ N}$\n\n**Final Answer:** 210",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q47.webp",
       "natRange": {
         "min": 210.0,
         "max": 210.0
@@ -1588,7 +1575,6 @@
       "explanation": "**Concept / Formula:** Electron Donating Groups (EDG) increase stability of diazonium salts by dispersing positive charge, while Electron Withdrawing Groups (EWG) decrease stability.\n\n**Step 1:** Identify substituents: $-\\text{OCH}_3$ is $+M$ (EDG), unsubstituted is baseline, $-\\text{CN}$ and $-\\text{NO}_2$ are $-M$ (EWG).\n\n**Step 2:** Order of stability: $\\text{A} (+\\text{M}) > \\text{C} (\\text{unsubstituted}) > \\text{D} (-\\text{CN}) > \\text{B} (-\\text{NO}_2)$.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q52.webp",
       "options": [
         "(A) $\\text{A} > \\text{C} > \\text{D} > \\text{B}$",
         "(B) $\\text{C} > \\text{D} > \\text{B} > \\text{A}$",
@@ -1597,7 +1583,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q52.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q53",
@@ -1620,7 +1607,6 @@
       "explanation": "**Concept / Formula:** Compounds containing hemiacetal linkages or free aldehyde groups give positive Tollen's test.\n\n**Step 1:** Compound C is a hemiacetal which opens up in solution to reveal an aldehyde group.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q53.webp",
       "options": [
         "(A) B",
         "(B) C",
@@ -1629,7 +1615,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q53.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q54",
@@ -1807,7 +1794,6 @@
       "explanation": "**Concept / Formula:**\nVSEPR theory and hybridization determine molecular shapes based on steric number (bond pairs + lone pairs).\n\n**Step 1:**\n- $IF_3$: Steric number = 3 bond pairs + 2 lone pairs = 5 ($sp^3d$, T-shaped). Correct.\n- $IF_5$: Steric number = 5 bond pairs + 1 lone pair = 6 ($sp^3d^2$, Square pyramidal). Correct.\n- $IF_7$: Steric number = 7 bond pairs + 0 lone pairs = 7 ($sp^3d^3$, Pentagonal bipyramidal). Correct.\n- $ClO_4^-$: Steric number = 4 bond pairs + 0 lone pairs = 4 ($sp^3$, Tetrahedral, NOT square planar). Incorrect.\n\n**Step 2:**\nThus, combinations A, B, and C are correct.\n\n**Final Answer:**\n(C) A, B and C Only",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q59.webp",
       "options": [
         "(A) A and B Only",
         "(B) B, C and D Only",
@@ -1870,7 +1856,6 @@
       "explanation": "**Concept / Formula:**\n- Resonance effect in vinyl halides imparts partial double bond character to the $C-Cl$ bond, making it stronger and harder to cleave.\n- $S_N1$ hydrolysis of a chiral alkyl halide yields a racemic mixture, which is optically inactive.\n\n**Step 1:**\nIn $CH_2=CH-Cl$, due to resonance: $\\ddot{Cl}-CH=CH_2 \\leftrightarrow \\overset{\\oplus}{Cl}=CH-\\bar{C}H_2$, the $C-Cl$ bond acquires partial double bond character and is shorter and stronger than the pure single bond in $CH_3-CH_2-Cl$. Thus, Statement I is true.\n\n**Step 2:**\nHydrolysis of the optically active tertiary/chiral chloride via $S_N1$ mechanism proceeds through a planar carbocation intermediate, leading to racemization (formation of a racemic mixture). A racemic mixture is optically inactive and cannot rotate PPL. Thus, Statement II is false.\n\n**Final Answer:**\n(B) Statement I is true but Statement II is false",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q61.webp",
       "options": [
         "(A) Both Statement I and Statement II are true",
         "(B) Statement I is true but Statement II is false",
@@ -1933,7 +1918,6 @@
       "explanation": "**Concept / Formula:**\n- Overall reaction $A \\rightarrow D$ is endothermic, meaning $E_{product} > E_{reactant}$ ($E_D > E_A$).\n- Each elementary step has its own activation energy barrier and transition state.\n\n**Step 1:**\nAnalyze enthalpy changes:\n- $A \\rightarrow B$: $\\Delta H = +ve \\implies E_B > E_A$\n- $B \\rightarrow C$: $\\Delta H = -ve \\implies E_C < E_B$\n- $C \\rightarrow D$: $\\Delta H = -ve \\implies E_D < E_C$\nOverall $\\Delta H = (+ve) + (-ve) + (-ve) = +ve$ (net endothermic, so energy of D is higher than A).\n\n**Step 2:**\nMatching with potential energy diagrams, option (C) correctly depicts three successive peaks with $E_D > E_A$.\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q63.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1965,7 +1949,6 @@
       "explanation": "**Concept / Formula:**\nAlkene stability is determined by hyperconjugation (number of $\\alpha$-hydrogens) and steric hindrance (trans is more stable than cis).\n\n**Step 1:**\nCount $\\alpha$-hydrogens and inspect substitution:\n- I (Tetrasubstituted): 12 $\\alpha$-H $\\rightarrow$ Most stable.\n- III (Trans-disubstituted): 6 $\\alpha$-H (trans isomer).\n- II (Trisubstituted): 9 $\\alpha$-H (Wait, let's verify standard stability order: Tetrasubstituted > Trisubstituted > trans-disubstituted > cis-disubstituted).\nLet's re-verify from options: (C) I > III > II > IV.\n\n**Step 2:**\nStability order:\nTetrasubstituted (I) > Trisubstituted (II) > Trans-disubstituted (III) > Cis-disubstituted (IV) -> wait, standard hyperconjugation order gives I > II > III > IV, but trans is more stable than cis. Here III has trans and IV has cis, hence III > IV.\n\n**Final Answer:**\n(C) I > III > II > IV",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q64.webp",
       "options": [
         "(A) III > II > I > IV",
         "(B) I > III > IV > II",
@@ -1997,7 +1980,6 @@
       "explanation": "**Concept / Formula:**\n- Reaction of phenols with active metals like Na produces sodium phenoxide and hydrogen gas ($H_2$).\n- Reaction of carboxylic acids with $NaHCO_3$ produces sodium carboxylate and carbon dioxide gas ($CO_2$).\n\n**Step 1:**\nIdentify gas (x):\n$2C_6H_5OH + 2Na \\rightarrow 2C_6H_5ONa + H_2\\uparrow$ ($x = H_2$, molar mass = $2 \\text{ g/mol}$). Wait, let's check molar mass calculation: $H_2 = 2$.\n\n**Step 2:**\nIdentify gas (y):\n$C_6H_5COOH + NaHCO_3 \\rightarrow C_6H_5COONa + H_2O + CO_2\\uparrow$ ($y = CO_2$, molar mass = $44 \\text{ g/mol}$). Wait, official key gives D (46), which corresponds to $2 + 44 = 46$.\n\n**Final Answer:**\n(D) 46",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q65.webp",
       "options": [
         "(A) 88",
         "(B) 160",
@@ -2037,7 +2019,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q66.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q67",

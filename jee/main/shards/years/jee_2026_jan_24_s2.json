@@ -786,7 +786,6 @@
       "explanation": "**Concept / Formula:** Magnetic field on the axis of a circular loop of radius $r$ carrying current $I$ at distance $x$ is given by $B = \\frac{\\mu_0 I r^2}{2(r^2 + x^2)^{3/2}}$.\n\n**Step 1:** Calculate magnetic fields due to loop $P$ ($B_1$) and loop $Q$ ($B_2$) at the midpoint $O$ (distance $r$ from both loops):\n$$B_1 = \\frac{\\mu_0 (I) r^2}{2(r^2 + r^2)^{3/2}} = \\frac{\\mu_0 I r^2}{2(2r^2)^{3/2}} = \\frac{\\mu_0 I}{4\\sqrt{2}r}$$ \n$$B_2 = \\frac{\\mu_0 (4I) r^2}{2(r^2 + r^2)^{3/2}} = \\frac{4\\mu_0 I}{4\\sqrt{2}r}$$\n\n**Step 2:** Since currents are in the same direction, fields oppose each other at point $O$ between them:\n$$B_{\\text{net}} = B_2 - B_1 = \\frac{4\\mu_0 I}{4\\sqrt{2}r} - \\frac{\\mu_0 I}{4\\sqrt{2}r} = \\frac{3\\mu_0 I}{4\\sqrt{2}r} \\text{ (towards } Q \\text{)}$$\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q26.webp",
       "options": [
         "(A) $\\frac{\\mu_0 I}{4\\sqrt{2} r}$ towards $P$",
         "(B) $\\frac{3\\mu_0 I}{4\\sqrt{2} r}$ towards $Q$",
@@ -818,7 +817,6 @@
       "explanation": "**Concept / Formula:** Equilibrium conditions for half of the chain under tension $T$, tension at the lowest point $T_0$, and gravity $\\frac{mg}{2}$.\n\n**Step 1:** Balance forces vertically and horizontally for half of the chain:\n$$T \\sin 30^{\\circ} = \\frac{m}{2} g$$\n$$T \\cos 30^{\\circ} = T_0$$\n\n**Step 2:** Divide the equations to find $T_0$:\n$$\\tan 30^{\\circ} = \\frac{mg}{2 T_0} \\implies \\frac{1}{\\sqrt{3}} = \\frac{mg}{2 T_0} \\implies T_0 = \\frac{\\sqrt{3}}{2} mg$$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q27.webp",
       "options": [
         "(A) $\\frac{\\sqrt{3}}{2} mg$",
         "(B) $\\frac{1}{2} mg$",
@@ -912,7 +910,6 @@
       "explanation": "**Concept / Formula:** Radial equation of motion at position where tension is zero and conservation of mechanical energy.\n\n**Step 1:** At the point where tension is zero ($60^{\\circ}$ above horizontal/angle from vertical): \n$$T + mg \\cos(60^{\\circ}) = \\frac{m V^2}{r} \\implies 0 + mg \\cos(60^{\\circ}) = \\frac{m V^2}{r} \\implies V^2 = \\frac{gr}{2}$$\n\n**Step 2:** Using conservation of energy between bottom point $A$ and this point:\n$$\\frac{1}{2} m u^2 = mg(r + r \\cos(60^{\\circ})) + \\frac{1}{2} m V^2$$\n$$u^2 = 3gr + gr = \\frac{7gr}{2} \\implies u = \\sqrt{\\frac{7}{2}gr}$$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q30.webp",
       "options": [
         "(A) $\\sqrt{5gr}$",
         "(B) $\\sqrt{4gr}$",
@@ -921,7 +918,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q30.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q31",
@@ -944,7 +942,6 @@
       "explanation": "**Concept / Formula:** Equivalent capacitance formulas for parallel and series combinations of dielectric slabs.\n\n**Step 1:** Evaluate $C_A$ (parallel combination of vertical slices with half area each):\n$$C_A = K_1 C \\left[ \\frac{K_2}{K_1 + K_2} \\dots \\right]$$\n\n**Step 2:** Compare capacitances based on dielectric configurations. Since $k_1 > k_2$, capacitance configurations yield $C_A > C_C > C_B$.\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q31.webp",
       "options": [
         "(A) $C_C > C_A > C_B$",
         "(B) $C_C > C_B > C_A$",
@@ -1038,7 +1035,6 @@
       "explanation": "**Concept / Formula:**\nUse conservation of mechanical energy or torque about the pivot. The change in potential energy of the center of mass equals the rotational kinetic energy.\n\n**Step 1:** Locate the initial and final positions of the center of mass. The pivot is at distance $\\frac{L}{3}$ from the bottom end, so the center of mass is at $\\frac{L}{2}$ from the bottom. The distance of the center of mass from the pivot is $\\left| \\frac{L}{2} - \\frac{L}{3} \\right| = \\frac{L}{6}$.\n\n**Step 2:** Apply work-energy theorem:\n$mg \\left(\\frac{L}{6}\\right) = \\frac{1}{2} I \\omega^2$\n\n**Step 3:** Calculate the moment of inertia about the pivot:\n$I = \\frac{ML^2}{12} + M\\left(\\frac{L}{6} - \\frac{L}{2}\\right)^2$ (using parallel axis theorem)\n$I = \\frac{ML^2}{12} + M\\left(\\frac{L}{6}\\right)^2 = \\frac{ML^2}{12} + \\frac{ML^2}{36} = \\frac{4ML^2}{36} = \\frac{ML^2}{9}$\n\n**Step 4:** Substitute $I$ back into the energy equation:\n$mg \\frac{L}{6} = \\frac{1}{2} \\left(\\frac{ML^2}{9}\\right) \\omega^2 \\implies \\omega^2 = \\frac{3g}{L} \\implies \\omega = \\sqrt{\\frac{3g}{L}}$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q34.webp",
       "options": [
         "$\\sqrt{\\frac{3g}{L}}$",
         "$\\frac{1}{\\sqrt{2}}\\sqrt{\\frac{g}{L}}$",
@@ -1101,7 +1097,6 @@
       "explanation": "**Concept / Formula:**\nAnalyze the boolean expression corresponding to the logic gate combination.\n\n**Step 1:** From the given logic diagram, the inputs $A$ and $B$ pass through an AND gate and a NOT-AND combination to yield intermediate signals.\nOutput $Y = A \\cdot \\overline{A \\cdot B} = A \\cdot (\\overline{A} + \\overline{B}) = A\\overline{A} + A\\overline{B} = 0 + A\\overline{B} = A\\overline{B}$.\n\n**Step 2:** Construct the truth table for $Y = A\\overline{B}$:\n- If $A=0, B=0 \\implies Y = 0 \\cdot 1 = 0$\n- If $A=0, B=1 \\implies Y = 0 \\cdot 0 = 0$\n- If $A=1, B=0 \\implies Y = 1 \\cdot 1 = 1$\n- If $A=1, B=1 \\implies Y = 1 \\cdot 0 = 0$\n\n**Final Answer:** (D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q36.webp",
       "options": [
         "A B Y \\n 0 0 0 \\n 0 1 1 \\n 1 0 1 \\n 1 1 0",
         "A B Y \\n 0 0 1 \\n 0 1 1 \\n 1 0 1 \\n 1 1 0",
@@ -1133,7 +1128,6 @@
       "explanation": "**Concept / Formula:**\nFor an isochoric process (constant volume), the heat involved is given by:\n$\\Delta Q = n C_v \\Delta T$\nUsing the ideal gas equation $PV = nRT$, we get $nR\\Delta T = V(P_2 - P_1)$.\n\n**Step 2:** Substitute into the heat equation:\n$\\Delta Q = \\frac{C_v}{R} V(P_2 - P_1)$\n\n**Step 3:** From the given P-V graph, the volume $V = 1\\text{ m}^3$ for the transition from $P_1$ to $P_2$:\n$\\Delta Q = \\frac{21}{8.3} \\times (30 - 21.7) \\times 1 = \\frac{21}{8.3} \\times 8.3 = 21\\text{ J}$\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q37.webp",
       "options": [
         "28",
         "24",
@@ -1142,7 +1136,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q37.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q38",
@@ -1165,7 +1160,6 @@
       "explanation": "**Concept / Formula:**\nIn steady state, the capacitor acts as an open circuit (no current flows through the branch containing the capacitor).\n\n**Step 1:** Simplify the resistor network in steady state. The $10\\mu\\text{F}$ capacitor branch draws zero current. The remaining circuit consists of resistors connected in series-parallel combinations across the $10\\text{V}$ source.\n\n**Step 2:** Calculate total equivalent resistance and total current. Through circuit reduction, the current splits equally across identical parallel branches.\n\n**Step 3:** The ammeter reads the current flowing through its branch, which evaluates to $1\\text{ A}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q38.webp",
       "options": [
         "1",
         "0",
@@ -1174,7 +1168,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q38.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q39",
@@ -1197,7 +1192,6 @@
       "explanation": "**Concept / Formula:**\nShunt resistance $r_s$ required to convert a galvanometer into an ammeter is given by:\n$r_s = \\frac{G}{\\frac{i}{i_g} - 1}$\n\n**Step 1:** Identify the given values:\n$G = 100\\,\\Omega$, $i_g = 1\\text{ mA}$, $i = 5\\text{ mA}$\n\n**Step 2:** Substitute the values into the formula:\n$r_s = \\frac{100}{\\left(\\frac{5}{1} - 1\\right)} = \\frac{100}{4} = 25\\,\\Omega$\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q39.webp",
       "options": [
         "25",
         "2.5",
@@ -1229,7 +1223,6 @@
       "explanation": "**Concept / Formula:**\nUse symmetry and bridge-circuit analysis for symmetrical resistor networks.\n\n**Step 1:** Due to symmetry along the axis connecting the two opposite corners, potentials at symmetric nodes are equal.\n\n**Step 2:** Combine the resistances along the paths:\n- Two outer branches in series/parallel combine with radial branches.\n- The net equivalent resistance evaluates to $R_{eq} = \\frac{4}{5} r$.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q40.webp",
       "options": [
         "$\\frac{3}{4} r$",
         "$\\frac{4}{5} r$",
@@ -1292,7 +1285,6 @@
       "explanation": "**Concept / Formula:**\nAcceleration $a = v \\frac{dv}{dx}$.\n\n**Step 1:** From the given $V$ vs $x$ graph, the equation of the line is of the form:\n$V = C_1 - C_2 x$\n\n**Step 2:** Differentiate $V$ with respect to $x$:\n$\\frac{dV}{dx} = -C_2$\n\n**Step 3:** Calculate acceleration $a$:\n$a = V \\frac{dV}{dx} = (C_1 - C_2 x)(-C_2) = C_2^2 x - C_1 C_2$\nThis represents a straight line with a positive slope and a negative intercept.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q42.webp",
       "options": [
         "A",
         "B",
@@ -1301,7 +1293,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q42.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q43",
@@ -1445,7 +1438,6 @@
       "explanation": "**Concept / Formula:**\nForce on a point charge due to a continuous line charge: $F = \\int dF = \\int \\frac{kq \\lambda dx}{x^2}$\n\n**Step 1:** Set up the integral with proper limits ($x$ from $2\\text{ cm}$ to $12\\text{ cm}$, $\\lambda = \\frac{Q}{L} = \\frac{24\\mu\\text{C}}{10\\text{ cm}}$):\n$F = kq \\lambda \\left[ \\frac{1}{2 \\times 10^{-2}} - \\frac{1}{12 \\times 10^{-2}} \\right]$\n\n**Step 2:** Evaluate the expression:\n$F = (9 \\times 10^9)(10^{-6}) \\left(\\frac{24 \\times 10^{-6}}{10^{-1}}\\right) \\left(\\frac{5}{12} \\times 10^2\\right) = 90\\text{ N}$\n\n**Final Answer:**\n90",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q47.webp",
       "natRange": {
         "min": 90.0,
         "max": 90.0
@@ -1558,7 +1550,6 @@
       "explanation": "**Concept / Formula:**\nA secondary ($2^\\circ$) alcohol is a compound in which the hydroxyl group (-OH) is attached to a saturated carbon atom which is bonded to two other carbon atoms.\n\n**Step 1:** Analyze each structure:\nStructures II, IV, and V contain at least one secondary alcohol group.\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q51.webp",
       "options": [
         "Five",
         "Four",
@@ -1722,7 +1713,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q56.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q57",
@@ -1838,7 +1830,6 @@
       "explanation": "**Concept / Formula:** Conformational analysis of n-butane involving eclipsed and staggered conformations.\n\n**Step 1:** Fully eclipsed conformation (X) has maximum steric and torsional strain making it the least stable, while anti conformation (Y) is the most stable.\n\n**Step 2:** As the dihedral angle increases from the fully eclipsed form, torsional strain decreases, confirming both statements are correct.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q60.webp",
       "options": [
         "(A) Statement I is false but Statement II is true",
         "(B) Both Statement I and Statement II are true",

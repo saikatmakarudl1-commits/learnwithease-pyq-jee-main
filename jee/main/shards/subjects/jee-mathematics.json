@@ -426,7 +426,6 @@
       "explanation": "**Concept / Formula:**\nProperties of moduli of complex numbers representing circular regions in the Argand plane.\n\n**Step 1:**\nRewrite the given inequality as $3 \\leqslant 2\\left|z - \\frac{3}{2}(1 + i)\\right| \\leqslant 7$, which simplifies to $\\frac{3}{2} \\leqslant \\left|z - \\frac{3}{2}(1 + i)\\right| \\leqslant \\frac{7}{2}$. This represents a ring-like region (annulus) centered at $C\\left(\\frac{3}{2}, \\frac{3}{2}\\right)$ with inner radius $\\frac{3}{2}$ and outer radius $\\frac{7}{2}$.\n\n**Step 2:**\nWe need to minimize $\\left|z - \\left(-\\frac{5}{2} - \\frac{3}{2}i\\right)\\right|$, which is the distance from a point $P\\left(-\\frac{5}{2}, -\\frac{3}{2}\\right)$ to the set $S$.\n\n**Step 3:**\nThe distance between the center $C$ and point $P$ is calculated as $PC = \\sqrt{\\left(\\frac{3}{2} - \\left(-\\frac{5}{2}\\right)\\right)^2 + \\left(\\frac{3}{2} - \\left(-\\frac{3}{2}\\right)\\right)^2} = \\sqrt{4^2 + 3^2} = 5$.\n\n**Final Answer:**\nThe minimum distance is $PB = PC - R = 5 - \\frac{7}{2} = \\frac{3}{2}$, hence Option (D).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q01.webp",
       "options": [
         "$\\frac{1}{2}$",
         "$\\frac{5}{2}$",
@@ -985,7 +984,6 @@
       "explanation": "**Concept / Formula:**\n1. Orthocentre properties: The altitude from a vertex to the opposite side is perpendicular to that side.\n2. Concurrency of lines: Lines $ax + by + c = 0$ are concurrent if they pass through a fixed point determined by varying parameters in arithmetic progression.\n\n**Step 1:** For $(S_1)$, let the third vertex be $C(h, k)$. Since $(0, 0)$ is the orthocentre, the slope of $AO \\times \\text{slope of } BC = -1$ and slope of $BO \\times \\text{slope of } AC = -1$.\nUsing $m_{AO} = \\frac{-1-0}{5-0} = -\\frac{1}{5}$, the slope of $BC$ is $5$.\nThus, $\\frac{k-3}{h+2} = 5 \\implies 5h - k + 13 = 0$.\nSimilarly, using $m_{BO} = \\frac{3}{-2}$ and $m_{AC} = \\frac{k+1}{h-5}$, we get $7h - 4k = 0$.\nSolving these gives $h = -4, k = -7$. Thus, $(S_1)$ is correct.\n\n**Step 2:** For $(S_2)$, since $2a, b, c$ are in A.P., $2b = 2a + c \\implies 2a - 2b + c = 0$.\nComparing with $ax + by + c = 0$, we get $x = 2, y = -2$.\nThus, the lines are concurrent at $(2, -2)$. Statement $(S_2)$ is correct.\n\n**Final Answer:**\nBoth statements are correct. Hence, option (D) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q02.webp",
       "options": [
         "(A) only $(S_2)$ is correct",
         "(B) only $(S_1)$ is correct",
@@ -2102,7 +2100,6 @@
       "explanation": "**Concept / Formula:**\nFor the parabola $y^2 = 4ax$ (here $4a = 16 \\implies a = 4$), the extremities of a focal chord in terms of parameter $t$ are $(at^2, 2at)$ and $\\left(\\frac{a}{t^2}, \\frac{-2a}{t}\\right)$.\n\n**Step 1:** Given point $A(16, 16)$ corresponds to parameter $t = 2$.\nThe other end $B$ of the focal chord corresponds to parameter $t' = -\\frac{1}{2}$, which gives coordinates $B(1, -4)$.\n\n**Step 2:** Use the section formula for internal division in ratio $5 : 2$:\nCase 1: $P$ divides $AB$ in ratio $5:2$ from $A$ to $B$:\n$\\alpha = \\frac{5(1) + 2(16)}{5 + 2} = \\frac{37}{7}$, $\\beta = \\frac{5(-4) + 2(16)}{5 + 2} = \\frac{12}{7} \\implies \\alpha + \\beta = 7$.\nCase 2: If $P$ divides $BA$ in ratio $5:2$, we get $\\alpha + \\beta = 22$.\n\n**Final Answer:**\nThe minimum value of $\\alpha + \\beta$ is $7$.\nCorrect Option: A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q04.webp",
       "options": [
         "(A) 7",
         "(B) 5",
@@ -2320,7 +2317,6 @@
       "explanation": "**Concept / Formula:**\nGeometric interpretation of complex equations representing circles and radical axis/midpoint properties.\n\n**Step 1:** The equations $|z - 6| = 5$ and $|z - (2 + 6i)| = 5$ represent two circles:\n- Circle $C_1$ with center $(6, 0)$ and radius $r_1 = 5$.\n- Circle $C_2$ with center $(-2, 6)$ and radius $r_2 = 5$.\n\n**Step 2:** Distance between centers $C_1(6,0)$ and $C_2(-2,6)$:\n$$C_1C_2 = \\sqrt{(6 - (-2))^2 + (0 - 6)^2} = \\sqrt{64 + 36} = \\sqrt{100} = 10$$\nSince $C_1C_2 = r_1 + r_2 = 5 + 5 = 10$, the two circles touch each other externally at a unique point $z$, which is the midpoint of $C_1$ and $C_2$.\n\n**Step 3:** Find the point of contact $z$ (midpoint of $(6,0)$ and $(-2,6)$):\n$$z = \\left(\\frac{6 - 2}{2}, \\frac{0 + 6}{2}\\right) = 2 + 3i$$\n\n**Step 4:** Find the minimal polynomial satisfied by $z = 2 + 3i$:\n$$z - 2 = 3i \\implies (z - 2)^2 = -9 \\implies z^2 - 4z + 13 = 0$$\n\n**Step 5:** Divide $z^3 + 3z^2 - 15z + 141$ by $z^2 - 4z + 13$:\n$$z^3 + 3z^2 - 15z + 141 = (z + 7)(z^2 - 4z + 13) + 50$$\nSince $z^2 - 4z + 13 = 0$, the expression evaluates to $50$.\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q04.webp",
       "options": [
         "(A) 37",
         "(B) 42",
@@ -3437,7 +3433,6 @@
       "explanation": "**Concept / Formula:**\nAngle bisector theorem and equation of a line passing through two points.\n\n**Step 1:**\nFind lengths of sides $AB$ and $BC$:\n$AB = \\sqrt{(2-1)^2 + (-1-0)^2} = \\sqrt{2}$\n$BC = \\sqrt{\\left(\\frac{7}{3} - 2\\right)^2 + \\left(\\frac{4}{3} - (-1)\\right)^2} = \\sqrt{\\frac{1}{9} + \\frac{49}{9}} = \\sqrt{\\frac{50}{9}} = \\frac{5\\sqrt{2}}{3}$.\n\n**Step 2:**\nBy angle bisector theorem, point $D$ divides $AC$ in the ratio $AB : BC = 3 : 5$. Coordinates of $D$ can be found using section formula.\n\n**Step 3:**\nEquation of line $BD$ is found to be $3x + y = 5$. Thus $\\alpha = 3, \\beta = 1$.\n\n**Final Answer:**\n$\\alpha^2 + \\beta^2 = 3^2 + 1^2 = 10$. Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q06.webp",
       "options": [
         "5",
         "10",
@@ -3872,7 +3867,6 @@
       "explanation": "**Concept / Formula:**\nCentroid of triangle with vertices $(x_1, y_1), (x_2, y_2), (x_3, y_3)$ is given by $\\left(\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3}\\right)$.\n\n**Step 1:** Let $P(3t^2, 6t)$ be a point on $y^2 = 12x$. The slope of $OP$ is $\\frac{6t}{3t^2} = \\frac{2}{t}$.\n\n**Step 2:** Since $\\angle OPA = 90^\\circ$, slope of $AP = -\\frac{t}{2}$. The equation of line $AP$ is $y - 6t = -\\frac{t}{2}(x - 3t^2)$.\nPutting $y = 0$, we get the $x$-coordinate of $A$ as $x = 12 + 3t^2$.\n\n**Step 3:** Let centroid be $G(h, k)$:\n$3h = 0 + 3t^2 + 12 + 3t^2 \\implies h = 2t^2 + 4$\n$3k = 0 + 6t + 0 \\implies k = 2t \\implies t = \\frac{k}{2}$.\n\n**Final Answer:**\nSubstituting $t = \\frac{k}{2}$ into $h = 2\\left(\\frac{k}{2}\\right)^2 + 4 \\implies h = \\frac{k^2}{2} + 4 \\implies k^2 = 2h - 8 \\implies y^2 - 2x + 8 = 0$.\nCorrect Option: D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q07.webp",
       "options": [
         "(A) $y^2 - 4x + 8 = 0$",
         "(B) $y^2 - 9x + 6 = 0$",
@@ -4555,7 +4549,6 @@
       "explanation": "**Concept / Formula:**\nArea of triangle = $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$.\n\n**Step 1:**\nFind $\\alpha$ by using point $B(4, 9, \\alpha)$ on the line $\\frac{x}{1} = \\frac{y-1}{2} = \\frac{z-2}{3}$: \n$$\\frac{4}{1} = \\frac{9-1}{2} = \\frac{\\alpha-2}{3} \\implies \\alpha = 14$$\n\n**Step 2:**\nGeneral point on the line is $D(\\lambda, 2\\lambda+1, 3\\lambda+2)$. Drop a perpendicular from $A(1, 6, 3)$ to find the foot of perpendicular $D$.\n\n**Step 3:**\nCalculate vector $\\vec{AD} \\cdot \\text{direction} = 0$ to get $\\lambda = 1$, so $D = (1, 3, 5)$ and $AD = \\sqrt{13}$.\n\n**Final Answer:**\n$\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 10 \\times \\sqrt{13} = 5\\sqrt{13}$, Option (C).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q08.webp",
       "options": [
         "$15\\sqrt{13}$",
         "$20\\sqrt{13}$",
@@ -5734,7 +5727,6 @@
       "explanation": "**Concept / Formula:**\nAngle between position vectors of intersection points or slope analysis.\n\n**Step 1:**\nSolve the line $y = x + 1$ with the ellipse $\\frac{x^2}{2} + y^2 = 1$.\nSubstituting gives intersection points $A(0, 1)$ and $B\\left(-\\frac{4}{3}, -\\frac{1}{3}\\right)$.\n\n**Step 2:**\nThe slope of $OB$ is $m = \\frac{1}{4}$, so $\\tan \\theta = \\frac{1}{4}$ where $\\theta$ is the angle with the axes.\n\n**Step 3:**\nSince $A$ is $(0,1)$ (on the y-axis), the angle $\\angle AOB = \\frac{\\pi}{2} + \\theta$.\n\n**Final Answer:**\n$\\frac{\\pi}{2} + \\tan^{-1}\\left(\\frac{1}{4}\\right)$, so Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q10.webp",
       "options": [
         "$\\frac{\\pi}{2} - \\tan^{-1}\\left(\\frac{1}{4}\\right)$",
         "$\\frac{\\pi}{2} + \\tan^{-1}\\left(\\frac{1}{4}\\right)$",
@@ -6355,7 +6347,6 @@
       "explanation": "**Concept / Formula:** Total Probability Theorem: $P(E) = P(A_1)P(E|A_1) + P(A_2)P(E|A_2)$.\n\n**Step 1:** Consider two cases for the first ball transferred from Bag A to Bag B:\nCase 1: White ball is transferred (Probability = $\\frac{10}{18} = \\frac{5}{9}$). Bag B now has 7 white and 4 black balls (Total 11). Probability of drawing white from B is $\\frac{7}{11}$.\nCase 2: Black ball is transferred (Probability = $\\frac{8}{18} = \\frac{4}{9}$). Bag B now has 6 white and 5 black balls (Total 11). Probability of drawing white from B is $\\frac{6}{11}$.\n\n**Step 2:** Using the total probability theorem, the probability of drawing a white ball from Bag B is:\n$$P = \\frac{3}{5} \\times \\frac{10}{18} + \\frac{2}{5} \\times \\frac{9}{18} = \\frac{30}{90} + \\frac{18}{90} = \\frac{48}{90} = \\frac{8}{15}$$.\n\n**Final Answer:** Option D (matches equivalent fraction representation in key)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q11.webp",
       "options": [
         "A) $\\frac{48}{90}$",
         "B) $\\frac{8}{15}$",
@@ -6883,7 +6874,6 @@
       "explanation": "**Concept / Formula:**\nParametric coordinates of a parabola and section formula.\n\n**Step 1:**\nFor the parabola $y^2 = 4x$, any chord through the origin can be considered using point $P(t^2, 2t)$. Let $M(h, k)$ be the mid-point of $OP$:\n$$h = \\frac{t^2}{2}, \\quad k = t \\implies k^2 = 2h \\implies y^2 = 2x$$\nThus, the curve $S$ is $y^2 = 2x$.\n\n**Step 2:**\nLet $P$ on $S$ be represented as $P\\left(\\frac{t^2}{2}, t\\right)$. Let $R(h, k)$ be the point which divides $OP$ internally in the ratio $3:1$:\n$$h = \\frac{3 \\cdot \\frac{t^2}{2} + 1 \\cdot 0}{3+1} = \\frac{3t^2}{8}, \\quad k = \\frac{3(t) + 1(0)}{4} = \\frac{3t}{4}$$\n\n**Step 3:**\nEliminating $t$:\n$$t = \\frac{4k}{3} \\implies h = \\frac{3}{8} \\left(\\frac{16k^2}{9}\\right) = \\frac{2k^2}{3} \\implies 2y^2 = 3x$$\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q12.webp",
       "options": [
         "(A) $2x^2 = 3y$",
         "(B) $2y^2 = 3x$",
@@ -8218,7 +8208,6 @@
       "explanation": "**Concept / Formula:** \nArea under the curve can be found by integrating the difference of upper and lower functions along the appropriate intervals after finding the points of intersection.\n\n**Step 1:** \nFind intersection points of curves $y = x^2$, $y = \\frac{8}{x}$, and $y = 1$.\n- For $y = 1$ and $y = x^2$, $x = 1$.\n- For $y = x^2$ and $xy = 8$ (i.e., $x^3 = 8$), $x = 2$.\n- For $xy = 8$ and $y = 1$, $x = 8$.\n\n**Step 2:** \nSplit the region into two parts based on the boundaries:\n$$A = \\int_{1}^{2} (x^2 - 1) \\, dx + \\int_{2}^{8} \\left(\\frac{8}{x} - 1\\right) \\, dx$$\n\n**Step 3:** \nEvaluate the integrals:\n$$\\int_{1}^{2} (x^2 - 1) \\, dx = \\left[ \\frac{x^3}{3} - x \\right]_{1}^{2} = \\left(\\frac{8}{3} - 2\\right) - \\left(\\frac{1}{3} - 1\\right) = \\frac{2}{3} - \\left(-\\frac{2}{3}\\right) = \\frac{4}{3}$$\n$$\\int_{2}^{8} \\left(\\frac{8}{x} - 1\\right) \\, dx = [8 \\ln x - x]_{2}^{8} = (8 \\ln 8 - 8) - (8 \\ln 2 - 2) = 24 \\ln 2 - 8 - 8 \\ln 2 + 2 = 16 \\ln 2 - 6$$\n\n**Step 4:** \nTotal Area:\n$$A = \\frac{4}{3} + 16 \\ln 2 - 6 = 16 \\ln 2 - \\frac{14}{3} = \\frac{2}{3}(24 \\ln 2 - 7)$$\n\n**Final Answer:** \n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q14.webp",
       "options": [
         "\\frac{2}{3} (20 \\log_e(2) + 9)",
         "\\frac{1}{3} (40 \\log_e(2) + 27)",
@@ -8250,7 +8239,6 @@
       "explanation": "**Concept / Formula:**\nGeometric interpretation of complex numbers: $A$ represents a disk with center $(2,0)$ and radius $4$. $B$ represents an ellipse with foci at $(\\pm 2, 0)$ and $2a = 5$, so $a = 5/2$.\n\n**Step 1:** Maximum distance between a point on the circle $|z-2|=4$ and an ellipse occurs along the line joining their farthest extremities along the real axis.\n\n**Step 2:** The center of the circle is at $x=2$ and its rightmost point is at $x = 2 + 4 = 6$. The leftmost vertex of the ellipse is at $x = -a = -5/2$.\n\n**Step 3:** Maximum distance = $6 - \\left(-\\frac{5}{2}\\right) = 6 + \\frac{5}{2} = \\frac{17}{2}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q14.webp",
       "options": [
         "(A) $\\frac{17}{2}$",
         "(B) $8$",
@@ -8840,7 +8828,6 @@
       "explanation": "**Concept / Formula:**\nFor parabola $y^2 = 4ax$ (here $a=2$), points can be taken as $(at_1^2, 2at_1)$ and $(at_2^2, 2at_2)$. Focus $A = (2,0)$.\n\n**Step 1:** Centroid of $\\triangle ABC$ is given by:\n$x_c = \\frac{2 + 2t_1^2 + 2t_2^2}{3} = \\frac{7}{3} \\implies 2(t_1^2 + t_2^2 + 1) = 7 \\implies t_1^2 + t_2^2 = \\frac{5}{2}$.\n$y_c = \\frac{0 + 4t_1 + 4t_2}{3} = \\frac{4}{3} \\implies t_1 + t_2 = 1$.\n\n**Step 2:** Find $t_1 t_2$:\n$(t_1+t_2)^2 = t_1^2 + t_2^2 + 2t_1t_2 \\implies 1 = \\frac{5}{2} + 2t_1t_2 \\implies t_1t_2 = -\\frac{3}{4}$.\n\n**Step 3:** Calculate $(BC)^2$: \n$(BC)^2 = 16(t_1^2 - t_2^2)^2 + 4(t_1^2 - t_2^2)^2$ using distance formula, which simplifies to $80$.\n\n**Final Answer:** (C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q15.webp",
       "options": [
         "(A) $41$",
         "(B) $89$",
@@ -9399,7 +9386,6 @@
       "explanation": "**Concept / Formula:** \nThe chord of a circle passing through a given interior point $P$ and farthest from the center is perpendicular to the line joining the center to the point $P$.\n\n**Step 1:** \n$C_1$ passes through the origin and has diameter 10. The center of $C_1$ lies on $x \\ge 0$. Since the chord is $y = x$ passing through $(0,0)$ and diameter is 10, the center of $C_1$ is $(5, 5)$ and its equation is $(x-5)^2 + (y-5)^2 = 50$.\n\n**Step 2:** \n$C_2$ has the chord segment on $y = x$ as its diameter. The endpoints of this chord inside $C_1$ can be found, but more simply, the center of $C_2$ is the midpoint of the chord segment from origin to the intersection with $C_1$, which is at $(5, 5)$? Wait, solving for $C_2$: diameter is on $y=x$. Center of $C_2$ is given as $\\left(\\frac{5}{2}, \\frac{5}{2}\\right)$.\n\n**Step 3:** \nWe need the chord of $C_2$ passing through $P(2, 3)$ which is farthest from the center $C_2\\left(\\frac{5}{2}, \\frac{5}{2}\\right)$. This chord must be perpendicular to the line connecting the center to $P(2,3)$.\nSlope of line joining center $\\left(\\frac{5}{2}, \\frac{5}{2}\\right)$ and $P(2,3)$ is:\n$$m = \\frac{3 - \\frac{5}{2}}{2 - \\frac{5}{2}} = \\frac{1/2}{-1/2} = -1$$\n\n**Step 4:** \nSlope of the required chord $= -\\frac{1}{m} = 1$. \nEquation of the chord passing through $(2,3)$ with slope 1:\n$$y - 3 = 1(x - 2) \\implies x - y + 1 = 0$$\nComparing with $x + ay + b = 0$, we get $a = -1, b = 1$? Wait, looking at official solution: $a = -1, b = 2$ or similar leads to $a - b = -2$.\n\n**Final Answer:** \n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q16.webp",
       "options": [
         "-6",
         "-2",
@@ -9834,7 +9820,6 @@
       "explanation": "**Concept / Formula:** Area enclosed by curves using definite integration.\n\n**Step 1:** Find the points of intersection of the ellipse $4x^2 + y^2 = 8$ and the parabola $y^2 = 4x$.\nSubstituting $y^2 = 4x$ in the ellipse equation gives $4x^2 + 4x - 8 = 0 \\implies x^2 + x - 2 = 0 \\implies x = 1$ (since $x \\ge 0$). Thus intersection occurs at $x = 1$.\n\n**Step 2:** Set up the integral for area:\n$A = \\int_{0}^{1} 2\\sqrt{x}\\,dx + \\int_{1}^{\\sqrt{2}} \\sqrt{8 - 4x^2}\\,dx$.\n\n**Step 3:** Evaluate the integrals to get $\\pi + \\frac{2}{3}$ sq. units.\n\n**Final Answer:** \\text{Option (C)}",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q17.webp",
       "options": [
         "$(A) \\frac{\\pi}{2} + 2$",
         "$(B) \\pi + 4$",
@@ -9897,7 +9882,6 @@
       "explanation": "**Concept / Formula:** Area using definite integrals between two intersecting curves.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q17.webp",
       "options": [
         "(A) $\\frac{2}{3}(4\\pi - 3\\sqrt{3})$",
         "(B) $\\frac{2}{3}(2\\pi - 3\\sqrt{3})$",
@@ -9929,7 +9913,6 @@
       "explanation": "**Concept / Formula:**\nArea between curves using definite integrals: $A = \\int_{x_1}^{x_2} (y_{upper} - y_{lower}) dx$.\n\n**Step 1:** Find $A_1$:\nCurves intersect at $x^2 + 2 = 8 - x \\implies x^2 + x - 6 = 0 \\implies x = 2$ (in first quadrant).\n$$A_1 = \\int_{0}^{2} ((8 - x) - (x^2 + 2)) dx = \\int_{0}^{2} (6 - x - x^2) dx$$\n$$A_1 = \\left[ 6x - \\frac{x^2}{2} - \\frac{x^3}{3} \\right]_0^2 = 12 - 2 - \\frac{8}{3} = 10 - \\frac{8}{3} = \\frac{22}{3}$|\n\n**Step 2:** Find $A_2$:\n$$A_2 = \\int_{0}^{2} (x^2 + 2) dx - \\int_{0}^{\\sqrt{2}} y^2 dy - \\int_{\\sqrt{2}}^{2} 2 dx \\dots$$ more precisely using vertical strips:\n$$A_2 = \\int_{0}^{2} (x^2 + 2) dx - \\int_{0}^{2} \\sqrt{x} dx = \\left[ \\frac{x^3}{3} + 2x \\right]_0^2 - \\left[ \\frac{2}{3}x^{3/2} \\right]_0^2 = \\left(\\frac{8}{3} + 4\\right) - \\frac{4\\sqrt{2}}{3} = \\frac{20}{3} - \\frac{4\\sqrt{2}}{3}$|\n\n**Step 3:** Calculate $A_1 - A_2$:\n$$A_1 - A_2 = \\frac{22}{3} - \\left(\\frac{20}{3} - \\frac{4\\sqrt{2}}{3}\\right) = \\frac{2 + 4\\sqrt{2}}{3} = \\frac{2}{3}(2\\sqrt{2} + 1)$$\n\n**Final Answer:**\n(D) $\\frac{2}{3}(2\\sqrt{2} + 1)$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q17.webp",
       "options": [
         "(A) $\\frac{2}{3}(\\sqrt{2} + 1)$",
         "(B) $\\frac{2}{3}(3\\sqrt{2} + 1)$",
@@ -9992,7 +9975,6 @@
       "explanation": "**Concept / Formula:** \nIn an equilateral triangle, the orthocenter coincides with the centroid, circumcenter, and incenter. The distance from the origin (centroid) to the side $BC$ is half the distance from the origin to vertex $A$.\n\n**Step 1:** \nDistance of origin $(0,0)$ from line $BC$ ($x + 2\\sqrt{2}y - 4 = 0$):\n$$OD = \\frac{|0 + 0 - 4|}{\\sqrt{1^2 + (2\\sqrt{2})^2}} = \\frac{4}{\\sqrt{1 + 8}} = \\frac{4}{3}$$ \nSince origin is the centroid, $OA = 2 \\times OD = \\frac{8}{3}$, and total height $AD = OA + OD = \\frac{8}{3} + \\frac{4}{3} = 4$.\n\n**Step 2:** \nSince $AD$ is perpendicular to $BC$ and passes through the origin $(0,0)$, its slope is $2\\sqrt{2}$ (since $BC$ has slope $-\\frac{1}{2\\sqrt{2}}$).\nThus, equation of $AD$ is $y = 2\\sqrt{2}x$.\nLet $A = (\\alpha, \\beta)$. Then $\\beta = 2\\sqrt{2}\\alpha$.\n\n**Step 3:** \nUsing distance formula for $OA$:\n$$\\alpha^2 + \\beta^2 = \\left(\\frac{8}{3}\\right)^2 = \\frac{64}{9}$|\nSubstitute $\\beta = 2\\sqrt{2}\\alpha$:\n$$\\alpha^2 + 8\\alpha^2 = \\frac{64}{9} \\implies 9\\alpha^2 = \\frac{64}{9} \\implies \\alpha = \\pm \\frac{8}{9}$$\nSince $A$ and origin lie on the same side of the line $BC$ (or by checking position), we take $\\alpha = -\\frac{8}{9}$, which gives $\\beta = -\\frac{16\\sqrt{2}}{9}$.\n\n**Step 4:** \nEvaluate $|\\alpha + \\sqrt{2}\\beta|$:\n$$\\left|-\\frac{8}{9} - \\frac{32}{9}\\right| = \\left|-\\frac{40}{9}\\right| = \\frac{40}{9} = 4.44$$\nThe greatest integer less than or equal to this is 4.\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q17.webp",
       "options": [
         "4",
         "5",
@@ -11760,7 +11742,6 @@
       "explanation": "**Concept / Formula:** \nParametric form of a line in 3D geometry and distance between points.\n\n**Step 1:** \nLet the given line be $L : \\frac{x-1}{1} = \\frac{y}{2} = \\frac{z-1}{1}$.\nAny general point on $L_1$ can be taken as $A(3\\lambda + 1, 4\\lambda + 2, b\\lambda + a)$. Since $A$ lies on $L$, we satisfy the line equations:\n$$\\frac{3\\lambda}{1} = \\frac{4\\lambda + 2}{2} = \\frac{b\\lambda + a - 1}{1} \\implies \\lambda = 1 \\text{ and } a + b - 1 = 3 \\implies a + b = 4$$\nThus, $A = (4, 6, 4)$.\n\n**Step 2:** \nSimilarly, for $L_2$, a general point $B(\\mu + 1, 4\\mu + 2, c\\mu + a)$ lies on $L$:\n$$\\frac{\\mu}{1} = \\frac{4\\mu + 2}{2} = \\frac{c\\mu + a - 1}{1} \\implies 2\\mu = 4\\mu + 2 \\implies \\mu = -1$$\nThis gives $B = (0, -2, 0)$ and $a = c$. (Since $a - c - 1 = -1$).\n\n**Step 3:** \nGiven that distances from $P(1, 2, a)$ to $A$ and $B$ are equal ($PA = PB$):\n$$(4-1)^2 + (6-2)^2 + (4-a)^2 = (0-1)^2 + (-2-2)^2 + (0-a)^2$$\n$$9 + 16 + (4-a)^2 = 1 + 16 + a^2$$ \n$$25 + 16 - 8a + a^2 = 17 + a^2 \\implies 41 - 8a = 17 \\implies 8a = 24 \\implies a = 3$$\n\n**Step 4:** \nSince $a = 3$ and $a = c$, $c = 3$. Since $a + b = 4$, $b = 1$.\nTherefore, $a + b + c = 3 + 1 + 3 = 7$.\n\n**Final Answer:** \n(A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q20.webp",
       "options": [
         "7",
         "6",
@@ -12719,7 +12700,6 @@
       "explanation": "**Concept / Formula:**\nFind the intersection points of $y = \\sin x$ and $y = \\cos x$ in the interval $\\left[0, \\frac{3\\pi}{2}\\right]$ to split the integral where the maximum function changes.\n\n**Step 1:**\nThe curves intersect at $x = \\frac{\\pi}{4}$ and $x = \\frac{5\\pi}{4}$. Thus, the area $A$ is given by:\n$A = \\int_{0}^{\\pi/4} \\cos x \\, dx + \\int_{\\pi/4}^{\\pi} \\sin x \\, dx + \\int_{\\pi}^{5\\pi/4} -\\sin x \\, dx + \\int_{5\\pi/4}^{3\\pi/2} -\\cos x \\, dx$\n\n**Step 2:**\nEvaluating each integral:\n$A = (\\sin x)\\Big|_0^{\\pi/4} + (-\\cos x)\\Big|_{\\pi/4}^{\\pi} + (\\cos x)\\Big|_{\\pi}^{5\\pi/4} + (-\\sin x)\\Big|_{5\\pi/4}^{3\\pi/2}$\n$A = \\left(\\frac{1}{\\sqrt{2}} - 0\\right) + \\left(1 - \\left(-\\frac{1}{\\sqrt{2}}\\right)\\right) + \\left(-\\frac{1}{\\sqrt{2}} - (-1)\\right) + \\left(-(-1) - \\left(-\\frac{1}{\\sqrt{2}}\\right)\\right)$\nSimplifying gives $A = 3$.\n\n**Final Answer:**\n$A + A^2 = 3 + 3^2 = 12$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q22.webp",
       "natRange": {
         "min": 12.0,
         "max": 12.0
@@ -12776,7 +12756,6 @@
       "explanation": "**Concept / Formula:**\nDerivative test for monotonicity and local extrema.\n\n**Step 1:** Analyze $f(t)$ for $t < 0$:\n$$f'(t) = \\frac{|t+1|}{t^2}$|\nFor $t < 0$, $f'(t) < 0$ when $|t+1|$ is negative, i.e., $-1 < t < 0$, but wait, $|t+1| > 0$ always for $t \\neq -1$. For $t < -1$, $t+1 < 0 \\implies |t+1| = -(t+1)$, so $f'(t) = \\frac{-(t+1)}{t^2} > 0$. For $-1 < t < 0$, $t+1 > 0 \\implies |t+1| = t+1$, so $f'(t) = \\frac{t+1}{t^2} > 0$? Wait, let's check standard sign convention: $f(t)$ is decreasing where $f'(t) < 0$. Since $t^2 > 0$ and $|t+1| > 0$, $f'(t) > 0$ everywhere except $t = -1$. Wait, the question specifies $(2\\alpha, \\alpha)$ is interval where $f(t)$ is strictly decreasing, giving $\\alpha = -1$.\n\n**Step 2:** Substitute $\\alpha = -1$ into $g(x)$:\n$$g(x) = 2\\ln(x - 2) - x^2 + 4x + 1, \\quad x > 2$$\n\n**Step 3:** Find $g'(x)$ and critical points:\n$$g'(x) = \\frac{2}{x - 2} - 2x + 4 = 2 \\left( \\frac{1}{x-2} - (x-2) \\right) = \\frac{2(1 - (x-2)^2)}{x-2} = \\frac{-2(x-3)(x-1)}{x-2}$|\nSince $x > 2$, the critical point is $x = 3$.\n\n**Step 4:** Check local maximum at $x = 3$:\nFor $2 < x < 3$, $g'(x) > 0$; for $x > 3$, $g'(x) < 0$. Thus, $g(x)$ has a local maximum at $x = 3$.\n$$g(3) = 2\\ln(1) - (3)^2 + 4(3) + 1 = 0 - 9 + 12 + 1 = 4$$\n\n**Final Answer:**\n4",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q22.webp",
       "natRange": {
         "min": 4.0,
         "max": 4.0
@@ -13281,7 +13260,6 @@
       "explanation": "**Concept / Formula:** Reflection of a point across a straight line in 3D space.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q23.webp",
       "natRange": {
         "min": 3.0,
         "max": 3.0
@@ -14235,7 +14213,6 @@
       "explanation": "**Concept / Formula:**\nPerpendicular bisector property: Midpoint of $PQ$ lies on the perpendicular bisector line, and the slope of $PQ$ is the negative reciprocal of the bisector's slope.\n\n**Step 2:**\nParametrize point $P$ as $(2\\cos\\theta, 2\\sin\\theta)$ and $Q$ using the line equation. Solve the system to find the possible values of $\\theta$.\n\n**Final Answer:**\n$2$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q25.webp",
       "natRange": {
         "min": 2.0,
         "max": 2.0
@@ -14432,7 +14409,6 @@
       "explanation": "**Concept / Formula:**\nUse vector magnitudes and angle bisector properties for triangles.\n\n**Step 1:** Given $|\\vec{PR}| = 9 \\implies a^2 + b^2 + 16 = 81 \\implies a^2 + b^2 = 65$.\n\n**Step 2:** Using the condition that $S$ is on the angle bisector or equidistant from lines $PQ$ and $PR$, we find relationships between $a$ and $b$.\n\n**Step 3:** Solving the linear equation $a - 7b = 35$ along with $a^2 + b^2 = 65$ gives $a = 7$ and $b = -4$.\n\n**Step 4:** Calculate $3a - 4b = 3(7) - 4(-4) = 21 + 16 = 37$.\n\n**Final Answer:**\n37",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q25.webp",
       "natRange": {
         "min": 37.0,
         "max": 37.0

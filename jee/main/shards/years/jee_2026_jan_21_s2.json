@@ -117,7 +117,6 @@
       "explanation": "**Concept / Formula:**\nFor the parabola $y^2 = 4ax$ (here $4a = 16 \\implies a = 4$), the extremities of a focal chord in terms of parameter $t$ are $(at^2, 2at)$ and $\\left(\\frac{a}{t^2}, \\frac{-2a}{t}\\right)$.\n\n**Step 1:** Given point $A(16, 16)$ corresponds to parameter $t = 2$.\nThe other end $B$ of the focal chord corresponds to parameter $t' = -\\frac{1}{2}$, which gives coordinates $B(1, -4)$.\n\n**Step 2:** Use the section formula for internal division in ratio $5 : 2$:\nCase 1: $P$ divides $AB$ in ratio $5:2$ from $A$ to $B$:\n$\\alpha = \\frac{5(1) + 2(16)}{5 + 2} = \\frac{37}{7}$, $\\beta = \\frac{5(-4) + 2(16)}{5 + 2} = \\frac{12}{7} \\implies \\alpha + \\beta = 7$.\nCase 2: If $P$ divides $BA$ in ratio $5:2$, we get $\\alpha + \\beta = 22$.\n\n**Final Answer:**\nThe minimum value of $\\alpha + \\beta$ is $7$.\nCorrect Option: A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q04.webp",
       "options": [
         "(A) 7",
         "(B) 5",
@@ -211,7 +210,6 @@
       "explanation": "**Concept / Formula:**\nCentroid of triangle with vertices $(x_1, y_1), (x_2, y_2), (x_3, y_3)$ is given by $\\left(\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3}\\right)$.\n\n**Step 1:** Let $P(3t^2, 6t)$ be a point on $y^2 = 12x$. The slope of $OP$ is $\\frac{6t}{3t^2} = \\frac{2}{t}$.\n\n**Step 2:** Since $\\angle OPA = 90^\\circ$, slope of $AP = -\\frac{t}{2}$. The equation of line $AP$ is $y - 6t = -\\frac{t}{2}(x - 3t^2)$.\nPutting $y = 0$, we get the $x$-coordinate of $A$ as $x = 12 + 3t^2$.\n\n**Step 3:** Let centroid be $G(h, k)$:\n$3h = 0 + 3t^2 + 12 + 3t^2 \\implies h = 2t^2 + 4$\n$3k = 0 + 6t + 0 \\implies k = 2t \\implies t = \\frac{k}{2}$.\n\n**Final Answer:**\nSubstituting $t = \\frac{k}{2}$ into $h = 2\\left(\\frac{k}{2}\\right)^2 + 4 \\implies h = \\frac{k^2}{2} + 4 \\implies k^2 = 2h - 8 \\implies y^2 - 2x + 8 = 0$.\nCorrect Option: D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q07.webp",
       "options": [
         "(A) $y^2 - 4x + 8 = 0$",
         "(B) $y^2 - 9x + 6 = 0$",
@@ -758,7 +756,6 @@
       "explanation": "**Concept / Formula:**\nPerpendicular bisector property: Midpoint of $PQ$ lies on the perpendicular bisector line, and the slope of $PQ$ is the negative reciprocal of the bisector's slope.\n\n**Step 2:**\nParametrize point $P$ as $(2\\cos\\theta, 2\\sin\\theta)$ and $Q$ using the line equation. Solve the system to find the possible values of $\\theta$.\n\n**Final Answer:**\n$2$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q25.webp",
       "natRange": {
         "min": 2.0,
         "max": 2.0
@@ -787,7 +784,6 @@
       "explanation": "**Concept / Formula:**\nSeries and parallel combinations of resistors.\n\n**Step 1:**\nSet up the equivalent resistance equation based on the given network:\n$$\\frac{(2R + X)R}{3R + X} = X$$\n\n**Step 2:**\nSolve the quadratic equation for $X$ in terms of $R$.\n\n**Final Answer:**\n$(\\sqrt{3} - 1)R$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q26.webp",
       "options": [
         "$(\\sqrt{3} + 1)R$",
         "$(\\sqrt{3} - 1)R$",
@@ -796,7 +792,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q26.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q27",
@@ -819,7 +816,6 @@
       "explanation": "**Concept / Formula:**\nNewton's laws of motion combined with rotational dynamics ($moment \\ of \\ inertia$).\n\n**Step 1:**\nCalculate the moment of inertia $I$ of the pulley (thin rim + two diameter rods).\n\n**Step 2:**\nApply torque and force equations for the system to solve for acceleration $a$.\n\n**Final Answer:**\n$\\frac{(M - m)g}{\\left[\\frac{8}{3}\\right]M + m}$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q27.webp",
       "options": [
         "$\\frac{(M - m)g}{2M + m}$",
         "$\\frac{(M - m)g}{M + m}$",
@@ -828,7 +824,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q27.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q28",
@@ -851,7 +848,6 @@
       "explanation": "**Concept / Formula:**\nIn steady state, no current flows through the capacitor branch. Use Ohm's law to find potential difference across the capacitor.\n\n**Step 1:**\nCalculate the current through the resistive network connected to the source.\n\n**Step 2:**\nFind voltage $V_c$ across the capacitor and compute charge $Q = CV_c$.\n\n**Final Answer:**\n$10$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q28.webp",
       "options": [
         "$7.5$",
         "$10$",
@@ -860,7 +856,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q28.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q29",
@@ -954,7 +951,8 @@
       "correctIndex": 1,
       "gate2027InSyllabus": false,
       "jee2027InSyllabus": false,
-      "outOfSyllabusReason": "Radioactivity / Carnot / Doppler / Potentiometer removed"
+      "outOfSyllabusReason": "Radioactivity / Carnot / Doppler / Potentiometer removed",
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q31.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q32",
@@ -1016,7 +1014,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q33.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q34",
@@ -1380,7 +1379,6 @@
       "explanation": "**Concept / Formula:**\n\nThe total magnetic field at the centre $O$ is the vector sum of magnetic fields due to the straight segments and the circular loop: $\\vec{B}_0 = \\vec{B}_{AB} + \\vec{B}_{DE} + \\vec{B}_{BCD}$.\n\n**Step 1:**\n\nUsing Biot-Savart law or standard formulas for semi-infinite straight wires along the x-axis carrying current $I$, the magnetic field at distance $r$ due to each straight portion is $\\frac{\\mu_0 I}{4\\pi r}(-\\hat{i})$.\n\n**Step 2:**\n\nFor the circular loop $BCD$ carrying current $I$ in the clockwise direction, the magnetic field at the centre is $\\frac{\\mu_0 I}{2r}(-\\hat{i})$.\n\n**Step 3:**\n\nSumming the contributions:\n$$\\vec{B}_0 = \\frac{\\mu_0 I}{4\\pi r}\\hat{i} + \\frac{\\mu_0 I}{4\\pi r}\\hat{i} - \\frac{\\mu_0 I}{2r}\\hat{i} = \\frac{\\mu_0 I}{2\\pi r}\\hat{i} - \\frac{\\mu_0 I}{2r}\\hat{i} = -\\frac{\\mu_0 I}{2\\pi r}(\\pi - 1)\\hat{i}$$\n\n**Final Answer:**\n\nOption (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q45.webp",
       "options": [
         "$-\\frac{\\mu_0 I}{2\\pi r}(\\pi + 1)\\hat{i}$",
         "$-\\frac{\\mu_0 I}{2\\pi r}(\\pi - 1)\\hat{i}$",
@@ -1552,7 +1550,6 @@
       "explanation": "**Concept / Formula:**\nProperties of transition metal oxides and oxidation states of manganese.\n\n**Step 1:** Analyze each statement:\n- Statement A: In $\\text{Mn}_2\\text{O}_7$, the oxidation state of $\\text{Mn}$ is $+7$, which is its highest oxidation state. (Correct)\n- Statement B: Oxygen stabilizes transition metals in higher oxidation states due to its high electronegativity and ability to form multiple $p\\pi-d\\pi$ bonds. (Correct)\n- Statement C: $\\text{Mn}_2\\text{O}_7$ is a covalent oxide (it is a green liquid at room temperature and volatile). (Incorrect)\n- Statement D: The structure of $\\text{Mn}_2\\text{O}_7$ has a $\\text{O}_3\\text{Mn}-\\text{O}-\\text{Mn}\\text{O}_3$ linkage containing one bridged oxygen atom. (Correct)\n\n**Final Answer:**\nStatements A, B, and D are correct, so the correct option is (D).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q51.webp",
       "options": [
         "(A) A, B, C and D",
         "(B) A, C and D Only",
@@ -1584,7 +1581,6 @@
       "explanation": "**Concept / Formula:**\nIdentification of functional groups, chirality, and hybridization.\n\n**Step 1:** Evaluate Statement I:\nCompound $(X)$ contains a $-\\text{COOH}$ (carboxylic acid) group, which is acidic enough to react with $\\text{NaHCO}_3$ and evolve $\\text{CO}_2$ gas (dissolves). It also has two chiral carbon atoms marked with asterisks $(*)$. Thus, Statement I is true.\n\n**Step 2:** Evaluate Statement II:\nCompound $(Y)$ contains the structure $\\text{C}=\\text{C}=\\text{O}$ or similar cumulated system as shown. Let's analyze the hybridization of carbons in the given structure in the figure:\n- $\\text{C}$ with $\\text{sp}^3$, $\\text{sp}^3$, $\\text{sp}^2$, and $\\text{sp}$ hybridization respectively.\nThus, Statement II is also true.\n\n**Final Answer:**\nBoth Statement I and Statement II are true. Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q52.webp",
       "options": [
         "(A) Both Statement I and Statement II are false",
         "(B) Both Statement I and Statement II are true",
@@ -1593,7 +1589,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q52.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q53",
@@ -1616,7 +1613,6 @@
       "explanation": "**Concept / Formula:**\nElectrophilic aromatic substitution, reduction of nitro group, diazotization, and Sandmeyer reaction.\n\n**Step 1:** First step is bromination of nitrobenzene with $\\text{Br}_2/\\text{FeBr}_3$, yielding $m$-bromonitrobenzene.\n\n**Step 2:** Reduction with $\\text{Sn}/\\text{HCl}$ converts the $-\\text{NO}_2$ group to $-\\text{NH}_2$ ($m$-bromoaniline).\n\n**Step 3:** $\\text{Br}_2/\\text{H}_2\\text{O}$ causes tribromination at ortho and para positions relative to the strongly activating $-\\text{NH}_2$ group, giving 2,4,6-tribromo-3-bromoaniline (total 4 Br atoms in the ring).\n\n**Step 4:** Diazotization using $\\text{NaNO}_2/\\text{HBr}$ converts $-\\text{NH}_2$ to $-\\text{N}_2^+ \\text{Br}^-$.\n\n**Step 5:** Sandmeyer reaction using $\\text{CuBr}/\\text{NaBr}$ replaces the diazonium group with $-\\text{Br}$.\n\n**Final Answer:**\nTotal number of bromine atoms in the final product $(P)$ is $5$. Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q53.webp",
       "options": [
         "(A) 1",
         "(B) 5",
@@ -1873,7 +1869,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q61.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q62",
@@ -2051,7 +2048,6 @@
       "explanation": "**Concept / Formula:**\nFor a Daniell cell, the cell reaction is:\n$$\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\rightleftharpoons \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$$\nAccording to the Nernst equation, the cell potential is given by:\n$$E_{\\text{cell}} = E_{\\text{cell}}^0 - \\frac{0.0591}{n} \\log \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$$\nAs the cell operates in a closed circuit, the concentration of $\\text{Zn}^{2+}$ increases while the concentration of $\\text{Cu}^{2+}$ decreases with time. Consequently, the reaction quotient $Q = \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$ increases continuously with time, leading to a continuous decrease in $E_{\\text{cell}}$ until equilibrium is reached ($E_{\\text{cell}} = 0$).\n\n**Step 1:** Analyze the variation of $E_{\\text{cell}}$ with time in a closed circuit.\nSince $E_{\\text{cell}}$ decreases monotonically as time increases until it reaches zero (or approaches the standard curve profile for discharge), the correct plot shows a downward curve or a linear decrease of $E_{\\text{cell}}$ vs time.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q67.webp",
       "options": [
         "(A)",
         "(B)",
@@ -2060,7 +2056,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q67.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q68",
@@ -2145,7 +2142,6 @@
       "explanation": "**Concept / Formula:**\nThis is an $\\text{S}_N1$ reaction with $\\text{KCN}$ (in polar medium forming carbocation intermediate).\nRate of $\\text{S}_N1$ reaction $\\propto$ stability of carbocation $\\propto$ +M/-I groups releasing electrons to the carbocation center.\n\n**Step 1:** $-\\text{NH}_2$ has a strong $+M$ effect, stabilizing the carbocation best.\n\n**Step 2:** $-\\text{OH}$ also has $+M$ effect.\n\n**Step 3:** $-\\text{NO}_2$ has $-M/-I$ effect which destabilizes the carbocation, more so at the para position compared to meta position.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q70.webp",
       "options": [
         "(A) $b > a > d > c$",
         "(B) $a > b > c > d$",
@@ -2154,7 +2150,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q70.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S2_Q71",

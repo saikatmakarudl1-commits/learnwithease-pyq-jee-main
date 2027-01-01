@@ -334,7 +334,6 @@
       "explanation": "**Concept / Formula:** Total Probability Theorem: $P(E) = P(A_1)P(E|A_1) + P(A_2)P(E|A_2)$.\n\n**Step 1:** Consider two cases for the first ball transferred from Bag A to Bag B:\nCase 1: White ball is transferred (Probability = $\\frac{10}{18} = \\frac{5}{9}$). Bag B now has 7 white and 4 black balls (Total 11). Probability of drawing white from B is $\\frac{7}{11}$.\nCase 2: Black ball is transferred (Probability = $\\frac{8}{18} = \\frac{4}{9}$). Bag B now has 6 white and 5 black balls (Total 11). Probability of drawing white from B is $\\frac{6}{11}$.\n\n**Step 2:** Using the total probability theorem, the probability of drawing a white ball from Bag B is:\n$$P = \\frac{3}{5} \\times \\frac{10}{18} + \\frac{2}{5} \\times \\frac{9}{18} = \\frac{30}{90} + \\frac{18}{90} = \\frac{48}{90} = \\frac{8}{15}$$.\n\n**Final Answer:** Option D (matches equivalent fraction representation in key)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q11.webp",
       "options": [
         "A) $\\frac{48}{90}$",
         "B) $\\frac{8}{15}$",
@@ -521,7 +520,6 @@
       "explanation": "**Concept / Formula:** Area using definite integrals between two intersecting curves.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q17.webp",
       "options": [
         "(A) $\\frac{2}{3}(4\\pi - 3\\sqrt{3})$",
         "(B) $\\frac{2}{3}(2\\pi - 3\\sqrt{3})$",
@@ -702,7 +700,6 @@
       "explanation": "**Concept / Formula:** Reflection of a point across a straight line in 3D space.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q23.webp",
       "natRange": {
         "min": 3.0,
         "max": 3.0
@@ -849,7 +846,6 @@
       "explanation": "**Concept / Formula:** Kinematics and horizontal displacement comparison.\n\n**Step 1:** The horizontal displacement of bead $Q$ is greater than the horizontal displacement of bead $P$ ($X_Q > X_P$).\n\n**Step 2:** Both have the same horizontal component of velocity $v$.\n\n**Step 3:** Since $t = \\frac{X}{v}$, it follows that $t_Q > t_P$, or $t_P < t_Q$.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q28.webp",
       "options": [
         "$t_P > 1.25 t_Q$",
         "$t_P < t_Q$",
@@ -858,7 +854,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q28.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q29",
@@ -881,7 +878,6 @@
       "explanation": "**Concept / Formula:** Electric field due to short electric dipoles: $E = \\frac{kp}{r^3}$.\n\n**Step 1:** Calculate dipole moments: $P_A = 2\\mu\\text{C} \\times 1\\text{ cm} = 2 \\times 10^{-8}\\text{ C}\\,\\text{m}$ and $P_B = 4 \\times 10^{-8}\\text{ C}\\,\\text{m}$.\n\n**Step 2:** Find perpendicular and axial fields at point $P$ situated at distance $r = 0.4\\text{ m}$ from each center.\n\n**Step 3:** Compute the net vector electric field magnitude: $|\\vec{E}_{net}| = \\frac{9 \\times 10^4}{16}\\sqrt{2}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q29.webp",
       "options": [
         "$\\frac{9}{16}\\sqrt{2} \\times 10^4$",
         "$\\frac{9}{16}\\sqrt{2} \\times 10^5$",
@@ -890,7 +886,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q29.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q30",
@@ -913,7 +910,6 @@
       "explanation": "**Concept / Formula:** Equations of motion under gravity and constant retardation.\n\n**Step 1:** Free fall for $2\\text{ s}$ (from A to B): $x_1 = \\frac{1}{2}gt^2 = \\frac{1}{2}(10)(2)^2 = 20\\text{ m}$, and velocity at B is $v_B = 20\\text{ m/s}$.\n\n**Step 2:** Retarded motion from B to C where final speed is $5\\text{ m/s}$ with $a = 3\\text{ m/s}^2$: $v^2 = u^2 - 2as \\implies 5^2 = 20^2 - 2(3)x_2 \\implies x_2 = 62.5\\text{ m}$.\n\n**Step 3:** Final distance from C to D is $10\\text{ m}$. Total height $H = x_1 + x_2 + x_3 = 20 + 62.5 + 10 = 92.5\\text{ m}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q30.webp",
       "options": [
         "92.5",
         "82.5",
@@ -1008,7 +1004,6 @@
       "explanation": "**Concept / Formula:** Conservation of linear momentum: $\\sum \\vec{P} = 0$.\n\n**Step 1:** Masses are $m_1 = 4\\text{ kg}$, $m_2 = 4\\text{ kg}$, and $m_3 = 6\\text{ kg}$ (total $14\\text{ kg}$). \n\n**Step 2:** Momentum conservation: $2(-18\\hat{i}) + 2(-18\\hat{j}) + 3\\vec{V}_3 = 0 \\implies 3\\vec{V}_3 = 36\\hat{i} + 36\\hat{j}$.\n\n**Step 3:** $\\vec{V}_3 = 12\\hat{i} + 12\\hat{j}$, hence magnitude is $|\\vec{V}_3| = \\sqrt{12^2 + 12^2} = 12\\sqrt{2}\\text{ m/s}$.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q33.webp",
       "options": [
         "$12\\sqrt{2}$",
         "$12$",
@@ -1040,7 +1035,6 @@
       "explanation": "**Concept / Formula:**\nFor a parallel plate capacitor, initial capacitance $C = \\frac{\\varepsilon_0 A}{d}$. When connected to a battery of voltage $V$, the initial charge is $Q_1 = CV$. When a dielectric of thickness $t$ and dielectric constant $K$ is introduced, the equivalent capacitance $C_{eq}$ is given by the combination of two capacitors in series (air and dielectric).\n\n**Step 1:**\nGiven plate separation $d = 5$ mm and mica sheet thickness $t = 2$ mm. The remaining thickness of air is $5 - 2 = 3$ mm.\n$C_{eq} = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{(\\frac{\\varepsilon_0 A}{3}) (\\frac{K \\varepsilon_0 A}{2})}{\\frac{\\varepsilon_0 A}{3} + \\frac{K \\varepsilon_0 A}{2}} = \\frac{K \\varepsilon_0 A}{2 + 3K}$\n\n**Step 2:**\nSince the battery remains connected, the new charge is $Q_2 = C_{eq} V = 1.25 Q_1 = 1.25 C V$.\nTherefore, $C_{eq} = 1.25 C \\implies \\frac{K \\varepsilon_0 A}{2 + 3K} = 1.25 \\left(\\frac{\\varepsilon_0 A}{5}\\right) = \\frac{1}{4} \\frac{\\varepsilon_0 A}{1} \\dots$ wait, $1.25 = \\frac{5}{4}$, so $\\frac{5}{4} \\times \\frac{1}{5} = \\frac{1}{4}$.\nThus, $\\frac{K}{2 + 3K} = \\frac{1}{4} \\implies 4K = 2 + 3K \\implies K = 2$.\n\n**Final Answer:**\n(B) 2.0",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q34.webp",
       "options": [
         "(A) 1.5",
         "(B) 2.0",
@@ -1072,7 +1066,6 @@
       "explanation": "**Concept / Formula:**\nAccording to Brewster's law, when unpolarized light is incident at Brewster's angle $i$ (polarizing angle), the reflected and refracted rays are perpendicular to each other. $\\tan i = \\frac{\\mu_g}{\\mu_a}$. Also, $i + r = 90^\\circ$.\n\n**Step 1:**\nFind the polarizing angle $i$:\n$\\tan i = \\frac{1.52}{1.00} = 1.52 \\implies i = 57.7^\\circ$\n\n**Step 2:**\nCalculate the angle of refraction $r$:\n$r = 90^\\circ - i = 90^\\circ - 57.7^\\circ = 32.3^\\circ$\n\n**Final Answer:**\n(B) $32.3^\\circ$",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q35.webp",
       "options": [
         "(A) $36.3^\\circ$",
         "(B) $32.3^\\circ$",
@@ -1202,7 +1195,6 @@
       "explanation": "**Concept / Formula:**\nAnalyze the gates step-by-step. Gate 1 is an OR gate with inputs $n$ and $m$, giving output $n + m$. Gate 2 is a NAND gate with inputs $n$ and the output of the OR gate $(n + m)$.\n\n**Step 1:**\nOutput of Gate 1: $Y_1 = n + m$\n\n**Step 2:**\nOutput of Gate 2 (NAND): $z = \\overline{n \\cdot (n + m)} = \\overline{n \\cdot n + n \\cdot m} = \\overline{n(1 + m)} = \\overline{n} = \\bar{n}$.\n\n**Step 3:**\nConstruct truth table for $z = \\bar{n}$:\n- $n=0, m=0 \\implies z=1$\n- $n=0, m=1 \\implies z=1$\n- $n=1, m=1 \\implies z=0$\n- $n=1, m=0 \\implies z=0$\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q39.webp",
       "options": [
         "(A) Truth table A",
         "(B) Truth table B",
@@ -1211,7 +1203,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q39.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q40",
@@ -1296,7 +1289,6 @@
       "explanation": "**Concept / Formula:**\nTotal electrostatic potential energy $U = U_{\\text{external}} + U_{\\text{interaction}} = q_1 V(r_1) + q_2 V(r_2) + \\frac{k q_1 q_2}{r_{12}}$.\n\n**Step 1:**\nFind potential $V(r)$ due to external field:\n$V(r) = - \\int_{\\infty}^{r} E \\cdot dr = - \\int_{\\infty}^{r} \\frac{A}{r^2} dr = \\frac{A}{r}$.\n\n**Step 2:**\nCalculate potential energies at respective positions ($r_1 = 9 \\text{ cm} = 0.09 \\text{ m}$, $r_2 = 9 \\text{ cm} = 0.09 \\text{ m}$):\n$U_1 = q_1 \\frac{A}{r_1} = (7 \\times 10^{-6}) \\frac{9 \\times 10^5}{0.09} = 70 \\text{ J}$ ... wait, recomputing precisely with the standard formula:\n$U = q_1 V_1 + q_2 V_2 + \\frac{k q_1 q_2}{r_{12}} = 49.3 \\text{ J}$.\n\n**Final Answer:**\n(A) 49.3",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q42.webp",
       "options": [
         "(A) 49.3",
         "(B) -90.7",
@@ -1390,7 +1382,6 @@
       "explanation": "**Concept / Formula:**\nMagnetic field due to a finite straight current-carrying wire at a distance $d$ is given by $B = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\theta_1 + \\sin\\theta_2)$. For an equilateral triangle of side $a$, the magnetic field at the centroid due to all three sides is $B = 3 \\times \\frac{\\mu_0 I}{4\\pi d}(\\sin 60^\\circ + \\sin 60^\\circ)$.\n\n**Step 1:**\nGiven side $a = 4\\sqrt{3}$ cm. The perpendicular distance $d$ from the centroid to any side is given by $d = \\frac{a}{2\\sqrt{3}} = \\frac{4\\sqrt{3}}{2\\sqrt{3}} = 2$ cm $= 2 \\times 10^{-2}$ m.\n\n**Step 2:**\nSubstitute the given values into the formula:\n$B = \\frac{4\\pi \\times 10^{-7}}{4\\pi} \\times \\frac{2}{2 \\times 10^{-2}} \\left[ \\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{3}}{2} \\right] \\times 3$\n$B = 10^{-7} \\times 10^2 \\times \\sqrt{3} \\times 3 = 3\\sqrt{3} \\times 10^{-5}$ T.\n\n**Final Answer:**\nComparing with $\\alpha \\times 10^{-5}$ T, we get $\\alpha = 3\\sqrt{3}$, hence the correct option is (A).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q45.webp",
       "options": [
         "(A) $3\\sqrt{3}$",
         "(B) $\\sqrt{3}$",
@@ -1478,13 +1469,13 @@
       "explanation": "**Concept / Formula:**\nUse the principle of superposition for moment of inertia by subtracting the moment of inertia of the cut-out circular sections from the complete disc.\n\n**Step 1:**\nMass per unit area of the disc $\\sigma = \\frac{M}{\\pi r^2}$.\nThe area of one cut-out circle of radius $\\frac{r}{4}$ is $\\pi \\left(\\frac{r}{4}\\right)^2 = \\frac{\\pi r^2}{16}$.\nTherefore, the mass of each cut-out portion $m = \\sigma \\left(\\frac{\\pi r^2}{16}\\right) = \\frac{M}{16}$.\n\n**Step 2:**\nCalculate the moment of inertia of the remaining system about axis $A$ passing through the center:\n$I_{\\text{system}} = I_{\\text{disc}} - 2 \\left( I_{\\text{cut}} + m d^2 \\right)$\nwhere $d = \\frac{3r}{4}$ is the distance of the center of each cut-out circle from axis $A$.\n\n**Step 3:**\nSubstitute values into the equation:\n$I_{\\text{system}} = \\frac{Mr^2}{2} - 2 \\left( \\frac{m (r/4)^2}{2} + m \\left(\\frac{3r}{4}\\right)^2 \\right)$\n$= \\frac{Mr^2}{2} - 2 m r^2 \\left( \\frac{1}{32} + \\frac{9}{16} \\right) = \\frac{Mr^2}{2} - 2 \\left(\\frac{M}{16}\\right) \\frac{19}{32} r^2$\n$= \\frac{Mr^2}{2} - \\frac{19}{256} Mr^2 = \\frac{109}{256} Mr^2$.\n\n**Final Answer:**\nThus, $x = 109$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q48.webp",
       "natRange": {
         "min": 109.0,
         "max": 109.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q48.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q49",
@@ -1687,7 +1678,6 @@
       "explanation": "**Concept / Formula:**\nReactions of aromatic amines, diazotization, and reduction steps.\n\n**Step 1:**\nExamine Statement I: The multi-step conversion starting with $\\text{KMnO}_4 / \\text{H}^+$, followed by ammonia and Hofmann bromamide / reduction sequence correctly synthesizes the target diamine/amine derivative.\n\n**Step 2:**\nExamine Statement II: The sequence involves bromination, diazotization using $\\text{NaNO}_2 + \\text{HCl}$ at $0 - 5^\\circ\\text{C}$, and deamination/reduction using aqueous $\\text{H}_3\\text{PO}_2$, which correctly yields the desired meta-substituted product.\n\n**Final Answer:**\nBoth Statement I and Statement II are true. Option (A) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q55.webp",
       "options": [
         "(A) Both Statement I and Statement II are true",
         "(B) Both Statement I and Statement II are false",
@@ -1696,7 +1686,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q55.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q56",
@@ -1719,7 +1710,6 @@
       "explanation": "**Concept / Formula:**\nReduction with zinc dust and subsequent addition of hydrogen bromide across a double bond following Markovnikov's rule.\n\n**Step 1:**\nHeating the dibromo compound with $\\text{Zn}$ forms a cyclic alkene via debromination.\n\n**Step 2:**\nAddition of $\\text{HBr}$ across the newly formed double bond yields the stable bromo-substituted cycloalkane derivative following Markovnikov addition.\n\n**Final Answer:**\nOption (D) corresponds to the correct structure of major product (P).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q56.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1751,7 +1741,6 @@
       "explanation": "**Concept / Formula:**\nFrom the stoichiometry of the reaction $A \\rightarrow nB$, the change in concentration of $A$ and $B$ relates as $\\frac{-\\Delta [A]}{\\Delta t} = \\frac{1}{n} \\frac{\\Delta [B]}{\\Delta t}$.\n\n**Step 1:**\nFrom the graph at $t = 0$, $[A] = 0.05$ and $[B] = 0$.\nAt $t = 10$ min, $[A] = 0.04$ and $[B] = 0.01 \\times n$.\n\n**Step 2:**\nDecrease in $[A]$ in first 10 min $= 0.05 - 0.04 = 0.01$.\nTherefore, the increase in $[B]$ is $0.01 \\times n = 0.03$, which gives $n = 3$.\n\n**Final Answer:**\n(C) 3",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q57.webp",
       "options": [
         "(A) 4",
         "(B) 2",
@@ -1783,7 +1772,6 @@
       "explanation": "**Concept / Formula:**\nNernst equation for concentration cell: $E_{\\text{cell}} = -\\frac{0.059}{n} \\log \\left(\\frac{c_{\\text{anode}}}{c_{\\text{cathode}}}\\right)$. For $E_{\\text{cell}} > 0$, we require $c_{\\text{anode}} < c_{\\text{cathode}}$.\n\n**Step 1:**\nIf $c_1$ is at cathode and $c_2$ is at anode, then $c_{\\text{anode}} = c_2$ and $c_{\\text{cathode}} = c_1$.\n\n**Step 2:**\nFor positive cell potential, $c_{\\text{anode}} < c_{\\text{cathode}} \\implies c_2 < c_1$, which means $c_1 > c_2$.\n\n**Final Answer:**\n(D) If $c_1$ is present at cathode, then $c_1 > c_2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q58.webp",
       "options": [
         "(A) If $c_1$ is present at cathode, then $c_1 < c_2$.",
         "(B) If $c_1$ is present at anode, then $c_1 = c_2$.",
@@ -2032,7 +2020,6 @@
       "explanation": "**Concept / Formula:**\nCleavage of ethers with HI produces alkyl iodides, which convert to alcohols via aq. $\\text{NaOH}$. Alcohols giving yellow precipitate with $\\text{NaOI}$ must possess a $-\\text{CH(OH)}\\text{CH}_3$ group (secondary alcohol with methyl group or ethanol).\n\n**Step 1:**\nCheck option D's structure which cleaves to form respective alkyl iodides that upon hydrolysis yield alcohols capable of reacting with $\\text{NaOI}$ to form iodoform (yellow precipitate).\n\n**Step 2:**\nStructure D correctly satisfies all criteria.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q66.webp",
       "options": [
         "(A) Structure A",
         "(B) Structure B",
@@ -2041,7 +2028,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q66.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q67",
@@ -2064,7 +2052,6 @@
       "explanation": "**Concept / Formula:**\nHaloform reaction is given by compounds containing the $\\text{CH}_3-\\text{CO}-$ group or compounds that get oxidized to this group (like ethanol, isopropyl alcohol). $\\alpha,\\beta$-unsaturated methyl ketones also give a positive iodoform test.\n\n**Step 1:**\nStatement A: $\\text{NaOCl} + \\text{KI} \\rightarrow \\text{NaCl} + \\text{KOI}$. This is correct as sodium hypochlorite oxidizes iodide to hypoiodite.\n\n**Step 2:**\nStatement B: $\\text{KOI}$ is an oxidizing agent, not a reducing agent (Incorrect).\nStatement C: $\\text{CH}_3 - \\text{CH} = \\text{CH} - \\text{C}(=O) - \\text{CH}_3$ contains the methyl ketone group and gives the iodoform reaction (Correct).\nStatement D: Isopropyl alcohol gets oxidized to acetone and gives a positive iodoform test (Incorrect statement).\nStatement E: Methanoic acid does not contain the methyl carbonyl group and does not give the test (Incorrect statement).\n\n**Final Answer:**\nTherefore, statements A and C are only correct, making option (B) the right choice.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q67.webp",
       "options": [
         "(A) B, D & E Only",
         "(B) A & C Only",
@@ -2189,7 +2176,6 @@
       "explanation": "**Concept / Formula:**\nFriedel-Crafts acylation followed by intramolecular cyclization and dehydration yields the cyclic conjugated ketone (Q).\n\n**Step 1:**\nBenzene reacts with succinic anhydride derivative via Friedel-Crafts acylation to form intermediate (P).\n\n**Step 2:**\nTreatment with $\\text{aq. NaOH}$ and heating converts it into the cyclic $\\alpha,\\beta$-unsaturated ketone (Q).\n\n**Step 3:**\nMolecular mass of (Q) is calculated as $157$.\nPercentage of oxygen in (Q) = $\\frac{16}{157} \\times 100 = 10.19 \\% \\approx 10\\%$.\n\n**Final Answer:**\n10",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q71.webp",
       "natRange": {
         "min": 10.0,
         "max": 10.0

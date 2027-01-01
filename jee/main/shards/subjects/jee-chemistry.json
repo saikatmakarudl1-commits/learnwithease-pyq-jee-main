@@ -333,7 +333,6 @@
       "explanation": "**Concept / Formula:**\nProperties of transition metal oxides and oxidation states of manganese.\n\n**Step 1:** Analyze each statement:\n- Statement A: In $\\text{Mn}_2\\text{O}_7$, the oxidation state of $\\text{Mn}$ is $+7$, which is its highest oxidation state. (Correct)\n- Statement B: Oxygen stabilizes transition metals in higher oxidation states due to its high electronegativity and ability to form multiple $p\\pi-d\\pi$ bonds. (Correct)\n- Statement C: $\\text{Mn}_2\\text{O}_7$ is a covalent oxide (it is a green liquid at room temperature and volatile). (Incorrect)\n- Statement D: The structure of $\\text{Mn}_2\\text{O}_7$ has a $\\text{O}_3\\text{Mn}-\\text{O}-\\text{Mn}\\text{O}_3$ linkage containing one bridged oxygen atom. (Correct)\n\n**Final Answer:**\nStatements A, B, and D are correct, so the correct option is (D).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q51.webp",
       "options": [
         "(A) A, B, C and D",
         "(B) A, C and D Only",
@@ -365,7 +364,6 @@
       "explanation": "**Concept / Formula:**\nIdentification of standard named reactions and reagents in organic chemistry.\n\n**Step 1:**\n- A. $\\text{NH}_2-\\text{NH}_2, \\text{KOH}$ is used for Wolff-Kishner Reduction (III).\n- B. $\\text{Ag(NH}_3)_2\\text{OH}$ is Tollen's Reagent for Tollen's Test (I).\n- C. Alkaline $\\text{CuSO}_4$ with sodium potassium tartrate is Fehling's solution for Fehling's Test (IV).\n- D. $\\text{Zn-Hg}, \\text{HCl}$ is used for Clemmensen Reduction (II).\n\n**Final Answer:**\nOption (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q51.webp",
       "options": [
         "(A) A-III, B-I, C-IV, D-II",
         "(B) A-III, B-IV, C-I, D-II",
@@ -428,7 +426,6 @@
       "explanation": "**Concept / Formula:**\nSolutions showing positive deviation from Raoult's law exhibit higher vapor pressure than expected ideally, where $P_{\\text{CS}_2} > P^\\circ_{\\text{CS}_2} \\cdot X_{\\text{CS}_2}$.\n\n**Step 1:**\nA mixture of acetone and $\\text{CS}_2$ shows positive deviation from Raoult's law.\n\n**Step 2:**\nThe graph curves upward above the ideal straight line (Raoult's law line), corresponding to option D.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q51.webp",
       "options": [
         "(A)",
         "(B)",
@@ -522,7 +519,6 @@
       "explanation": "**Concept / Formula:**\nA secondary ($2^\\circ$) alcohol is a compound in which the hydroxyl group (-OH) is attached to a saturated carbon atom which is bonded to two other carbon atoms.\n\n**Step 1:** Analyze each structure:\nStructures II, IV, and V contain at least one secondary alcohol group.\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q51.webp",
       "options": [
         "Five",
         "Four",
@@ -585,7 +581,6 @@
       "explanation": "**Concept / Formula:** Stability of carbocations depends on hyperconjugation, inductive effect, and resonance.\n\n**Step 1:** Analyze the structures given in the options.\n\n**Step 2:** Statements A and C correctly represent stable carbocation arrangements.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q51.webp",
       "options": [
         "A and B only",
         "A and C only",
@@ -927,7 +922,6 @@
       "explanation": "**Concept / Formula:**\nIdentification of functional groups, chirality, and hybridization.\n\n**Step 1:** Evaluate Statement I:\nCompound $(X)$ contains a $-\\text{COOH}$ (carboxylic acid) group, which is acidic enough to react with $\\text{NaHCO}_3$ and evolve $\\text{CO}_2$ gas (dissolves). It also has two chiral carbon atoms marked with asterisks $(*)$. Thus, Statement I is true.\n\n**Step 2:** Evaluate Statement II:\nCompound $(Y)$ contains the structure $\\text{C}=\\text{C}=\\text{O}$ or similar cumulated system as shown. Let's analyze the hybridization of carbons in the given structure in the figure:\n- $\\text{C}$ with $\\text{sp}^3$, $\\text{sp}^3$, $\\text{sp}^2$, and $\\text{sp}$ hybridization respectively.\nThus, Statement II is also true.\n\n**Final Answer:**\nBoth Statement I and Statement II are true. Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q52.webp",
       "options": [
         "(A) Both Statement I and Statement II are false",
         "(B) Both Statement I and Statement II are true",
@@ -936,7 +930,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q52.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q52",
@@ -1021,7 +1016,6 @@
       "explanation": "**Concept / Formula:**\nDehydrohalogenation followed by hydroboration-oxidation and terminal oxidation.\n\n**Step 1:**\nTreating compound X with $\\text{NaOEt}$ causes dehydrobromination via an E2 mechanism to form an alkene.\n\n**Step 2:**\nHydroboration-oxidation ($\\text{B}_2\\text{H}_6 / \\text{H}_2\\text{O}_2$) converts the alkene into a terminal alcohol via anti-Markovnikov hydration.\n\n**Step 3:**\nOxidation of the terminal alcohol using Jones reagent ($\\text{CrO}_3 / \\text{H}^+$) yields the carboxylic acid (Y).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q52.webp",
       "options": [
         "(A) (i) $\\text{NaOEt}$ (ii) $\\text{B}_2\\text{H}_6 / \\text{H}_2\\text{O}_2$ (iii) Jones reagent",
         "(B) (i) $\\text{NaOH(aq)}$ (ii) Jones reagent (iii) $\\text{H}_3\\text{O}^+",
@@ -1084,7 +1078,6 @@
       "explanation": "**Concept / Formula:** Electron Donating Groups (EDG) increase stability of diazonium salts by dispersing positive charge, while Electron Withdrawing Groups (EWG) decrease stability.\n\n**Step 1:** Identify substituents: $-\\text{OCH}_3$ is $+M$ (EDG), unsubstituted is baseline, $-\\text{CN}$ and $-\\text{NO}_2$ are $-M$ (EWG).\n\n**Step 2:** Order of stability: $\\text{A} (+\\text{M}) > \\text{C} (\\text{unsubstituted}) > \\text{D} (-\\text{CN}) > \\text{B} (-\\text{NO}_2)$.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q52.webp",
       "options": [
         "(A) $\\text{A} > \\text{C} > \\text{D} > \\text{B}$",
         "(B) $\\text{C} > \\text{D} > \\text{B} > \\text{A}$",
@@ -1093,7 +1086,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q52.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q52",
@@ -1519,7 +1513,6 @@
       "explanation": "**Concept / Formula:**\nElectrophilic aromatic substitution, reduction of nitro group, diazotization, and Sandmeyer reaction.\n\n**Step 1:** First step is bromination of nitrobenzene with $\\text{Br}_2/\\text{FeBr}_3$, yielding $m$-bromonitrobenzene.\n\n**Step 2:** Reduction with $\\text{Sn}/\\text{HCl}$ converts the $-\\text{NO}_2$ group to $-\\text{NH}_2$ ($m$-bromoaniline).\n\n**Step 3:** $\\text{Br}_2/\\text{H}_2\\text{O}$ causes tribromination at ortho and para positions relative to the strongly activating $-\\text{NH}_2$ group, giving 2,4,6-tribromo-3-bromoaniline (total 4 Br atoms in the ring).\n\n**Step 4:** Diazotization using $\\text{NaNO}_2/\\text{HBr}$ converts $-\\text{NH}_2$ to $-\\text{N}_2^+ \\text{Br}^-$.\n\n**Step 5:** Sandmeyer reaction using $\\text{CuBr}/\\text{NaBr}$ replaces the diazonium group with $-\\text{Br}$.\n\n**Final Answer:**\nTotal number of bromine atoms in the final product $(P)$ is $5$. Option (B).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q53.webp",
       "options": [
         "(A) 1",
         "(B) 5",
@@ -1613,7 +1606,6 @@
       "explanation": "**Concept / Formula:**\nProperties of nickel dimethylglyoxime complex: $\\text{[Ni(dmg)_2]}$.\n\n**Step 1:**\n$\\text{[Ni(dmg)_2]}$ is a bright red coordination complex precipitate (Statement A is correct).\n\n**Step 2:**\nIt is a chelated coordination complex with very low water solubility (Statement B is incorrect).\n\n**Step 3:**\nNickel in $\\text{Ni}^{2+}$ has $3d^8$ configuration, forming a square planar complex with $dsp^2$ hybridization and zero unpaired electrons (Statement C is incorrect).\n\n**Step 4:**\nThe $\\text{N}-\\text{Ni}-\\text{N}$ bond angle is approximately $90^{\\circ}$ (Statement D is correct).\n\n**Step 5:**\nIt forms two five-membered chelate rings, not four (Statement E is incorrect).\n\n**Final Answer:**\nIncorrect statements are B, C, and E.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q53.webp",
       "options": [
         "(A) B, C and E Only",
         "(B) C and E Only",
@@ -1676,7 +1668,6 @@
       "explanation": "**Concept / Formula:** Compounds containing hemiacetal linkages or free aldehyde groups give positive Tollen's test.\n\n**Step 1:** Compound C is a hemiacetal which opens up in solution to reveal an aldehyde group.\n\n**Final Answer:** B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q53.webp",
       "options": [
         "(A) B",
         "(B) C",
@@ -1685,7 +1676,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q53.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q53",
@@ -2824,7 +2816,6 @@
       "explanation": "**Concept / Formula:**\nReactions of aromatic amines, diazotization, and reduction steps.\n\n**Step 1:**\nExamine Statement I: The multi-step conversion starting with $\\text{KMnO}_4 / \\text{H}^+$, followed by ammonia and Hofmann bromamide / reduction sequence correctly synthesizes the target diamine/amine derivative.\n\n**Step 2:**\nExamine Statement II: The sequence involves bromination, diazotization using $\\text{NaNO}_2 + \\text{HCl}$ at $0 - 5^\\circ\\text{C}$, and deamination/reduction using aqueous $\\text{H}_3\\text{PO}_2$, which correctly yields the desired meta-substituted product.\n\n**Final Answer:**\nBoth Statement I and Statement II are true. Option (A) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q55.webp",
       "options": [
         "(A) Both Statement I and Statement II are true",
         "(B) Both Statement I and Statement II are false",
@@ -2833,7 +2824,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q55.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q55",
@@ -2949,7 +2941,6 @@
       "explanation": "**Concept / Formula:** Halogenation of alkanes and aromatic rings.\n\n**Step 1:** Allylic/benzylic bromination with $\\text{Br}_2 / h\\nu$ occurs at the $sp^3$ carbon adjacent to the double bond or aromatic ring.\n\n**Step 2:** In option (C), methylcyclohexane reacts with $\\text{Br}_2 / h\\nu$, but the drawing incorrectly shows substitution on the ring double bond instead of free-radical substitution at the tertiary carbon or methyl group.\n\n**Final Answer:** C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q55.webp",
       "options": [
         "(A) Diazonium salt to bromobenzene using $\\text{Cu}_2\\text{Br}_2/\\text{HBr}$",
         "(B) Toluene to benzyl bromide using $\\text{Br}_2, h\\nu$",
@@ -2958,7 +2949,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q55.webp"
     },
     {
       "id": "JEE_2026_APR_02_S1_Q56",
@@ -3415,7 +3407,6 @@
       "explanation": "**Concept / Formula:**\nReduction with zinc dust and subsequent addition of hydrogen bromide across a double bond following Markovnikov's rule.\n\n**Step 1:**\nHeating the dibromo compound with $\\text{Zn}$ forms a cyclic alkene via debromination.\n\n**Step 2:**\nAddition of $\\text{HBr}$ across the newly formed double bond yields the stable bromo-substituted cycloalkane derivative following Markovnikov addition.\n\n**Final Answer:**\nOption (D) corresponds to the correct structure of major product (P).",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q56.webp",
       "options": [
         "(A)",
         "(B)",
@@ -3486,7 +3477,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q56.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S1_Q56",
@@ -3827,7 +3819,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_08_s2_q57.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S1_Q57",
@@ -3943,7 +3936,6 @@
       "explanation": "**Concept / Formula:** Elimination of vicinal dibromides using strong base followed by alkylation of alkynide ion.\n\n**Step 1:** Dehydrohalogenation of the dibromide with $2\\text{NaNH}_2$ yields an alkyne (terminal alkyne with a $-\\text{C}\\equiv\\text{C}-\\text{H}$ group).\n\n**Step 2:** Deprotonation by $\\text{NaNH}_2$ gives a sodium alkynide, which undergoes $\\text{S}_N2$ nucleophilic substitution with 2-bromopropane (isopropyl bromide) to form 2-methylhex-3-yne.\n\n**Final Answer:** (B) 2-methylhex-3-yne",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q57.webp",
       "options": [
         "(A) 5-methylhex-2-yne",
         "(B) 2-methylhex-3-yne",
@@ -4006,7 +3998,6 @@
       "explanation": "**Concept / Formula:**\nFrom the stoichiometry of the reaction $A \\rightarrow nB$, the change in concentration of $A$ and $B$ relates as $\\frac{-\\Delta [A]}{\\Delta t} = \\frac{1}{n} \\frac{\\Delta [B]}{\\Delta t}$.\n\n**Step 1:**\nFrom the graph at $t = 0$, $[A] = 0.05$ and $[B] = 0$.\nAt $t = 10$ min, $[A] = 0.04$ and $[B] = 0.01 \\times n$.\n\n**Step 2:**\nDecrease in $[A]$ in first 10 min $= 0.05 - 0.04 = 0.01$.\nTherefore, the increase in $[B]$ is $0.01 \\times n = 0.03$, which gives $n = 3$.\n\n**Final Answer:**\n(C) 3",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q57.webp",
       "options": [
         "(A) 4",
         "(B) 2",
@@ -4100,7 +4091,6 @@
       "explanation": "**Concept / Formula:**\nFunctional group tests: 2,4-DNP test for carbonyl compounds; Tollens' test for aldehydes; iodoform test for methyl ketones/secondary alcohols with $CH_3-CH(OH)$ group.\n\n**Step 1:**\n- A is true: Q, R, and S contain carbonyl groups (aldehydes/ketones) so they give 2,4-DNP precipitate.\n- C is true: Q and R have aromatic rings, hence give a sooty flame.\n- E is true: Q is an aldehyde, so it alone reduces Tollens' reagent to deposit silver.\n\n**Final Answer:**\n(B) A, C and E only",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q57.webp",
       "options": [
         "(A) C and E only",
         "(B) A, C and E only",
@@ -4109,7 +4099,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q57.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q57",
@@ -4597,7 +4588,6 @@
       "explanation": "**Concept / Formula:**\nNernst equation for concentration cell: $E_{\\text{cell}} = -\\frac{0.059}{n} \\log \\left(\\frac{c_{\\text{anode}}}{c_{\\text{cathode}}}\\right)$. For $E_{\\text{cell}} > 0$, we require $c_{\\text{anode}} < c_{\\text{cathode}}$.\n\n**Step 1:**\nIf $c_1$ is at cathode and $c_2$ is at anode, then $c_{\\text{anode}} = c_2$ and $c_{\\text{cathode}} = c_1$.\n\n**Step 2:**\nFor positive cell potential, $c_{\\text{anode}} < c_{\\text{cathode}} \\implies c_2 < c_1$, which means $c_1 > c_2$.\n\n**Final Answer:**\n(D) If $c_1$ is present at cathode, then $c_1 > c_2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q58.webp",
       "options": [
         "(A) If $c_1$ is present at cathode, then $c_1 < c_2$.",
         "(B) If $c_1$ is present at anode, then $c_1 = c_2$.",
@@ -4691,7 +4681,6 @@
       "explanation": "**Concept / Formula:**\nGem-dihalide or vicinal dihalide elimination gives alkynes, which trimerize to form aromatic compounds.\n\n**Step 1:**\n- Compound $X$ ($C_3H_6Cl_2$) on treatment with excess $NaNH_2$ undergoes dehydrohalogenation to form propyne ($Y$).\n- Propyne on passing through red hot iron tube undergoes cyclic trimerization to form mesitylene ($1,3,5$-trimethylbenzene) as compound $Z$.\n- Mesitylene hydrated gives a ketone which contains a methyl ketone group, giving a positive iodoform (yellow ppt with $NaOI$) test. Thus Statement I is true.\n\n**Final Answer:**\n(B) Statement I is true but Statement II is false",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q58.webp",
       "options": [
         "(A) Statement I is false but Statement II is true",
         "(B) Statement I is true but Statement II is false",
@@ -4700,7 +4689,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q58.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q58",
@@ -5157,7 +5147,6 @@
       "explanation": "**Concept / Formula:**\nLewis dot structures, lone pairs counting, and VSEPR theory for bond angles.\n\n**Step 1:**\nCalculate the total number of non-bonding electrons (lone pairs) on all atoms in each molecule:\n- $\\text{NF}_3$: Central atom N has 1 lone pair, and each of the 3 fluorine atoms has 3 lone pairs $\\rightarrow$ Total lone pairs = $1 + 3\\times3 = 10$ lone pairs (maximum among the given choices).\n\n**Step 2:**\nDetermine hybridization and bond angle for $\\text{NF}_3$:\n$\\text{NF}_3$ is $\\text{sp}^3$ hybridized with one lone pair on nitrogen, giving a pyramidal geometry with a bond angle approximately $102^\\circ$.\n\n**Final Answer:**\nOption (A) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q59.webp",
       "options": [
         "(A) $102^\\circ$",
         "(B) $116^\\circ$",
@@ -5220,7 +5209,6 @@
       "explanation": "**Concept / Formula:**\nVSEPR theory and hybridization determine molecular shapes based on steric number (bond pairs + lone pairs).\n\n**Step 1:**\n- $IF_3$: Steric number = 3 bond pairs + 2 lone pairs = 5 ($sp^3d$, T-shaped). Correct.\n- $IF_5$: Steric number = 5 bond pairs + 1 lone pair = 6 ($sp^3d^2$, Square pyramidal). Correct.\n- $IF_7$: Steric number = 7 bond pairs + 0 lone pairs = 7 ($sp^3d^3$, Pentagonal bipyramidal). Correct.\n- $ClO_4^-$: Steric number = 4 bond pairs + 0 lone pairs = 4 ($sp^3$, Tetrahedral, NOT square planar). Incorrect.\n\n**Step 2:**\nThus, combinations A, B, and C are correct.\n\n**Final Answer:**\n(C) A, B and C Only",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q59.webp",
       "options": [
         "(A) A and B Only",
         "(B) B, C and D Only",
@@ -5841,7 +5829,6 @@
       "explanation": "**Concept / Formula:** Conformational analysis of n-butane involving eclipsed and staggered conformations.\n\n**Step 1:** Fully eclipsed conformation (X) has maximum steric and torsional strain making it the least stable, while anti conformation (Y) is the most stable.\n\n**Step 2:** As the dihedral angle increases from the fully eclipsed form, torsional strain decreases, confirming both statements are correct.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s2_q60.webp",
       "options": [
         "(A) Statement I is false but Statement II is true",
         "(B) Both Statement I and Statement II are true",
@@ -6253,7 +6240,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q61.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q61",
@@ -6276,7 +6264,6 @@
       "explanation": "**Concept / Formula:**\nRate of $S_N1$ reaction $\\propto$ Stability of carbocation formed.\n\n**Step 1:** Bridgehead carbocations (I and II) are extremely unstable due to Bredt's rule (inability to attain planar $sp^2$ geometry at the bridgehead position). Between I and II, structure I has more $+\\text{I}$ effect alkyl substitution stabilizing the bridgehead slightly more than II, so rate of II < I.\n\n**Step 2:** Tertiary butyl bromide (III) forms a stable tertiary carbocation. Triphenylmethyl bromide (IV) forms a triaryl-stabilized carbocation which is exceptionally stable due to extensive resonance.\n\n**Final Answer:**\n$\\text{II} < \\text{I} < \\text{III} < \\text{IV}$\nCorrect Option: B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q61.webp",
       "options": [
         "(A) $\\text{I} < \\text{II} < \\text{III} < \\text{IV}$",
         "(B) $\\text{II} < \\text{I} < \\text{III} < \\text{IV}$",
@@ -6285,7 +6272,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q61.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q61",
@@ -6308,7 +6296,6 @@
       "explanation": "**Concept / Formula:** IUPAC nomenclature rules for esters.\n\n**Step 1:** Identify the alkyl group attached to oxygen (propyl group).\n\n**Step 2:** Identify the principal functional group (ester) and number the acyl chain starting from the carbonyl carbon as C-1.\n- Substituents: bromo at C-2, methyl at C-5.\n- Chain length: 7 carbons (heptanoate).\n\n**Step 3:** Combine name: propyl 2-bromo-5-methylheptanoate.\n\n**Final Answer:** (D) n-propyl-2-bromo-5-methylheptanoate",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q61.webp",
       "options": [
         "(A) 2-bromo-5-methylhexylpropanoate",
         "(B) 2-bromo-5-methylpropanoate",
@@ -6402,7 +6389,6 @@
       "explanation": "**Concept / Formula:**\n- Resonance effect in vinyl halides imparts partial double bond character to the $C-Cl$ bond, making it stronger and harder to cleave.\n- $S_N1$ hydrolysis of a chiral alkyl halide yields a racemic mixture, which is optically inactive.\n\n**Step 1:**\nIn $CH_2=CH-Cl$, due to resonance: $\\ddot{Cl}-CH=CH_2 \\leftrightarrow \\overset{\\oplus}{Cl}=CH-\\bar{C}H_2$, the $C-Cl$ bond acquires partial double bond character and is shorter and stronger than the pure single bond in $CH_3-CH_2-Cl$. Thus, Statement I is true.\n\n**Step 2:**\nHydrolysis of the optically active tertiary/chiral chloride via $S_N1$ mechanism proceeds through a planar carbocation intermediate, leading to racemization (formation of a racemic mixture). A racemic mixture is optically inactive and cannot rotate PPL. Thus, Statement II is false.\n\n**Final Answer:**\n(B) Statement I is true but Statement II is false",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q61.webp",
       "options": [
         "(A) Both Statement I and Statement II are true",
         "(B) Statement I is true but Statement II is false",
@@ -6496,7 +6482,6 @@
       "explanation": "**Concept / Formula:** Non-reducing sugars have both anomeric carbons involved in glycosidic linkages (e.g., sucrose).\n\n**Step 1:** Examine the options for disaccharide linkages.\n\n**Step 2:** Structure (D) represents a linkage between two anomeric carbons, making it a non-reducing sugar.\n\n**Final Answer:** D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q61.webp",
       "options": [
         "(A)",
         "(B)",
@@ -6536,7 +6521,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s1_q62.webp"
     },
     {
       "id": "JEE_2026_APR_02_S2_Q62",
@@ -6869,7 +6855,6 @@
       "explanation": "**Concept / Formula:**\n$\\text{Formal Charge} = \\text{Valence electrons} - \\text{Non-bonding electrons} - \\frac{1}{2}(\\text{Bonding electrons})$\n\n**Step 1:** Atom (1): Oxygen attached to $\\text{H}$. Valence = 6, non-bonding = 4, bonding = 4. Formal charge = $6 - 4 - \\frac{4}{2} = 0$.\n\n**Step 2:** Atom (2): Central Nitrogen. Valence = 5, non-bonding = 0, bonding = 8. Formal charge = $5 - 0 - \\frac{8}{2} = +1$.\n\n**Step 3:** Atom (3): Double-bonded Oxygen. Valence = 6, non-bonding = 4, bonding = 4. Formal charge = $6 - 4 - \\frac{4}{2} = 0$.\n\n**Step 4:** Atom (4): Single-bonded Oxygen (with negative charge). Valence = 6, non-bonding = 6, bonding = 2. Formal charge = $6 - 6 - \\frac{2}{2} = -1$.\n\n**Final Answer:**\n$0, +1, 0, -1$\nCorrect Option: B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q62.webp",
       "options": [
         "(A) $+1, 0, 0, -1$",
         "(B) $0, +1, 0, -1$",
@@ -6901,7 +6886,6 @@
       "explanation": "**Concept / Formula:** Chemical reactions of D-glucose.\n\n**Step 1:** Match each reagent with its product:\n- Hydroxylamine (A) forms Glucoxime (IV).\n- $\\text{Br}_2$ water (B) oxidizes aldehyde to carboxylic acid, forming Gluconic acid (I).\n- Excess acetic anhydride (C) acetylates all hydroxyl groups to form Glucose pentaacetate (II).\n- Concentrated $\\text{HNO}_3$ (D) oxidizes both ends to form Saccharic acid (icarboxylic acid) (III).\n\n**Step 2:** Matching: A-IV, B-I, C-II, D-III.\n\n**Final Answer:** (B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q62.webp",
       "options": [
         "(A) A-IV, B-III, C-II, D-I",
         "(B) A-IV, B-I, C-II, D-III",
@@ -7158,7 +7142,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s2_q63.webp"
     },
     {
       "id": "JEE_2026_APR_04_S1_Q63",
@@ -7344,7 +7329,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_06_s2_q63.webp"
     },
     {
       "id": "JEE_2026_APR_08_S2_Q63",
@@ -7375,7 +7361,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_08_s2_q63.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S1_Q63",
@@ -7584,7 +7571,6 @@
       "explanation": "**Concept / Formula:**\n- Overall reaction $A \\rightarrow D$ is endothermic, meaning $E_{product} > E_{reactant}$ ($E_D > E_A$).\n- Each elementary step has its own activation energy barrier and transition state.\n\n**Step 1:**\nAnalyze enthalpy changes:\n- $A \\rightarrow B$: $\\Delta H = +ve \\implies E_B > E_A$\n- $B \\rightarrow C$: $\\Delta H = -ve \\implies E_C < E_B$\n- $C \\rightarrow D$: $\\Delta H = -ve \\implies E_D < E_C$\nOverall $\\Delta H = (+ve) + (-ve) + (-ve) = +ve$ (net endothermic, so energy of D is higher than A).\n\n**Step 2:**\nMatching with potential energy diagrams, option (C) correctly depicts three successive peaks with $E_D > E_A$.\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q63.webp",
       "options": [
         "(A)",
         "(B)",
@@ -7678,7 +7664,6 @@
       "explanation": "**Concept / Formula:** Amine reactions with $\\text{HNO}_2$ and Iodoform test.\n\n**Step 1:** Empirical formula calculation based on percentages yields $\\text{C}_3\\text{H}_9\\text{N}$ (isopropylamine or propylamine).\n\n**Step 2:** Since compound '$Z$' responds to the iodoform test, '$Y$' must be a secondary alcohol or a methyl secondary alcohol precursor, meaning '$X$' is isopropylamine $(\\text{CH}_3)_2\\text{CHNH}_2$.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q63.webp",
       "options": [
         "(A) $(\\text{CH}_3)_2\\text{CH}-\\text{NH}_2$",
         "(B) $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{NH}_2$",
@@ -7842,7 +7827,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s1_q64.webp"
     },
     {
       "id": "JEE_2026_APR_05_S2_Q64",
@@ -8113,7 +8099,6 @@
       "explanation": "**Concept / Formula:**\nElectrophilic aromatic substitution and activating/deactivating groups.\n\n**Step 1:**\n- Methoxybenzene ($\\mathrm{Ph-OMe}$) contains an electron-donating group ($+\\mathrm{M}$), which strongly activates the benzene ring towards electrophilic attack.\n- Chlorobenzene ($\\mathrm{Ph-Cl}$) contains a weakly deactivating halogen group ($-I > +\\mathrm{M}$).\n- Nitrobenzene ($\\mathrm{Ph-NO_2}$) contains a strongly deactivating group ($-\\mathrm{M}$, $-\\mathrm{I}$). \n\n**Step 2:**\nReactivity order towards electrophilic aromatic substitution (nitration): \nMethoxybenzene (c) > Chlorobenzene (a) > Nitrobenzene (b).\nThus, in increasing order: $b < a < c$.\n\n**Final Answer:**\n(C)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q64.webp",
       "options": [
         "(A) $b < c < a$",
         "(B) $c < b < a$",
@@ -8176,7 +8161,6 @@
       "explanation": "**Concept / Formula:**\nAlkene stability is determined by hyperconjugation (number of $\\alpha$-hydrogens) and steric hindrance (trans is more stable than cis).\n\n**Step 1:**\nCount $\\alpha$-hydrogens and inspect substitution:\n- I (Tetrasubstituted): 12 $\\alpha$-H $\\rightarrow$ Most stable.\n- III (Trans-disubstituted): 6 $\\alpha$-H (trans isomer).\n- II (Trisubstituted): 9 $\\alpha$-H (Wait, let's verify standard stability order: Tetrasubstituted > Trisubstituted > trans-disubstituted > cis-disubstituted).\nLet's re-verify from options: (C) I > III > II > IV.\n\n**Step 2:**\nStability order:\nTetrasubstituted (I) > Trisubstituted (II) > Trans-disubstituted (III) > Cis-disubstituted (IV) -> wait, standard hyperconjugation order gives I > II > III > IV, but trans is more stable than cis. Here III has trans and IV has cis, hence III > IV.\n\n**Final Answer:**\n(C) I > III > II > IV",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q64.webp",
       "options": [
         "(A) III > II > I > IV",
         "(B) I > III > IV > II",
@@ -8236,7 +8220,6 @@
       "explanation": "**Concept / Formula:** Structure identification of amino acid side chains and peptide sequencing from N-terminus to C-terminus.\n\n**Step 1:** Analyze the side chains in the given peptide structure: Threonine (essential amino acid), Serine, Aspartic acid, Glycine, and Alanine.\n\n**Step 2:** Matching the sequence from the N-terminal to C-terminal yields Thr-Ser-Asp-Gly-Ala.\n\n**Final Answer:** A",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q64.webp",
       "options": [
         "(A) 1",
         "(B) 2",
@@ -8245,7 +8228,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q64.webp"
     },
     {
       "id": "JEE_2026_JAN_28_S2_Q64",
@@ -8431,7 +8415,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_05_s1_q65.webp"
     },
     {
       "id": "JEE_2026_APR_05_S2_Q65",
@@ -8702,7 +8687,6 @@
       "explanation": "**Concept / Formula:**\nAmide formation, Hofmann bromamide degradation, and Carbylamine reaction.\n\n**Step 1:**\nWorking backwards from the final product (cyclohexyl isocyanide / cyanide derivative):\nThe final conversion involves Hofmann bromamide degradation ($\\mathrm{KOH/Br_2}$), which converts an amide to a primary amine with one carbon less, followed by carbylamine test to give an isocyanide.\n\n**Step 2:**\nTracing back through the reaction sequence:\n- Starting with Cyclohexanecarboxylic acid ($P$):\n  - Reaction with $\\mathrm{NH_3}$ followed by heating gives cyclohexanecarboxamide ($Q$).\n  - Hofmann bromamide degradation gives cyclohexylamine.\n  - Reaction with $\\mathrm{CHCl_3}$ and alcoholic $\\mathrm{KOH}$ gives cyclohexyl isocyanide.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q65.webp",
       "options": [
         "(A) Cyclohexanecarboxamide",
         "(B) Ethylcyclohexane",
@@ -8765,7 +8749,6 @@
       "explanation": "**Concept / Formula:**\n- Reaction of phenols with active metals like Na produces sodium phenoxide and hydrogen gas ($H_2$).\n- Reaction of carboxylic acids with $NaHCO_3$ produces sodium carboxylate and carbon dioxide gas ($CO_2$).\n\n**Step 1:**\nIdentify gas (x):\n$2C_6H_5OH + 2Na \\rightarrow 2C_6H_5ONa + H_2\\uparrow$ ($x = H_2$, molar mass = $2 \\text{ g/mol}$). Wait, let's check molar mass calculation: $H_2 = 2$.\n\n**Step 2:**\nIdentify gas (y):\n$C_6H_5COOH + NaHCO_3 \\rightarrow C_6H_5COONa + H_2O + CO_2\\uparrow$ ($y = CO_2$, molar mass = $44 \\text{ g/mol}$). Wait, official key gives D (46), which corresponds to $2 + 44 = 46$.\n\n**Final Answer:**\n(D) 46",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q65.webp",
       "options": [
         "(A) 88",
         "(B) 160",
@@ -9146,7 +9129,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_08_s2_q66.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S1_Q66",
@@ -9231,7 +9215,6 @@
       "explanation": "**Concept / Formula:**\nHofmann bromamide degradation, diazotization, nitrile hydrolysis, and aromatic oxidation reactions.\n\n**Step 1:** Compound 'A' has molecular formula $\\text{C}_8\\text{H}_9\\text{ON}$ and is neutral, indicating it is an amide (likely a methylbenzamide derivative).\n\n**Step 2:** Treatment with $\\text{Br}_2 / \\text{OH}^-$ converts the amide 'A' to a primary amine 'B' via Hofmann bromamide degradation. Amine 'B' undergoes diazotization to form diazonium salt 'C', which with $\\text{CuCN}$ yields nitrile 'D'.\n\n**Step 3:** Hydrolysis of 'D' gives the carboxylic acid 'E', which on oxidation with $\\text{KMnO}_4$ gives terephthalic acid or a symmetrical dicarboxylic acid 'F' containing two different types of hydrogen atoms. Tracing back gives $p$-toluamide or related structures, matching option (C).\n\n**Final Answer:**\nStructure C\nCorrect Option: C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q66.webp",
       "options": [
         "(A) Structure A",
         "(B) Structure B",
@@ -9294,7 +9277,6 @@
       "explanation": "**Concept / Formula:**\nCompounds containing a hemiacetal group (having an anomeric $-\\text{OH}$) show mutarotation and reduce Tollen's reagent. Compounds containing an acetal group (having an anomeric $-\\text{OR}$ or glycosidic linkage without free $-\\text{OH}$) do not reduce Tollen's reagent.\n\n**Step 1:** Analyze structures A and D for the presence of a free anomeric $-\\text{OH}$ group attached to the carbon adjacent to ring oxygen (hemiacetal linkage).\n\n**Step 2:** Analyze structures B and C. In compound (B), the anomeric carbon has an $-\\text{OCH}_3$ group (acetal). In compound (C), it is also an acetal linkage without a free $-\\text{OH}$. Therefore, B and C are acetals.\n\n**Final Answer:**\nCompounds in option (B) and (C) are acetals (i.e. not having anomeric $-\\text{OH}$). Hence they do not give Tollen's test.\n\nCorrect Option: C",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q66.webp",
       "options": [
         "(A) B and D",
         "(B) A and D",
@@ -9326,7 +9308,6 @@
       "explanation": "**Concept / Formula:**\nCleavage of ethers with HI produces alkyl iodides, which convert to alcohols via aq. $\\text{NaOH}$. Alcohols giving yellow precipitate with $\\text{NaOI}$ must possess a $-\\text{CH(OH)}\\text{CH}_3$ group (secondary alcohol with methyl group or ethanol).\n\n**Step 1:**\nCheck option D's structure which cleaves to form respective alkyl iodides that upon hydrolysis yield alcohols capable of reacting with $\\text{NaOI}$ to form iodoform (yellow precipitate).\n\n**Step 2:**\nStructure D correctly satisfies all criteria.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q66.webp",
       "options": [
         "(A) Structure A",
         "(B) Structure B",
@@ -9335,7 +9316,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q66.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S1_Q66",
@@ -9366,7 +9348,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_24_s1_q66.webp"
     },
     {
       "id": "JEE_2026_JAN_24_S2_Q66",
@@ -9521,7 +9504,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_02_s2_q67.webp"
     },
     {
       "id": "JEE_2026_APR_04_S1_Q67",
@@ -9552,7 +9536,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s1_q67.webp"
     },
     {
       "id": "JEE_2026_APR_04_S2_Q67",
@@ -9792,7 +9777,6 @@
       "explanation": "**Concept / Formula:**\nFor a Daniell cell, the cell reaction is:\n$$\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\rightleftharpoons \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$$\nAccording to the Nernst equation, the cell potential is given by:\n$$E_{\\text{cell}} = E_{\\text{cell}}^0 - \\frac{0.0591}{n} \\log \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$$\nAs the cell operates in a closed circuit, the concentration of $\\text{Zn}^{2+}$ increases while the concentration of $\\text{Cu}^{2+}$ decreases with time. Consequently, the reaction quotient $Q = \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$ increases continuously with time, leading to a continuous decrease in $E_{\\text{cell}}$ until equilibrium is reached ($E_{\\text{cell}} = 0$).\n\n**Step 1:** Analyze the variation of $E_{\\text{cell}}$ with time in a closed circuit.\nSince $E_{\\text{cell}}$ decreases monotonically as time increases until it reaches zero (or approaches the standard curve profile for discharge), the correct plot shows a downward curve or a linear decrease of $E_{\\text{cell}}$ vs time.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q67.webp",
       "options": [
         "(A)",
         "(B)",
@@ -9801,7 +9785,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q67.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q67",
@@ -9917,7 +9902,6 @@
       "explanation": "**Concept / Formula:**\nHaloform reaction is given by compounds containing the $\\text{CH}_3-\\text{CO}-$ group or compounds that get oxidized to this group (like ethanol, isopropyl alcohol). $\\alpha,\\beta$-unsaturated methyl ketones also give a positive iodoform test.\n\n**Step 1:**\nStatement A: $\\text{NaOCl} + \\text{KI} \\rightarrow \\text{NaCl} + \\text{KOI}$. This is correct as sodium hypochlorite oxidizes iodide to hypoiodite.\n\n**Step 2:**\nStatement B: $\\text{KOI}$ is an oxidizing agent, not a reducing agent (Incorrect).\nStatement C: $\\text{CH}_3 - \\text{CH} = \\text{CH} - \\text{C}(=O) - \\text{CH}_3$ contains the methyl ketone group and gives the iodoform reaction (Correct).\nStatement D: Isopropyl alcohol gets oxidized to acetone and gives a positive iodoform test (Incorrect statement).\nStatement E: Methanoic acid does not contain the methyl carbonyl group and does not give the test (Incorrect statement).\n\n**Final Answer:**\nTherefore, statements A and C are only correct, making option (B) the right choice.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q67.webp",
       "options": [
         "(A) B, D & E Only",
         "(B) A & C Only",
@@ -10391,7 +10375,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_22_s1_q68.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S2_Q68",
@@ -10569,7 +10554,6 @@
       "explanation": "**Concept / Formula:**\nElectrophilic substitution of bromobenzene with nitrating mixture yields a mixture of ortho- and para-nitrobromobenzene ($B$ and $C$).\n\n**Step 1:**\nBromobenzene undergoes nitration to give a mixture of 1-bromo-2-nitrobenzene (ortho) and 1-bromo-4-nitrobenzene (para).\n\n**Step 2:**\nSince these are liquid/solid isomers with close boiling points, fractional distillation is used to separate them due to their difference in boiling points.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q68.webp",
       "options": [
         "(A) sublimation",
         "(B) steam distillation",
@@ -11035,7 +11019,6 @@
       "explanation": "**Concept / Formula:**\nCatalytic hydrogenation of alkynes using $\\text{Pd/C}$ (Lindlar's catalyst) yields *cis*-alkene (X), whereas reduction using $\\text{Na/liq. NH}_3$ (Birch reduction) yields *trans*-alkene (Y).\n\n**Step 1:** Identify products $X$ and $Y$:\n- $X$ = *cis*-But-2-ene\n- $Y$ = *trans*-But-2-ene\n\n**Step 2:** Evaluate statements:\n- A: $X$ and $Y$ are stereoisomers (Geometrical isomers). [Correct statement]\n- B: Dipole moment of *cis*-but-2-ene ($X$) is not zero (it has a resultant dipole moment). Thus, statement B is incorrect.\n- C: Boiling point of *cis*-isomer ($X$) is generally higher than *trans*-isomer ($Y$) due to higher polarity. [Correct statement]\n- D: Both *cis* and *trans*-but-2-ene upon ozonolysis ($\\text{O}_3 / \\text{Zn}, \\text{H}_2\\text{O}$) give the exact same product, i.e., $2\\text{ moles of acetaldehyde}$. Thus, statement D is incorrect.\n\n**Final Answer:**\nThe incorrect statements are B and D.\n\nCorrect Option: B",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q69.webp",
       "options": [
         "(A) B and C only",
         "(B) B and D only",
@@ -11532,7 +11515,6 @@
       "explanation": "**Concept / Formula:**\nThis is an $\\text{S}_N1$ reaction with $\\text{KCN}$ (in polar medium forming carbocation intermediate).\nRate of $\\text{S}_N1$ reaction $\\propto$ stability of carbocation $\\propto$ +M/-I groups releasing electrons to the carbocation center.\n\n**Step 1:** $-\\text{NH}_2$ has a strong $+M$ effect, stabilizing the carbocation best.\n\n**Step 2:** $-\\text{OH}$ also has $+M$ effect.\n\n**Step 3:** $-\\text{NO}_2$ has $-M/-I$ effect which destabilizes the carbocation, more so at the para position compared to meta position.\n\n**Final Answer:** (A)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q70.webp",
       "options": [
         "(A) $b > a > d > c$",
         "(B) $a > b > c > d$",
@@ -11541,7 +11523,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s2_q70.webp"
     },
     {
       "id": "JEE_2026_JAN_22_S1_Q70",
@@ -11595,7 +11578,6 @@
       "explanation": "**Concept / Formula:**\nMolecular dipole moment depends on polar bonds and molecular geometry. Lone pairs on the central atom contribute significantly.\n\n**Step 1:**\nDipole moments of given molecules:\n- $\\text{H}_2\\text{S} = 0.95\\text{ D}$\n- $\\text{H}_2\\text{O} = 1.85\\text{ D}$\n- $\\text{NF}_3 = 0.23\\text{ D}$ (Minimum)\n- $\\text{NH}_3 = 1.47\\text{ D}$\nThus, $X = \\text{NF}_3$.\n\n**Step 2:**\nIn $\\text{NF}_3$, the central atom is Nitrogen ($\\text{N}$), which has 5 valence electrons and forms 3 single bonds with fluorine, leaving 1 lone pair on the nitrogen atom.\n\n**Final Answer:**\n(D)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q70.webp",
       "options": [
         "(A) 0",
         "(B) 3",
@@ -11627,7 +11609,6 @@
       "explanation": "**Concept / Formula:**\nStoichiometry and multi-step organic conversion involving reduction of nitro group, acetylation to protect/moderate amino group, bromination, and mass calculation using molar masses.\n\n**Step 1:** Trace the reactions starting from 4-nitrotoluene (molar mass = $137\\text{ g/mol}$):\n- $\\text{Sn/HCl}$ reduces $-\\text{NO}_2$ to $-\\text{NH}_2$ forming $p$-toluidine (A).\n- Reaction with acetic anhydride $((\\text{H}_3\\text{CCO})_2\\text{O})$ converts $p$-toluidine to $4$-acetotoluide (acetanilide derivative).\n- Bromination with $\\text{Br}_2 /\\text{AcOH}$ introduces a bromine atom ortho to the $-\\text{NHCOCH}_3$ group.\n\n**Step 2:** Calculate molar mass of final product $B$ (2-bromo-4-methylacetanilide):\n$$\\text{Molecular formula of } B = \\text{C}_9\\text{H}_{10}\\text{BrNO}\n$$\n$$\\text{Molar mass of } B = (9 \\times 12) + (10 \\times 1) + 80 + 14 + 16 = 108 + 10 + 80 + 14 + 16 = 228\\text{ g/mol}\n$$\n\n**Step 3:** Calculate mass of $B$ produced:\nSince 1 mole of 4-nitrotoluene yields 1 mole of $B$:\n$$\\text{Moles of 4-nitrotoluene} = \\frac{137\\text{ mg}}{137\\text{ g/mol}} = 1\\text{ mmol}\n$$\n$$\\text{Mass of } B = 1\\text{ mmol} \\times 228\\text{ g/mol} = 228\\text{ mg}\n$$\n\n**Final Answer:**\n$228\\text{ mg}$\n\nCorrect Option: D",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q70.webp",
       "options": [
         "(A) 301",
         "(B) 146",
@@ -11752,7 +11733,6 @@
       "explanation": "**Concept / Formula:**\nA radial node or spherical node occurs where the radial probability density and the wave function $\\psi_{2s}(x)$ equal zero.\n\n**Step 1:**\nIn Figure 2, the wave function curve crosses the horizontal axis ($x$-axis) at point B, indicating that $\\psi = 0$ at this location.\n\n**Step 2:**\nThis zero-crossing point corresponds to the spherical nodal surface shown in Figure 1 where the electron probability density is zero.\n\n**Final Answer:**\n(B)",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s1_q70.webp",
       "options": [
         "(A) A",
         "(B) B",
@@ -12151,7 +12131,6 @@
       "explanation": "**Concept / Formula:**\nMixed oxides are combinations of two different oxides of the same metal (typically in different oxidation states).\n\n**Step 1:**\nIdentify mixed oxides from the given list:\n- $\\text{Mn}_3\\text{O}_4$ ($\\text{MnO}\\cdot\\text{Mn}_2\\text{O}_3$)\n- $\\text{Fe}_3\\text{O}_4$ ($\\text{FeO}\\cdot\\text{Fe}_2\\text{O}_3$)\n- $\\text{Co}_3\\text{O}_4$ ($\\text{CoO}\\cdot\\text{Co}_2\\text{O}_3$)\n\n**Step 2:**\nTotal number of mixed oxides = 3.\n\n**Final Answer:**\n3",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q71.webp",
       "natRange": {
         "min": 3.0,
         "max": 3.0
@@ -12208,7 +12187,6 @@
       "explanation": "**Concept / Formula:**\nFriedel-Crafts acylation followed by intramolecular cyclization and dehydration yields the cyclic conjugated ketone (Q).\n\n**Step 1:**\nBenzene reacts with succinic anhydride derivative via Friedel-Crafts acylation to form intermediate (P).\n\n**Step 2:**\nTreatment with $\\text{aq. NaOH}$ and heating converts it into the cyclic $\\alpha,\\beta$-unsaturated ketone (Q).\n\n**Step 3:**\nMolecular mass of (Q) is calculated as $157$.\nPercentage of oxygen in (Q) = $\\frac{16}{157} \\times 100 = 10.19 \\% \\approx 10\\%$.\n\n**Final Answer:**\n10",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s2_q71.webp",
       "natRange": {
         "min": 10.0,
         "max": 10.0
@@ -12321,13 +12299,13 @@
       "explanation": "**Concept / Formula:** de Broglie wavelength formula: $\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}} = \\frac{h}{\\sqrt{2mqV}}$.\n\n**Step 1:** For particles accelerated through the same potential difference $V$, the wavelength is inversely proportional to the square root of the product of mass and charge:\n$$\\lambda \\propto \\frac{1}{\\sqrt{mq}}$$\n\n**Step 2:** Taking the ratio for two particles assuming equal charges ($q_1 = q_2$):\n$$\\frac{\\lambda_1}{\\lambda_2} = \\sqrt{\\frac{m_2}{m_1}} = \\sqrt{\\frac{4}{1}} = 2$$\n\n**Step 3:** Since $\\lambda_1 = x \\lambda_2$, we obtain $x = 2$.\n\n**Final Answer:** 2",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q71.webp",
       "natRange": {
         "min": 2.0,
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_28_s2_q71.webp"
     },
     {
       "id": "JEE_2026_APR_02_S1_Q72",
@@ -12411,7 +12389,8 @@
         "max": 78.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_apr_04_s1_q72.webp"
     },
     {
       "id": "JEE_2026_APR_04_S2_Q72",
@@ -12686,7 +12665,6 @@
       "explanation": "**Concept / Formula:**\nBorn-Haber Cycle:\n$\\Delta_f H^\\circ(\\text{LiF}) = \\Delta_{\\text{sub}}H(\\text{Li}) + \\text{IE}(\\text{Li}) + \\frac{1}{2}\\text{Dis}(F_2) + \\Delta_{\\text{eg}}H(F) + \\text{L.E.}$\n\n**Step 1:**\nSubstitute the given values into the Born-Haber relation:\n$-594 = 155 + 520 + \\frac{150}{2} - 313 + \\text{L.E.}$\n\n**Step 2:**\n$-594 = 675 + 75 - 313 + \\text{L.E.}$  \n$-594 = 437 + \\text{L.E.}$  \n$\\text{L.E.} = -594 - 437 = -1031 \\text{ kJ mol}^{-1}$.\n\n**Final Answer:**\n1031",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q72.webp",
       "natRange": {
         "min": 1031.0,
         "max": 1031.0
@@ -13219,7 +13197,6 @@
       "explanation": "**Concept / Formula:** Stoichiometry of benzoylation of aniline.\n\n**Step 1:** Molar mass of aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) $= 6 \\times 12 + 7 \\times 1 + 14 = 93\\text{ g mol}^{-1}$.\nMoles of aniline $= \\frac{5.8}{93} = 0.0623\\text{ mol}$.\n\n**Step 2:** Aniline reacts with benzoyl chloride to form benzanilide ($\\text{C}_6\\text{H}_5\\text{NHCOC}_6\\text{H}_5$, Molar mass $= 197\\text{ g mol}^{-1}$). \nTheoretical mass of benzanilide $= 0.0623 \\times 197 = 12.27\\text{ g}$.\n\n**Step 3:** Since the yield is $82\\%$, actual mass $= 12.27 \\times \\frac{82}{100} \\approx 10.06\\text{ g}$.\n\n**Final Answer:** 10",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_22_s2_q73.webp",
       "natRange": {
         "min": 10.0,
         "max": 10.0
@@ -13780,13 +13757,13 @@
       "explanation": "**Concept / Formula:**\nFor a zero-order reaction, $[\\mathrm{AB}]_t - $[\\mathrm{AB}]_0 = -kt$ and half-life $t_{1/2} = \\frac{[AB]_0}{2k}$.\n\n**Step 1:**\nFrom the given graph at $t = 0$, $[\\mathrm{AB}]_0 = 0.60\\text{ M}$. At $t = 100\\text{ s}$, $[\\mathrm{AB}] = 0.55\\text{ M}$.\n$0.60 - 0.55 = k(100) \\implies k = 5 \\times 10^{-4}\\text{ M s}^{-1}$.\n\n**Step 2:**\nCalculate half-life:\n$t_{1/2} = \\frac{0.60}{2 \\times 5 \\times 10^{-4}} = 600\\text{ s} = 10\\text{ min}$.\n\n**Final Answer:**\n10",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q74.webp",
       "natRange": {
         "min": 10.0,
         "max": 10.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_23_s1_q74.webp"
     },
     {
       "id": "JEE_2026_JAN_23_S2_Q74",

@@ -885,7 +885,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2026_jan_21_s1_q29.webp"
     },
     {
       "id": "JEE_2026_JAN_21_S1_Q30",
