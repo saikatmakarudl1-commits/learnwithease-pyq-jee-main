@@ -1,7 +1,7 @@
 {
-  "totalShards": 62,
-  "completeShards": 59,
-  "totalQuestions": 5419,
+  "totalShards": 70,
+  "completeShards": 67,
+  "totalQuestions": 6139,
   "brokenDiagrams": [],
   "papers": [
     {
@@ -66,6 +66,70 @@
       "got": 90,
       "target": 90,
       "diagrams": 11,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jul_29_s1",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 11,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jul_29_s2",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jun_24_s1",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 6,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jun_24_s2",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 4,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jun_25_s1",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jun_25_s2",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jun_26_s1",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2022_jun_26_s2",
+      "year": 2022,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
       "complete": true
     },
     {
