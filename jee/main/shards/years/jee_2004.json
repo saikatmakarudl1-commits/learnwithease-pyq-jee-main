@@ -460,10 +460,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{mv_1 t}{t_1^2}",
-        "\\frac{mv_1^2 t}{t_1^2}",
-        "\\frac{mv_1 t^2}{t_1}",
-        "\\frac{mv_1^2 t}{t_1}"
+        "$\\frac{mv_1 t}{t_1^2}$",
+        "$\\frac{mv_1^2 t}{t_1^2}$",
+        "$\\frac{mv_1 t^2}{t_1}$",
+        "$\\frac{mv_1^2 t}{t_1}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2319,7 +2319,7 @@
       "topicSlug": "semiconductor-electronics",
       "topicName": "Semiconductor Electronics",
       "difficulty": "hard",
-      "question": "For a transistor amplifier in common emitter configuration having load impedance of $1\\text{ k}\\Omega$ ($h_{fe} = 50$ and $h_{oe} = 25 \\times 10^{-6}\\text{ \\Omega}^{-1}$) the current gain is",
+      "question": "For a transistor amplifier in common emitter configuration having load impedance of $1\\text{ k}\\Omega$ ($h_{fe} = 50$ and $h_{oe} = 25 \\times 10^{-6}\\Omega^{-1}$) the current gain is",
       "explanation": "The AC current gain for a common emitter transistor amplifier is given by $A_i = \\frac{-h_{fe}}{1 + h_{oe} R_L}$. Substituting $h_{fe} = 50$, $h_{oe} = 25 \\times 10^{-6}$, and $R_L = 1000\\text{ }\\Omega$, we get $A_i = \\frac{-50}{1 + (25 \\times 10^{-6})(1000)} = \\frac{-50}{1 + 0.025} = \\frac{-50}{1.025} \\approx -48.78$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2854,8 +2854,8 @@
       "options": [
         "1/2",
         "2",
-        "\\frac{313}{293}",
-        "\\sqrt{\\frac{313}{293}}"
+        "$\\frac{313}{293}$",
+        "$\\sqrt{\\frac{313}{293}}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -3038,9 +3038,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{RT}",
+        "$\\frac{1}{RT}$",
         "RT",
-        "\\sqrt{RT}",
+        "$\\sqrt{RT}$",
         "1"
       ],
       "correctIndex": 0,
@@ -4867,7 +4867,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "If $|z^2 - 1| = |z|^2 + 1$, then $z$ lies on",
-      "explanation": "Let $z = x + iy$. Then $|z^2 - 1|^2 = (|z|^2 + 1)^2$. Expanding this gives $(x^2 - y^2 - 1)^2 + (2xy)^2 = (x^2 + y^2 + 1)^2$. Simplifying yields $-4x^2 = 4x^2 \\implies x = 0$, which represents the imaginary axis.",
+      "explanation": "Let $z = x + iy$. Then $z^2 - 1|^2 = (|z|^2 + 1)^2$. Expanding this gives $(x^2 - y^2 - 1)^2 + (2xy)^2 = (x^2 + y^2 + 1)^2$. Simplifying yields $-4x^2 = 4x^2 \\implies x = 0$, which represents the imaginary axis.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -5121,9 +5121,9 @@
       "source": "PYQ",
       "options": [
         "$-\\frac{5}{3}$",
-        "\\frac{3}{5}",
+        "$\\frac{3}{5}$",
         "$-\\frac{3}{10}$",
-        "\\frac{10}{3}"
+        "$\\frac{10}{3}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -5673,7 +5673,7 @@
       "topicSlug": "statistics",
       "topicName": "Statistics",
       "difficulty": "medium",
-      "question": "In a series of $2n$ observations, half of them equal $a$ and remaining half equal $-a$. If the standard deviation of the observations is $2$, then $|a|$ equals",
+      "question": "In a series of $2n$ observations, half of them equal $a$ and remaining half equal $-a$. If the standard deviation of the observations is $2$, then $a|$ equals",
       "explanation": "The mean of the $2n$ observations (where $n$ are equal to $a$ and $n$ equal to $-a$) is $\\mu = \\frac{n(a) + n(-a)}{2n} = 0$. The variance is $\\sigma^2 = \\frac{1}{2n} \\left[ n(a - 0)^2 + n(-a - 0)^2 \\right] = \\frac{2n a^2}{2n} = a^2$. Given standard deviation is $2$, so variance is $\\sigma^2 = 4 \\implies a^2 = 4 \\implies |a| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6326,7 +6326,7 @@
       "topicName": "Integral Calculus",
       "difficulty": "medium",
       "question": "The value of $I = \\int_{0}^{\\pi/2} \\frac{(\\sin x + \\cos x)^2}{\\sqrt{1 + \\sin 2x}} dx$ is",
-      "explanation": "Note that $\\sqrt{1 + \\sin 2x} = \\sqrt{(\\sin x + \\cos x)^2} = |\\sin x + \\cos x|$.\nSince $x \\in [0, \\pi/2]$, $\\sin x \\ge 0$ and $\\cos x \\ge 0$, so $|\\sin x + \\cos x| = \\sin x + \\cos x$.\nThus, the integral becomes:\n$I = \\int_{0}^{\\pi/2} \\frac{(\\sin x + \\cos x)^2}{\\sin x + \\cos x} dx = \\int_{0}^{\\pi/2} (\\sin x + \\cos x) dx$\n$= \\left[ -\\cos x + \\sin x \\right]_{0}^{\\pi/2} = (0 + 1) - (-1 + 0) = 1 - (-1) = 2$.",
+      "explanation": "Note that $\\sqrt{1 + \\sin 2x} = \\sqrt{(\\sin x + \\cos x)^2} = |\\sin x + \\cos x|$.\nSince $x \\in [0, \\pi/2]$, $\\sin x \\ge 0$ and $\\cos x \\ge 0$, so $\\sin x + \\cos x| = \\sin x + \\cos x$.\nThus, the integral becomes:\n$I = \\int_{0}^{\\pi/2} \\frac{(\\sin x + \\cos x)^2}{\\sin x + \\cos x} dx = \\int_{0}^{\\pi/2} (\\sin x + \\cos x) dx$\n$= \\left[ -\\cos x + \\sin x \\right]_{0}^{\\pi/2} = (0 + 1) - (-1 + 0) = 1 - (-1) = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -6883,7 +6883,7 @@
       "topicSlug": "vectors-and-3d-geometry",
       "topicName": "Vectors and 3D Geometry",
       "difficulty": "medium",
-      "question": "Let $\\bar{u}, \\bar{v}, \\bar{w}$ be such that $|\\bar{u}| = 1, |\\bar{v}| = 2, |\\bar{w}| = 3$. If the projection of $\\bar{v}$ along $\\bar{u}$ is equal to that of $\\bar{w}$ along $\\bar{u}$ and $\\bar{v}, \\bar{w}$ are perpendicular to each other then $|\\bar{u} - \\bar{v} + \\bar{w}|$ equals",
+      "question": "Let $\\bar{u}, \\bar{v}, \\bar{w}$ be such that $\\bar{u}| = 1, |\\bar{v}| = 2, |\\bar{w}| = 3$. If the projection of $\\bar{v}$ along $\\bar{u}$ is equal to that of $\\bar{w}$ along $\\bar{u}$ and $\\bar{v}, \\bar{w}$ are perpendicular to each other then $\\bar{u} - \\bar{v} + \\bar{w}|$ equals",
       "explanation": "Given $|\\bar{u}|=1, |\\bar{v}|=2, |\\bar{w}|=3$.\nProjection of $\\bar{v}$ along $\\bar{u}$ = Projection of $\\bar{w}$ along $\\bar{u} \\implies \\frac{\\bar{v} \\cdot \\bar{u}}{|\\bar{u}|} = \\frac{\\bar{w} \\cdot \\bar{u}}{|\\bar{u}|} \\implies \\bar{v} \\cdot \\bar{u} = \\bar{w} \\cdot \\bar{u}$.\nAlso $\\bar{v} \\cdot \\bar{w} = 0$.\nConsider $|\\bar{u} - \\bar{v} + \\bar{w}|^2 = (\\bar{u} - \\bar{v} + \\bar{w}) \\cdot (\\bar{u} - \\bar{v} + \\bar{w})$\n$= |\\bar{u}|^2 + |\\bar{v}|^2 + |\\bar{w}|^2 - 2(\\bar{u} \\cdot \\bar{v}) + 2(\\bar{u} \\cdot \\bar{w}) - 2(\\bar{v} \\cdot \\bar{w})$\nSince $\\bar{u} \\cdot \\bar{v} = \\bar{u} \\cdot \\bar{w}$ and $\\bar{v} \\cdot \\bar{w} = 0$:\n$= 1^2 + 2^2 + 3^2 - 2(0) - 2(0) = 1 + 4 + 9 = 14$.\nThus $|\\bar{u} - \\bar{v} + \\bar{w}| = \\sqrt{14}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6919,10 +6919,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{3}{20}",
-        "\\frac{1}{5}",
-        "\\frac{7}{20}",
-        "\\frac{4}{5}"
+        "$\\frac{3}{20}$",
+        "$\\frac{1}{5}$",
+        "$\\frac{7}{20}$",
+        "$\\frac{4}{5}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,

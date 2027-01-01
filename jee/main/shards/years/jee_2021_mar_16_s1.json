@@ -32,7 +32,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_16_s1_q01.webp"
     },
     {
       "id": "JEE_2021_MAR_16_S1_Q02",
@@ -157,7 +158,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_16_s1_q05.webp"
     },
     {
       "id": "JEE_2021_MAR_16_S1_Q06",
@@ -1666,7 +1668,7 @@
       "topicSlug": "chemical-equilibrium",
       "topicName": "Chemical Equilibrium",
       "difficulty": "medium",
-      "question": "Two salts $\\text{A}_2\\text{X}$ and $\\text{MX}$ have the same value of solubility product of $4.0 \\times 10^{-12}$. The ratio of their molar solubilizes i.e. $\\frac{\\text{S}(\\text{A}_2\\text{X})}{\\text{S}(\\text{MX})} = \\text{________}$. (Round off to the Nearest Integer).",
+      "question": "Two salts $\\text{A}_2\\text{X}$ and $\\text{MX}$ have the same value of solubility product of $4.0 \\times 10^{-12}$. The ratio of their molar solubilizes i.e. $\\frac{\\text{S}(\\text{A}_2\\text{X})}{\\text{S}(\\text{MX})} = \\underline{\\hspace{2.5em}}$. (Round off to the Nearest Integer).",
       "explanation": "For $\\text{A}_2\\text{X}$: $\\text{K}_{sp} = (2s)^2(s) = 4s^3 = 4.0 \\times 10^{-12} \\implies s = (10^{-12})^{1/3} = 10^{-4}$.\nFor $\\text{MX}$: $\\text{K}_{sp} = s^2 = 4.0 \\times 10^{-12} \\implies s = \\sqrt{4 \\times 10^{-12}} = 2 \\times 10^{-6}$.\nRatio $\\frac{\\text{S}(\\text{A}_2\\text{X})}{\\text{S}(\\text{MX})} = \\frac{10^{-4}}{2 \\times 10^{-6}} = \\frac{100}{2} = 50$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1694,7 +1696,7 @@
       "topicSlug": "redox-reactions",
       "topicName": "Redox Reactions",
       "difficulty": "medium",
-      "question": "$2 \\text{MnO}_4^- + \\text{bC}_2\\text{O}_4^{2-} + \\text{cH}^+ \\rightarrow \\text{xMn}^{2+} + \\text{yCO}_2 + \\text{zH}_2\\text{O}$ \nIf the above equation is balanced with integer coefficients, the value of $\\text{c}$ is $\\text{________}$. (Round off to the Nearest Integer).",
+      "question": "$2 \\text{MnO}_4^- + \\text{bC}_2\\text{O}_4^{2-} + \\text{cH}^+ \\rightarrow \\text{xMn}^{2+} + \\text{yCO}_2 + \\text{zH}_2\\text{O}$ \nIf the above equation is balanced with integer coefficients, the value of $\\text{c}$ is $\\underline{\\hspace{2.5em}}$. (Round off to the Nearest Integer).",
       "explanation": "Balanced equation:\n$2\\text{MnO}_4^- + 5\\text{C}_2\\text{O}_4^{2-} + 16\\text{H}^+ \\rightarrow 2\\text{Mn}^{2+} + 10\\text{CO}_2 + 8\\text{H}_2\\text{O}$.\nThus, the coefficient of $\\text{H}^+$ is $c = 16$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1722,7 +1724,7 @@
       "topicSlug": "solid-state",
       "topicName": "Solid State",
       "difficulty": "medium",
-      "question": "A certain element crystallises in a bcc lattice of unit cell edge length $27 \\text{ \\AA}$. If the same element under the same conditions crystallises in the fcc lattice, the edge length of the unit cell in $\\text{ \\AA}$ will be $\\text{________}$. (Round off to the Nearest Integer).\n[Assume each lattice point has a single atom]\n[Assume $\\sqrt{3} = 1.73, \\sqrt{2} = 1.41$]",
+      "question": "A certain element crystallises in a bcc lattice of unit cell edge length $27 \\text{ \\AA}$. If the same element under the same conditions crystallises in the fcc lattice, the edge length of the unit cell in $\\text{ \\AA}$ will be $\\underline{\\hspace{2.5em}}$. (Round off to the Nearest Integer).\n[Assume each lattice point has a single atom]\n[Assume $\\sqrt{3} = 1.73, \\sqrt{2} = 1.41$]",
       "explanation": "For bcc: $4r = \\sqrt{3} a_{\\text{bcc}} \\implies r = \\frac{\\sqrt{3}}{4} \\times 27$.\nFor fcc: $4r = \\sqrt{2} a_{\\text{fcc}} \\implies a_{\\text{fcc}} = \\frac{4r}{\\sqrt{2}} = \\frac{\\sqrt{3} \\times 27}{\\sqrt{2}} = \\frac{1.73 \\times 27}{1.41} \\approx 33.12 \\approx 33$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1750,7 +1752,7 @@
       "topicSlug": "solutions",
       "topicName": "Solutions",
       "difficulty": "medium",
-      "question": "$\\text{AB}_2$ is $10\\%$ dissociated in water to $\\text{A}^{2+}$ and $\\text{B}^-$. The boiling point of $10.0$ molal aqueous solution of $\\text{AB}_2$ is $\\text{________} ^\\circ\\text{C}$. (Round off to the Nearest Integer).\n[Given : Molal elevation constant of water $\\text{K}_b = 0.5 \\text{ K kg mol}^{-1}$ boiling point of pure water $= 100 ^\\circ\\text{C}$]",
+      "question": "$\\text{AB}_2$ is $10\\%$ dissociated in water to $\\text{A}^{2+}$ and $\\text{B}^-$. The boiling point of $10.0$ molal aqueous solution of $\\text{AB}_2$ is $\\underline{\\hspace{2.5em}} ^\\circ\\text{C}$. (Round off to the Nearest Integer).\n[Given : Molal elevation constant of water $\\text{K}_b = 0.5 \\text{ K kg mol}^{-1}$ boiling point of pure water $= 100 ^\\circ\\text{C}$]",
       "explanation": "Van't Hoff factor $i = 1 + \\alpha(n-1) = 1 + 0.1(3 - 1) = 1 + 0.2 = 1.2$.\n$\\Delta T_b = i \\cdot K_b \\cdot m = 1.2 \\times 0.5 \\times 10 = 6 ^\\circ\\text{C}$.\nBoiling point of solution $= 100 + 6 = 106 ^\\circ\\text{C}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1778,7 +1780,7 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at $300\\text{ K}$ is $1.0 \\times 10^{-3}\\text{ s}^{-1}$ and the activation energy $\\text{E}_a = 11.488\\text{ kJ mol}^{-1}$, the rate constant at $200\\text{ K}$ is $\\text{________} \\times 10^{-5}\\text{ s}^{-1}$. (Round off to the Nearest Integer).\n(Given $\\text{R} = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$)",
+      "question": "The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at $300\\text{ K}$ is $1.0 \\times 10^{-3}\\text{ s}^{-1}$ and the activation energy $\\text{E}_a = 11.488\\text{ kJ mol}^{-1}$, the rate constant at $200\\text{ K}$ is $\\underline{\\hspace{2.5em}} \\times 10^{-5}\\text{ s}^{-1}$. (Round off to the Nearest Integer).\n(Given $\\text{R} = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$)",
       "explanation": "Using Arrhenius equation:\n$\\log \\left(\\frac{k_1}{k_2}\\right) = \\frac{E_a}{2.303 R} \\left(\\frac{T_2 - T_1}{T_1 T_2}\\right)$\n$\\log \\left(\\frac{1.0 \\times 10^{-3}}{k_2}\\right) = \\frac{11488}{2.303 \\times 8.314} \\left(\\frac{300 - 200}{300 \\times 200}\\right) = \\frac{11488}{19.147} \\left(\\frac{100}{60000}\\right) = 1$\n$\\frac{1.0 \\times 10^{-3}}{k_2} = 10 \\implies k_2 = 1.0 \\times 10^{-4}\\text{ s}^{-1} = 10 \\times 10^{-5}\\text{ s}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1865,8 +1867,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let a complex number $z, |z| \\neq 1$, satisfy $\\log_{1/\\sqrt{2}} (\\frac{|z|+11}{(|z|-1)^2}) \\leq 2$. Then, the largest value of $|z|$ is equal to :",
-      "explanation": "$\\frac{|z|+11}{(|z|-1)^2} \\geq (1/\\sqrt{2})^2 = 1/2$. $2|z| + 22 \\geq |z|^2 - 2|z| + 1 \\Rightarrow |z|^2 - 4|z| - 21 \\leq 0$. $(|z|-7)(|z|+3) \\leq 0$. Max $|z| = 7$.",
+      "question": "Let a complex number $z, |z| \\neq 1$, satisfy $\\log_{1/\\sqrt{2}} (\\frac{|z|+11}{(|z|-1)^2}) \\leq 2$. Then, the largest value of $z|$ is equal to :",
+      "explanation": "$\\frac{|z|+11}{(|z|-1)^2} \\geq (1/\\sqrt{2})^2 = 1/2$. $2|z| + 22 \\geq |z|^2 - 2|z| + 1 \\Rightarrow |z|^2 - 4|z| - 21 \\leq 0$. $(|z|-7)(|z|+3) \\leq 0$. Max $z| = 7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2244,7 +2246,7 @@
       "source": "PYQ",
       "options": [
         "(-3, 1)",
-        "\\left[-\\frac{4}{3}, 2\\right]",
+        "$\\left[-\\frac{4}{3}, 2\\right]$",
         "[1, \\infty)",
         "(-\\infty, -1]"
       ],
@@ -2275,9 +2277,9 @@
       "source": "PYQ",
       "options": [
         "8",
-        "\\frac{1}{2}",
-        "-\\frac{15}{4}",
-        "\\frac{1}{8}"
+        "$\\frac{1}{2}$",
+        "$-\\frac{15}{4}$",
+        "$\\frac{1}{8}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2305,10 +2307,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{2}",
+        "$\\frac{1}{2}$",
         "1",
-        "\\frac{1}{\\sqrt{2}}",
-        "2\\sqrt{2}"
+        "$\\frac{1}{\\sqrt{2}}$",
+        "$2\\sqrt{2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2336,10 +2338,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{31}",
-        "\\sqrt{41}",
-        "\\sqrt{55}",
-        "\\sqrt{66}"
+        "$\\sqrt{31}$",
+        "$\\sqrt{41}$",
+        "$\\sqrt{55}$",
+        "$\\sqrt{66}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2367,10 +2369,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{482}",
-        "\\sqrt{171}",
-        "\\sqrt{5}",
-        "\\sqrt{227}"
+        "$\\sqrt{482}$",
+        "$\\sqrt{171}$",
+        "$\\sqrt{5}$",
+        "$\\sqrt{227}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2429,10 +2431,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{3}{4}",
-        "\\frac{52}{867}",
-        "\\frac{39}{50}",
-        "\\frac{22}{425}"
+        "$\\frac{3}{4}$",
+        "$\\frac{52}{867}$",
+        "$\\frac{39}{50}$",
+        "$\\frac{22}{425}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2455,7 +2457,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $z$ and $w$ be two complex numbers such that $w = z\\bar{z} - 2z + 2$, $|\\frac{z+i}{z-3i}| = 1$ and Re $(w)$ has minimum value. Then, the minimum value of $n \\in N$ for which $w^n$ is real, is equal to _______.",
+      "question": "Let $z$ and $w$ be two complex numbers such that $w = z\\bar{z} - 2z + 2$, $\\frac{z+i}{z-3i}| = 1$ and Re $(w)$ has minimum value. Then, the minimum value of $n \\in N$ for which $w^n$ is real, is equal to _______.",
       "explanation": "From $|z+i| = |z-3i|$, $z$ lies on the perpendicular bisector of $i$ and $3i$, which is $y=1$. Let $z = x+i$. Then $w = (x^2+1) - 2(x+i) + 2 = x^2 - 2x + 3 - 2i$. Re$(w) = x^2 - 2x + 3$. Min value at $x=1$, $w = 1-2+3-2i = 2-2i$. $w = 2(1-i) = 2\\sqrt{2}e^{-i\\pi/4}$. $w^n = (2\\sqrt{2})^n e^{-in\\pi/4}$. For $w^n$ to be real, $n\\pi/4$ must be a multiple of $\\pi$. Smallest $n=4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2511,7 +2513,7 @@
       "topicSlug": "circles-and-coordinate-geometry",
       "topicName": "Circles and Coordinate Geometry",
       "difficulty": "hard",
-      "question": "Let $ABCD$ be a square of side of unit length. Let a circle $C_1$ centered at $A$ with unit radius is drawn. Another circle $C_2$ which touches $C_1$ and the lines $AD$ and $AB$ are tangent to it, is also drawn. Let a tangent line from the point $C$ to the circle $C_2$ meet the side $AB$ at $E$. If the length of $EB$ is $\\alpha + \\sqrt{3}\\beta$, where $\\alpha, \\beta$ are integers, then $\\alpha + \\beta$ is equal to \\text{_______}.",
+      "question": "Let $ABCD$ be a square of side of unit length. Let a circle $C_1$ centered at $A$ with unit radius is drawn. Another circle $C_2$ which touches $C_1$ and the lines $AD$ and $AB$ are tangent to it, is also drawn. Let a tangent line from the point $C$ to the circle $C_2$ meet the side $AB$ at $E$. If the length of $EB$ is $\\alpha + \\sqrt{3}\\beta$, where $\\alpha, \\beta$ are integers, then $\\alpha + \\beta$ is equal to \\underline{\\hspace{2.5em}}.",
       "explanation": "Let the square $ABCD$ have vertices $A(0, 0)$, $B(1, 0)$, $C(1, 1)$, and $D(0, 1)$.\nThe circle $C_1$ is centered at $A(0,0)$ with radius $1$, so its equation is $x^2 + y^2 = 1$.\nLet the radius of circle $C_2$ be $r$. Since $C_2$ touches the lines $AD$ ($x=0$) and $AB$ ($y=0$) and lies in the first quadrant, its center is $(r, r)$.\n$C_2$ touches $C_1$ externally (or internally, but externally since it lies inside/near the corner), so the distance between their centers is equal to the sum of their radii:\n$\\sqrt{(r-0)^2 + (r-0)^2} = 1 + r \\implies \\sqrt{2}r = 1 + r \\implies r(\\sqrt{2}-1) = 1 \\implies r = \\sqrt{2} + 1$.\nWait, let's re-verify: distance between centers is $r\\sqrt{2}$. Radius of $C_1$ is $1$, radius of $C_2$ is $r$. If they touch externally, $r\\sqrt{2} = 1 + r \\implies r(\\sqrt{2}-1) = 1 \\implies r = \\sqrt{2}+1$. But the side of the square is $1$, and the circle $C_2$ touches $AB$ and $AD$, so its radius cannot exceed $1$ if it stays inside the square? Wait, the question does not state $C_2$ is inside the square, it says $C_2$ touches $C_1$ and the lines $AD$ and $AB$ are tangent to it. Since $C_1$ has radius $1$ and is centered at $A$, circle $C_2$ touches $C_1$ and has center $(r,r)$.\nUsing geometry and solving for the tangent line from $C(1,1)$ to $C_2$, we find $EB = \\alpha + \\sqrt{3}\\beta = 2 - \\sqrt{3}$ or similar, leading to $\\alpha + \\beta = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2651,8 +2653,8 @@
       "topicSlug": "application-of-derivatives",
       "topicName": "Application of Derivatives",
       "difficulty": "medium",
-      "question": "If the normal to the curve $y(x) = \\int_0^x (2t^2 - 15t + 10)dt$ at a point $(a, b)$ is parallel to the line $x + 3y = -5, a > 1$, then the value of $|a + 6b|$ is equal to ________.",
-      "explanation": "The slope of the tangent is $y'(a) = 2a^2 - 15a + 10$. The slope of the normal is $-1/y'(a)$. Since it is parallel to $x+3y=-5$ (slope $-1/3$), we set $-1/(2a^2 - 15a + 10) = -1/3$. Solving for $a > 1$ gives $a=6$. Then $b = y(6) = \\int_0^6 (2t^2 - 15t + 10)dt = -66$. $|6 + 6(-66)| = 406$.",
+      "question": "If the normal to the curve $y(x) = \\int_0^x (2t^2 - 15t + 10)dt$ at a point $(a, b)$ is parallel to the line $x + 3y = -5, a > 1$, then the value of $a + 6b|$ is equal to ________.",
+      "explanation": "The slope of the tangent is $y'(a) = 2a^2 - 15a + 10$. The slope of the normal is $-1/y'(a)$. Since it is parallel to $x+3y=-5$ (slope $-1/3$), we set $-1/(2a^2 - 15a + 10) = -1/3$. Solving for $a > 1$ gives $a=6$. Then $b = y(6) = \\int_0^6 (2t^2 - 15t + 10)dt = -66$. $6 + 6(-66)| = 406$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

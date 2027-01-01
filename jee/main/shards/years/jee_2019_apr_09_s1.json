@@ -519,8 +519,8 @@
       "topicSlug": "capacitance",
       "topicName": "Capacitance",
       "difficulty": "medium",
-      "question": "A capacitor with capacitance $5 \\text{ \\mu F}$ is charged to $5 \\text{ \\mu C}$. If the plates are pulled apart to reduce the capacitance to $2 \\text{ \\mu F}$, how much work is done?",
-      "explanation": "Initial charge $q = 5 \\text{ \\mu C}$, initial capacitance $C_1 = 5 \\text{ \\mu F}$.\nInitial energy $U_i = \\frac{q^2}{2C_1} = \\frac{(5 \\times 10^{-6})^2}{2 \\times 5 \\times 10^{-6}} = 2.5 \\times 10^{-6} \\text{ J}$.\nSince the capacitor is isolated, the charge remains constant at $q = 5 \\text{ \\mu C}$ when capacitance is changed to $C_2 = 2 \\text{ \\mu F}$.\nFinal energy $U_f = \\frac{q^2}{2C_2} = \\frac{(5 \\times 10^{-6})^2}{2 \\times 2 \\times 10^{-6}} = 6.25 \\times 10^{-6} \\text{ J}$.\nWork done by external agent $W = U_f - U_i = 6.25 \\times 10^{-6} - 2.5 \\times 10^{-6} = 3.75 \\times 10^{-6} \\text{ J}$.",
+      "question": "A capacitor with capacitance $5 \\mu\\text{ F}$ is charged to $5 \\mu\\text{ C}$. If the plates are pulled apart to reduce the capacitance to $2 \\mu\\text{ F}$, how much work is done?",
+      "explanation": "Initial charge $q = 5 \\mu\\text{ C}$, initial capacitance $C_1 = 5 \\mu\\text{ F}$.\nInitial energy $U_i = \\frac{q^2}{2C_1} = \\frac{(5 \\times 10^{-6})^2}{2 \\times 5 \\times 10^{-6}} = 2.5 \\times 10^{-6} \\text{ J}$.\nSince the capacitor is isolated, the charge remains constant at $q = 5 \\mu\\text{ C}$ when capacitance is changed to $C_2 = 2 \\mu\\text{ F}$.\nFinal energy $U_f = \\frac{q^2}{2C_2} = \\frac{(5 \\times 10^{-6})^2}{2 \\times 2 \\times 10^{-6}} = 6.25 \\times 10^{-6} \\text{ J}$.\nWork done by external agent $W = U_f - U_i = 6.25 \\times 10^{-6} - 2.5 \\times 10^{-6} = 3.75 \\times 10^{-6} \\text{ J}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1926,7 +1926,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "All the points in the set $S = \\{ \\frac{\\alpha + i}{\\alpha - i}, \\alpha \\in R \\}, i = \\sqrt{-1}$ lie on a",
-      "explanation": "Let $z = \\frac{\\alpha + i}{\\alpha - i}$. The modulus $|z| = |\\frac{\\alpha + i}{\\alpha - i}| = \\frac{|\\alpha + i|}{|\\alpha - i|} = \\frac{\\sqrt{\\alpha^2 + 1}}{\\sqrt{\\alpha^2 + (-1)^2}} = 1$. Since $|z| = 1$, the points lie on a circle with radius 1 centered at the origin.",
+      "explanation": "Let $z = \\frac{\\alpha + i}{\\alpha - i}$. The modulus $z| = |\\frac{\\alpha + i}{\\alpha - i}| = \\frac{|\\alpha + i|}{|\\alpha - i|} = \\frac{\\sqrt{\\alpha^2 + 1}}{\\sqrt{\\alpha^2 + (-1)^2}} = 1$. Since $z| = 1$, the points lie on a circle with radius 1 centered at the origin.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

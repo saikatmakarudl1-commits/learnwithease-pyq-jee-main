@@ -595,7 +595,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2008_q19.webp"
     },
     {
       "id": "JEE_2008_Q20",

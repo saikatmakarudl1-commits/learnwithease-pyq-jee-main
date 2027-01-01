@@ -927,7 +927,7 @@
       "topicName": "Some Basic Concepts of Chemistry",
       "difficulty": "easy",
       "question": "The number of moles of methane required to produce $11 \\text{ g } \\text{CO}_2(g)$ after complete combustion is : (Given molar mass of methane in $\\text{gmol}^{-1} : 16$)",
-      "explanation": "The combustion reaction of methane is:\n$$\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$|\nMolar mass of $\\text{CO}_2 = 12 + 32 = 44 \\text{ g/mol}$.\nMoles of $\\text{CO}_2$ produced = $\\frac{11}{44} = 0.25 \\text{ mol}$.\nFrom the stoichiometry of the reaction, 1 mole of $\\text{CO}_2$ is produced by 1 mole of $\\text{CH}_4$.\nThus, moles of methane required = $0.25 \\text{ mol}$.",
+      "explanation": "The combustion reaction of methane is:\n$$\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$$\nMolar mass of $\\text{CO}_2 = 12 + 32 = 44 \\text{ g/mol}$.\nMoles of $\\text{CO}_2$ produced = $\\frac{11}{44} = 0.25 \\text{ mol}$.\nFrom the stoichiometry of the reaction, 1 mole of $\\text{CO}_2$ is produced by 1 mole of $\\text{CH}_4$.\nThus, moles of methane required = $0.25 \\text{ mol}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1550,8 +1550,8 @@
       "topicSlug": "atomic-structure",
       "topicName": "Atomic Structure",
       "difficulty": "medium",
-      "question": "In an atom, total number of electrons having quantum numbers $n = 4$, $|m_l| = 1$ and $m_s = -\\frac{1}{2}$ is ______",
-      "explanation": "For $n = 4$, the orbitals are $4s, 4p, 4d, 4f$.\nGiven $|m_l| = 1$:\n- For $4p$, $m_l = -1, 0, +1$ (2 orbitals with $|m_l| = 1$)\n- For $4d$, $m_l = -2, -1, 0, +1, +2$ (2 orbitals with $|m_l| = 1$)\n- For $4f$, $m_l = -3, -2, -1, 0, +1, +2, +3$ (2 orbitals with $|m_l| = 1$)\nTotal orbitals having $|m_l| = 1$ in $n = 4$ shell = $2 + 2 + 2 = 6$.\nEach orbital can accommodate 1 electron with $m_s = -\\frac{1}{2}$.\nThus, total number of electrons = 6.",
+      "question": "In an atom, total number of electrons having quantum numbers $n = 4$, $m_l| = 1$ and $m_s = -\\frac{1}{2}$ is ______",
+      "explanation": "For $n = 4$, the orbitals are $4s, 4p, 4d, 4f$.\nGiven $|m_l| = 1$:\n- For $4p$, $m_l = -1, 0, +1$ (2 orbitals with $m_l| = 1$)\n- For $4d$, $m_l = -2, -1, 0, +1, +2$ (2 orbitals with $m_l| = 1$)\n- For $4f$, $m_l = -3, -2, -1, 0, +1, +2, +3$ (2 orbitals with $m_l| = 1$)\nTotal orbitals having $|m_l| = 1$ in $n = 4$ shell = $2 + 2 + 2 = 6$.\nEach orbital can accommodate 1 electron with $m_s = -\\frac{1}{2}$.\nThus, total number of electrons = 6.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2142,7 +2142,7 @@
       "topicName": "Functions",
       "difficulty": "medium",
       "question": "Let $f, g : \\mathbb{R} \\to \\mathbb{R}$ be defined as : $f(x) = |x - 1|$ and $g(x) = \\begin{cases} e^x, & x \\ge 0 \\\\ x + 1, & x \\le 0 \\end{cases}$. Then the function $f(g(x))$ is",
-      "explanation": "Let's find $f(g(x)) = |g(x) - 1|$. For $x \\ge 0$, $g(x) = e^x$, so $f(g(x)) = |e^x - 1|$. For $x \\le 0$, $g(x) = x + 1$, so $f(g(x)) = |(x + 1) - 1| = |x| = -x$ (since $x \\le 0$). For $x \\ge 0$, $|e^x - 1|$ takes values in $[0, \\infty)$. For $x \\le 0$, $|x| = -x$ takes values in $[0, \\infty)$. Thus the range of $f(g(x))$ is $[0, \\infty)$, which is not equal to $\\mathbb{R}$, so it is not onto. Also, since $|e^x - 1|$ and $|x|$ can yield the same values for different $x$ (e.g., $f(g(0)) = 0$ and $f(g(-1)) = |-1| = 1$, wait let's check one-one: $f(g(x))$ for $x \\ge 0$ is $|e^x - 1|$. For $x = \\ln 2$, $f(g(\\ln 2)) = |2 - 1| = 1$. For $x = -1$, $f(g(-1)) = |-1| = 1$. Thus $f(g(\\ln 2)) = f(g(-1)) = 1$ while $\\ln 2 \\neq -1$, so the function is not one-one.",
+      "explanation": "Let's find $f(g(x)) = |g(x) - 1|$. For $x \\ge 0$, $g(x) = e^x$, so $f(g(x)) = |e^x - 1|$. For $x \\le 0$, $g(x) = x + 1$, so $f(g(x)) = |(x + 1) - 1| = |x| = -x$ (since $x \\le 0$). For $x \\ge 0$, $e^x - 1|$ takes values in $[0, \\infty)$. For $x \\le 0$, $x| = -x$ takes values in $[0, \\infty)$. Thus the range of $f(g(x))$ is $[0, \\infty)$, which is not equal to $\\mathbb{R}$, so it is not onto. Also, since $e^x - 1|$ and $x|$ can yield the same values for different $x$ (e.g., $f(g(0)) = 0$ and $f(g(-1)) = |-1| = 1$, wait let's check one-one: $f(g(x))$ for $x \\ge 0$ is $e^x - 1|$. For $x = \\ln 2$, $f(g(\\ln 2)) = |2 - 1| = 1$. For $x = -1$, $f(g(-1)) = |-1| = 1$. Thus $f(g(\\ln 2)) = f(g(-1)) = 1$ while $\\ln 2 \\neq -1$, so the function is not one-one.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2327,7 +2327,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "hard",
-      "question": "Consider three vectors $\\vec{a}, \\vec{b}, \\vec{c}$. Let $|\\vec{a}| = 2, |\\vec{b}| = 3$ and $\\vec{a} = \\vec{b} \\times \\vec{c}$. If $\\alpha \\in [0, \\frac{\\pi}{3}]$ is the angle between the vectors $\\vec{b}$ and $\\vec{c}$, then the minimum value of $27|\\vec{c} - \\vec{a}|^2$ is equal to:",
+      "question": "Consider three vectors $\\vec{a}, \\vec{b}, \\vec{c}$. Let $\\vec{a}| = 2, |\\vec{b}| = 3$ and $\\vec{a} = \\vec{b} \\times \\vec{c}$. If $\\alpha \\in [0, \\frac{\\pi}{3}]$ is the angle between the vectors $\\vec{b}$ and $\\vec{c}$, then the minimum value of $27|\\vec{c} - \\vec{a}|^2$ is equal to:",
       "explanation": "Using properties of cross product and vector magnitudes, we minimize the expression based on the angle $\\alpha$.",
       "officialKeyVerified": true,
       "source": "PYQ",

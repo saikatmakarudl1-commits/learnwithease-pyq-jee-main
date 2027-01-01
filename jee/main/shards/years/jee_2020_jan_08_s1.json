@@ -315,7 +315,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_jan_08_s1_q10.webp"
     },
     {
       "id": "JEE_2020_JAN_08_S1_Q11",
@@ -335,7 +336,7 @@
       "topicName": "Electrostatics",
       "difficulty": "easy",
       "question": "In finding the electric field using Gauss law the formula $\\vec{E} = \\frac{q_{enc}}{\\epsilon_0 |A|}$ is applicable. In the formula $\\epsilon_0$ is permittivity of free space, $A$ is the area of Gaussian surface and $q_{enc}$ is charge enclosed by the Gaussian surface. This equation can be used in which of the following situation?",
-      "explanation": "Gauss's law in integral form is $\\oint \\vec{E} \\cdot d\\vec{A} = \\frac{q_{enc}}{\\epsilon_0}$. To pull $|\\vec{E}|$ out of the integral as a constant, $|\\vec{E}|$ must be constant over the surface, and the surface must be chosen such that $\\vec{E}$ is parallel to the area vector $d\\vec{A}$ (which is true for equipotential surfaces in symmetric cases).",
+      "explanation": "Gauss's law in integral form is $\\oint \\vec{E} \\cdot d\\vec{A} = \\frac{q_{enc}}{\\epsilon_0}$. To pull $\\vec{E}|$ out of the integral as a constant, $\\vec{E}|$ must be constant over the surface, and the surface must be chosen such that $\\vec{E}$ is parallel to the area vector $d\\vec{A}$ (which is true for equipotential surfaces in symmetric cases).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -471,7 +472,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_jan_08_s1_q15.webp"
     },
     {
       "id": "JEE_2020_JAN_08_S1_Q16",
@@ -647,7 +649,7 @@
       "topicName": "Kinematics",
       "difficulty": "medium",
       "question": "A particle is moving along the $x$-axis with its coordinate with time $t$ given by $x(t) = 10 + 8t - 3t^2$. Another particle is moving along the $y$-axis with its coordinate as a function of time given by $y(t) = 5 - 8t^3$. At $t = 1\\text{ s}$, the speed of the second particle as measured in the frame of the first particle is given as $\\sqrt{v}$. Then $v$ (in $\\text{m s}^{-1}$) is ___________.",
-      "explanation": "Velocity of particle 1: $v_x = dx/dt = 8 - 6t$. At $t=1$, $v_x = 2\\text{ m/s}$. Velocity of particle 2: $v_y = dy/dt = -24t^2$. At $t=1$, $v_y = -24\\text{ m/s}$. Velocity of particle 2 relative to 1: $\\vec{v}_{21} = \\vec{v}_2 - \\vec{v}_1 = -2\\hat{i} - 24\\hat{j}$. Speed is $|\\vec{v}_{21}| = \\sqrt{(-2)^2 + (-24)^2} = \\sqrt{4 + 576} = \\sqrt{580}$. Thus $v = 580$.",
+      "explanation": "Velocity of particle 1: $v_x = dx/dt = 8 - 6t$. At $t=1$, $v_x = 2\\text{ m/s}$. Velocity of particle 2: $v_y = dy/dt = -24t^2$. At $t=1$, $v_y = -24\\text{ m/s}$. Velocity of particle 2 relative to 1: $\\vec{v}_{21} = \\vec{v}_2 - \\vec{v}_1 = -2\\hat{i} - 24\\hat{j}$. Speed is $\\vec{v}_{21}| = \\sqrt{(-2)^2 + (-24)^2} = \\sqrt{4 + 576} = \\sqrt{580}$. Thus $v = 580$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1553,8 +1555,8 @@
       "topicSlug": "quadratic-equations",
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
-      "question": "If the equation $x^2 + bx + 45 = 0, b \\in \\mathbb{R}$ has conjugate complex roots and they satisfy $|z + 1| = 2\\sqrt{10}$, then",
-      "explanation": "Let roots be $z$ and $\\bar{z}$. Since $z\\bar{z} = 45$, $|z|^2 = 45$.\nGiven $|z+1| = 2\\sqrt{10} \\implies |z+1|^2 = 40 \\implies (z+1)(\\bar{z}+1) = 40$\n$|z|^2 + z + \\bar{z} + 1 = 40 \\implies 45 - b + 1 = 40 \\implies b = 6$.\nThen $b^2 - b = 36 - 6 = 30$.",
+      "question": "If the equation $x^2 + bx + 45 = 0, b \\in \\mathbb{R}$ has conjugate complex roots and they satisfy $z + 1| = 2\\sqrt{10}$, then",
+      "explanation": "Let roots be $z$ and $\\bar{z}$. Since $z\\bar{z} = 45$, $z|^2 = 45$.\nGiven $|z+1| = 2\\sqrt{10} \\implies |z+1|^2 = 40 \\implies (z+1)(\\bar{z}+1) = 40$\n$|z|^2 + z + \\bar{z} + 1 = 40 \\implies 45 - b + 1 = 40 \\implies b = 6$.\nThen $b^2 - b = 36 - 6 = 30$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1834,7 +1836,7 @@
       "topicName": "Statistics",
       "difficulty": "medium",
       "question": "The mean and the standard deviation (s.d.) of $10$ observations are $20$ and $2$ respectively. Each of these $10$ observations is multiplied by $p$ and then reduced by $q$, where $p \\neq 0$ and $q \\neq 0$. If the new mean and new s.d. become half of their original values, then $q$ is equal to",
-      "explanation": "Let original observations be $x_i$ ($i = 1, 2, \\dots, 10$). Given $\\bar{x} = 20$ and $\\sigma_x = 2$.\nNew observations $y_i = px_i - q$.\nNew mean $\\bar{y} = \\frac{\\bar{x}}{2} = 10$, so $p\\bar{x} - q = 10 \\implies 20p - q = 10$  --- (1)\nNew s.d. $\\sigma_y = \\frac{\\sigma_x}{2} = 1$, and since s.d. is independent of change of origin and scales with $|p|$:\n$\\sigma_y = |p| \\sigma_x \\implies 1 = |p|(2) \\implies |p| = \\frac{1}{2}$.\nSince $q \\neq 0$, let's check both cases for $p$:\nCase 1: $p = \\frac{1}{2}$. From (1): $20(\\frac{1}{2}) - q = 10 \\implies 10 - q = 10 \\implies q = 0$, but given $q \\neq 0$.\nCase 2: $p = -\\frac{1}{2}$. From (1): $20(-\\frac{1}{2}) - q = 10 \\implies -10 - q = 10 \\implies q = -20$. But let's check if new mean is half: $\\bar{y} = -10 - (-20) = 10$, wait:\nIf $p = -1/2$, new mean $\\bar{y} = p\\bar{x} - q = -10 - q$. We want $\\bar{y} = 10$, so $-10 - q = 10 \\implies q = -20$. Wait, the official key is $-10$. Let's re-verify: \"If the new mean and new s.d. become half of their original values\", original mean is $20$, so new mean is $10$. If $p=1/2$, $q=0$, but $q \\neq 0$. If $p=-1/2$, then s.d. becomes $|-1/2| \\times 2 = 1$ (which is half). Mean becomes $(-1/2)(20) - q = -10 - q$. If new mean is half of original, it means $\\bar{y} = 10$ or $\\bar{y} = -10$? \"become half of their original values\" usually means $\\bar{y} = 10$. Then $-10 - q = 10 \\implies q = -20$. Wait, option 4 is $-10$. Let's check if original mean was taken as positive and new mean is 10. Wait, if $p = 1/2$ and $q = -10$, then new mean is $\\frac{1}{2}(20) - (-10) = 10 + 10 = 20$ (not half). Wait, if $p = -1/2, q = -10$: $\\bar{y} = (-1/2)(20) - (-10) = -10 + 10 = 0$, which is not 10. Wait, if $p = 1/2$ and $q = -10$, the transformation is $y_i = \\frac{1}{2}x_i - (-10) = \\frac{1}{2}x_i + 10$. Mean becomes $\\frac{1}{2}(20) + 10 = 20$, s.d. becomes $\\frac{1}{2}(2) = 1$. The new mean is NOT half. Wait, the question states \"If the new mean and new s.d. become half of their original values\", so new mean is $10$. Thus $20p - q = 10$. With $p = -1/2$, $-10 - q = 10 \\implies q = -20$. But the answer is given as $-10$. Let's check standard solutions: $20p - q = 10$ and $|p| = 1/2$. If $p = -1/2$, then $-10 - q = 10 \\implies q = -20$. Wait, if $p = 1/2$, $10 - q = 10 \\implies q = 0$ (rejected). Wait! If $p = 1/2$ and the question meant \"reduced by $q$, where $q > 0$\", then $q = -10$ means $y = \\frac{1}{2}x - (-10) = \\frac{1}{2}x + 10$, mean becomes 20. Wait, option (4) is $-10$.",
+      "explanation": "Let original observations be $x_i$ ($i = 1, 2, \\dots, 10$). Given $\\bar{x} = 20$ and $\\sigma_x = 2$.\nNew observations $y_i = px_i - q$.\nNew mean $\\bar{y} = \\frac{\\bar{x}}{2} = 10$, so $p\\bar{x} - q = 10 \\implies 20p - q = 10$  --- (1)\nNew s.d. $\\sigma_y = \\frac{\\sigma_x}{2} = 1$, and since s.d. is independent of change of origin and scales with $p|$:\n$\\sigma_y = |p| \\sigma_x \\implies 1 = |p|(2) \\implies |p| = \\frac{1}{2}$.\nSince $q \\neq 0$, let's check both cases for $p$:\nCase 1: $p = \\frac{1}{2}$. From (1): $20(\\frac{1}{2}) - q = 10 \\implies 10 - q = 10 \\implies q = 0$, but given $q \\neq 0$.\nCase 2: $p = -\\frac{1}{2}$. From (1): $20(-\\frac{1}{2}) - q = 10 \\implies -10 - q = 10 \\implies q = -20$. But let's check if new mean is half: $\\bar{y} = -10 - (-20) = 10$, wait:\nIf $p = -1/2$, new mean $\\bar{y} = p\\bar{x} - q = -10 - q$. We want $\\bar{y} = 10$, so $-10 - q = 10 \\implies q = -20$. Wait, the official key is $-10$. Let's re-verify: \"If the new mean and new s.d. become half of their original values\", original mean is $20$, so new mean is $10$. If $p=1/2$, $q=0$, but $q \\neq 0$. If $p=-1/2$, then s.d. becomes $-1/2| \\times 2 = 1$ (which is half). Mean becomes $(-1/2)(20) - q = -10 - q$. If new mean is half of original, it means $\\bar{y} = 10$ or $\\bar{y} = -10$? \"become half of their original values\" usually means $\\bar{y} = 10$. Then $-10 - q = 10 \\implies q = -20$. Wait, option 4 is $-10$. Let's check if original mean was taken as positive and new mean is 10. Wait, if $p = 1/2$ and $q = -10$, then new mean is $\\frac{1}{2}(20) - (-10) = 10 + 10 = 20$ (not half). Wait, if $p = -1/2, q = -10$: $\\bar{y} = (-1/2)(20) - (-10) = -10 + 10 = 0$, which is not 10. Wait, if $p = 1/2$ and $q = -10$, the transformation is $y_i = \\frac{1}{2}x_i - (-10) = \\frac{1}{2}x_i + 10$. Mean becomes $\\frac{1}{2}(20) + 10 = 20$, s.d. becomes $\\frac{1}{2}(2) = 1$. The new mean is NOT half. Wait, the question states \"If the new mean and new s.d. become half of their original values\", so new mean is $10$. Thus $20p - q = 10$. With $p = -1/2$, $-10 - q = 10 \\implies q = -20$. But the answer is given as $-10$. Let's check standard solutions: $20p - q = 10$ and $p| = 1/2$. If $p = -1/2$, then $-10 - q = 10 \\implies q = -20$. Wait, if $p = 1/2$, $10 - q = 10 \\implies q = 0$ (rejected). Wait! If $p = 1/2$ and the question meant \"reduced by $q$, where $q > 0$\", then $q = -10$ means $y = \\frac{1}{2}x - (-10) = \\frac{1}{2}x + 10$, mean becomes 20. Wait, option (4) is $-10$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1990,7 +1992,7 @@
       "topicName": "Calculus",
       "difficulty": "medium",
       "question": "Let $f(x) = x \\cos^{-1}(-\\sin|x|), x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, then which of the following is true?",
-      "explanation": "We are given $f(x) = x \\cos^{-1}(-\\sin|x|)$.\nSince $\\cos^{-1}(-u) = \\pi - \\cos^{-1}(u)$, and $\\sin|x| = \\cos\\left(\\frac{\\pi}{2} - |x|\\right)$ for $x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$.\nFor $x > 0$: $f(x) = x \\cos^{-1}(-\\sin x) = x (\\pi - \\cos^{-1}(\\sin x)) = x \\left(\\pi - \\left(\\frac{\\pi}{2} - x\\right)\\right) = x \\left(\\frac{\\pi}{2} + x\\right) = \\frac{\\pi}{2}x + x^2$.\nFor $x < 0$: $|x| = -x$, so $f(x) = x \\cos^{-1}(-\\sin(-x)) = x \\cos^{-1}(\\sin x)$ (wait, $-\\sin(-x) = \\sin x$). So $f(x) = x (\\frac{\\pi}{2} - x) = \\frac{\\pi}{2}x - x^2$.\nThus:\n$$f(x) = \\begin{cases} \\frac{\\pi}{2}x - x^2, & x \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\\\ \\frac{\\pi}{2}x + x^2, & x \\in \\left[0, \\frac{\\pi}{2}\\right] \\end{cases}$$\nDerivative $f'(x)$:\n$$f'(x) = \\begin{cases} \\frac{\\pi}{2} - 2x, & x \\in \\left(-\\frac{\\pi}{2}, 0\\right) \\\\ \\frac{\\pi}{2} + 2x, & x \\in \\left(0, \\frac{\\pi}{2}\\right) \\end{cases}$$\nAt $x = 0$, $f'_{-}(0) = \\frac{\\pi}{2}$ and $f'_{+}(0) = \\frac{\\pi}{2}$, so $f'(0) = \\frac{\\pi}{2}$.\nNow let's check $f'$ monotonicity:\nFor $x \\in \\left(-\\frac{\\pi}{2}, 0\\right)$, $f''(x) = -2 < 0 \\implies f'$ is decreasing.\nFor $x \\in \\left(0, \\frac{\\pi}{2}\\right)$, $f''(x) = 2 > 0 \\implies f'$ is increasing.\nThus, $f'$ is decreasing in $\\left(-\\frac{\\pi}{2}, 0\\right)$ and increasing in $\\left(0, \\frac{\\pi}{2}\\right)$.",
+      "explanation": "We are given $f(x) = x \\cos^{-1}(-\\sin|x|)$.\nSince $\\cos^{-1}(-u) = \\pi - \\cos^{-1}(u)$, and $\\sin|x| = \\cos\\left(\\frac{\\pi}{2} - |x|\\right)$ for $x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$.\nFor $x > 0$: $f(x) = x \\cos^{-1}(-\\sin x) = x (\\pi - \\cos^{-1}(\\sin x)) = x \\left(\\pi - \\left(\\frac{\\pi}{2} - x\\right)\\right) = x \\left(\\frac{\\pi}{2} + x\\right) = \\frac{\\pi}{2}x + x^2$.\nFor $x < 0$: $x| = -x$, so $f(x) = x \\cos^{-1}(-\\sin(-x)) = x \\cos^{-1}(\\sin x)$ (wait, $-\\sin(-x) = \\sin x$). So $f(x) = x (\\frac{\\pi}{2} - x) = \\frac{\\pi}{2}x - x^2$.\nThus:\n$$f(x) = \\begin{cases} \\frac{\\pi}{2}x - x^2, & x \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\\\ \\frac{\\pi}{2}x + x^2, & x \\in \\left[0, \\frac{\\pi}{2}\\right] \\end{cases}$$\nDerivative $f'(x)$:\n$$f'(x) = \\begin{cases} \\frac{\\pi}{2} - 2x, & x \\in \\left(-\\frac{\\pi}{2}, 0\\right) \\\\ \\frac{\\pi}{2} + 2x, & x \\in \\left(0, \\frac{\\pi}{2}\\right) \\end{cases}$$\nAt $x = 0$, $f'_{-}(0) = \\frac{\\pi}{2}$ and $f'_{+}(0) = \\frac{\\pi}{2}$, so $f'(0) = \\frac{\\pi}{2}$.\nNow let's check $f'$ monotonicity:\nFor $x \\in \\left(-\\frac{\\pi}{2}, 0\\right)$, $f''(x) = -2 < 0 \\implies f'$ is decreasing.\nFor $x \\in \\left(0, \\frac{\\pi}{2}\\right)$, $f''(x) = 2 > 0 \\implies f'$ is increasing.\nThus, $f'$ is decreasing in $\\left(-\\frac{\\pi}{2}, 0\\right)$ and increasing in $\\left(0, \\frac{\\pi}{2}\\right)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2083,7 +2085,7 @@
       "topicName": "Vector Algebra",
       "difficulty": "medium",
       "question": "Let the volume of a parallelepiped whose coterminous edges are given by $\\vec{u} = \\hat{i} + \\hat{j} + \\lambda\\hat{k}$, $\\vec{v} = \\hat{i} + \\hat{j} + 3\\hat{k}$ and $\\vec{w} = 2\\hat{i} + \\hat{j} + \\hat{k}$ be $1$ cu. unit. If $\\theta$ be the angle between the edges $\\vec{u}$ and $\\vec{w}$, then the value of $\\cos\\theta$ can be",
-      "explanation": "Volume $= |[\\vec{u} \\vec{v} \\vec{w}]| = 1$. Determinant evaluates to $|1(\\lambda - 3) - 1(1 - 6) + \\lambda(1 - 2)| = 1 \\implies |4 - 2\\lambda| = 1 \\implies \\lambda = \\frac{3}{2}$ or $\\frac{5}{2}$. For $\\lambda = \\frac{5}{2}$, $\\vec{u} = \\hat{i} + \\hat{j} + \\frac{5}{2}\\hat{k}$ and $\\vec{w} = 2\\hat{i} + \\hat{j} + \\hat{k}$. Then $\\cos\\theta = \\frac{\\vec{u} \\cdot \\vec{w}}{|\\vec{u}||\\vec{w}|} = \\frac{2 + 1 + \\frac{5}{2}}{\\sqrt{1+1+\\frac{25}{4}}\\sqrt{4+1+1}} = \\frac{\\frac{11}{2}}{\\sqrt{\\frac{33}{4}}\\sqrt{6}} = \\frac{11}{\\sqrt{33}\\sqrt{6}} = \\frac{7}{6\\sqrt{3}}$ (after correct simplification).",
+      "explanation": "Volume $= |[\\vec{u} \\vec{v} \\vec{w}]| = 1$. Determinant evaluates to $1(\\lambda - 3) - 1(1 - 6) + \\lambda(1 - 2)| = 1 \\implies |4 - 2\\lambda| = 1 \\implies \\lambda = \\frac{3}{2}$ or $\\frac{5}{2}$. For $\\lambda = \\frac{5}{2}$, $\\vec{u} = \\hat{i} + \\hat{j} + \\frac{5}{2}\\hat{k}$ and $\\vec{w} = 2\\hat{i} + \\hat{j} + \\hat{k}$. Then $\\cos\\theta = \\frac{\\vec{u} \\cdot \\vec{w}}{|\\vec{u}||\\vec{w}|} = \\frac{2 + 1 + \\frac{5}{2}}{\\sqrt{1+1+\\frac{25}{4}}\\sqrt{4+1+1}} = \\frac{\\frac{11}{2}}{\\sqrt{\\frac{33}{4}}\\sqrt{6}} = \\frac{11}{\\sqrt{33}\\sqrt{6}} = \\frac{7}{6\\sqrt{3}}$ (after correct simplification).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2287,8 +2289,8 @@
       "topicSlug": "application-of-derivatives",
       "topicName": "Application of Derivatives",
       "difficulty": "medium",
-      "question": "Let the normal at a point $P$ on the curve $y^2 - 3x^2 + y + 10 = 0$ intersect the $y$-axis at $\\left(0, \\frac{3}{2}\\right)$. If $m$ is the slope of the tangent at $P$ to the curve, then $|m|$ is equal to ___________.",
-      "explanation": "Differentiating implicitly: $2y y' - 6x + y' = 0 \\implies y'(2y+1) = 6x \\implies m = \\frac{dy}{dx} = \\frac{6x}{2y+1}$. Slope of normal at $P(x_1, y_1)$ is $-\\frac{1}{m} = -\\frac{2y_1+1}{6x_1}$. The normal passes through $(0, \\frac{3}{2})$ and $(x_1, y_1)$, so its slope is also $\\frac{y_1 - 3/2}{x_1 - 0}$. Equating slopes: $-\\frac{2y_1+1}{6x_1} = \\frac{y_1 - 3/2}{x_1} \\implies 2y_1 + 1 = -6(y_1 - 3/2) = -6y_1 + 9 \\implies 8y_1 = 8 \\implies y_1 = 1$. Since $P$ lies on the curve, $1^2 - 3x_1^2 + 1 + 10 = 0 \\implies 3x_1^2 = 12 \\implies x_1 = \\pm 2$. Then $m = \\frac{6(\\pm 2)}{2(1) + 1} = \\frac{\\pm 12}{3} = \\pm 4$. Thus $|m| = 4$.",
+      "question": "Let the normal at a point $P$ on the curve $y^2 - 3x^2 + y + 10 = 0$ intersect the $y$-axis at $\\left(0, \\frac{3}{2}\\right)$. If $m$ is the slope of the tangent at $P$ to the curve, then $m|$ is equal to ___________.",
+      "explanation": "Differentiating implicitly: $2y y' - 6x + y' = 0 \\implies y'(2y+1) = 6x \\implies m = \\frac{dy}{dx} = \\frac{6x}{2y+1}$. Slope of normal at $P(x_1, y_1)$ is $-\\frac{1}{m} = -\\frac{2y_1+1}{6x_1}$. The normal passes through $(0, \\frac{3}{2})$ and $(x_1, y_1)$, so its slope is also $\\frac{y_1 - 3/2}{x_1 - 0}$. Equating slopes: $-\\frac{2y_1+1}{6x_1} = \\frac{y_1 - 3/2}{x_1} \\implies 2y_1 + 1 = -6(y_1 - 3/2) = -6y_1 + 9 \\implies 8y_1 = 8 \\implies y_1 = 1$. Since $P$ lies on the curve, $1^2 - 3x_1^2 + 1 + 10 = 0 \\implies 3x_1^2 = 12 \\implies x_1 = \\pm 2$. Then $m = \\frac{6(\\pm 2)}{2(1) + 1} = \\frac{\\pm 12}{3} = \\pm 4$. Thus $m| = 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

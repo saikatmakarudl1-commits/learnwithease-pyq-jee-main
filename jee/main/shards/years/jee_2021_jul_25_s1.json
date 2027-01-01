@@ -95,7 +95,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_25_s1_q03.webp"
     },
     {
       "id": "JEE_2021_JUL_25_S1_Q04",
@@ -219,7 +220,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_25_s1_q07.webp"
     },
     {
       "id": "JEE_2021_JUL_25_S1_Q08",
@@ -344,7 +346,8 @@
       "correctIndex": 0,
       "gate2027InSyllabus": false,
       "jee2027InSyllabus": false,
-      "outOfSyllabusReason": "Carnot Engine / Doppler / Potentiometer / Cyclotron / Earth's Magnetism removed"
+      "outOfSyllabusReason": "Carnot Engine / Doppler / Potentiometer / Cyclotron / Earth's Magnetism removed",
+      "diagramPath": "jee/main/assets/jee_2021_jul_25_s1_q11.webp"
     },
     {
       "id": "JEE_2021_JUL_25_S1_Q12",
@@ -1554,7 +1557,7 @@
       "topicName": "Mole Concept",
       "difficulty": "medium",
       "question": "Consider the complete combustion of butane, the amount of butane utilized to produce $72.0\\text{ g}$ of water is ______ $\\times 10^{-1}\\text{ g}$. (in nearest integer)",
-      "explanation": "The combustion reaction of butane is:\n$$2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\rightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$|\nMoles of $\\text{H}_2\\text{O}$ produced = $\\frac{72.0\\text{ g}}{18\\text{ g/mol}} = 4.0\\text{ mol}$.\nFrom stoichiometry, 10 moles of $\\text{H}_2\\text{O}$ are produced by 2 moles of $\\text{C}_4\\text{H}_{10}$.\nTherefore, moles of $\\text{C}_4\\text{H}_{10}$ required = $4.0 \\times \\frac{2}{10} = 0.8\\text{ mol}$.\nMolar mass of $\\text{C}_4\\text{H}_{10}$ = $58\\text{ g/mol}$.\nMass of butane = $0.8 \\times 58 = 46.4\\text{ g} = 464 \\times 10^{-1}\\text{ g}$.\nThus, $x = 464$.",
+      "explanation": "The combustion reaction of butane is:\n$$2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\rightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$$\nMoles of $\\text{H}_2\\text{O}$ produced = $\\frac{72.0\\text{ g}}{18\\text{ g/mol}} = 4.0\\text{ mol}$.\nFrom stoichiometry, 10 moles of $\\text{H}_2\\text{O}$ are produced by 2 moles of $\\text{C}_4\\text{H}_{10}$.\nTherefore, moles of $\\text{C}_4\\text{H}_{10}$ required = $4.0 \\times \\frac{2}{10} = 0.8\\text{ mol}$.\nMolar mass of $\\text{C}_4\\text{H}_{10}$ = $58\\text{ g/mol}$.\nMass of butane = $0.8 \\times 58 = 46.4\\text{ g} = 464 \\times 10^{-1}\\text{ g}$.\nThus, $x = 464$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2425,7 +2428,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "Let 9 distinct balls be distributed among 4 boxes, $B_1, B_2, B_3$ and $B_4$. If the probability that $B_3$ contains exactly 3 balls is $k(\\frac{3}{4})^9$, then $k$ lies in the set :",
-      "explanation": "The probability that $B_3$ contains exactly 3 balls is given by the binomial distribution: $P(X=3) = \\binom{9}{3} (1/4)^3 (3/4)^6 = \\binom{9}{3} \\frac{3^6}{4^9} = \\binom{9}{3} \\frac{3^6}{3^9} (3/4)^9 = \\binom{9}{3} \\frac{1}{27} (3/4)^9$. Calculating $\\binom{9}{3} = 84$, so $k = 84/27 = 28/9 \\approx 3.11$. This value lies in the set $|x-3| < 1$.",
+      "explanation": "The probability that $B_3$ contains exactly 3 balls is given by the binomial distribution: $P(X=3) = \\binom{9}{3} (1/4)^3 (3/4)^6 = \\binom{9}{3} \\frac{3^6}{4^9} = \\binom{9}{3} \\frac{3^6}{3^9} (3/4)^9 = \\binom{9}{3} \\frac{1}{27} (3/4)^9$. Calculating $\\binom{9}{3} = 84$, so $k = 84/27 = 28/9 \\approx 3.11$. This value lies in the set $x-3| < 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2596,7 +2599,7 @@
       "topicName": "Statistics",
       "difficulty": "medium",
       "question": "Consider the following frequency distribution: \nClass: 10-20, 20-30, 30-40, 40-50, 50-60\nFrequency: $\\alpha, 110, 54, 30, \\beta$\nIf the sum of all frequencies is 584 and median is 45, then $|\\alpha - \\beta|$ is equal to",
-      "explanation": "Sum of frequencies: $\\alpha + 110 + 54 + 30 + \\beta = 584 \\Rightarrow \\alpha + \\beta = 390$. Median is 45, so median class is 40-50. Median formula: $L + \\frac{N/2 - cf}{f} \\times h = 45$. $40 + \\frac{292 - (\\alpha + 110 + 54)}{30} \\times 10 = 45 \\Rightarrow \\frac{128 - \\alpha}{3} = 5 \\Rightarrow 128 - \\alpha = 15 \\Rightarrow \\alpha = 113$. Then $\\beta = 390 - 113 = 277$. $|\\alpha - \\beta| = |113 - 277| = 164$.",
+      "explanation": "Sum of frequencies: $\\alpha + 110 + 54 + 30 + \\beta = 584 \\Rightarrow \\alpha + \\beta = 390$. Median is 45, so median class is 40-50. Median formula: $L + \\frac{N/2 - cf}{f} \\times h = 45$. $40 + \\frac{292 - (\\alpha + 110 + 54)}{30} \\times 10 = 45 \\Rightarrow \\frac{128 - \\alpha}{3} = 5 \\Rightarrow 128 - \\alpha = 15 \\Rightarrow \\alpha = 113$. Then $\\beta = 390 - 113 = 277$. $\\alpha - \\beta| = |113 - 277| = 164$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2707,8 +2710,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{p} = 2\\hat{i} + 3\\hat{j} + \\hat{k}$ and $\\vec{q} = \\hat{i} + 2\\hat{j} + \\hat{k}$ be two vectors. If a vector $\\vec{r} = \\alpha\\hat{i} + \\beta\\hat{j} + \\gamma\\hat{k}$ is perpendicular to each of the vectors $(\\vec{p} + \\vec{q})$ and $(\\vec{p} - \\vec{q})$, and $|\\vec{r}| = \\sqrt{3}$, then $|\\alpha| + |\\beta| + |\\gamma|$ is equal to ________.",
-      "explanation": "$\\vec{p}+\\vec{q} = 3\\hat{i} + 5\\hat{j} + 2\\hat{k}$. $\\vec{p}-\\vec{q} = \\hat{i} + \\hat{j} + 0\\hat{k}$. $\\vec{r}$ is parallel to $(\\vec{p}+\\vec{q}) \\times (\\vec{p}-\\vec{q}) = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & 5 & 2 \\\\ 1 & 1 & 0 \\end{vmatrix} = -2\\hat{i} + 2\\hat{j} - 2\\hat{k}$. Vector $\\vec{r} = k(-2\\hat{i} + 2\\hat{j} - 2\\hat{k})$. Given $|\\vec{r}| = \\sqrt{3} \\Rightarrow |k| \\sqrt{4+4+4} = \\sqrt{3} \\Rightarrow |k| \\sqrt{12} = \\sqrt{3} \\Rightarrow |k| 2\\sqrt{3} = \\sqrt{3} \\Rightarrow |k| = 1/2$. So $\\vec{r} = \\pm (-1\\hat{i} + 1\\hat{j} - 1\\hat{k})$. Then $|\\alpha| + |\\beta| + |\\gamma| = |-1| + |1| + |-1| = 3$.",
+      "question": "Let $\\vec{p} = 2\\hat{i} + 3\\hat{j} + \\hat{k}$ and $\\vec{q} = \\hat{i} + 2\\hat{j} + \\hat{k}$ be two vectors. If a vector $\\vec{r} = \\alpha\\hat{i} + \\beta\\hat{j} + \\gamma\\hat{k}$ is perpendicular to each of the vectors $(\\vec{p} + \\vec{q})$ and $(\\vec{p} - \\vec{q})$, and $\\vec{r}| = \\sqrt{3}$, then $\\alpha| + |\\beta| + |\\gamma|$ is equal to ________.",
+      "explanation": "$\\vec{p}+\\vec{q} = 3\\hat{i} + 5\\hat{j} + 2\\hat{k}$. $\\vec{p}-\\vec{q} = \\hat{i} + \\hat{j} + 0\\hat{k}$. $\\vec{r}$ is parallel to $(\\vec{p}+\\vec{q}) \\times (\\vec{p}-\\vec{q}) = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & 5 & 2 \\\\ 1 & 1 & 0 \\end{vmatrix} = -2\\hat{i} + 2\\hat{j} - 2\\hat{k}$. Vector $\\vec{r} = k(-2\\hat{i} + 2\\hat{j} - 2\\hat{k})$. Given $\\vec{r}| = \\sqrt{3} \\Rightarrow |k| \\sqrt{4+4+4} = \\sqrt{3} \\Rightarrow |k| \\sqrt{12} = \\sqrt{3} \\Rightarrow |k| 2\\sqrt{3} = \\sqrt{3} \\Rightarrow |k| = 1/2$. So $\\vec{r} = \\pm (-1\\hat{i} + 1\\hat{j} - 1\\hat{k})$. Then $\\alpha| + |\\beta| + |\\gamma| = |-1| + |1| + |-1| = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

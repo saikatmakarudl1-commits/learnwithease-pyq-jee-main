@@ -847,7 +847,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_12_s1_q27.webp"
     },
     {
       "id": "JEE_2019_APR_12_S1_Q28",
@@ -942,7 +943,8 @@
       "correctIndex": 0,
       "gate2027InSyllabus": false,
       "jee2027InSyllabus": false,
-      "outOfSyllabusReason": "Transistors removed in JEE Main 2027 Physics"
+      "outOfSyllabusReason": "Transistors removed in JEE Main 2027 Physics",
+      "diagramPath": "jee/main/assets/jee_2019_apr_12_s1_q30.webp"
     },
     {
       "id": "JEE_2019_APR_12_S1_Q31",
@@ -1906,10 +1908,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{12}",
-        "\\frac{21}{346}",
-        "\\frac{7}{116}",
-        "\\frac{29}{358}"
+        "$\\frac{1}{12}$",
+        "$\\frac{21}{346}$",
+        "$\\frac{7}{116}$",
+        "$\\frac{29}{358}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -1933,7 +1935,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "The equation $|z - i| = |z - 1|$, $i = \\sqrt{-1}$, represents:",
-      "explanation": "Let $z = x + iy$. Then $|x + i(y-1)| = |(x-1) + iy| \\implies x^2 + (y-1)^2 = (x-1)^2 + y^2 \\implies x^2 + y^2 - 2y + 1 = x^2 - 2x + 1 + y^2 \\implies 2y = 2x \\implies y = x$. This represents a straight line passing through the origin with a slope of $1$.",
+      "explanation": "Let $z = x + iy$. Then $x + i(y-1)| = |(x-1) + iy| \\implies x^2 + (y-1)^2 = (x-1)^2 + y^2 \\implies x^2 + y^2 - 2y + 1 = x^2 - 2x + 1 + y^2 \\implies 2y = 2x \\implies y = x$. This represents a straight line passing through the origin with a slope of $1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1964,7 +1966,7 @@
       "topicName": "Permutations and Combinations",
       "difficulty": "medium",
       "question": "The Number of ways of choosing 10 objects out of 31 objects of which 10 are identical and the remaining 21 are distinct, is:",
-      "explanation": "Out of 31 objects, 10 are identical and 21 are distinct. We need to choose 10 objects. \nLet we choose $r$ objects from 21 distinct objects and the remaining $10 - r$ objects from 10 identical objects. \nSince 10 identical objects can be chosen in only 1 way (as any number of identical objects chosen up to 10 just means taking that many), the total number of ways is:\n$$\\sum_{r=0}^{10} {}^{21}C_r \\times 1 = {}^{21}C_0 + {}^{21}C_1 + {}^{21}C_2 + \\dots + {}^{21}C_{10}$|\nWe know that $\\sum_{r=0}^{21} {}^{21}C_r = 2^{21}$.\nSince ${}^{21}C_r = {}^{21}C_{21-r}$, the sum from $r=0$ to $10$ is exactly half of $2^{21}$ minus the middle term, but by symmetry:\n$${}^{21}C_0 + {}^{21}C_1 + \\dots + {}^{21}C_{10} = \\frac{2^{21}}{2} = 2^{20}$$.",
+      "explanation": "Out of 31 objects, 10 are identical and 21 are distinct. We need to choose 10 objects. \nLet we choose $r$ objects from 21 distinct objects and the remaining $10 - r$ objects from 10 identical objects. \nSince 10 identical objects can be chosen in only 1 way (as any number of identical objects chosen up to 10 just means taking that many), the total number of ways is:\n$$\\sum_{r=0}^{10} {}^{21}C_r \\times 1 = {}^{21}C_0 + {}^{21}C_1 + {}^{21}C_2 + \\dots + {}^{21}C_{10}$$\nWe know that $\\sum_{r=0}^{21} {}^{21}C_r = 2^{21}$.\nSince ${}^{21}C_r = {}^{21}C_{21-r}$, the sum from $r=0$ to $10$ is exactly half of $2^{21}$ minus the middle term, but by symmetry:\n$${}^{21}C_0 + {}^{21}C_1 + \\dots + {}^{21}C_{10} = \\frac{2^{21}}{2} = 2^{20}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2620,9 +2622,9 @@
       "source": "PYQ",
       "options": [
         "1",
-        "\\frac{1}{2}",
+        "$\\frac{1}{2}$",
         "-1",
-        "-\\frac{1}{2}"
+        "$-\\frac{1}{2}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2651,9 +2653,9 @@
       "source": "PYQ",
       "options": [
         "6",
-        "\\frac{10}{3}",
-        "-\\frac{2}{3}",
-        "\\frac{8}{3}"
+        "$\\frac{10}{3}$",
+        "$-\\frac{2}{3}$",
+        "$\\frac{8}{3}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2681,10 +2683,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{3}{2} - \\frac{1}{\\sqrt{e}}",
-        "\\frac{3}{2} - \\sqrt{e}",
-        "\\frac{1}{2} + \\frac{1}{\\sqrt{e}}",
-        "\\frac{5}{2} + \\frac{1}{\\sqrt{e}}"
+        "$\\frac{3}{2} - \\frac{1}{\\sqrt{e}}$",
+        "$\\frac{3}{2} - \\sqrt{e}$",
+        "$\\frac{1}{2} + \\frac{1}{\\sqrt{e}}$",
+        "$\\frac{5}{2} + \\frac{1}{\\sqrt{e}}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2712,10 +2714,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "-\\frac{1}{\\sqrt{3}}",
-        "-\\sqrt{3}",
-        "\\sqrt{3}",
-        "\\frac{1}{\\sqrt{3}}"
+        "$-\\frac{1}{\\sqrt{3}}$",
+        "$-\\sqrt{3}$",
+        "$\\sqrt{3}$",
+        "$\\frac{1}{\\sqrt{3}}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2774,10 +2776,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "2\\sqrt{7}",
+        "$2\\sqrt{7}$",
         "14",
-        "2\\sqrt{14}",
-        "\\sqrt{14}"
+        "$2\\sqrt{14}$",
+        "$\\sqrt{14}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,

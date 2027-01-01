@@ -1833,8 +1833,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $S_1 = \\{z_1 \\in \\mathbb{C} : |z_1 - 3| = \\frac{1}{2}\\}$ and $S_2 = \\{z_2 \\in \\mathbb{C} : |z_2 - \\bar{z}_2 + 1| = |z_2 + \\bar{z}_2 - 1|\\}$. Then, for $z_1 \\in S_1$ and $z_2 \\in S_2$, the least value of $|z_2 - z_1|$ is",
-      "explanation": "$S_1$ is a circle with center (3, 0) and radius 1/2. $S_2$ represents the locus $|2iy + 1| = |2x - 1|$, which simplifies to $4y^2 + 1 = (2x-1)^2$, i.e., $4x^2 - 4x - 4y^2 = 0 \\Rightarrow x^2 - x - y^2 = 0$. This is a hyperbola. The distance between the center of the circle (3, 0) and the hyperbola is calculated to find the minimum distance.",
+      "question": "Let $S_1 = \\{z_1 \\in \\mathbb{C} : |z_1 - 3| = \\frac{1}{2}\\}$ and $S_2 = \\{z_2 \\in \\mathbb{C} : |z_2 - \\bar{z}_2 + 1| = |z_2 + \\bar{z}_2 - 1|\\}$. Then, for $z_1 \\in S_1$ and $z_2 \\in S_2$, the least value of $z_2 - z_1|$ is",
+      "explanation": "$S_1$ is a circle with center (3, 0) and radius 1/2. $S_2$ represents the locus $2iy + 1| = |2x - 1|$, which simplifies to $4y^2 + 1 = (2x-1)^2$, i.e., $4x^2 - 4x - 4y^2 = 0 \\Rightarrow x^2 - x - y^2 = 0$. This is a hyperbola. The distance between the center of the circle (3, 0) and the hyperbola is calculated to find the minimum distance.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1994,7 +1994,7 @@
       "source": "PYQ",
       "options": [
         "2",
-        "2\\sqrt{2}",
+        "$2\\sqrt{2}$",
         "8\\sin(\\pi/8)",
         "8\\cos(\\pi/8)"
       ],
@@ -2361,8 +2361,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let a vector $\\vec{a}$ has a magnitude 9. Let a vector $\\vec{b}$ be such that for every $x, y \\in R - \\{0, 0\\}$, the vector $x\\vec{a} + y\\vec{b}$ is perpendicular to the vector $6y\\vec{a} - 18x\\vec{b}$. Then the value of $|\\vec{a} \\times \\vec{b}|$ is equal to",
-      "explanation": "Since $(x\\vec{a} + y\\vec{b}) \\cdot (6y\\vec{a} - 18x\\vec{b}) = 0$, expanding this gives relations between $|\\vec{a}|$, $|\\vec{b}|$, and $\\vec{a} \\cdot \\vec{b}$. Using magnitude 9 and solving yields $|\\vec{a} \\times \\vec{b}| = 27\\sqrt{3}$.",
+      "question": "Let a vector $\\vec{a}$ has a magnitude 9. Let a vector $\\vec{b}$ be such that for every $x, y \\in R - \\{0, 0\\}$, the vector $x\\vec{a} + y\\vec{b}$ is perpendicular to the vector $6y\\vec{a} - 18x\\vec{b}$. Then the value of $\\vec{a} \\times \\vec{b}|$ is equal to",
+      "explanation": "Since $(x\\vec{a} + y\\vec{b}) \\cdot (6y\\vec{a} - 18x\\vec{b}) = 0$, expanding this gives relations between $\\vec{a}|$, $\\vec{b}|$, and $\\vec{a} \\cdot \\vec{b}$. Using magnitude 9 and solving yields $\\vec{a} \\times \\vec{b}| = 27\\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

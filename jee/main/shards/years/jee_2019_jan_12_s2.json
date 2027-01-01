@@ -158,7 +158,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_12_s2_q05.webp"
     },
     {
       "id": "JEE_2019_JAN_12_S2_Q06",
@@ -1931,13 +1932,13 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z_1$ and $z_2$ be two complex numbers satisfying $|z_1| = 9$ and $|z_2 - 3 - 4i| = 4$. Then the minimum value of $|z_1 - z_2|$ is :",
-      "explanation": "The locus of $z_1$ is a circle centered at origin with radius $r_1 = 9$. The locus of $z_2$ is a circle centered at $C_2(3, 4)$ with radius $r_2 = 4$. The distance between centers $d = \\sqrt{3^2 + 4^2} = 5$. The minimum distance between two circles is $|d - (r_1 + r_2)|$ if one is inside another, or $d - r_1 - r_2$ if they are separate. Here, $r_1 = 9$ and $d + r_2 = 5 + 4 = 9$. Since $r_1 = d + r_2$, the circle $z_2$ lies inside the circle $z_1$. The minimum distance between points on the two circles is $r_1 - (d + r_2) = 9 - 9 = 0$.",
+      "question": "Let $z_1$ and $z_2$ be two complex numbers satisfying $z_1| = 9$ and $z_2 - 3 - 4i| = 4$. Then the minimum value of $z_1 - z_2|$ is :",
+      "explanation": "The locus of $z_1$ is a circle centered at origin with radius $r_1 = 9$. The locus of $z_2$ is a circle centered at $C_2(3, 4)$ with radius $r_2 = 4$. The distance between centers $d = \\sqrt{3^2 + 4^2} = 5$. The minimum distance between two circles is $d - (r_1 + r_2)|$ if one is inside another, or $d - r_1 - r_2$ if they are separate. Here, $r_1 = 9$ and $d + r_2 = 5 + 4 = 9$. Since $r_1 = d + r_2$, the circle $z_2$ lies inside the circle $z_1$. The minimum distance between points on the two circles is $r_1 - (d + r_2) = 9 - 9 = 0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "2",
-        "\\sqrt{2}",
+        "$\\sqrt{2}$",
         "0",
         "1"
       ],
@@ -2030,8 +2031,8 @@
       "source": "PYQ",
       "options": [
         "-1",
-        "-\\sqrt{2}",
-        "\\sqrt{2}",
+        "$-\\sqrt{2}$",
+        "$\\sqrt{2}$",
         "0"
       ],
       "correctIndex": 1,
@@ -2304,7 +2305,7 @@
       "topicName": "Statistics",
       "difficulty": "medium",
       "question": "The mean and the variance of five observations are 4 and 5.20, respectively. If three of the observations are 3, 4 and 4; then the absolute value of the difference of the other two observations, is :",
-      "explanation": "Let the five observations be $3, 4, 4, x, y$. Mean $\\bar{x} = \\frac{3+4+4+x+y}{5} = 4 \\implies 11+x+y = 20 \\implies x+y = 9$. Variance $\\sigma^2 = \\frac{\\sum x_i^2}{n} - (\\bar{x})^2 = 5.20$. So, $\\frac{3^2+4^2+4^2+x^2+y^2}{5} - 16 = 5.20 \\implies \\frac{9+16+16+x^2+y^2}{5} = 21.20 \\implies 41+x^2+y^2 = 106 \\implies x^2+y^2 = 65$. Since $(x+y)^2 = x^2+y^2+2xy$, $81 = 65 + 2xy \\implies 2xy = 16 \\implies xy = 8$. Then $(x-y)^2 = (x+y)^2 - 4xy = 81 - 32 = 49$. Thus $|x-y| = 7$.",
+      "explanation": "Let the five observations be $3, 4, 4, x, y$. Mean $\\bar{x} = \\frac{3+4+4+x+y}{5} = 4 \\implies 11+x+y = 20 \\implies x+y = 9$. Variance $\\sigma^2 = \\frac{\\sum x_i^2}{n} - (\\bar{x})^2 = 5.20$. So, $\\frac{3^2+4^2+4^2+x^2+y^2}{5} - 16 = 5.20 \\implies \\frac{9+16+16+x^2+y^2}{5} = 21.20 \\implies 41+x^2+y^2 = 106 \\implies x^2+y^2 = 65$. Since $(x+y)^2 = x^2+y^2+2xy$, $81 = 65 + 2xy \\implies 2xy = 16 \\implies xy = 8$. Then $(x-y)^2 = (x+y)^2 - 4xy = 81 - 32 = 49$. Thus $x-y| = 7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2676,7 +2677,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "hard",
-      "question": "Let $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be three unit vectors, out of which vectors $\\vec{b}$ and $\\vec{c}$ are non-parallel. If $\\alpha$ and $\\beta$ are the angles which vector $\\vec{a}$ makes with vectors $\\vec{b}$ and $\\vec{c}$ respectively and $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = \\frac{1}{2}\\vec{b}$, then $|\\alpha - \\beta|$ is equal to :",
+      "question": "Let $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be three unit vectors, out of which vectors $\\vec{b}$ and $\\vec{c}$ are non-parallel. If $\\alpha$ and $\\beta$ are the angles which vector $\\vec{a}$ makes with vectors $\\vec{b}$ and $\\vec{c}$ respectively and $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = \\frac{1}{2}\\vec{b}$, then $\\alpha - \\beta|$ is equal to :",
       "explanation": "We are given $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = \\frac{1}{2}\\vec{b}$.\nUsing vector triple product expansion:\n$$(\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c} = \\frac{1}{2}\\vec{b}$$\nSince $\\vec{b}$ and $\\vec{c}$ are non-parallel, we can equate coefficients:\n$\\vec{a} \\cdot \\vec{c} = \\frac{1}{2}$ and $\\vec{a} \\cdot \\vec{b} = 0$.\nSince $\\vec{a}, \\vec{b}, \\vec{c}$ are unit vectors:\n$\\cos \\beta = \\frac{1}{2} \\implies \\beta = 60^o$, and $\\cos \\alpha = 0 \\implies \\alpha = 90^o$.\nThus, $|\\alpha - \\beta| = |90^o - 60^o| = 30^o$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2746,7 +2747,7 @@
         "$\\{\\sqrt{3}\\}$",
         "\\{3, -3\\}",
         "\\{1, -1\\}",
-        "\\{\\sqrt{3}, -\\sqrt{3}\\}"
+        "$\\{\\sqrt{3}, -\\sqrt{3}\\}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,

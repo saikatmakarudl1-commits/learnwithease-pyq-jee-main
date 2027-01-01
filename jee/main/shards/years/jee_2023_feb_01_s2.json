@@ -653,7 +653,8 @@
         "max": 200.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_feb_01_s2_q21.webp"
     },
     {
       "id": "JEE_2023_FEB_01_S2_Q22",
@@ -926,7 +927,7 @@
       "topicSlug": "solutions",
       "topicName": "Solutions",
       "difficulty": "medium",
-      "question": "The molality of a $10\\% (v/v)$ solution of di-bromine solution in $\\text{CCl}_4$ (carbon tetrachloride) is $x'$. $x = \\text{______} \\times 10^{-2}\\text{M}$. (Nearest integer)\n[Given : molar mass of $\\text{Br}_2 = 160\\text{ g mol}^{-1}$, atomic mass of $\\text{C} = 12\\text{ g mol}^{-1}$, atomic mass of $\\text{Cl} = 35.5\\text{ g mol}^{-1}$, density of dibromine $= 3.2\\text{ g cm}^{-3}$, density of $\\text{CCl}_4 = 1.6\\text{ g cm}^{-3}$]",
+      "question": "The molality of a $10\\% (v/v)$ solution of di-bromine solution in $\\text{CCl}_4$ (carbon tetrachloride) is $x'$. $x = \\underline{\\hspace{2em}} \\times 10^{-2}\\text{M}$. (Nearest integer)\n[Given : molar mass of $\\text{Br}_2 = 160\\text{ g mol}^{-1}$, atomic mass of $\\text{C} = 12\\text{ g mol}^{-1}$, atomic mass of $\\text{Cl} = 35.5\\text{ g mol}^{-1}$, density of dibromine $= 3.2\\text{ g cm}^{-3}$, density of $\\text{CCl}_4 = 1.6\\text{ g cm}^{-3}$]",
       "explanation": "$10\\%\\text{ (v/v)}$ means $10\\text{ mL}$ of $\\text{Br}_2$ in $100\\text{ mL}$ solution.\nMass of $\\text{Br}_2 = \\text{Volume} \\times \\text{Density} = 10 \\times 3.2 = 32\\text{ g}$.\nVolume of $\\text{CCl}_4 = 100 - 10 = 90\\text{ mL}$.\nMass of $\\text{CCl}_4 = 90 \\times 1.6 = 144\\text{ g} = 0.144\\text{ kg}$.\nMoles of $\\text{Br}_2 = \\frac{32}{160} = 0.2\\text{ mol}$.\nMolality $m = \\frac{0.2}{0.144} = 1.388\\text{ mol/kg} \\approx 4 \\times 10^{-2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1423,7 +1424,7 @@
       "topicSlug": "electrochemistry",
       "topicName": "Electrochemistry",
       "difficulty": "hard",
-      "question": "$1 \\times 10^{-5} \\text{ M AgNO}_3$ is added to $1 \\text{ L}$ of saturated solution of $\\text{AgBr}$. The conductivity of this solution at $298 \\text{ K}$ is $_______ \\times 10^{-8} \\text{ S m}^{-1}$. [Given : $\\text{K}_{\\text{sp}}(\\text{AgBr}) = 4.9 \\times 10^{-13}$ at $298 \\text{ K}$, $\\lambda^0_{\\text{Ag}^+} = 6 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$]",
+      "question": "$1 \\times 10^{-5} \\text{ M AgNO}_3$ is added to $1 \\text{ L}$ of saturated solution of $\\text{AgBr}$. The conductivity of this solution at $298 \\text{ K}$ is $\\underline{\\hspace{2em}} \\times 10^{-8} \\text{ S m}^{-1}$. [Given : $\\text{K}_{\\text{sp}}(\\text{AgBr}) = 4.9 \\times 10^{-13}$ at $298 \\text{ K}$, $\\lambda^0_{\\text{Ag}^+} = 6 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$]",
       "explanation": "The concentration of $\\text{Ag}^+$ ions is dominated by the added $\\text{AgNO}_3$ ($10^{-5} \\text{ M}$). The concentration of $\\text{Br}^-$ is determined by the solubility product: $[\\text{Br}^-] = \\frac{\\text{K}_{\\text{sp}}}{[\\text{Ag}^+]} = \\frac{4.9 \\times 10^{-13}}{10^{-5}} = 4.9 \\times 10^{-8} \\text{ M}$. The conductivity $\\kappa = \\sum \\lambda_i C_i$. Assuming $\\lambda_{\\text{NO}_3^-} \\approx 7.14 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$ and $\\lambda_{\\text{Br}^-} \\approx 7.81 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$, the calculation leads to the result.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1861,8 +1862,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $a, b$ be two real numbers such that $ab < 0$. If the complex number $\\frac{1+ai}{b+i}$ is of unit modulus and $a + ib$ lies on the circle $|z - 1| = |2z|$, then a possible value of $\\frac{1+[a]}{4b}$, where $[t]$ is greatest integer function, is :",
-      "explanation": "Given $|(1+ai)/(b+i)| = 1 \\implies 1+a^2 = b^2+1 \\implies a^2 = b^2$. Since $ab < 0$, $b = -a$. The point $a+ib$ lies on $|z-1|^2 = 4|z|^2 \\implies (a-1)^2 + b^2 = 4(a^2+b^2) \\implies a^2-2a+1+a^2 = 8a^2 \\implies 6a^2+2a-1=0$. Solving for $a$ and evaluating the expression leads to 0.",
+      "question": "Let $a, b$ be two real numbers such that $ab < 0$. If the complex number $\\frac{1+ai}{b+i}$ is of unit modulus and $a + ib$ lies on the circle $z - 1| = |2z|$, then a possible value of $\\frac{1+[a]}{4b}$, where $[t]$ is greatest integer function, is :",
+      "explanation": "Given $|(1+ai)/(b+i)| = 1 \\implies 1+a^2 = b^2+1 \\implies a^2 = b^2$. Since $ab < 0$, $b = -a$. The point $a+ib$ lies on $z-1|^2 = 4|z|^2 \\implies (a-1)^2 + b^2 = 4(a^2+b^2) \\implies a^2-2a+1+a^2 = 8a^2 \\implies 6a^2+2a-1=0$. Solving for $a$ and evaluating the expression leads to 0.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2016,7 +2017,7 @@
       "topicSlug": "binomial-theorem",
       "topicName": "Binomial Theorem",
       "difficulty": "medium",
-      "question": "If the term without $x$ in the expansion of $(x^{\\frac{2}{3}} + \\frac{\\alpha}{x^3})^{22}$ is $7315$, then $|\\alpha|$ is equal to _____ .",
+      "question": "If the term without $x$ in the expansion of $(x^{\\frac{2}{3}} + \\frac{\\alpha}{x^3})^{22}$ is $7315$, then $\\alpha|$ is equal to _____ .",
       "explanation": "General term $T_{r+1} = \\binom{22}{r} (x^{2/3})^{22-r} (\\alpha x^{-3})^r = \\binom{22}{r} \\alpha^r x^{\\frac{44-2r}{3} - 3r} = \\binom{22}{r} \\alpha^r x^{\\frac{44-11r}{3}}$. For term independent of $x$, $44-11r=0 \\implies r=4$. $\\binom{22}{4} \\alpha^4 = 7315$. Solve for $\\alpha$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2562,7 +2563,7 @@
       "topicName": "Vectors",
       "difficulty": "easy",
       "question": "Let $\\vec{a} = 5\\hat{i} - \\hat{j} - 3\\hat{k}$ and $\\vec{b} = \\hat{i} + 3\\hat{j} + 5\\hat{k}$ be two vectors. Then which one of the following statements is TRUE?",
-      "explanation": "Projection of $\\vec{a}$ on $\\vec{b}$ is $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$. $\\vec{a} \\cdot \\vec{b} = (5)(1) + (-1)(3) + (-3)(5) = 5 - 3 - 15 = -13$. $|\\vec{b}| = \\sqrt{1^2 + 3^2 + 5^2} = \\sqrt{1+9+25} = \\sqrt{35}$. Projection is $-13/\\sqrt{35}$. Since the scalar projection is negative, the vector projection is in the direction opposite to $\\vec{b}$.",
+      "explanation": "Projection of $\\vec{a}$ on $\\vec{b}$ is $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$. $\\vec{a} \\cdot \\vec{b} = (5)(1) + (-1)(3) + (-3)(5) = 5 - 3 - 15 = -13$. $\\vec{b}| = \\sqrt{1^2 + 3^2 + 5^2} = \\sqrt{1+9+25} = \\sqrt{35}$. Projection is $-13/\\sqrt{35}$. Since the scalar projection is negative, the vector projection is in the direction opposite to $\\vec{b}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2589,8 +2590,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{a} = 2\\hat{i} - 7\\hat{j} + 5\\hat{k}$, $\\vec{b} = \\hat{i} + \\hat{k}$ and $\\vec{c} = \\hat{i} + 2\\hat{j} - 3\\hat{k}$ be three given vectors. If $\\vec{r}$ is a vector such that $\\vec{r} \\times \\vec{a} = \\vec{c} \\times \\vec{a}$ and $\\vec{r} \\cdot \\vec{b} = 0$, then $|\\vec{r}|$ is equal to:",
-      "explanation": "$\\vec{r} \\times \\vec{a} = \\vec{c} \\times \\vec{a} \\implies (\\vec{r} - \\vec{c}) \\times \\vec{a} = 0$. This means $\\vec{r} - \\vec{c} = k\\vec{a}$ for some scalar $k$. So $\\vec{r} = \\vec{c} + k\\vec{a} = (1+2k)\\hat{i} + (2-7k)\\hat{j} + (-3+5k)\\hat{k}$. Given $\\vec{r} \\cdot \\vec{b} = 0$, where $\\vec{b} = \\hat{i} + \\hat{k}$, we have $(1+2k)(1) + (-3+5k)(1) = 0 \\implies 1+2k-3+5k = 0 \\implies 7k = 2 \\implies k = 2/7$. Then $\\vec{r} = (1+4/7)\\hat{i} + (2-14/7)\\hat{j} + (-3+10/7)\\hat{k} = (11/7)\\hat{i} + 0\\hat{j} - (11/7)\\hat{k}$. $|\\vec{r}| = \\sqrt{(11/7)^2 + 0 + (-11/7)^2} = \\frac{11}{7} \\sqrt{2}$.",
+      "question": "Let $\\vec{a} = 2\\hat{i} - 7\\hat{j} + 5\\hat{k}$, $\\vec{b} = \\hat{i} + \\hat{k}$ and $\\vec{c} = \\hat{i} + 2\\hat{j} - 3\\hat{k}$ be three given vectors. If $\\vec{r}$ is a vector such that $\\vec{r} \\times \\vec{a} = \\vec{c} \\times \\vec{a}$ and $\\vec{r} \\cdot \\vec{b} = 0$, then $\\vec{r}|$ is equal to:",
+      "explanation": "$\\vec{r} \\times \\vec{a} = \\vec{c} \\times \\vec{a} \\implies (\\vec{r} - \\vec{c}) \\times \\vec{a} = 0$. This means $\\vec{r} - \\vec{c} = k\\vec{a}$ for some scalar $k$. So $\\vec{r} = \\vec{c} + k\\vec{a} = (1+2k)\\hat{i} + (2-7k)\\hat{j} + (-3+5k)\\hat{k}$. Given $\\vec{r} \\cdot \\vec{b} = 0$, where $\\vec{b} = \\hat{i} + \\hat{k}$, we have $(1+2k)(1) + (-3+5k)(1) = 0 \\implies 1+2k-3+5k = 0 \\implies 7k = 2 \\implies k = 2/7$. Then $\\vec{r} = (1+4/7)\\hat{i} + (2-14/7)\\hat{j} + (-3+10/7)\\hat{k} = (11/7)\\hat{i} + 0\\hat{j} - (11/7)\\hat{k}$. $\\vec{r}| = \\sqrt{(11/7)^2 + 0 + (-11/7)^2} = \\frac{11}{7} \\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2673,8 +2674,8 @@
       "topicSlug": "3d-geometry",
       "topicName": "3D Geometry",
       "difficulty": "hard",
-      "question": "The point of intersection $C$ of the plane $8x + y + 2z = 0$ and the line joining the points $A(-3, -6, 1)$ and $B(2, 4, -3)$ divides the line segment $AB$ internally in the ratio $k : 1$. If $a, b, c$ ($|a|, |b|, |c|$ are coprime) are the direction ratios of the perpendicular from the point $C$ on the line $\\frac{1-x}{1} = \\frac{y+4}{2} = \\frac{z+2}{3}$, then $|a + b + c|$ is equal to _____ .",
-      "explanation": "Point $C$ divides $AB$ in ratio $k:1$, so $C = (\\frac{2k-3}{k+1}, \\frac{4k-6}{k+1}, \\frac{-3k+1}{k+1})$. $C$ lies on $8x+y+2z=0 \\implies 8(2k-3) + (4k-6) + 2(-3k+1) = 0 \\implies 16k-24+4k-6-6k+2 = 0 \\implies 14k = 28 \\implies k=2$. $C = (1/3, 2/3, -5/3)$. Line $L: \\frac{x-1}{-1} = \\frac{y+4}{2} = \\frac{z+2}{3} = t$. Point $P$ on $L$ is $(1-t, -4+2t, -2+3t)$. Vector $CP = (1-t-1/3, -4+2t-2/3, -2+3t+5/3) = (2/3-t, -14/3+2t, -1/3+3t)$. $CP$ is perpendicular to direction $(-1, 2, 3) \\implies -1(2/3-t) + 2(-14/3+2t) + 3(-1/3+3t) = 0 \\implies -2/3+t-28/3+4t-1+9t = 0 \\implies 14t = 11.5$. Solving for direction ratios and $|a+b+c|$ yields 6.",
+      "question": "The point of intersection $C$ of the plane $8x + y + 2z = 0$ and the line joining the points $A(-3, -6, 1)$ and $B(2, 4, -3)$ divides the line segment $AB$ internally in the ratio $k : 1$. If $a, b, c$ ($a|, |b|, |c|$ are coprime) are the direction ratios of the perpendicular from the point $C$ on the line $\\frac{1-x}{1} = \\frac{y+4}{2} = \\frac{z+2}{3}$, then $a + b + c|$ is equal to _____ .",
+      "explanation": "Point $C$ divides $AB$ in ratio $k:1$, so $C = (\\frac{2k-3}{k+1}, \\frac{4k-6}{k+1}, \\frac{-3k+1}{k+1})$. $C$ lies on $8x+y+2z=0 \\implies 8(2k-3) + (4k-6) + 2(-3k+1) = 0 \\implies 16k-24+4k-6-6k+2 = 0 \\implies 14k = 28 \\implies k=2$. $C = (1/3, 2/3, -5/3)$. Line $L: \\frac{x-1}{-1} = \\frac{y+4}{2} = \\frac{z+2}{3} = t$. Point $P$ on $L$ is $(1-t, -4+2t, -2+3t)$. Vector $CP = (1-t-1/3, -4+2t-2/3, -2+3t+5/3) = (2/3-t, -14/3+2t, -1/3+3t)$. $CP$ is perpendicular to direction $(-1, 2, 3) \\implies -1(2/3-t) + 2(-14/3+2t) + 3(-1/3+3t) = 0 \\implies -2/3+t-28/3+4t-1+9t = 0 \\implies 14t = 11.5$. Solving for direction ratios and $a+b+c|$ yields 6.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

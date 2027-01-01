@@ -269,7 +269,7 @@
       "topicName": "Waves and Sound",
       "difficulty": "medium",
       "question": "The velocity of sound in a gas, in which two wavelengths $4.08\\text{ m}$ and $4.16\\text{ m}$ produce $40$ beats in $12\\text{ s}$, will be",
-      "explanation": "The frequency of beats per second is $f_{\\text{beat}} = \\frac{40}{12} = \\frac{10}{3}\\text{ Hz}$.\nLet the frequency corresponding to $\\lambda_1 = 4.08\\text{ m}$ be $f_1$ and for $\\lambda_2 = 4.16\\text{ m}$ be $f_2$. Then $f_1 - f_2 = \\frac{10}{3}$.\\nVelocity $v = f_1 \\lambda_1 = f_2 \\lambda_2 \\implies f_1 = \\frac{v}{4.08}$ and $f_2 = \\frac{v}{4.16}$.\n$v \\left(\\frac{1}{4.08} - \\frac{1}{4.16}\\right) = \\frac{10}{3} \\implies v \\left(\\frac{4.16 - 4.08}{4.08 \\times 4.16}\\right) = \\frac{10}{3} \\implies v \\left(\\frac{0.08}{16.9728}\\right) = \\frac{10}{3}$.\\nSolving this gives $v = 707.2\\text{ m s}^{-1}$.",
+      "explanation": "The frequency of beats per second is $f_{\\text{beat}} = \\frac{40}{12} = \\frac{10}{3}\\text{ Hz}$.\nLet the frequency corresponding to $\\lambda_1 = 4.08\\text{ m}$ be $f_1$ and for $\\lambda_2 = 4.16\\text{ m}$ be $f_2$. Then $f_1 - f_2 = \\frac{10}{3}$.\\nVelocity $v = f_1 \\lambda_1 = f_2 \\lambda_2 \\implies f_1 = \\frac{v}{4.08}$ and $f_2 = \\frac{v}{4.16}$.\n$v \\left(\\frac{1}{4.08} - \\frac{1}{4.16}\\right) = \\frac{10}{3} \\implies v \\left(\\frac{4.16 - 4.08}{4.08 \\times 4.16}\\right) = \\frac{10}{3} \\implies v \\left(\\frac{0.08}{16.9728}\\right) = \\frac{10}{3}$.\nSolving this gives $v = 707.2\\text{ m s}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -643,7 +643,7 @@
       "topicSlug": "laws-of-motion",
       "topicName": "Laws of Motion",
       "difficulty": "medium",
-      "question": "A hanging mass $M$ is connected to a four times bigger mass by using a string pulley arrangement, as shown in the figure. The bigger mass is placed on a horizontal ice-slab and being pulled by $2Mg$ force. In this situation, tension in the string is $\\frac{x}{5}Mg$ for $x = \\text{_____}$. Neglect mass of the string and friction of the block (bigger mass) with ice slab.\n(Given $g = \\text{acceleration due to gravity}$)",
+      "question": "A hanging mass $M$ is connected to a four times bigger mass by using a string pulley arrangement, as shown in the figure. The bigger mass is placed on a horizontal ice-slab and being pulled by $2Mg$ force. In this situation, tension in the string is $\\frac{x}{5}Mg$ for $x = \\underline{\\hspace{2.5em}}$. Neglect mass of the string and friction of the block (bigger mass) with ice slab.\n(Given $g = \\text{acceleration due to gravity}$)",
       "explanation": "Let $m_1 = 4M$ be the mass on the ice slab and $m_2 = M$ be the hanging mass.\nForce pulling $4M$ is $F = 2Mg$.\nLet $a$ be the acceleration of the system and $T$ be the tension in the string.\nFor mass $4M$: $2Mg - T = (4M)a$\nFor mass $M$: $T - Mg = Ma$\nAdding both equations:\n$2Mg - Mg = (4M + M)a \\implies Mg = 5Ma \\implies a = \\frac{g}{5}$\nNow substituting $a$ to find $T$:\n$T = Mg + Ma = Mg + M\\left(\\frac{g}{5}\\right) = \\frac{6}{5}Mg$\nComparing with $\\frac{x}{5}Mg$, we get $x = 6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -681,7 +681,8 @@
         "max": 5.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_28_s1_q22.webp"
     },
     {
       "id": "JEE_2022_JUN_28_S1_Q23",
@@ -729,7 +730,7 @@
       "topicName": "Rotational Motion",
       "difficulty": "medium",
       "question": "The position vector of $1\\text{ kg}$ object is $\\vec{r} = (3\\hat{i} - \\hat{j})\\text{ m}$ and its velocity $\\vec{v} = (3\\hat{j} + \\hat{k})\\text{ m s}^{-1}$. The magnitude of its angular momentum is $\\sqrt{x}\\text{ N m s}$, where $x$ is _____.",
-      "explanation": "Angular momentum $\\vec{L} = \\vec{r} \\times \\vec{p} = m(\\vec{r} \\times \\vec{v})$\nGiven $m = 1\\text{ kg}$,\n$\\vec{r} = 3\\hat{i} - \\hat{j}$\n$\\vec{v} = 3\\hat{j} + \\hat{k}$\n$$\\vec{r} \\times \\vec{v} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & -1 & 0 \\\\ 0 & 3 & 1 \\end{vmatrix} = \\hat{i}(-1 - 0) - \\hat{j}(3 - 0) + \\hat{k}(9 - 0) = -1\\hat{i} - 3\\hat{j} + 9\\hat{k}$$\nMagnitude of $\\vec{L}$ is $|\\vec{L}| = \\sqrt{(-1)^2 + (-3)^2 + (9)^2} = \\sqrt{1 + 9 + 81} = \\sqrt{91}\\text{ N m s}$\nTherefore, $x = 91$.",
+      "explanation": "Angular momentum $\\vec{L} = \\vec{r} \\times \\vec{p} = m(\\vec{r} \\times \\vec{v})$\nGiven $m = 1\\text{ kg}$,\n$\\vec{r} = 3\\hat{i} - \\hat{j}$\n$\\vec{v} = 3\\hat{j} + \\hat{k}$\n$$\\vec{r} \\times \\vec{v} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & -1 & 0 \\\\ 0 & 3 & 1 \\end{vmatrix} = \\hat{i}(-1 - 0) - \\hat{j}(3 - 0) + \\hat{k}(9 - 0) = -1\\hat{i} - 3\\hat{j} + 9\\hat{k}$$\nMagnitude of $\\vec{L}$ is $\\vec{L}| = \\sqrt{(-1)^2 + (-3)^2 + (9)^2} = \\sqrt{1 + 9 + 81} = \\sqrt{91}\\text{ N m s}$\nTherefore, $x = 91$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -870,7 +871,7 @@
       "topicSlug": "alternating-current",
       "topicName": "Alternating Current",
       "difficulty": "hard",
-      "question": "An AC source is connected to an inductance of $100 \\text{ mH}$, a capacitance of $100 \\text{ \\mu F}$ and a resistance of $120 \\text{ \\Omega}$ as shown in figure. The time in which the resistance having a thermal capacity $2 \\text{ J } ^\\circ\\text{C}^{-1}$ will get heated by $16^\\circ\\text{C}$ is _____ $\\text{s}$.",
+      "question": "An AC source is connected to an inductance of $100 \\text{ mH}$, a capacitance of $100 \\mu\\text{ F}$ and a resistance of $120 \\Omega$ as shown in figure. The time in which the resistance having a thermal capacity $2 \\text{ J } ^\\circ\\text{C}^{-1}$ will get heated by $16^\\circ\\text{C}$ is _____ $\\text{s}$.",
       "explanation": "Heat required $H = C \\Delta T = 2 \\times 16 = 32 \\text{ J}$. The power dissipated in the resistor is $P = I_{\\text{rms}}^2 R$. The rms current is $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z}$. Calculating $Z$ and then time $t = \\frac{H}{P}$ yields $15 \\text{ s}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -899,7 +900,7 @@
       "topicSlug": "alternating-current",
       "topicName": "Alternating Current",
       "difficulty": "medium",
-      "question": "A telegraph line of length $100 \\text{ km}$ has a capacity of $0.01 \\text{ \\mu F km}^{-1}$ and it carries an alternating current at $0.5$ kilo cycle per second. If minimum impedance is required, then the value of the inductance that needs to be introduced in series is _____ $\\text{mH}$. (If $\\pi = \\sqrt{10}$)",
+      "question": "A telegraph line of length $100 \\text{ km}$ has a capacity of $0.01 \\mu\\text{ F km}^{-1}$ and it carries an alternating current at $0.5$ kilo cycle per second. If minimum impedance is required, then the value of the inductance that needs to be introduced in series is _____ $\\text{mH}$. (If $\\pi = \\sqrt{10}$)",
       "explanation": "Total capacitance $C = 0.01 \\times 10^{-6} \\times 100 = 1 \\times 10^{-6} \\text{ F}$. For minimum impedance, resonance condition must be satisfied: $X_L = X_C \\implies \\omega L = \\frac{1}{\\omega C} \\implies L = \\frac{1}{\\omega^2 C}$. Substituting $\\omega = 2 \\pi f$, we get $L = 100 \\text{ mH}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2082,7 +2083,7 @@
       "topicName": "System of Linear Equations",
       "difficulty": "medium",
       "question": "If the system of linear equations $2x + 3y - z = -2$, $x + y + z = 4$, $x - y + |\\lambda|z = 4\\lambda - 4$ where $\\lambda \\in R$, has no solution, then",
-      "explanation": "For no solution, the determinant of the coefficient matrix must be zero, and the system must be inconsistent. Setting $\\Delta = 0$ gives $|\\lambda| = 7$. Checking consistency for $\\lambda = 7$ and $\\lambda = -7$ shows $\\lambda = -7$ leads to no solution.",
+      "explanation": "For no solution, the determinant of the coefficient matrix must be zero, and the system must be inconsistent. Setting $\\Delta = 0$ gives $\\lambda| = 7$. Checking consistency for $\\lambda = 7$ and $\\lambda = -7$ shows $\\lambda = -7$ leads to no solution.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2212,8 +2213,8 @@
       "options": [
         "-1",
         "-5/4",
-        "(\\sqrt{17}-13)/8",
-        "(\\sqrt{17}-16)/8"
+        "$(\\sqrt{17}-13)/8$",
+        "$(\\sqrt{17}-16)/8$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2241,10 +2242,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "5\\sqrt{2}/6",
-        "19\\sqrt{2}/6",
-        "13\\sqrt{2}/6",
-        "11\\sqrt{2}/6"
+        "$5\\sqrt{2}/6$",
+        "$19\\sqrt{2}/6$",
+        "$13\\sqrt{2}/6$",
+        "$11\\sqrt{2}/6$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2272,10 +2273,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{2} \\exp(\\frac{\\pi}{6} + \\sqrt{e} - 1)",
-        "\\frac{1}{2} \\exp(\\frac{\\pi}{3} + \\sqrt{e} - 1)",
-        "\\exp(\\frac{\\pi}{6} + \\sqrt{e} + 1)",
-        "2 \\exp(\\frac{\\pi}{3} + \\sqrt{e} - 1)"
+        "$\\frac{1}{2} \\exp(\\frac{\\pi}{6} + \\sqrt{e} - 1)$",
+        "$\\frac{1}{2} \\exp(\\frac{\\pi}{3} + \\sqrt{e} - 1)$",
+        "$\\exp(\\frac{\\pi}{6} + \\sqrt{e} + 1)$",
+        "$2 \\exp(\\frac{\\pi}{3} + \\sqrt{e} - 1)$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2334,10 +2335,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{2}{3} \\sqrt{38}",
-        "\\frac{4}{3} \\sqrt{38}",
-        "\\frac{8}{3} \\sqrt{38}",
-        "\\sqrt{\\frac{152}{3}}"
+        "$\\frac{2}{3} \\sqrt{38}$",
+        "$\\frac{4}{3} \\sqrt{38}$",
+        "$\\frac{8}{3} \\sqrt{38}$",
+        "$\\sqrt{\\frac{152}{3}}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2622,7 +2623,7 @@
       "topicName": "Sets and Relations",
       "difficulty": "medium",
       "question": "Let $R_1$ and $R_2$ be relations on the set $\\{1, 2, \\dots, 50\\}$ such that $R_1 = \\{(p, p^n) : p \\text{ is a prime and } n \\ge 0 \\text{ is an integer}\\}$ and $R_2 = \\{(p, p^n) : p \\text{ is a prime and } n = 0 \\text{ or } 1\\}$. Then, the number of elements in $R_1 - R_2$ is \\_\\_\\_\\_.",
-      "explanation": "The set of primes $p \\le 50$ are $\\{2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47\\}$ (15 primes). For $R_1$, $p^n \\le 50$. For $p=2$, $n \\in \\{0, 1, 2, 3, 4, 5\\}$ (6 values). For $p=3$, $n \\in \\{0, 1, 2, 3\\}$ (4 values). For $p=5$, $n \\in \\{0, 1, 2\\}$ (3 values). For $p=7$, $n \\in \\{0, 1, 2\\}$ (3 values). For $p \\in \\{11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47\\}$, $n \\in \\{0, 1\\}$ (2 values each, total $11 \\times 2 = 22$). Total elements in $R_1 = 6 + 4 + 3 + 3 + 22 = 38$. $R_2$ contains elements where $n=0$ or $n=1$, which is $2 \\times 15 = 30$ elements. Thus, $|R_1 - R_2| = 38 - 30 = 8$.",
+      "explanation": "The set of primes $p \\le 50$ are $\\{2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47\\}$ (15 primes). For $R_1$, $p^n \\le 50$. For $p=2$, $n \\in \\{0, 1, 2, 3, 4, 5\\}$ (6 values). For $p=3$, $n \\in \\{0, 1, 2, 3\\}$ (4 values). For $p=5$, $n \\in \\{0, 1, 2\\}$ (3 values). For $p=7$, $n \\in \\{0, 1, 2\\}$ (3 values). For $p \\in \\{11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47\\}$, $n \\in \\{0, 1\\}$ (2 values each, total $11 \\times 2 = 22$). Total elements in $R_1 = 6 + 4 + 3 + 3 + 22 = 38$. $R_2$ contains elements where $n=0$ or $n=1$, which is $2 \\times 15 = 30$ elements. Thus, $R_1 - R_2| = 38 - 30 = 8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2650,7 +2651,7 @@
       "topicName": "Sets and Sequences",
       "difficulty": "hard",
       "question": "Let $A = \\{1, a_1, a_2 \\dots \\dots a_{18}, 77\\}$ be a set of integers with $1 < a_1 < a_2 < \\dots < a_{18} < 77$. Let the set $A + A = \\{x + y : x, y \\in A\\}$ contain exactly 39 elements. Then, the value of $a_1 + a_2 + \\dots + a_{18}$ is \\_\\_\\_\\_.",
-      "explanation": "For a set $A$ with $n$ elements, the maximum number of elements in $A+A$ is $n(n+1)/2$. Here $n=20$. $20(21)/2 = 210$. Since $|A+A| = 39 = 2n-1$, the set $A$ must be an arithmetic progression. $A = \\{1, 1+d, 1+2d, \\dots, 1+19d\\}$. Given $1+19d = 77$, $19d = 76$, so $d=4$. The elements are $1, 5, 9, \\dots, 77$. The sum $a_1 + \\dots + a_{18}$ is the sum of an AP with 18 terms: $\\frac{18}{2}(2(5) + (18-1)4) = 9(10 + 68) = 9(78) = 702$.",
+      "explanation": "For a set $A$ with $n$ elements, the maximum number of elements in $A+A$ is $n(n+1)/2$. Here $n=20$. $20(21)/2 = 210$. Since $A+A| = 39 = 2n-1$, the set $A$ must be an arithmetic progression. $A = \\{1, 1+d, 1+2d, \\dots, 1+19d\\}$. Given $1+19d = 77$, $19d = 76$, so $d=4$. The elements are $1, 5, 9, \\dots, 77$. The sum $a_1 + \\dots + a_{18}$ is the sum of an AP with 18 terms: $\\frac{18}{2}(2(5) + (18-1)4) = 9(10 + 68) = 9(78) = 702$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

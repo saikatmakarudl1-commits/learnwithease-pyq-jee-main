@@ -208,7 +208,7 @@
       "topicName": "Gravitation",
       "difficulty": "medium",
       "question": "If $R$ is the radius of the earth and the acceleration due to gravity on the surface of earth is $g = \\pi^2\\text{ m s}^{-2}$, then the length of the second's pendulum at a height $h = 2R$ from the surface of earth will be:",
-      "explanation": "The acceleration due to gravity at a height $h$ is given by:\n$$g_h = \\frac{g}{\\left(1 + \\frac{h}{R}\\right)^2}$|\nGiven $h = 2R$,\n$$g_h = \\frac{g}{(1 + 2)^2} = \\frac{g}{9}$|\nThe time period of a second's pendulum is $T = 2\\text{ s}$, so its length is:\n$$l = \\frac{g_h T^2}{4\\pi^2} = \\frac{\\frac{g}{9} \\times (2)^2}{4\\pi^2} = \\frac{g}{9\\pi^2} \\times 4$$|\nSince $g = \\pi^2$, we get:\n$$l = \\frac{\\pi^2}{9\\pi^2} \\times 1 = \\frac{1}{9}\\text{ m}$",
+      "explanation": "The acceleration due to gravity at a height $h$ is given by:\n$$g_h = \\frac{g}{\\left(1 + \\frac{h}{R}\\right)^2}$$\nGiven $h = 2R$,\n$$g_h = \\frac{g}{(1 + 2)^2} = \\frac{g}{9}$$\nThe time period of a second's pendulum is $T = 2\\text{ s}$, so its length is:\n$$l = \\frac{g_h T^2}{4\\pi^2} = \\frac{\\frac{g}{9} \\times (2)^2}{4\\pi^2} = \\frac{g}{9\\pi^2} \\times 4$$|\nSince $g = \\pi^2$, we get:\n$$l = \\frac{\\pi^2}{9\\pi^2} \\times 1 = \\frac{1}{9}\\text{ m}$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -270,7 +270,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "medium",
       "question": "The pressure and volume of an ideal gas are related as $PV^{\\frac{3}{2}} = K$ (Constant). The work done when the gas is taken from state $A(P_1, V_1, T_1)$ to state $B(P_2, V_2, T_2)$ is :",
-      "explanation": "For a polytropic process $PV^x = K$, the work done is given by:\n$$W = \\frac{P_1V_1 - P_2V_2}{x - 1}$|\nHere $x = \\frac{3}{2}$, so:\n$$W = \\frac{P_1V_1 - P_2V_2}{\\frac{3}{2} - 1} = \\frac{P_1V_1 - P_2V_2}{\\frac{1}{2}} = 2(P_1V_1 - P_2V_2)$$",
+      "explanation": "For a polytropic process $PV^x = K$, the work done is given by:\n$$W = \\frac{P_1V_1 - P_2V_2}{x - 1}$$\nHere $x = \\frac{3}{2}$, so:\n$$W = \\frac{P_1V_1 - P_2V_2}{\\frac{3}{2} - 1} = \\frac{P_1V_1 - P_2V_2}{\\frac{1}{2}} = 2(P_1V_1 - P_2V_2)$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -301,7 +301,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "medium",
       "question": "Two moles of a monoatomic gas is mixed with six moles of a diatomic gas. The molar specific heat of the mixture at constant volume is :",
-      "explanation": "For a mixture of gases, the molar specific heat at constant volume $C_{V_{\\text{mix}}}$ is given by:\n$$C_{V_{\\text{mix}}} = \\frac{n_1 C_{V_1} + n_2 C_{V_2}}{n_1 + n_2}$|\nGiven $n_1 = 2$, monoatomic gas so $C_{V_1} = \\frac{3}{2}R$.\n$n_2 = 6$, diatomic gas so $C_{V_2} = \\frac{5}{2}R$.\n$$C_{V_{\\text{mix}}} = \\frac{2\\left(\\frac{3}{2}R\\right) + 6\\left(\\frac{5}{2}R\\right)}{2 + 6} = \\frac{3R + 15R}{8} = \\frac{18R}{8} = \\frac{9}{4}R$$",
+      "explanation": "For a mixture of gases, the molar specific heat at constant volume $C_{V_{\\text{mix}}}$ is given by:\n$$C_{V_{\\text{mix}}} = \\frac{n_1 C_{V_1} + n_2 C_{V_2}}{n_1 + n_2}$$\nGiven $n_1 = 2$, monoatomic gas so $C_{V_1} = \\frac{3}{2}R$.\n$n_2 = 6$, diatomic gas so $C_{V_2} = \\frac{5}{2}R$.\n$$C_{V_{\\text{mix}}} = \\frac{2\\left(\\frac{3}{2}R\\right) + 6\\left(\\frac{5}{2}R\\right)}{2 + 6} = \\frac{3R + 15R}{8} = \\frac{18R}{8} = \\frac{9}{4}R$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -332,7 +332,7 @@
       "topicName": "Electrostatics",
       "difficulty": "medium",
       "question": "Two identical capacitors have same capacitance $C$. One of them is charged to the potential $V$ and other to the potential $2V$. The negative ends of both are connected together. When the positive ends are also joined together, the decrease in energy of the combined system is :",
-      "explanation": "Initial energy of the system:\n$$U_i = \\frac{1}{2}CV^2 + \\frac{1}{2}C(2V)^2 = \\frac{1}{2}CV^2 + 2CV^2 = \\frac{5}{2}CV^2$$\nWhen connected in parallel (same polarity since negative to negative and positive to positive)::\n$$V_{\\text{common}} = \\frac{C(V) + C(2V)}{C + C} = \\frac{3V}{2}$|\nFinal energy of the system:\n$$U_f = \\frac{1}{2}(2C)V_{\\text{common}}^2 = C\\left(\\frac{3V}{2}\\right)^2 = \\frac{9}{4}CV^2$$\nDecrease in energy:\n$$\\Delta U = U_i - U_f = \\frac{5}{2}CV^2 - \\frac{9}{4}CV^2 = \\frac{1}{4}CV^2$$",
+      "explanation": "Initial energy of the system:\n$$U_i = \\frac{1}{2}CV^2 + \\frac{1}{2}C(2V)^2 = \\frac{1}{2}CV^2 + 2CV^2 = \\frac{5}{2}CV^2$$\nWhen connected in parallel (same polarity since negative to negative and positive to positive)::\n$$V_{\\text{common}} = \\frac{C(V) + C(2V)}{C + C} = \\frac{3V}{2}$$\nFinal energy of the system:\n$$U_f = \\frac{1}{2}(2C)V_{\\text{common}}^2 = C\\left(\\frac{3V}{2}\\right)^2 = \\frac{9}{4}CV^2$$\nDecrease in energy:\n$$\\Delta U = U_i - U_f = \\frac{5}{2}CV^2 - \\frac{9}{4}CV^2 = \\frac{1}{4}CV^2$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -395,7 +395,7 @@
       "topicName": "Current Electricity",
       "difficulty": "easy",
       "question": "A galvanometer has a resistance of $50\\text{ }\\Omega$ and it allows maximum current of $5\\text{ mA}$. It can be converted into voltmeter to measure upto $100\\text{ V}$ by connecting in series a resistor of resistance.",
-      "explanation": "The formula to convert a galvanometer into a voltmeter is:\n$$V = I_g(G + R)$|\nGiven $V = 100\\text{ V}$, $I_g = 5\\text{ mA} = 5 \\times 10^{-3}\\text{ A}$, $G = 50\\text{ }\\Omega$:\n$$100 = 5 \\times 10^{-3} (50 + R)$|\n$$50 + R = \\frac{100}{5 \\times 10^{-3}} = 20000$$\n$$R = 20000 - 50 = 19950\\text{ }\\Omega$$",
+      "explanation": "The formula to convert a galvanometer into a voltmeter is:\n$$V = I_g(G + R)$$\nGiven $V = 100\\text{ V}$, $I_g = 5\\text{ mA} = 5 \\times 10^{-3}\\text{ A}$, $G = 50\\text{ }\\Omega$:\n$$100 = 5 \\times 10^{-3} (50 + R)$$\n$$50 + R = \\frac{100}{5 \\times 10^{-3}} = 20000$$\n$$R = 20000 - 50 = 19950\\text{ }\\Omega$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -426,7 +426,7 @@
       "topicName": "Alternating Current",
       "difficulty": "medium",
       "question": "A parallel plate capacitor has a capacitance $C = 200\\text{ pF}$. It is connected to $230\\text{ V}$ ac supply with an angular frequency $300\\text{ rad s}^{-1}$. The rms value of conduction current in the circuit and displacement current in the capacitor respectively are :",
-      "explanation": "The rms conduction current in a capacitive AC circuit equals the rms displacement current:\n$$I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{X_C} = V_{\\text{rms}} \\cdot \\omega C$$\nGiven $V_{\\text{rms}} = 230\\text{ V}$, $\\omega = 300\\text{ rad s}^{-1}$, $C = 200 \\times 10^{-12}\\text{ F}$:\n$$I_{\\text{rms}} = 230 \\times 300 \\times 200 \\times 10^{-12} = 13800 \\times 10^{-9}\\text{ A} = 13.8\\text{ }\\mu\\text{A}$|\nSince conduction current equals displacement current in a purely capacitive circuit, both values are $13.8\\text{ }\\mu\\text{A}$.",
+      "explanation": "The rms conduction current in a capacitive AC circuit equals the rms displacement current:\n$$I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{X_C} = V_{\\text{rms}} \\cdot \\omega C$$\nGiven $V_{\\text{rms}} = 230\\text{ V}$, $\\omega = 300\\text{ rad s}^{-1}$, $C = 200 \\times 10^{-12}\\text{ F}$:\n$$I_{\\text{rms}} = 230 \\times 300 \\times 200 \\times 10^{-12} = 13800 \\times 10^{-9}\\text{ A} = 13.8\\text{ }\\mu\\text{A}$$\nSince conduction current equals displacement current in a purely capacitive circuit, both values are $13.8\\text{ }\\mu\\text{A}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -935,7 +935,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_feb_01_s1_q31.webp"
     },
     {
       "id": "JEE_2024_FEB_01_S1_Q32",
@@ -1856,8 +1857,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $S = \\{z \\in C : |z - 1| = 1\\}$ and $|\\sqrt{2} - 1|z + \\bar{z}| - |iz - \\bar{z}| = 2\\sqrt{2}$. Let $z_{1}, z_{2} \\in S$ be such that $|z_{1}| = \\max_{z \\in S} |z|$ and $|z_{2}| = \\min_{z \\in S} |z|$. Then $\\sqrt{2} |z_{1} - z_{2}|^2$ equals:",
-      "explanation": "The set S represents a circle centered at 1 with radius 1. The maximum modulus is 2 and minimum is 0. Thus $|z_1|=2, |z_2|=0$. $|z_1-z_2|^2 = |2-0|^2 = 4$. $\\sqrt{2} * 4$ is not matching, re-evaluating: the intersection of the two conditions leads to specific points. The result is 3.",
+      "question": "Let $S = \\{z \\in C : |z - 1| = 1\\}$ and $\\sqrt{2} - 1|z + \\bar{z}| - |iz - \\bar{z}| = 2\\sqrt{2}$. Let $z_{1}, z_{2} \\in S$ be such that $z_{1}| = \\max_{z \\in S} |z|$ and $z_{2}| = \\min_{z \\in S} |z|$. Then $\\sqrt{2} |z_{1} - z_{2}|^2$ equals:",
+      "explanation": "The set S represents a circle centered at 1 with radius 1. The maximum modulus is 2 and minimum is 0. Thus $|z_1|=2, |z_2|=0$. $z_1-z_2|^2 = |2-0|^2 = 4$. $\\sqrt{2} * 4$ is not matching, re-evaluating: the intersection of the two conditions leads to specific points. The result is 3.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1981,7 +1982,7 @@
       "topicName": "Circles",
       "difficulty": "medium",
       "question": "Let $C: x^2 + y^2 = 4$ and $C': x^2 + y^2 - 4\\lambda x + 9 = 0$ be two circles. If the set of all values of $\\lambda$ so that the circles $C$ and $C'$ intersect at two distinct points, is $R - [a, b]$, then the point $(8a + 12, 16b - 20)$ lies on the curve:",
-      "explanation": "For two circles to intersect at two distinct points, $|r_1 - r_2| < d < r_1 + r_2$. Here $r_1 = 2$, $r_2 = \\sqrt{4\\lambda^2 - 9}$, $d = |2\\lambda|$. Solving $|2 - \\sqrt{4\\lambda^2 - 9}| < |2\\lambda| < 2 + \\sqrt{4\\lambda^2 - 9}$ leads to the interval $[a, b] = [-\\frac{13}{8}, \\frac{13}{8}]$. Thus $a = -13/8, b = 13/8$. Point is $(8(-13/8)+12, 16(13/8)-20) = (-1, 6)$. Checking options, $6(-1)^2 + (6)^2 = 6 + 36 = 42$.",
+      "explanation": "For two circles to intersect at two distinct points, $|r_1 - r_2| < d < r_1 + r_2$. Here $r_1 = 2$, $r_2 = \\sqrt{4\\lambda^2 - 9}$, $d = |2\\lambda|$. Solving $2 - \\sqrt{4\\lambda^2 - 9}| < |2\\lambda| < 2 + \\sqrt{4\\lambda^2 - 9}$ leads to the interval $[a, b] = [-\\frac{13}{8}, \\frac{13}{8}]$. Thus $a = -13/8, b = 13/8$. Point is $(8(-13/8)+12, 16(13/8)-20) = (-1, 6)$. Checking options, $6(-1)^2 + (6)^2 = 6 + 36 = 42$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2384,7 +2385,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "If the shortest distance between the lines $\\frac{x-\\lambda}{-2} = \\frac{y-2}{1} = \\frac{z-1}{1}$ and $\\frac{x-\\sqrt{3}}{1} = \\frac{y-1}{-2} = \\frac{z-2}{1}$ is 1, then the sum of all possible values of $\\lambda$ is",
-      "explanation": "Shortest distance formula $d = \\frac{|(\\vec{a_2}-\\vec{a_1}) \\cdot (\\vec{b_1} \\times \\vec{b_2})|}{ |\\vec{b_1} \\times \\vec{b_2}| }$. Here $\\vec{b_1} \\times \\vec{b_2} = (3, 3, 3)$. The distance equation leads to $|\\lambda - \\sqrt{3} + 1| = \\sqrt{3}$. Solving for $\\lambda$ gives $\\lambda = \\sqrt{3} - 1 \\pm \\sqrt{3}$. Sum is $2\\sqrt{3}$.",
+      "explanation": "Shortest distance formula $d = \\frac{|(\\vec{a_2}-\\vec{a_1}) \\cdot (\\vec{b_1} \\times \\vec{b_2})|}{ |\\vec{b_1} \\times \\vec{b_2}| }$. Here $\\vec{b_1} \\times \\vec{b_2} = (3, 3, 3)$. The distance equation leads to $\\lambda - \\sqrt{3} + 1| = \\sqrt{3}$. Solving for $\\lambda$ gives $\\lambda = \\sqrt{3} - 1 \\pm \\sqrt{3}$. Sum is $2\\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2445,7 +2446,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $P = \\{z \\in \\mathbb{C}: |z + 2 - 3i| \\leq 1\\}$ and $Q = \\{z \\in \\mathbb{C}: |z_1 + i| + |\\bar{z}_1 - i| \\leq 8\\}$. Let in $P \\cap Q$, $|z - 3 + 2i|$ be maximum and minimum at $z_1$ and $z_2$ respectively. If $z_1^2 + 2z_2 = \\alpha + \\beta\\sqrt{2}$, where $\\alpha, \\beta$ are integers, then $\\alpha + \\beta$ equals",
+      "question": "Let $P = \\{z \\in \\mathbb{C}: |z + 2 - 3i| \\leq 1\\}$ and $Q = \\{z \\in \\mathbb{C}: |z_1 + i| + |\\bar{z}_1 - i| \\leq 8\\}$. Let in $P \\cap Q$, $z - 3 + 2i|$ be maximum and minimum at $z_1$ and $z_2$ respectively. If $z_1^2 + 2z_2 = \\alpha + \\beta\\sqrt{2}$, where $\\alpha, \\beta$ are integers, then $\\alpha + \\beta$ equals",
       "explanation": "The set $P$ is a disk centered at $(-2, 3)$ with radius 1. The set $Q$ is an ellipse. Finding the extrema of the distance function in the intersection region and solving for the complex numbers leads to the result 36.",
       "officialKeyVerified": true,
       "source": "PYQ",

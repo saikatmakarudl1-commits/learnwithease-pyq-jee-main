@@ -177,7 +177,7 @@
       "topicName": "Rotational Motion",
       "difficulty": "medium",
       "question": "The torque of a force $5\\hat{i} + 3\\hat{j} - 7\\hat{k}$ about the origin is $\\vec{\\tau}$. If the force acts on a particle whose position vector is $2\\hat{i} + 2\\hat{j} + \\hat{k}$, then the value of $\\vec{\\tau}$ will be",
-      "explanation": "Torque $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$\nGiven $\\vec{r} = 2\\hat{i} + 2\\hat{j} + \\hat{k}$ and $\\vec{F} = 5\\hat{i} + 3\\hat{j} - 7\\hat{k}$.\n$$\\vec{\\tau} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 2 & 2 & 1 \\\\ 5 & 3 & -7 \\end{vmatrix}$$%= \\hat{i}(-14 - 3) - \\hat{j}(-14 - 5) + \\hat{k}(6 - 10) = -17\\hat{i} + 19\\hat{j} - 4\\hat{k}$.",
+      "explanation": "Torque $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$\nGiven $\\vec{r} = 2\\hat{i} + 2\\hat{j} + \\hat{k}$ and $\\vec{F} = 5\\hat{i} + 3\\hat{j} - 7\\hat{k}$.\n$$\\vec{\\tau} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 2 & 2 & 1 \\\\ 5 & 3 & -7 \\end{vmatrix}$$%= \\hat{i}(-14 - 3) - \\hat{j}(-14 - 5) + \\hat{k}(6 - 10) = -17\\hat{i} + 19\\hat{j} - 4\\hat{k}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -208,7 +208,7 @@
       "topicName": "Gravitation",
       "difficulty": "medium",
       "question": "An object of mass $1\\text{ kg}$ is taken to a height from the surface of earth which is equal to three times the radius of earth. The gain in potential energy of the object will be\n[If, $g = 10\\text{ m s}^{-2}$ and radius of earth = $6400\\text{ km}$]",
-      "explanation": "The change (gain) in potential energy when an object of mass $m$ is taken from the surface of the earth to a height $h = 3R$ is given by:\n$$\\Delta U = \\frac{mgh}{1 + \\frac{h}{R}} = \\frac{mg(3R)}{1 + \\frac{3R}{R}} = \\frac{3mgR}{4}$$%Given $m = 1\\text{ kg}$, $g = 10\\text{ m/s}^2$, $R = 6400\\text{ km} = 6.4 \\times 10^6\\text{ m}$.\n$$\\Delta U = \\frac{3 \\times 1 \\times 10 \\times 6.4 \\times 10^6}{4} = 3 \\times 10 \\times 1.6 \\times 10^6 = 48 \\times 10^6\\text{ J} = 48\\text{ MJ}$.",
+      "explanation": "The change (gain) in potential energy when an object of mass $m$ is taken from the surface of the earth to a height $h = 3R$ is given by:\n$$\\Delta U = \\frac{mgh}{1 + \\frac{h}{R}} = \\frac{mg(3R)}{1 + \\frac{3R}{R}} = \\frac{3mgR}{4}$$%Given $m = 1\\text{ kg}$, $g = 10\\text{ m/s}^2$, $R = 6400\\text{ km} = 6.4 \\times 10^6\\text{ m}$.\n$$\\Delta U = \\frac{3 \\times 1 \\times 10 \\times 6.4 \\times 10^6}{4} = 3 \\times 10 \\times 1.6 \\times 10^6 = 48 \\times 10^6\\text{ J} = 48\\text{ MJ}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -306,8 +306,8 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{3F}{2}",
-        "\\frac{3F}{4}",
+        "$\\frac{3F}{2}$",
+        "$\\frac{3F}{4}$",
         "F",
         "2F"
       ],
@@ -337,10 +337,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{q_1 + q_2}{C}",
-        "\\frac{q_1 - q_2}{C}",
-        "\\frac{q_1 - q_2}{2C}",
-        "\\frac{2q_1 - q_2}{C}"
+        "$\\frac{q_1 + q_2}{C}$",
+        "$\\frac{q_1 - q_2}{C}$",
+        "$\\frac{q_1 - q_2}{2C}$",
+        "$\\frac{2q_1 - q_2}{C}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -1608,7 +1608,7 @@
       "topicName": "Gaseous State",
       "difficulty": "medium",
       "question": "'x' g of molecular oxygen $\\text{O}_2$ is mixed with $200\\text{ g}$ of neon $\\text{Ne}$. The total pressure of the nonreactive mixture of $\\text{O}_2$ and $\\text{Ne}$ in the cylinder is $25\\text{ bar}$. The partial pressure of $\\text{Ne}$ is $20\\text{ bar}$ at the same temperature and volume.\nThe value of 'x' is\n[Given: Molar mass of $\\text{O}_2 = 32\\text{ g mol}^{-1}$. Molar mass of $\\text{Ne} = 20\\text{ g mol}^{-1}$]",
-      "explanation": "Moles of $\\text{Ne} = \\frac{200\\text{ g}}{20\\text{ g/mol}} = 10\\text{ mol}$.\nGiven total pressure $P_{\\text{total}} = 25\\text{ bar}$ and partial pressure of $\\text{Ne}$, $P_{\\text{Ne}} = 20\\text{ bar}$.\\nMole fraction of $\\text{Ne}$, $x_{\\text{Ne}} = \\frac{P_{\\text{Ne}}}{P_{\\text{total}}} = \\frac{20}{25} = 0.8$.$\n$x_{\\text{Ne}} = \\frac{n_{\\text{Ne}}}{n_{\\text{Ne}} + n_{\\text{O}_2}} \\implies 0.8 = \\frac{10}{10 + n_{\\text{O}_2}}$\n$8 + 0.8 n_{\\text{O}_2} = 10 \\implies 0.8 n_{\\text{O}_2} = 2 \\implies n_{\\text{O}_2} = \\frac{2}{0.8} = 2.5\\text{ mol}$.\\nMass of $\\text{O}_2$ ($x$) = $n_{\\text{O}_2} \\times \\text{Molar mass of } \\text{O}_2 = 2.5\\text{ mol} \\times 32\\text{ g/mol} = 80\\text{ g}$.",
+      "explanation": "Moles of $\\text{Ne} = \\frac{200\\text{ g}}{20\\text{ g/mol}} = 10\\text{ mol}$.\nGiven total pressure $P_{\\text{total}} = 25\\text{ bar}$ and partial pressure of $\\text{Ne}$, $P_{\\text{Ne}} = 20\\text{ bar}$.\\nMole fraction of $\\text{Ne}$, $x_{\\text{Ne}} = \\frac{P_{\\text{Ne}}}{P_{\\text{total}}} = \\frac{20}{25} = 0.8$.$\n$x_{\\text{Ne}} = \\frac{n_{\\text{Ne}}}{n_{\\text{Ne}} + n_{\\text{O}_2}} \\implies 0.8 = \\frac{10}{10 + n_{\\text{O}_2}}$\n$8 + 0.8 n_{\\text{O}_2} = 10 \\implies 0.8 n_{\\text{O}_2} = 2 \\implies n_{\\text{O}_2} = \\frac{2}{0.8} = 2.5\\text{ mol}$.\nMass of $\\text{O}_2$ ($x$) = $n_{\\text{O}_2} \\times \\text{Molar mass of } \\text{O}_2 = 2.5\\text{ mol} \\times 32\\text{ g/mol} = 80\\text{ g}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1832,8 +1832,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z \\neq 0$ be a complex number such that $z - \\frac{1}{z} = 2$, then the maximum value of $|z|$ is",
-      "explanation": "Given $z - \\frac{1}{z} = 2$.\nLet $z = r e^{i\\theta}$. Then $|z| = r$.\n$|z - \\frac{1}{z}| = |2| \\implies |z| - |\\frac{1}{z}| \\leq |z - \\frac{1}{z}| \\leq |z| + |\\frac{1}{z}|$.\nAlso, $z^2 - 2z - 1 = 0 \\implies z = \\frac{2 \\pm \\sqrt{4 + 4}}{2} = 1 \\pm \\sqrt{2}$.\nSince we want the maximum value of $|z|$:\n$|1 \\pm \\sqrt{2}|$: $|1 + \\sqrt{2}| = \\sqrt{2} + 1$ and $|1 - \\sqrt{2}| = \\sqrt{2} - 1$.\nThus, the maximum value of $|z|$ is $\\sqrt{2} + 1$.",
+      "question": "If $z \\neq 0$ be a complex number such that $z - \\frac{1}{z} = 2$, then the maximum value of $z|$ is",
+      "explanation": "Given $z - \\frac{1}{z} = 2$.\nLet $z = r e^{i\\theta}$. Then $z| = r$.\n$|z - \\frac{1}{z}| = |2| \\implies |z| - |\\frac{1}{z}| \\leq |z - \\frac{1}{z}| \\leq |z| + |\\frac{1}{z}|$.\nAlso, $z^2 - 2z - 1 = 0 \\implies z = \\frac{2 \\pm \\sqrt{4 + 4}}{2} = 1 \\pm \\sqrt{2}$.\nSince we want the maximum value of $|z|$:\n$|1 \\pm \\sqrt{2}|$: $1 + \\sqrt{2}| = \\sqrt{2} + 1$ and $1 - \\sqrt{2}| = \\sqrt{2} - 1$.\nThus, the maximum value of $|z|$ is $\\sqrt{2} + 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1864,7 +1864,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "hard",
       "question": "Let $S = \\{z = x + iy : |z - 1 + i| \\ge |z|, |z| < 2, |z + i| = |z - 1|\\}$. Then the set of all values of $x$, for which $w = 2x + iy \\in S$ for some $y \\in \\mathbb{R}$, is",
-      "explanation": "Let $z = x + iy$.\n1. $|z + i| = |z - 1| \\implies x^2 + (y+1)^2 = (x-1)^2 + y^2 \\implies 2y + 1 = -2x + 1 \\implies y = -x$.\n2. $|z| < 2 \\implies x^2 + y^2 < 4 \\implies x^2 + x^2 < 4 \\implies 2x^2 < 4 \\implies x^2 < 2 \\implies x \\in (-\\sqrt{2}, \\sqrt{2})$.\n3. $|z - 1 + i| \\ge |z| \\implies |(x-1) + i(y+1)| \\ge \\sqrt{x^2+y^2}$.\nSubstitute $y = -x$:\n$|(x-1) + i(-x+1)| \\ge \\sqrt{x^2+x^2} \\implies \\sqrt{2}(1-x) \\ge \\sqrt{2}|x| \\implies 1-x \\ge |x|$.\nThis gives $x \\le \\frac{1}{2}$.\nAlso $w = 2x + iy \\in S \\implies$ let $w = x' + iy'$. Here $x' = 2x, y' = y = -x \\implies y' = -\\frac{x'}{2}$.\nFor $w \\in S$, the conditions must hold for $x'$: $|x'| < \\sqrt{2}$ and $1 - \\frac{x'}{2} \\ge |\\frac{x'}{2}| \\implies x' \\ge -\\frac{1}{\\sqrt{2}}$ and $x' \\le \\frac{1}{4}$.\nThus $x \\in \\left[-\\frac{1}{\\sqrt{2}}, \\frac{1}{4}\\right]$.",
+      "explanation": "Let $z = x + iy$.\n1. $|z + i| = |z - 1| \\implies x^2 + (y+1)^2 = (x-1)^2 + y^2 \\implies 2y + 1 = -2x + 1 \\implies y = -x$.\n2. $|z| < 2 \\implies x^2 + y^2 < 4 \\implies x^2 + x^2 < 4 \\implies 2x^2 < 4 \\implies x^2 < 2 \\implies x \\in (-\\sqrt{2}, \\sqrt{2})$.\n3. $|z - 1 + i| \\ge |z| \\implies |(x-1) + i(y+1)| \\ge \\sqrt{x^2+y^2}$.\nSubstitute $y = -x$:\n$|(x-1) + i(-x+1)| \\ge \\sqrt{x^2+x^2} \\implies \\sqrt{2}(1-x) \\ge \\sqrt{2}|x| \\implies 1-x \\ge |x|$.\nThis gives $x \\le \\frac{1}{2}$.\nAlso $w = 2x + iy \\in S \\implies$ let $w = x' + iy'$. Here $x' = 2x, y' = y = -x \\implies y' = -\\frac{x'}{2}$.\nFor $w \\in S$, the conditions must hold for $x'$: $x'| < \\sqrt{2}$ and $1 - \\frac{x'}{2} \\ge |\\frac{x'}{2}| \\implies x' \\ge -\\frac{1}{\\sqrt{2}}$ and $x' \\le \\frac{1}{4}$.\nThus $x \\in \\left[-\\frac{1}{\\sqrt{2}}, \\frac{1}{4}\\right]$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2359,7 +2359,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "hard",
-      "question": "Let $\\vec{a}, \\vec{b}, \\vec{c}$ be three coplanar concurrent vectors such that angles between any two of them is same. If the product of their magnitudes is $14$ and $(\\vec{a} \\times \\vec{b}) \\cdot (\\vec{b} \\times \\vec{c}) + (\\vec{b} \\times \\vec{c}) \\cdot (\\vec{c} \\times \\vec{a}) + (\\vec{c} \\times \\vec{a}) \\cdot (\\vec{a} \\times \\vec{b}) = 168$ then $|\\vec{a} + \\vec{b} + \\vec{c}|$ is equal to",
+      "question": "Let $\\vec{a}, \\vec{b}, \\vec{c}$ be three coplanar concurrent vectors such that angles between any two of them is same. If the product of their magnitudes is $14$ and $(\\vec{a} \\times \\vec{b}) \\cdot (\\vec{b} \\times \\vec{c}) + (\\vec{b} \\times \\vec{c}) \\cdot (\\vec{c} \\times \\vec{a}) + (\\vec{c} \\times \\vec{a}) \\cdot (\\vec{a} \\times \\vec{b}) = 168$ then $\\vec{a} + \\vec{b} + \\vec{c}|$ is equal to",
       "explanation": "Use properties of vector products and the fact that the vectors are coplanar to solve for the magnitude of the sum.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2676,8 +2676,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors such that $|\\vec{a} + \\vec{b}|^2 = |\\vec{a}|^2 + 2|\\vec{b}|^2$, $\\vec{a} \\cdot \\vec{b} = 3$ and $|\\vec{a} \\times \\vec{b}|^2 = 75$. Then $|\\vec{a}|^2$ is equal to _____.",
-      "explanation": "Using the properties of dot and cross products: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$. Substitute given values and solve for $|\\vec{a}|^2 = 14$.",
+      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors such that $\\vec{a} + \\vec{b}|^2 = |\\vec{a}|^2 + 2|\\vec{b}|^2$, $\\vec{a} \\cdot \\vec{b} = 3$ and $\\vec{a} \\times \\vec{b}|^2 = 75$. Then $\\vec{a}|^2$ is equal to _____.",
+      "explanation": "Using the properties of dot and cross products: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$. Substitute given values and solve for $\\vec{a}|^2 = 14$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

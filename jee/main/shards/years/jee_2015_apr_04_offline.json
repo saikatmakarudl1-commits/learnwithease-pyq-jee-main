@@ -1926,8 +1926,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "A complex number $z$ is said to be unimodular if $|z| = 1$. Let $z_1$ and $z_2$ are complex numbers such that $\\frac{z_1-2z_2}{2-z_1\\bar{z}_2}$ is unimodular and $z_2$ is not unimodular, then the point $z_1$ lies on a",
-      "explanation": "Given $|\\frac{z_1-2z_2}{2-z_1\\bar{z}_2}| = 1$, so $|z_1-2z_2|^2 = |2-z_1\\bar{z}_2|^2$. Expanding using $|w|^2 = w\\bar{w}$, we get $(z_1-2z_2)(\\bar{z}_1-2\\bar{z}_2) = (2-z_1\\bar{z}_2)(2-\\bar{z}_1z_2)$. Simplifying leads to $|z_1|^2 + 4|z_2|^2 = 4 + |z_1|^2|z_2|^2$, which factors as $(|z_1|^2-4)(1-|z_2|^2) = 0$. Since $|z_2| \\neq 1$, we must have $|z_1|^2 = 4$, so $|z_1| = 2$.",
+      "question": "A complex number $z$ is said to be unimodular if $z| = 1$. Let $z_1$ and $z_2$ are complex numbers such that $\\frac{z_1-2z_2}{2-z_1\\bar{z}_2}$ is unimodular and $z_2$ is not unimodular, then the point $z_1$ lies on a",
+      "explanation": "Given $|\\frac{z_1-2z_2}{2-z_1\\bar{z}_2}| = 1$, so $z_1-2z_2|^2 = |2-z_1\\bar{z}_2|^2$. Expanding using $w|^2 = w\\bar{w}$, we get $(z_1-2z_2)(\\bar{z}_1-2\\bar{z}_2) = (2-z_1\\bar{z}_2)(2-\\bar{z}_1z_2)$. Simplifying leads to $z_1|^2 + 4|z_2|^2 = 4 + |z_1|^2|z_2|^2$, which factors as $(|z_1|^2-4)(1-|z_2|^2) = 0$. Since $z_2| \\neq 1$, we must have $z_1|^2 = 4$, so $z_1| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2453,7 +2453,7 @@
       "topicSlug": "trigonometry",
       "topicName": "Trigonometry",
       "difficulty": "medium",
-      "question": "Let $\\tan^{-1} y = \\tan^{-1} x + \\tan^{-1}\\left(\\frac{2x}{1-x^2}\\right)$, where $|x| < \\frac{1}{\\sqrt{3}}$, Then a value of $y$ is",
+      "question": "Let $\\tan^{-1} y = \\tan^{-1} x + \\tan^{-1}\\left(\\frac{2x}{1-x^2}\\right)$, where $x| < \\frac{1}{\\sqrt{3}}$, Then a value of $y$ is",
       "explanation": "We know that $\\tan^{-1}\\left(\\frac{2x}{1-x^2}\\right) = 2\\tan^{-1} x$.\nTherefore, $\\tan^{-1} y = \\tan^{-1} x + 2\\tan^{-1} x = 3\\tan^{-1} x$.\nUsing the formula for $\\tan(3\\theta)$:\n$y = \\tan(3\\tan^{-1} x) = \\frac{3x - x^3}{1 - 3x^2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2706,10 +2706,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "-\\frac{2\\sqrt{3}}{3}",
-        "\\frac{2\\sqrt{2}}{3}",
-        "-\\frac{\\sqrt{2}}{3}",
-        "\\frac{2}{3}"
+        "$-\\frac{2\\sqrt{3}}{3}$",
+        "$\\frac{2\\sqrt{2}}{3}$",
+        "$-\\frac{\\sqrt{2}}{3}$",
+        "$\\frac{2}{3}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2801,7 +2801,7 @@
       "source": "PYQ",
       "options": [
         "$22\\left(\\frac{1}{3}\\right)^{11}$",
-        "\\frac{5}{19}$",
+        "$\\frac{5}{19}$",
         "$55\\left(\\frac{2}{3}\\right)^{10}$",
         "$220\\left(\\frac{1}{3}\\right)^{12}$"
       ],

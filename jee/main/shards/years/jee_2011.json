@@ -2101,7 +2101,7 @@
       "topicName": "Circles",
       "difficulty": "medium",
       "question": "The two circles $x^2 + y^2 = ax$ and $x^2 + y^2 = c^2 (c > 0)$ touch each other if",
-      "explanation": "The circle $x^2 + y^2 = ax$ has center $C_1(a/2, 0)$ and radius $r_1 = |a|/2$. The circle $x^2 + y^2 = c^2$ has center $C_2(0, 0)$ and radius $r_2 = c$. For the two circles to touch each other, the distance between their centers must be equal to the sum or difference of their radii. That is, $C_1C_2 = |r_1 \\pm r_2|$. Thus, $\\sqrt{(a/2 - 0)^2 + 0} = |\\frac{|a|}{2} \\pm c|$, which simplifies to $|a| = c$.",
+      "explanation": "The circle $x^2 + y^2 = ax$ has center $C_1(a/2, 0)$ and radius $r_1 = |a|/2$. The circle $x^2 + y^2 = c^2$ has center $C_2(0, 0)$ and radius $r_2 = c$. For the two circles to touch each other, the distance between their centers must be equal to the sum or difference of their radii. That is, $C_1C_2 = |r_1 \\pm r_2|$. Thus, $\\sqrt{(a/2 - 0)^2 + 0} = |\\frac{|a|}{2} \\pm c|$, which simplifies to $a| = c$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2224,8 +2224,8 @@
       "topicSlug": "statistics",
       "topicName": "Statistics",
       "difficulty": "medium",
-      "question": "If the mean deviation about the median of the numbers $a, 2a, \\dots, 50a$ is $50$, then $|a|$ equals",
-      "explanation": "The numbers are $a, 2a, 3a, \\dots, 50a$ (assuming $a > 0$ for simplicity, or considering $|a|$). Total terms $n = 50$ (even). The median is the mean of the 25th and 26th terms, which are $25a$ and $26a$, so median $M = \\frac{25a + 26a}{2} = 25.5a$. The mean deviation about the median is given by $\\frac{1}{n} \\sum_{i=1}^{n} |x_i - M|$. Here, $\\sum_{i=1}^{50} |ia - 25.5a| = |a| \\sum_{i=1}^{50} |i - 25.5|$. This sum equals $2 \\times (0.5 + 1.5 + \\dots + 24.5) = 2 \\times \\frac{25}{2} \\times \\frac{0.5 + 24.5}{2} \\times 2 = 25 \\times 25 = 625$. Thus, mean deviation = $\\frac{|a| \\times 625}{50} = 12.5 |a|$. Given mean deviation is $50$, we have $12.5 |a| = 50 \\implies |a| = 4$.",
+      "question": "If the mean deviation about the median of the numbers $a, 2a, \\dots, 50a$ is $50$, then $a|$ equals",
+      "explanation": "The numbers are $a, 2a, 3a, \\dots, 50a$ (assuming $a > 0$ for simplicity, or considering $a|$). Total terms $n = 50$ (even). The median is the mean of the 25th and 26th terms, which are $25a$ and $26a$, so median $M = \\frac{25a + 26a}{2} = 25.5a$. The mean deviation about the median is given by $\\frac{1}{n} \\sum_{i=1}^{n} |x_i - M|$. Here, $\\sum_{i=1}^{50} |ia - 25.5a| = |a| \\sum_{i=1}^{50} |i - 25.5|$. This sum equals $2 \\times (0.5 + 1.5 + \\dots + 24.5) = 2 \\times \\frac{25}{2} \\times \\frac{0.5 + 24.5}{2} \\times 2 = 25 \\times 25 = 625$. Thus, mean deviation = $\\frac{|a| \\times 625}{50} = 12.5 |a|$. Given mean deviation is $50$, we have $12.5 |a| = 50 \\implies |a| = 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2349,7 +2349,7 @@
       "topicName": "Functions",
       "difficulty": "easy",
       "question": "The domain of the function $f(x) = \\frac{1}{\\sqrt{|x|-x}}$ is",
-      "explanation": "For $f(x)$ to be defined, $|x|-x > 0$, which means $|x| > x$. This inequality holds true for all $x < 0$. If $x \\ge 0$, $|x|=x$, so $|x|-x=0$, which makes the denominator zero.",
+      "explanation": "For $f(x)$ to be defined, $x|-x > 0$, which means $x| > x$. This inequality holds true for all $x < 0$. If $x \\ge 0$, $x|=x$, so $x|-x=0$, which makes the denominator zero.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2442,7 +2442,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
       "question": "The shortest distance between line $y - x = 1$ and curve $x = y^2$ is",
-      "explanation": "The shortest distance occurs where the tangent to the parabola $y^2=x$ is parallel to the line $y=x+1$. Slope $m=1$. Differentiating $y^2=x \\Rightarrow 2y y' = 1 \\Rightarrow y' = 1/(2y) = 1 \\Rightarrow y=1/2$. Then $x=1/4$. The point is $(1/4, 1/2)$. The distance from $(1/4, 1/2)$ to $x-y+1=0$ is $|1/4 - 1/2 + 1| / \\sqrt{1^2+(-1)^2} = |3/4| / \\sqrt{2} = 3/(4\\sqrt{2}) = 3\\sqrt{2}/8$.",
+      "explanation": "The shortest distance occurs where the tangent to the parabola $y^2=x$ is parallel to the line $y=x+1$. Slope $m=1$. Differentiating $y^2=x \\Rightarrow 2y y' = 1 \\Rightarrow y' = 1/(2y) = 1 \\Rightarrow y=1/2$. Then $x=1/4$. The point is $(1/4, 1/2)$. The distance from $(1/4, 1/2)$ to $x-y+1=0$ is $1/4 - 1/2 + 1| / \\sqrt{1^2+(-1)^2} = |3/4| / \\sqrt{2} = 3/(4\\sqrt{2}) = 3\\sqrt{2}/8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

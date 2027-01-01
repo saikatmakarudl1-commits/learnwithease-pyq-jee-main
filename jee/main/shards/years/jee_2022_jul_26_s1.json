@@ -583,7 +583,7 @@
       "topicName": "Communication Systems",
       "difficulty": "easy",
       "question": "A radio can tune to any station in $6 \\text{ MHz}$ to $10 \\text{ MHz}$ band. The value of corresponding wavelength bandwidth will be",
-      "explanation": "$\\lambda = c/f$. $\\lambda_1 = (3 \\times 10^8) / (6 \\times 10^6) = 50 \\text{ m}$. $\\lambda_2 = (3 \\times 10^8) / (10 \\times 10^6) = 30 \\text{ m}$. Bandwidth = $|50 - 30| = 20 \\text{ m}$.",
+      "explanation": "$\\lambda = c/f$. $\\lambda_1 = (3 \\times 10^8) / (6 \\times 10^6) = 50 \\text{ m}$. $\\lambda_2 = (3 \\times 10^8) / (10 \\times 10^6) = 30 \\text{ m}$. Bandwidth = $50 - 30| = 20 \\text{ m}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -823,7 +823,8 @@
         "max": 44.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jul_26_s1_q27.webp"
     },
     {
       "id": "JEE_2022_JUL_26_S1_Q28",
@@ -851,7 +852,8 @@
         "max": 10.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jul_26_s1_q28.webp"
     },
     {
       "id": "JEE_2022_JUL_26_S1_Q29",
@@ -1829,7 +1831,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "hard",
       "question": "Let $O$ be the origin and $A$ be the point $z_1 = 1 + 2i$. If $B$ is the point $z_2$, $\\text{Re}(z_2) < 0$, such that $OAB$ is a right angled isosceles triangle with $OB$ as hypotenuse, then which of the following is NOT true?\n(1) $\\arg z_2 = \\pi - \\tan^{-1} 3$\n(2) $\\arg(z_1 - 2z_2) = -\\tan^{-1} \\frac{4}{3}$\n(3) $|z_2| = \\sqrt{10}$\n(4) $|2z_1 - z_2| = 5$",
-      "explanation": "Given $O(0,0)$ and $A(1+2i)$. $OAB$ is a right-angled isosceles triangle at $A$ with $OB$ as hypotenuse. Thus, vector $AB$ can be obtained by rotating vector $AO$ by $\\pm 90^\\circ$. Since $\\text{Re}(z_2) < 0$, $z_2 = z_1 \\times i = (1+2i)i = -2 + i$ or $-1-2i$ (rotated properly). Let's check: $z_2 = -3 + i$ or similar. Using properties of complex numbers for right isosceles triangle, $z_2 = z_1(1 \\pm i)$ or rotation gives $z_2 = -1+3i$ or $-3+i$. Since $\\text{Re}(z_2) < 0$ and checking options, option (4) $|2z_1 - z_2| = 5$ is NOT true.",
+      "explanation": "Given $O(0,0)$ and $A(1+2i)$. $OAB$ is a right-angled isosceles triangle at $A$ with $OB$ as hypotenuse. Thus, vector $AB$ can be obtained by rotating vector $AO$ by $\\pm 90^\\circ$. Since $\\text{Re}(z_2) < 0$, $z_2 = z_1 \\times i = (1+2i)i = -2 + i$ or $-1-2i$ (rotated properly). Let's check: $z_2 = -3 + i$ or similar. Using properties of complex numbers for right isosceles triangle, $z_2 = z_1(1 \\pm i)$ or rotation gives $z_2 = -1+3i$ or $-3+i$. Since $\\text{Re}(z_2) < 0$ and checking options, option (4) $2z_1 - z_2| = 5$ is NOT true.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

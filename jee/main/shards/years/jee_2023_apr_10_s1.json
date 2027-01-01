@@ -89,8 +89,8 @@
       "source": "PYQ",
       "options": [
         "100 m",
-        "100\\sqrt{2} m",
-        "50\\sqrt{2} m",
+        "$100\\sqrt{2} m$",
+        "$50\\sqrt{2} m$",
         "50 m"
       ],
       "correctIndex": 0,
@@ -150,7 +150,7 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{3} : 1",
+        "$\\sqrt{3} : 1$",
         "3 : 1",
         "9 : 1",
         "1 : 1"
@@ -709,7 +709,8 @@
         "max": 20.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_apr_10_s1_q23.webp"
     },
     {
       "id": "JEE_2023_APR_10_S1_Q24",
@@ -757,7 +758,7 @@
       "topicName": "Electrostatics",
       "difficulty": "medium",
       "question": "Three concentric spherical metallic shells $X$, $Y$ and $Z$ of radius $a$, $b$ and $c$ respectively ($a < b < c$) have surface charge densities $\\sigma$, $-\\sigma$ and $\\sigma$, respectively. The shells $X$ and $Z$ are at same potential. If the radii of $X$ & $Y$ are $2 \\text{ cm}$ and $3 \\text{ cm}$, respectively, the radius of shell $Z$ is _____$\\text{cm}$.",
-      "explanation": "Charges on shells are:\n$q_X = 4\\pi a^2 \\sigma$\n$q_Y = 4\\pi b^2 (-\\sigma)$\n$q_Z = 4\\pi c^2 \\sigma$\nPotential of shell $X$ ($V_X$) is given by:\n$$V_X = \\frac{1}{4\\pi \\varepsilon_0} \\left(\\frac{q_X}{a} + \\frac{q_Y}{b} + \\frac{q_Z}{c}\\right) = \\frac{\\sigma}{\\varepsilon_0} (a - b + c)$$\nPotential of shell $Z$ ($V_Z$) is given by:\n$$V_Z = \\frac{1}{4\\pi \\varepsilon_0} \\left(\\frac{q_X + q_Y + q_Z}{c}\\right) = \\frac{\\sigma}{\\varepsilon_0} \\left(\\frac{a^2 - b^2 + c^2}{c}\\right)$$\nGiven $V_X = V_Z$, so:\n$$a - b + c = \\frac{a^2 - b^2 + c^2}{c}$|\n$c(a - b + c) = a^2 - b^2 + c^2$\n$ac - bc + c^2 = a^2 - b^2 + c^2$\n$c(a - b) = (a - b)(a + b) \\implies c = a + b$\nGiven $a = 2 \\text{ cm}$, $b = 3 \\text{ cm}$, so $c = 2 + 3 = 5 \\text{ cm}$.",
+      "explanation": "Charges on shells are:\n$q_X = 4\\pi a^2 \\sigma$\n$q_Y = 4\\pi b^2 (-\\sigma)$\n$q_Z = 4\\pi c^2 \\sigma$\nPotential of shell $X$ ($V_X$) is given by:\n$$V_X = \\frac{1}{4\\pi \\varepsilon_0} \\left(\\frac{q_X}{a} + \\frac{q_Y}{b} + \\frac{q_Z}{c}\\right) = \\frac{\\sigma}{\\varepsilon_0} (a - b + c)$$\nPotential of shell $Z$ ($V_Z$) is given by:\n$$V_Z = \\frac{1}{4\\pi \\varepsilon_0} \\left(\\frac{q_X + q_Y + q_Z}{c}\\right) = \\frac{\\sigma}{\\varepsilon_0} \\left(\\frac{a^2 - b^2 + c^2}{c}\\right)$$\nGiven $V_X = V_Z$, so:\n$$a - b + c = \\frac{a^2 - b^2 + c^2}{c}$$\n$c(a - b + c) = a^2 - b^2 + c^2$\n$ac - bc + c^2 = a^2 - b^2 + c^2$\n$c(a - b) = (a - b)(a + b) \\implies c = a + b$\nGiven $a = 2 \\text{ cm}$, $b = 3 \\text{ cm}$, so $c = 2 + 3 = 5 \\text{ cm}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -896,8 +897,8 @@
       "topicSlug": "nuclei",
       "topicName": "Nuclei",
       "difficulty": "medium",
-      "question": "The decay constant for a radioactive nuclide is $1.5 \\times 10^{-5} \\text{ s}^{-1}$. Atomic weight of the substance is $60 \\text{ g mole}^{-1}$, $N_A = 6 \\times 10^{23}$. The activity of $1.0 \\text{ \\mu g}$ of the substance is ________ $\\times 10^{10} \\text{ Bq}$.",
-      "explanation": "Number of nuclei in $1.0 \\text{ \\mu g}$ ($N$):\n$$N = \\frac{\\text{mass}}{\\text{molar mass}} \\times N_A = \\frac{1.0 \\times 10^{-6} \\text{ g}}{60 \\text{ g/mol}} \\times 6 \\times 10^{23} = 10^{-8} \\times 10^{23} = 10^{15}$$\nActivity $A = \\lambda N$:\n$$A = (1.5 \\times 10^{-5} \\text{ s}^{-1}) \\times 10^{15} = 1.5 \\times 10^{10} \\text{ Bq} = 1.5 \\times 10^{10} \\text{ Bq}$$",
+      "question": "The decay constant for a radioactive nuclide is $1.5 \\times 10^{-5} \\text{ s}^{-1}$. Atomic weight of the substance is $60 \\text{ g mole}^{-1}$, $N_A = 6 \\times 10^{23}$. The activity of $1.0 \\mu\\text{ g}$ of the substance is ________ $\\times 10^{10} \\text{ Bq}$.",
+      "explanation": "Number of nuclei in $1.0 \\mu\\text{ g}$ ($N$):\n$$N = \\frac{\\text{mass}}{\\text{molar mass}} \\times N_A = \\frac{1.0 \\times 10^{-6} \\text{ g}}{60 \\text{ g/mol}} \\times 6 \\times 10^{23} = 10^{-8} \\times 10^{23} = 10^{15}$$\nActivity $A = \\lambda N$:\n$$A = (1.5 \\times 10^{-5} \\text{ s}^{-1}) \\times 10^{15} = 1.5 \\times 10^{10} \\text{ Bq} = 1.5 \\times 10^{10} \\text{ Bq}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2045,8 +2046,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "If $A$ is a $3 \\times 3$ matrix and $|A| = 2$, then $|3 \\text{ adj } (3A^2)|$ is equal to",
-      "explanation": "Using properties of determinants: $|kM| = k^n |M|$ for an $n \\times n$ matrix. Here $n = 3$, so $|3 \\text{ adj}(3A^2)| = 3^3 |\\text{ adj}(3A^2)| = 27 |3A^2|^{n-1} = 27 |3A^2|^2$. Also $|3A^2| = 3^3 |A|^2 = 27 (2)^2 = 108$. Thus $|3 \\text{ adj}(3A^2)| = 27 \\times (108)^2 = 3^3 \\times (2^2 \\times 3^3)^2 = 3^3 \\times 2^4 \\times 3^6 = 3^9 \\times 2^4$, simplifying gives the correct option.",
+      "question": "If $A$ is a $3 \\times 3$ matrix and $A| = 2$, then $3 \\text{ adj } (3A^2)|$ is equal to",
+      "explanation": "Using properties of determinants: $|kM| = k^n |M|$ for an $n \\times n$ matrix. Here $n = 3$, so $3 \\text{ adj}(3A^2)| = 3^3 |\\text{ adj}(3A^2)| = 27 |3A^2|^{n-1} = 27 |3A^2|^2$. Also $3A^2| = 3^3 |A|^2 = 27 (2)^2 = 108$. Thus $3 \\text{ adj}(3A^2)| = 27 \\times (108)^2 = 3^3 \\times (2^2 \\times 3^3)^2 = 3^3 \\times 2^4 \\times 3^6 = 3^9 \\times 2^4$, simplifying gives the correct option.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

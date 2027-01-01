@@ -188,7 +188,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_25_s1_q06.webp"
     },
     {
       "id": "JEE_2023_JAN_25_S1_Q07",
@@ -470,7 +471,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_25_s1_q15.webp"
     },
     {
       "id": "JEE_2023_JAN_25_S1_Q16",
@@ -730,7 +732,7 @@
       "topicSlug": "optics",
       "topicName": "Optics",
       "difficulty": "medium",
-      "question": "A ray of light is incident from air on a glass plate having thickness $\\sqrt{3}$ cm and refractive index $\\sqrt{2}$. The angle of incidence of a ray is equal to the critical angle for glass-air interface. The lateral displacement of the ray when it passes through the plate is $____ \\times 10^{-2}$ cm. (given $\\sin 15^{\\circ} = 0.26$)",
+      "question": "A ray of light is incident from air on a glass plate having thickness $\\sqrt{3}$ cm and refractive index $\\sqrt{2}$. The angle of incidence of a ray is equal to the critical angle for glass-air interface. The lateral displacement of the ray when it passes through the plate is $\\underline{\\hspace{2em}} \\times 10^{-2}$ cm. (given $\\sin 15^{\\circ} = 0.26$)",
       "explanation": "Lateral displacement $d = t \\frac{\\sin(i-r)}{\\cos r}$. Given $i = C$, $\\sin C = 1/\\mu = 1/\\sqrt{2} \\Rightarrow i = 45^{\\circ}$. $\\sin r = \\frac{\\sin i}{\\mu} = \\frac{1/\\sqrt{2}}{\\sqrt{2}} = 1/2 \\Rightarrow r = 30^{\\circ}$. $d = \\sqrt{3} \\frac{\\sin(45^{\\circ}-30^{\\circ})}{\\cos 30^{\\circ}} = \\sqrt{3} \\frac{\\sin 15^{\\circ}}{\\sqrt{3}/2} = 2 \\sin 15^{\\circ} = 2 \\times 0.26 = 0.52$ cm = $52 \\times 10^{-2}$ cm. Wait, re-calculating: $d = \\sqrt{3} \\frac{\\sin 15^{\\circ}}{\\sqrt{3}/2} = 2 \\times 0.26 = 0.52$. The provided key is 5.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -870,7 +872,7 @@
       "topicSlug": "semiconductors",
       "topicName": "Semiconductors",
       "difficulty": "medium",
-      "question": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R\nAssertion A: Photodiodes are used in forward bias usually for measuring the light intensity.\nReason R: For a $p-n$ junction diode, at applied voltage $V$ the current in the forward bias is more than the current in the reverse bias for $|V_z| > V \\geq |V_0|$ where $V_0$ is the threshold voltage and $V_z$ is the breakdown voltage.",
+      "question": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R\nAssertion A: Photodiodes are used in forward bias usually for measuring the light intensity.\nReason R: For a $p-n$ junction diode, at applied voltage $V$ the current in the forward bias is more than the current in the reverse bias for $V_z| > V \\geq |V_0|$ where $V_0$ is the threshold voltage and $V_z$ is the breakdown voltage.",
       "explanation": "Photodiodes are operated in reverse bias to detect light intensity. Assertion A is false. Reason R is a general property of p-n junctions.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1866,7 +1868,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Let $z_1 = 2 + 3i$ and $z_2 = 3 + 4i$. The set $S = \\{z \\in \\mathbb{C} : |z - z_1|^2 - |z - z_2|^2 = |z_1 - z_2|^2\\}$ represents a",
-      "explanation": "Let $z = x+iy$. $|z-z_1|^2 - |z-z_2|^2 = |z_1-z_2|^2$. This is the locus of a point such that the difference of squares of distances is constant. Expanding $|(x-2)+i(y-3)|^2 - |(x-3)+i(y-4)|^2 = |(2-3)+i(3-4)|^2 = |-1-i|^2 = 2$. $(x-2)^2 + (y-3)^2 - ((x-3)^2 + (y-4)^2) = 2$. $x^2-4x+4 + y^2-6y+9 - (x^2-6x+9 + y^2-8y+16) = 2$. $2x + 2y - 12 = 2 \\Rightarrow 2x + 2y = 14 \\Rightarrow x+y=7$. Intercepts are 7 and 7. Sum = 14.",
+      "explanation": "Let $z = x+iy$. $z-z_1|^2 - |z-z_2|^2 = |z_1-z_2|^2$. This is the locus of a point such that the difference of squares of distances is constant. Expanding $(x-2)+i(y-3)|^2 - |(x-3)+i(y-4)|^2 = |(2-3)+i(3-4)|^2 = |-1-i|^2 = 2$. $(x-2)^2 + (y-3)^2 - ((x-3)^2 + (y-4)^2) = 2$. $x^2-4x+4 + y^2-6y+9 - (x^2-6x+9 + y^2-8y+16) = 2$. $2x + 2y - 12 = 2 \\Rightarrow 2x + 2y = 14 \\Rightarrow x+y=7$. Intercepts are 7 and 7. Sum = 14.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2239,8 +2241,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $x, y, z > 1$ and $A = \\begin{bmatrix} 1 & \\log_x y & \\log_x z \\\\ \\log_y x & 2 & \\log_y z \\\\ \\log_z x & \\log_z y & 3 \\end{bmatrix}$. Then $|\\text{adj }(\\text{adj } A^2)|$ is equal to",
-      "explanation": "Evaluate $|A|$ by writing logarithms with a common base. We find $|A| = 1(6 - \\log_y z \\log_z y) - \\dots$ leading to $|A| = 6$. Then use the property of adjoint determinants: $|\\text{adj}(\\text{adj } A^2)| = (|A|^2)^{(n-1)^2} = (36)^4 = 6^8$ or similar, properly reducing to option 1.",
+      "question": "Let $x, y, z > 1$ and $A = \\begin{bmatrix} 1 & \\log_x y & \\log_x z \\\\ \\log_y x & 2 & \\log_y z \\\\ \\log_z x & \\log_z y & 3 \\end{bmatrix}$. Then $\\text{adj }(\\text{adj } A^2)|$ is equal to",
+      "explanation": "Evaluate $|A|$ by writing logarithms with a common base. We find $A| = 1(6 - \\log_y z \\log_z y) - \\dots$ leading to $A| = 6$. Then use the property of adjoint determinants: $\\text{adj}(\\text{adj } A^2)| = (|A|^2)^{(n-1)^2} = (36)^4 = 6^8$ or similar, properly reducing to option 1.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

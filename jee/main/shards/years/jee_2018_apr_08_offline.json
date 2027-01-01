@@ -2176,8 +2176,8 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{4}{3}",
-        "\\frac{1}{2}",
+        "$\\frac{4}{3}$",
+        "$\\frac{1}{2}$",
         "2",
         "3"
       ],
@@ -2203,7 +2203,7 @@
       "topicName": "Sets and Relations",
       "difficulty": "medium",
       "question": "Two sets $A$ and $B$ are as under:\n$A = \\{(a, b) \\in \\mathbb{R} \\times \\mathbb{R} : |a - 5| < 1 \\text{ and } |b - 5| < 1\\}$;\n$B = \\{(a, b) \\in \\mathbb{R} \\times \\mathbb{R} : 4(a - 6)^2 + 9(b - 5)^2 \\le 36\\}$. Then:",
-      "explanation": "Set $A$ represents a square region: $|a - 5| < 1 \\implies 4 < a < 6$, and $|b - 5| < 1 \\implies 4 < b < 6$.\nSet $B$ represents an elliptical region: $\\frac{(a - 6)^2}{3^2} + \\frac{(b - 5)^2}{2^2} \\le 1$.\nChecking if points of $A$ lie in $B$: for any $(a, b) \\in A$, $4 < a < 6 \\implies (a - 6)^2 < 4$, and $4 < b < 6 \\implies (b - 5)^2 < 1$.\nThen $4(a - 6)^2 + 9(b - 5)^2 < 4(4) + 9(1) = 16 + 9 = 25 \\le 36$. Thus every point of $A$ satisfies the condition for $B$, hence $A \\subset B$.",
+      "explanation": "Set $A$ represents a square region: $a - 5| < 1 \\implies 4 < a < 6$, and $b - 5| < 1 \\implies 4 < b < 6$.\nSet $B$ represents an elliptical region: $\\frac{(a - 6)^2}{3^2} + \\frac{(b - 5)^2}{2^2} \\le 1$.\nChecking if points of $A$ lie in $B$: for any $(a, b) \\in A$, $4 < a < 6 \\implies (a - 6)^2 < 4$, and $4 < b < 6 \\implies (b - 5)^2 < 1$.\nThen $4(a - 6)^2 + 9(b - 5)^2 < 4(4) + 9(1) = 16 + 9 = 25 \\le 36$. Thus every point of $A$ satisfies the condition for $B$, hence $A \\subset B$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2240,7 +2240,7 @@
       "options": [
         "$36\\sqrt{5}$",
         "$45\\sqrt{5}$",
-        "$54\\vspace{3}$",
+        "$54$",
         "$60\\sqrt{3}$"
       ],
       "correctIndex": 1,
@@ -2265,7 +2265,7 @@
       "topicName": "Limits, Continuity and Differentiability",
       "difficulty": "medium",
       "question": "For each $t \\in \\mathbb{R}$, let $[t]$ be the greatest integer less than or equal to $t$. Then\n$$\\lim_{x \\to 0^+} x \\left( \\left[ \\frac{1}{x} \\right] + \\left[ \\frac{2}{x} \\right] + \\dots + \\left[ \\frac{15}{x} \\right] \\right)$$",
-      "explanation": "We know that for any real number $t$, $t - 1 < [t] \\le t$.\nApplying this inequality for each term $\\left[ \\frac{k}{x} \\right]$ where $k = 1, 2, \\dots, 15$:\n$$\\frac{k}{x} - 1 < \\left[ \\frac{k}{x} \\right] \\le \\frac{k}{x}$|\nSumming both sides from $k = 1$ to $15$:\n$$\\sum_{k=1}^{15} \\left( \\frac{k}{x} - 1 \\right) < \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le \\sum_{k=1}^{15} \\frac{k}{x}$$\n$$\\frac{1}{x} \\sum_{k=1}^{15} k - 15 < \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le \\frac{1}{x} \\sum_{k=1}^{15} k$$\nSince $\\sum_{k=1}^{15} k = \\frac{15 \\times 16}{2} = 120$:\n$$\\frac{120}{x} - 15 < \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le \\frac{120}{x}$$\nMultiply by $x$ (since $x \\to 0^+$, $x > 0$):\n$$120 - 15x < x \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le 120$$\nTaking the limit as $x \\to 0^+$ using the Squeeze Theorem:\n$$\\lim_{x \\to 0^+} x \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] = 120$$.",
+      "explanation": "We know that for any real number $t$, $t - 1 < [t] \\le t$.\nApplying this inequality for each term $\\left[ \\frac{k}{x} \\right]$ where $k = 1, 2, \\dots, 15$:\n$$\\frac{k}{x} - 1 < \\left[ \\frac{k}{x} \\right] \\le \\frac{k}{x}$$\nSumming both sides from $k = 1$ to $15$:\n$$\\sum_{k=1}^{15} \\left( \\frac{k}{x} - 1 \\right) < \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le \\sum_{k=1}^{15} \\frac{k}{x}$$\n$$\\frac{1}{x} \\sum_{k=1}^{15} k - 15 < \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le \\frac{1}{x} \\sum_{k=1}^{15} k$$\nSince $\\sum_{k=1}^{15} k = \\frac{15 \\times 16}{2} = 120$:\n$$\\frac{120}{x} - 15 < \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le \\frac{120}{x}$$\nMultiply by $x$ (since $x \\to 0^+$, $x > 0$):\n$$120 - 15x < x \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] \\le 120$$\nTaking the limit as $x \\to 0^+$ using the Squeeze Theorem:\n$$\\lim_{x \\to 0^+} x \\sum_{k=1}^{15} \\left[ \\frac{k}{x} \\right] = 120$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2358,7 +2358,7 @@
       "topicName": "Heights and Distances",
       "difficulty": "medium",
       "question": "$PQR$ is a triangular park with $PQ = PR = 200\\text{ m}$. A T.V. tower stands at the mid-point of $QR$. If the angles of elevation of the top of the tower at $P$, $Q$ and $R$ are respectively, $45^\\circ$, $30^\\circ$ and $30^\\circ$, then the height of the tower (in m) is:",
-      "explanation": "Let $M$ be the mid-point of $QR$ where the tower of height $h$ stands. Since $PQ = PR = 200$, $\\Delta PQR$ is isosceles with $PM \\perp QR$.\nThe angle of elevation from $P$ to the top of the tower is $45^\\circ$, so $PM = h$.\nThe angles of elevation from $Q$ and $R$ are both $30^\\circ$, so $QM = MR = h \\sqrt{3}$.\nIn right-angled triangle $PMQ$, by Pythagoras theorem:\n$$PQ^2 = PM^2 + QM^2$$\n$$(200)^2 = h^2 + (h\\sqrt{3})^2$$\n$$40000 = h^2 + 3h^2 = 4h^2 \\implies h^2 = 10000 \\implies h = 100\\text{ m}$.",
+      "explanation": "Let $M$ be the mid-point of $QR$ where the tower of height $h$ stands. Since $PQ = PR = 200$, $\\Delta PQR$ is isosceles with $PM \\perp QR$.\nThe angle of elevation from $P$ to the top of the tower is $45^\\circ$, so $PM = h$.\nThe angles of elevation from $Q$ and $R$ are both $30^\\circ$, so $QM = MR = h \\sqrt{3}$.\nIn right-angled triangle $PMQ$, by Pythagoras theorem:\n$$PQ^2 = PM^2 + QM^2$$\n$$(200)^2 = h^2 + (h\\sqrt{3})^2$$\n$$40000 = h^2 + 3h^2 = 4h^2 \\implies h^2 = 10000 \\implies h = 100\\text{ m}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2482,7 +2482,7 @@
       "topicName": "Continuity and Differentiability",
       "difficulty": "medium",
       "question": "Let $S = \\{t \\in R : f(x) = |x - \\pi| \\cdot (e^{|x|} - 1) \\sin|x| \\text{ is not differentiable at } t\\}$. Then, the set $S$ is equal to:",
-      "explanation": "The function $f(x) = |x - \\pi| (e^{|x|} - 1) \\sin|x|$. At $x=0$, $f(x) \\approx |x - \\pi| (|x|) |x| = |x - \\pi| x^2$, which is differentiable. At $x=\\pi$, $f(x) \\approx |x - \\pi| (e^{\\pi} - 1) \\sin(\\pi) = 0$. The derivative at $\\pi$ exists because the $|x-\\pi|$ term is multiplied by terms that are zero at $\\pi$ and smooth. Thus, it is differentiable everywhere.",
+      "explanation": "The function $f(x) = |x - \\pi| (e^{|x|} - 1) \\sin|x|$. At $x=0$, $f(x) \\approx |x - \\pi| (|x|) |x| = |x - \\pi| x^2$, which is differentiable. At $x=\\pi$, $f(x) \\approx |x - \\pi| (e^{\\pi} - 1) \\sin(\\pi) = 0$. The derivative at $\\pi$ exists because the $x-\\pi|$ term is multiplied by terms that are zero at $\\pi$ and smooth. Thus, it is differentiable everywhere.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2517,9 +2517,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{9}{2}",
+        "$\\frac{9}{2}$",
         "6",
-        "\\frac{7}{2}",
+        "$\\frac{7}{2}$",
         "4"
       ],
       "correctIndex": 0,
@@ -2548,10 +2548,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "2\\sqrt{2}",
+        "$2\\sqrt{2}$",
         "3",
         "-3",
-        "-2\\sqrt{2}"
+        "$-2\\sqrt{2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2579,10 +2579,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{-1}{1+\\cot^3 x} + C",
-        "\\frac{1}{3(1+\\tan^3 x)} + C",
-        "\\frac{-1}{3(1+\\tan^3 x)} + C",
-        "\\frac{1}{1+\\cot^3 x} + C"
+        "$\\frac{-1}{1+\\cot^3 x} + C$",
+        "$\\frac{1}{3(1+\\tan^3 x)} + C$",
+        "$\\frac{-1}{3(1+\\tan^3 x)} + C$",
+        "$\\frac{1}{1+\\cot^3 x} + C$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2698,7 +2698,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{u}$ be a vector coplanar with the vectors $\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{j} + \\hat{k}$. If $\\vec{u}$ is perpendicular to $\\vec{a}$ and $\\vec{u} \\cdot \\vec{b} = 24$, then $|\\vec{u}|^2$ is equal to:",
+      "question": "Let $\\vec{u}$ be a vector coplanar with the vectors $\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{j} + \\hat{k}$. If $\\vec{u}$ is perpendicular to $\\vec{a}$ and $\\vec{u} \\cdot \\vec{b} = 24$, then $\\vec{u}|^2$ is equal to:",
       "explanation": "Since $\\vec{u}$ is coplanar with $\\vec{a}$ and $\\vec{b}$, we can write:\n$$\\vec{u} = \\lambda \\vec{a} + \\mu \\vec{b}$$\nGiven $\\vec{u} \\perp \\vec{a}$, so $\\vec{u} \\cdot \\vec{a} = 0$:\n$$\\lambda (\\vec{a} \\cdot \\vec{a}) + \\mu (\\vec{a} \\cdot \\vec{b}) = 0$$\nHere $\\vec{a} \\cdot \\vec{a} = 4 + 9 + 1 = 14$, and $\\vec{a} \\cdot \\vec{b} = 0 + 3 - 1 = 2$.\nThus, $14\\lambda + 2\\mu = 0 \\implies \\mu = -7\\lambda$.\nNow, $\\vec{u} \\cdot \\vec{b} = \\lambda(\\vec{a} \\cdot \\vec{b}) + \\mu(\\vec{b} \\cdot \\vec{b})$.\nGiven $\\vec{b} \\cdot \\vec{b} = 1 + 1 = 2$.\nSo, $\\lambda(2) + (-7\\lambda)(2) = 24 \\implies 2\\lambda - 14\\lambda = 24 \\implies -12\\lambda = 24 \\implies \\lambda = -2$.\nThen $\\mu = 14$.\nThus, $\\vec{u} = -2\\vec{a} + 14\\vec{b} = -2(2\\hat{i} + 3\\hat{j} - \\hat{k}) + 14(\\hat{j} + \\hat{k}) = -4\\hat{i} - 6\\hat{j} + 2\\hat{k} + 14\\hat{j} + 14\\hat{k} = -4\\hat{i} + 8\\hat{j} + 16\\hat{k}$.\nTherefore, $|\\vec{u}|^2 = (-4)^2 + 8^2 + 16^2 = 16 + 64 + 256 = 336$.",
       "officialKeyVerified": true,
       "source": "PYQ",

@@ -249,7 +249,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_jan_29_s1_q08.webp"
     },
     {
       "id": "JEE_2024_JAN_29_S1_Q09",
@@ -782,8 +783,8 @@
       "topicSlug": "current-electricity",
       "topicName": "Current Electricity",
       "difficulty": "hard",
-      "question": "A $16\\text{ \\Omega}$ wire is bend to form a square loop. A $9\\text{ V}$ battery with internal resistance $1\\text{ \\Omega}$ is connected across one of its sides. If a $4\\text{ \\mu F}$ capacitor is connected across one of its diagonals, the energy stored by the capacitor will be $\\frac{x}{2}\\text{ \\mu J}$, where $x =$ _______.",
-      "explanation": "Each side has resistance $16/4 = 4\\text{ \\Omega}$. Battery of $9\\text{ V}$, $r = 1\\text{ \\Omega}$ is connected across one side ($4\\text{ \\Omega}$). Potential difference across the diagonal or the nodes can be calculated using circuit analysis. Energy stored $U = \\frac{1}{2}CV^2 = \\frac{x}{2}\\text{ \\mu J} \\Rightarrow x = 81$.",
+      "question": "A $16\\Omega$ wire is bend to form a square loop. A $9\\text{ V}$ battery with internal resistance $1\\Omega$ is connected across one of its sides. If a $4\\mu\\text{ F}$ capacitor is connected across one of its diagonals, the energy stored by the capacitor will be $\\frac{x}{2}\\mu\\text{ J}$, where $x =$ _______.",
+      "explanation": "Each side has resistance $16/4 = 4\\Omega$. Battery of $9\\text{ V}$, $r = 1\\Omega$ is connected across one side ($4\\Omega$). Potential difference across the diagonal or the nodes can be calculated using circuit analysis. Energy stored $U = \\frac{1}{2}CV^2 = \\frac{x}{2}\\mu\\text{ J} \\Rightarrow x = 81$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -838,7 +839,7 @@
       "topicSlug": "electromagnetic-induction",
       "topicName": "Electromagnetic Induction",
       "difficulty": "medium",
-      "question": "A square loop of side $10\\text{ cm}$ and resistance $0.7\\text{ \\Omega}$ is placed vertically in the east-west plane. A uniform magnetic field of $0.20\\text{ T}$ is set up across the plane in the north-east direction. The magnetic field is decreased to zero in $1\\text{ s}$ at a steady rate. Then, the magnitude of induced emf is $\\sqrt{x} \\times 10^{-3}\\text{ V}$. The value of $x$ is _______.",
+      "question": "A square loop of side $10\\text{ cm}$ and resistance $0.7\\Omega$ is placed vertically in the east-west plane. A uniform magnetic field of $0.20\\text{ T}$ is set up across the plane in the north-east direction. The magnetic field is decreased to zero in $1\\text{ s}$ at a steady rate. Then, the magnitude of induced emf is $\\sqrt{x} \\times 10^{-3}\\text{ V}$. The value of $x$ is _______.",
       "explanation": "Area $A = (0.1)^2 = 0.01\\text{ m}^2$. Magnetic field makes an angle of $45^\\circ$ with the normal to the east-west plane (since north-east is in horizontal plane perpendicular to east-west). Flux $\\Phi = B A \\cos 45^\\circ = 0.2 \\times 0.01 \\times \\frac{1}{\\sqrt{2}}$. Induced emf $e = \\frac{\\Delta \\Phi}{\\Delta t} = \\frac{0.2 \\times 0.01}{\\sqrt{2} \\times 1} = \\frac{0.002}{\\sqrt{2}} = \\sqrt{2} \\times 10^{-3}\\text{ V}$. Thus $x = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -875,7 +876,8 @@
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_jan_29_s1_q29.webp"
     },
     {
       "id": "JEE_2024_JAN_29_S1_Q30",
@@ -1027,7 +1029,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_jan_29_s1_q34.webp"
     },
     {
       "id": "JEE_2024_JAN_29_S1_Q35",
@@ -1827,7 +1830,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z = \\frac{1}{2} - 2i$, is such that $|z + 1| = \\alpha z + \\beta(1 + i), i = \\sqrt{-1}$ and $\\alpha, \\beta \\in R$, then $\\alpha + \\beta$ is equal to",
+      "question": "If $z = \\frac{1}{2} - 2i$, is such that $z + 1| = \\alpha z + \\beta(1 + i), i = \\sqrt{-1}$ and $\\alpha, \\beta \\in R$, then $\\alpha + \\beta$ is equal to",
       "explanation": "Calculate $|z+1| = |\\frac{3}{2} - 2i| = \\sqrt{\\frac{9}{4} + 4} = \\sqrt{\\frac{25}{4}} = 2.5$. Set $2.5 = \\alpha(\\frac{1}{2} - 2i) + \\beta(1+i)$. Equating real and imaginary parts: $2.5 = 0.5\\alpha + \\beta$ and $0 = -2\\alpha + \\beta$. Solving gives $\\alpha = 1, \\beta = 2$. $\\alpha + \\beta = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1925,10 +1928,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "(1) \\frac{10-\\sqrt{10}}{6}",
-        "(2) \\frac{10-\\sqrt{10}}{12}",
-        "(3) \\frac{\\sqrt{10}-10}{12}",
-        "(4) \\frac{\\sqrt{10}-10}{6}"
+        "$(1) \\frac{10-\\sqrt{10}}{6}$",
+        "$(2) \\frac{10-\\sqrt{10}}{12}$",
+        "$(3) \\frac{\\sqrt{10}-10}{12}$",
+        "$(4) \\frac{\\sqrt{10}-10}{6}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2075,8 +2078,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\alpha & \\beta \\\\ 0 & \\beta & \\alpha \\end{bmatrix}$ and $|2A|^3 = 2^{21}$ where $\\alpha, \\beta \\in \\mathbb{Z}$, Then a value of $\\alpha$ is",
-      "explanation": "$|2A| = 2^3 |A| = 8(\\alpha^2 - \\beta^2)$. Given $|2A|^3 = 2^{21}$, then $|2A| = 2^7 = 128$. So $8(\\alpha^2 - \\beta^2) = 128 \\Rightarrow \\alpha^2 - \\beta^2 = 16$. For integers, $5^2 - 3^2 = 25 - 9 = 16$.",
+      "question": "Let $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\alpha & \\beta \\\\ 0 & \\beta & \\alpha \\end{bmatrix}$ and $2A|^3 = 2^{21}$ where $\\alpha, \\beta \\in \\mathbb{Z}$, Then a value of $\\alpha$ is",
+      "explanation": "$|2A| = 2^3 |A| = 8(\\alpha^2 - \\beta^2)$. Given $2A|^3 = 2^{21}$, then $2A| = 2^7 = 128$. So $8(\\alpha^2 - \\beta^2) = 128 \\Rightarrow \\alpha^2 - \\beta^2 = 16$. For integers, $5^2 - 3^2 = 25 - 9 = 16$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2355,7 +2358,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Let $O$ be the origin and the position vector of $A$ and $B$ be $2\\hat{i} + 2\\hat{j} + \\hat{k}$ and $2\\hat{i} + 4\\hat{j} + 4\\hat{k}$ respectively. If the internal bisector of $\\angle AOB$ meets the line $AB$ at $C$, then the length of $OC$ is",
-      "explanation": "The internal bisector of $\\angle AOB$ divides $AB$ in the ratio $|OA|:|OB|$. $|OA| = \\sqrt{4+4+1} = 3$. $|OB| = \\sqrt{4+16+16} = 6$. Ratio is $3:6 = 1:2$. $C = \\frac{1(2\\hat{i}+4\\hat{j}+4\\hat{k}) + 2(2\\hat{i}+2\\hat{j}+\\hat{k})}{1+2} = \\frac{6\\hat{i}+8\\hat{j}+6\\hat{k}}{3} = 2\\hat{i} + \\frac{8}{3}\\hat{j} + 2\\hat{k}$. $|OC| = \\sqrt{4 + 64/9 + 4} = \\sqrt{8 + 64/9} = \\sqrt{136/9} = \\frac{2\\sqrt{34}}{3}$.",
+      "explanation": "The internal bisector of $\\angle AOB$ divides $AB$ in the ratio $OA|:|OB|$. $OA| = \\sqrt{4+4+1} = 3$. $OB| = \\sqrt{4+16+16} = 6$. Ratio is $3:6 = 1:2$. $C = \\frac{1(2\\hat{i}+4\\hat{j}+4\\hat{k}) + 2(2\\hat{i}+2\\hat{j}+\\hat{k})}{1+2} = \\frac{6\\hat{i}+8\\hat{j}+6\\hat{k}}{3} = 2\\hat{i} + \\frac{8}{3}\\hat{j} + 2\\hat{k}$. $OC| = \\sqrt{4 + 64/9 + 4} = \\sqrt{8 + 64/9} = \\sqrt{136/9} = \\frac{2\\sqrt{34}}{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

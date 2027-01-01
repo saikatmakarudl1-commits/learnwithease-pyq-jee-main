@@ -145,7 +145,7 @@
       "topicName": "Functions",
       "difficulty": "medium",
       "question": "Let $[x]$ denote the greatest integer less than or equal to $x$. Then the domain of $f(x) = \\sec^{-1}(2[x] + 1)$ is :",
-      "explanation": "The domain of $\\sec^{-1}(u)$ is $|u| \\ge 1$, which means $u \\le -1$ or $u \\ge 1$. Here, $u = 2[x] + 1$. Thus, $2[x] + 1 \\le -1 \\implies 2[x] \\le -2 \\implies [x] \\le -1$, or $2[x] + 1 \\ge 1 \\implies 2[x] \\ge 0 \\implies [x] \\ge 0$. The condition $[x] \\le -1$ is satisfied for all $x < 0$, and $[x] \\ge 0$ is satisfied for all $x \\ge 0$. Combining these, the domain is $(-\\infty, 0) \\cup [0, \\infty) = (-\\infty, \\infty)$.",
+      "explanation": "The domain of $\\sec^{-1}(u)$ is $u| \\ge 1$, which means $u \\le -1$ or $u \\ge 1$. Here, $u = 2[x] + 1$. Thus, $2[x] + 1 \\le -1 \\implies 2[x] \\le -2 \\implies [x] \\le -1$, or $2[x] + 1 \\ge 1 \\implies 2[x] \\ge 0 \\implies [x] \\ge 0$. The condition $[x] \\le -1$ is satisfied for all $x < 0$, and $[x] \\ge 0$ is satisfied for all $x \\ge 0$. Combining these, the domain is $(-\\infty, 0) \\cup [0, \\infty) = (-\\infty, \\infty)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -812,7 +812,7 @@
       "topicName": "Ray Optics",
       "difficulty": "easy",
       "question": "A concave mirror produces an image of an object such that the distance between the object and image is $20\\text{ cm}$. If the magnification of the image is $-3$, then the magnitude of the radius of curvature of the mirror is :",
-      "explanation": "Given real and inverted image with $m = -3$, so $v = 3u$. Distance between object and image is $|v - u| = 20 \\implies |3u - u| = 20 \\implies u = -10\\text{ cm}$ and $v = -30\\text{ cm}$. Focal length $f = \\frac{uv}{u+v} = \\frac{(-10)(-30)}{-10-30} = -7.5\\text{ cm}$. Radius of curvature $|R| = 2|f| = 15\\text{ cm}$.",
+      "explanation": "Given real and inverted image with $m = -3$, so $v = 3u$. Distance between object and image is $v - u| = 20 \\implies |3u - u| = 20 \\implies u = -10\\text{ cm}$ and $v = -30\\text{ cm}$. Focal length $f = \\frac{uv}{u+v} = \\frac{(-10)(-30)}{-10-30} = -7.5\\text{ cm}$. Radius of curvature $R| = 2|f| = 15\\text{ cm}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1093,7 +1093,7 @@
       "topicName": "Rotational Motion",
       "difficulty": "easy",
       "question": "A uniform rod of mass $250\\text{ g}$ having length $100\\text{ cm}$ is balanced on a sharp edge at $40\\text{ cm}$ mark. A mass of $400\\text{ g}$ is suspended at $10\\text{ cm}$ mark. To maintain the balance of the rod, the mass to be suspended at $90\\text{ cm}$ mark, is",
-      "explanation": "Using the principle of moments about the pivot at $40\\text{ cm}$ mark:\\nMass of rod acts at its center of mass ($50\\text{ cm}$ mark). Torque due to rod = $250\\text{ g} \\times (50 - 40) = 250 \\times 10 = 2500\\text{ g}\\cdot\\text{cm}$.\\nTorque due to $400\\text{ g}$ mass at $10\\text{ cm}$ mark = $400 \\times (40 - 10) = 400 \\times 30 = 12000\\text{ g}\\cdot\\text{cm}$ (on the left side).\\nTotal counter-clockwise torque = $12000 + 2500 = 14500\\text{ g}\\cdot\\text{cm}$.\nLet $m$ be the mass at $90\\text{ cm}$ mark. Torque due to $m$ = $m \\times (90 - 40) = 50m$. Equating torques: $50m = 14500 \\implies m = 290\\text{ g}$? Wait, let's recheck: clockwise torque = $250 \\times 10 = 2500$ (acting to the right). Counter-clockwise torque from $400\\text{ g}$ at $10\\text{ cm}$ = $400 \\times 30 = 12000$. Total clockwise torque = $2500 + 50m$. Therefore, $12000 = 2500 + 50m \\implies 50m = 9500 \\implies m = 190\\text{ g}$.",
+      "explanation": "Using the principle of moments about the pivot at $40\\text{ cm}$ mark:\nMass of rod acts at its center of mass ($50\\text{ cm}$ mark). Torque due to rod = $250\\text{ g} \\times (50 - 40) = 250 \\times 10 = 2500\\text{ g}\\cdot\\text{cm}$.\\nTorque due to $400\\text{ g}$ mass at $10\\text{ cm}$ mark = $400 \\times (40 - 10) = 400 \\times 30 = 12000\\text{ g}\\cdot\\text{cm}$ (on the left side).\nTotal counter-clockwise torque = $12000 + 2500 = 14500\\text{ g}\\cdot\\text{cm}$.\nLet $m$ be the mass at $90\\text{ cm}$ mark. Torque due to $m$ = $m \\times (90 - 40) = 50m$. Equating torques: $50m = 14500 \\implies m = 290\\text{ g}$? Wait, let's recheck: clockwise torque = $250 \\times 10 = 2500$ (acting to the right). Counter-clockwise torque from $400\\text{ g}$ at $10\\text{ cm}$ = $400 \\times 30 = 12000$. Total clockwise torque = $2500 + 50m$. Therefore, $12000 = 2500 + 50m \\implies 50m = 9500 \\implies m = 190\\text{ g}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1497,7 +1497,8 @@
         "max": 1.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_28_s2_q49.webp"
     },
     {
       "id": "JEE_2025_JAN_28_S2_Q50",
@@ -1826,7 +1827,7 @@
       "topicSlug": "purification-and-characterisation-of-organic-compounds",
       "topicName": "Purification and Characterisation of Organic Compounds",
       "difficulty": "easy",
-      "question": "The purification method based on the following physical transformation is :<br>$$\\text{Solid } (X) \\xrightarrow{\\text{Heat}} \\text{Vapour } (X) \\xrightarrow{\\text{Cool}} \\text{Solid } (X)$$",
+      "question": "The purification method based on the following physical transformation is :\n$$\\text{Solid } (X) \\xrightarrow{\\text{Heat}} \\text{Vapour } (X) \\xrightarrow{\\text{Cool}} \\text{Solid } (X)$$",
       "explanation": "The direct conversion of a solid into vapour on heating and back to solid on cooling without passing through the liquid state is known as sublimation.",
       "officialKeyVerified": true,
       "source": "PYQ",

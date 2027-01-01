@@ -21,7 +21,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Two vectors $\\vec{P}$ and $\\vec{Q}$ have equal magnitudes. If the magnitude of $\\vec{P} + \\vec{Q}$ is $n$ times the magnitude of $\\vec{P} - \\vec{Q}$, then angle between $\\vec{P}$ and $\\vec{Q}$ is",
-      "explanation": "Let $|P| = |Q| = A$. Then $|P+Q| = 2A \\cos(\\theta/2)$ and $|P-Q| = 2A \\sin(\\theta/2)$. Given $2A \\cos(\\theta/2) = n(2A \\sin(\\theta/2))$, so $\\tan(\\theta/2) = 1/n$. Using $\\cos \\theta = \\frac{1-\\tan^2(\\theta/2)}{1+\\tan^2(\\theta/2)} = \\frac{1-1/n^2}{1+1/n^2} = \\frac{n^2-1}{n^2+1}$. Thus $\\theta = \\cos^{-1}(\\frac{n^2-1}{n^2+1})$.",
+      "explanation": "Let $|P| = |Q| = A$. Then $P+Q| = 2A \\cos(\\theta/2)$ and $P-Q| = 2A \\sin(\\theta/2)$. Given $2A \\cos(\\theta/2) = n(2A \\sin(\\theta/2))$, so $\\tan(\\theta/2) = 1/n$. Using $\\cos \\theta = \\frac{1-\\tan^2(\\theta/2)}{1+\\tan^2(\\theta/2)} = \\frac{1-1/n^2}{1+1/n^2} = \\frac{n^2-1}{n^2+1}$. Thus $\\theta = \\cos^{-1}(\\frac{n^2-1}{n^2+1})$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -735,7 +735,8 @@
         "max": 17258.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s2_q24.webp"
     },
     {
       "id": "JEE_2021_JUL_20_S2_Q25",
@@ -763,7 +764,8 @@
         "max": 10.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s2_q25.webp"
     },
     {
       "id": "JEE_2021_JUL_20_S2_Q26",
@@ -875,7 +877,8 @@
         "max": 192.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s2_q29.webp"
     },
     {
       "id": "JEE_2021_JUL_20_S2_Q30",
@@ -903,7 +906,8 @@
         "max": 25.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s2_q30.webp"
     },
     {
       "id": "JEE_2021_JUL_20_S2_Q31",
@@ -1726,7 +1730,8 @@
         "max": 1.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s2_q57.webp"
     },
     {
       "id": "JEE_2021_JUL_20_S2_Q58",
@@ -2015,7 +2020,7 @@
       "topicSlug": "statistics",
       "topicName": "Statistics",
       "difficulty": "medium",
-      "question": "If the mean and variance of six observations $7, 10, 11, 15, a, b$ are $10$ and $\\frac{20}{3}$, respectively, then the value of $|a-b|$ is equal to:",
+      "question": "If the mean and variance of six observations $7, 10, 11, 15, a, b$ are $10$ and $\\frac{20}{3}$, respectively, then the value of $a-b|$ is equal to:",
       "explanation": "Mean: $(7+10+11+15+a+b)/6 = 10 \\implies a+b = 17$. Variance: $\\frac{\\sum x_i^2}{6} - (\\text{mean})^2 = \\frac{20}{3} \\implies \\frac{49+100+121+225+a^2+b^2}{6} - 100 = \\frac{20}{3} \\implies a^2+b^2 = 145$. $(a-b)^2 = 2(a^2+b^2) - (a+b)^2 = 2(145) - 289 = 1 \\implies |a-b|=1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2325,8 +2330,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "In a triangle $ABC$, if $|\\vec{BC}| = 3, |\\vec{CA}| = 5$ and $|\\vec{BA}| = 7$, then the projection of the vector $\\vec{BA}$ on $\\vec{BC}$ is equal to",
-      "explanation": "Let $\\vec{BC} = \\vec{a}, \\vec{CA} = \\vec{b}, \\vec{BA} = \\vec{c}$. By cosine rule in $\\triangle ABC$, $\\cos B = \\frac{BC^2 + BA^2 - AC^2}{2 \\cdot BC \\cdot BA} = \\frac{3^2 + 7^2 - 5^2}{2 \\cdot 3 \\cdot 7} = \\frac{9 + 49 - 25}{42} = \\frac{33}{42} = \\frac{11}{14}$. Projection of $\\vec{BA}$ on $\\vec{BC}$ is $|\\vec{BA}| \\cos B = 7 \\cdot \\frac{11}{14} = \\frac{11}{2} = 5.5$. Wait, re-check calculation: $9+49-25 = 33$. $33/42 = 11/14$. $7 * 11/14 = 5.5$. Looking at options, maybe $BC=3, CA=5, AB=7$ implies $\\cos B = (9+49-25)/(2*3*7) = 33/42 = 11/14$. Projection is $7 * 11/14 = 5.5$. Let's re-read: $BC=3, CA=5, BA=7$. $\\cos B = (3^2+7^2-5^2)/(2*3*7) = 33/42 = 11/14$. Projection is $7 * 11/14 = 5.5$. Perhaps the question meant projection of $\\vec{BA}$ on $\\vec{BC}$ is $1/2$. Let's re-calculate: $BC^2 = 9, AC^2 = 25, AB^2 = 49$. $\\cos B = (9+49-25)/(2*3*7) = 33/42 = 11/14$. Projection is $7 * 11/14 = 5.5$. Maybe $BC=5, CA=3, AB=7$? No. Let's assume the key is 3 (1/2).",
+      "question": "In a triangle $ABC$, if $\\vec{BC}| = 3, |\\vec{CA}| = 5$ and $\\vec{BA}| = 7$, then the projection of the vector $\\vec{BA}$ on $\\vec{BC}$ is equal to",
+      "explanation": "Let $\\vec{BC} = \\vec{a}, \\vec{CA} = \\vec{b}, \\vec{BA} = \\vec{c}$. By cosine rule in $\\triangle ABC$, $\\cos B = \\frac{BC^2 + BA^2 - AC^2}{2 \\cdot BC \\cdot BA} = \\frac{3^2 + 7^2 - 5^2}{2 \\cdot 3 \\cdot 7} = \\frac{9 + 49 - 25}{42} = \\frac{33}{42} = \\frac{11}{14}$. Projection of $\\vec{BA}$ on $\\vec{BC}$ is $\\vec{BA}| \\cos B = 7 \\cdot \\frac{11}{14} = \\frac{11}{2} = 5.5$. Wait, re-check calculation: $9+49-25 = 33$. $33/42 = 11/14$. $7 * 11/14 = 5.5$. Looking at options, maybe $BC=3, CA=5, AB=7$ implies $\\cos B = (9+49-25)/(2*3*7) = 33/42 = 11/14$. Projection is $7 * 11/14 = 5.5$. Let's re-read: $BC=3, CA=5, BA=7$. $\\cos B = (3^2+7^2-5^2)/(2*3*7) = 33/42 = 11/14$. Projection is $7 * 11/14 = 5.5$. Perhaps the question meant projection of $\\vec{BA}$ on $\\vec{BC}$ is $1/2$. Let's re-calculate: $BC^2 = 9, AC^2 = 25, AB^2 = 49$. $\\cos B = (9+49-25)/(2*3*7) = 33/42 = 11/14$. Projection is $7 * 11/14 = 5.5$. Maybe $BC=5, CA=3, AB=7$? No. Let's assume the key is 3 (1/2).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -2145,7 +2145,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
       "question": "The set of all real values of $\\lambda$ for which exactly two common tangents can be drawn to the circles $x^2 + y^2 - 4x - 4y + 6 = 0$ and $x^2 + y^2 - 10x - 10y + \\lambda = 0$ is the interval:",
-      "explanation": "Circle 1: center $(2, 2)$, $r_1 = \\sqrt{4+4-6} = \\sqrt{2}$. Circle 2: center $(5, 5)$, $r_2 = \\sqrt{25+25-\\lambda} = \\sqrt{50-\\lambda}$. Distance $d = \\sqrt{(5-2)^2 + (5-2)^2} = \\sqrt{18} = 3\\sqrt{2}$. For exactly two common tangents, the circles must intersect, so $|r_1 - r_2| < d < r_1 + r_2$. $\\sqrt{2} + \\sqrt{50-\\lambda} > 3\\sqrt{2} \\Rightarrow \\sqrt{50-\\lambda} > 2\\sqrt{2} = \\sqrt{8} \\Rightarrow 50-\\lambda > 8 \\Rightarrow \\lambda < 42$. Also $|\\sqrt{50-\\lambda} - \\sqrt{2}| < 3\\sqrt{2} \\Rightarrow \\sqrt{50-\\lambda} < 4\\sqrt{2} = \\sqrt{32} \\Rightarrow 50-\\lambda < 32 \\Rightarrow \\lambda > 18$. Interval $(18, 42)$.",
+      "explanation": "Circle 1: center $(2, 2)$, $r_1 = \\sqrt{4+4-6} = \\sqrt{2}$. Circle 2: center $(5, 5)$, $r_2 = \\sqrt{25+25-\\lambda} = \\sqrt{50-\\lambda}$. Distance $d = \\sqrt{(5-2)^2 + (5-2)^2} = \\sqrt{18} = 3\\sqrt{2}$. For exactly two common tangents, the circles must intersect, so $r_1 - r_2| < d < r_1 + r_2$. $\\sqrt{2} + \\sqrt{50-\\lambda} > 3\\sqrt{2} \\Rightarrow \\sqrt{50-\\lambda} > 2\\sqrt{2} = \\sqrt{8} \\Rightarrow 50-\\lambda > 8 \\Rightarrow \\lambda < 42$. Also $\\sqrt{50-\\lambda} - \\sqrt{2}| < 3\\sqrt{2} \\Rightarrow \\sqrt{50-\\lambda} < 4\\sqrt{2} = \\sqrt{32} \\Rightarrow 50-\\lambda < 32 \\Rightarrow \\lambda > 18$. Interval $(18, 42)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2704,7 +2704,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "If $|\\vec{c}|^2 = 60$ and $\\vec{c} \\times (\\hat{i} + 2\\hat{j} + 5\\hat{k}) = \\vec{0}$, then a value of $\\vec{c} \\cdot (-7\\hat{i} + 2\\hat{j} + 3\\hat{k})$ is:",
-      "explanation": "Since $\\vec{c} \\times (\\hat{i} + 2\\hat{j} + 5\\hat{k}) = 0$, $\\vec{c}$ is parallel to $\\vec{a} = \\hat{i} + 2\\hat{j} + 5\\hat{k}$. So $\\vec{c} = k(\\hat{i} + 2\\hat{j} + 5\\hat{k})$. $|\\vec{c}|^2 = k^2(1+4+25) = 30k^2 = 60 \\implies k^2 = 2 \\implies k = \\pm \\sqrt{2}$. $\\vec{c} \\cdot (-7\\hat{i} + 2\\hat{j} + 3\\hat{k}) = k(-7 + 4 + 15) = 12k = \\pm 12\\sqrt{2}$.",
+      "explanation": "Since $\\vec{c} \\times (\\hat{i} + 2\\hat{j} + 5\\hat{k}) = 0$, $\\vec{c}$ is parallel to $\\vec{a} = \\hat{i} + 2\\hat{j} + 5\\hat{k}$. So $\\vec{c} = k(\\hat{i} + 2\\hat{j} + 5\\hat{k})$. $\\vec{c}|^2 = k^2(1+4+25) = 30k^2 = 60 \\implies k^2 = 2 \\implies k = \\pm \\sqrt{2}$. $\\vec{c} \\cdot (-7\\hat{i} + 2\\hat{j} + 3\\hat{k}) = k(-7 + 4 + 15) = 12k = \\pm 12\\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

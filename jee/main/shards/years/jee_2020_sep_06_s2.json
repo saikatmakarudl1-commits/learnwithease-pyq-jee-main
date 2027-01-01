@@ -698,8 +698,8 @@
       "topicSlug": "alternating-current",
       "topicName": "Alternating Current",
       "difficulty": "medium",
-      "question": "In a series $LR$ circuit, power of $400\\text{ W}$ is dissipated from a source of $250\\text{ V}$, $50\\text{ Hz}$. The power factor of the circuit is $0.8$. In order to bring the power factor to unity, a capacitor of value $C$ is added in series to the $L$ and $R$. Taking the value of $C$ as $\\left(\\frac{n}{3\\pi}\\right)\\text{ \\mu F}$, then value of $n$ is",
-      "explanation": "Given $P = 400\\text{ W}$, $V_{\\text{rms}} = 250\\text{ V}$, $\\cos \\phi = 0.8$. $P = V_{\\text{rms}} I_{\\text{rms}} \\cos \\phi \\Rightarrow 400 = 250 \\times I_{\\text{rms}} \\times 0.8 \\Rightarrow I_{\\text{rms}} = 2\\text{ A}$. Impedance $Z = \\frac{V_{\\text{rms}}}{I_{\\text{rms}}} = \\frac{250}{2} = 125\\text{ \\Omega}$. Resistance $R = Z \\cos \\phi = 125 \\times 0.8 = 100\\text{ \\Omega}$. Inductive reactance $X_L = \\sqrt{Z^2 - R^2} = \\sqrt{125^2 - 100^2} = 75\\text{ \\Omega}$. For unity power factor, $X_C = X_L = 75\\text{ \\Omega}$. Since $X_C = \\frac{1}{\\omega C}$, we have $C = \\frac{1}{2 \\pi f X_C} = \\frac{1}{2 \\pi (50)(75)} = \\frac{1}{7500 \\pi}\\text{ F} = \\frac{10^6}{7500 \\pi}\\text{ \\mu F} = \\frac{400 / 3}{\\pi}\\text{ \\mu F} = \\frac{400}{3\\pi}\\text{ \\mu F}$. Comparing with $\\left(\\frac{n}{3\\pi}\\right)\\text{ \\mu F}$, $n = 400$.",
+      "question": "In a series $LR$ circuit, power of $400\\text{ W}$ is dissipated from a source of $250\\text{ V}$, $50\\text{ Hz}$. The power factor of the circuit is $0.8$. In order to bring the power factor to unity, a capacitor of value $C$ is added in series to the $L$ and $R$. Taking the value of $C$ as $\\left(\\frac{n}{3\\pi}\\right)\\mu\\text{ F}$, then value of $n$ is",
+      "explanation": "Given $P = 400\\text{ W}$, $V_{\\text{rms}} = 250\\text{ V}$, $\\cos \\phi = 0.8$. $P = V_{\\text{rms}} I_{\\text{rms}} \\cos \\phi \\Rightarrow 400 = 250 \\times I_{\\text{rms}} \\times 0.8 \\Rightarrow I_{\\text{rms}} = 2\\text{ A}$. Impedance $Z = \\frac{V_{\\text{rms}}}{I_{\\text{rms}}} = \\frac{250}{2} = 125\\Omega$. Resistance $R = Z \\cos \\phi = 125 \\times 0.8 = 100\\Omega$. Inductive reactance $X_L = \\sqrt{Z^2 - R^2} = \\sqrt{125^2 - 100^2} = 75\\Omega$. For unity power factor, $X_C = X_L = 75\\Omega$. Since $X_C = \\frac{1}{\\omega C}$, we have $C = \\frac{1}{2 \\pi f X_C} = \\frac{1}{2 \\pi (50)(75)} = \\frac{1}{7500 \\pi}\\text{ F} = \\frac{10^6}{7500 \\pi}\\mu\\text{ F} = \\frac{400 / 3}{\\pi}\\mu\\text{ F} = \\frac{400}{3\\pi}\\mu\\text{ F}$. Comparing with $\\left(\\frac{n}{3\\pi}\\right)\\mu\\text{ F}$, $n = 400$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -764,7 +764,8 @@
       },
       "gate2027InSyllabus": false,
       "jee2027InSyllabus": false,
-      "outOfSyllabusReason": "Transistors removed in JEE Main 2027 Physics"
+      "outOfSyllabusReason": "Transistors removed in JEE Main 2027 Physics",
+      "diagramPath": "jee/main/assets/jee_2020_sep_06_s2_q25.webp"
     },
     {
       "id": "JEE_2020_SEP_06_S2_Q26",
@@ -1579,7 +1580,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Let $z = x + iy$ be a non-zero complex number such that $z^2 = i|z|^2$, where $i = \\sqrt{-1}$, then $z$ lies on the :",
-      "explanation": "Given $z^2 = i|z|^2$. Let $z = x + iy$, then $z^2 = x^2 - y^2 + 2ixy$. Also $|z|^2 = x^2 + y^2$. So $x^2 - y^2 + 2ixy = i(x^2 + y^2)$. Equating real and imaginary parts: $x^2 - y^2 = 0$ and $2xy = x^2 + y^2$. From $x^2 = y^2$, we get $x = y$ or $x = -y$. If $x = y$, $2x^2 = 2x^2$ (consistent). If $x = -y$, $2x(-x) = x^2 + (-x)^2 \\Rightarrow -2x^2 = 2x^2 \\Rightarrow x = 0, y = 0$ (not allowed as $z \\neq 0$). Thus $x = y$.",
+      "explanation": "Given $z^2 = i|z|^2$. Let $z = x + iy$, then $z^2 = x^2 - y^2 + 2ixy$. Also $z|^2 = x^2 + y^2$. So $x^2 - y^2 + 2ixy = i(x^2 + y^2)$. Equating real and imaginary parts: $x^2 - y^2 = 0$ and $2xy = x^2 + y^2$. From $x^2 = y^2$, we get $x = y$ or $x = -y$. If $x = y$, $2x^2 = 2x^2$ (consistent). If $x = -y$, $2x(-x) = x^2 + (-x)^2 \\Rightarrow -2x^2 = 2x^2 \\Rightarrow x = 0, y = 0$ (not allowed as $z \\neq 0$). Thus $x = y$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1640,7 +1641,7 @@
       "topicSlug": "binomial-theorem",
       "topicName": "Binomial Theorem",
       "difficulty": "medium",
-      "question": "If the constant term in the binomial expansion of $(\\sqrt{x} - \\frac{k}{x^2})^{10}$ is 405, then $|k|$ equals :",
+      "question": "If the constant term in the binomial expansion of $(\\sqrt{x} - \\frac{k}{x^2})^{10}$ is 405, then $k|$ equals :",
       "explanation": "The general term is $T_{r+1} = \\binom{10}{r} (x^{1/2})^{10-r} (-k x^{-2})^r = \\binom{10}{r} x^{5 - r/2} (-k)^r x^{-2r} = \\binom{10}{r} (-k)^r x^{5 - 5r/2}$. For constant term, $5 - 5r/2 = 0 \\implies r = 2$. $T_3 = \\binom{10}{2} (-k)^2 = 45 k^2$. Given $45 k^2 = 405 \\implies k^2 = 9 \\implies |k| = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1984,7 +1985,7 @@
       "topicName": "Application of Derivatives",
       "difficulty": "medium",
       "question": "If the tangent to the curve, $y = f(x) = x \\log_e x, (x > 0)$ at a point $(c, f(c))$ is parallel to the line-segment joining the points $(1, 0)$ and $(e, e)$, then $c$ is equal to :",
-      "explanation": "The slope of the line segment joining $(1, 0)$ and $(e, e)$ is $m = \\frac{e - 0}{e - 1} = \\frac{e}{e - 1}$.\nGiven $f(x) = x \\log_e x$, we have $f'(x) = 1 + \\log_e x$.\\nEquating $f'(c)$ to the slope $m$:\n$1 + \\log_e c = \\frac{e}{e-1} \\implies \\log_e c = \\frac{e}{e-1} - 1 = \\frac{1}{e-1}$.\nThus, $c = e^{\\frac{1}{e-1}}$.",
+      "explanation": "The slope of the line segment joining $(1, 0)$ and $(e, e)$ is $m = \\frac{e - 0}{e - 1} = \\frac{e}{e - 1}$.\nGiven $f(x) = x \\log_e x$, we have $f'(x) = 1 + \\log_e x$.\nEquating $f'(c)$ to the slope $m$:\n$1 + \\log_e c = \\frac{e}{e-1} \\implies \\log_e c = \\frac{e}{e-1} - 1 = \\frac{1}{e-1}$.\nThus, $c = e^{\\frac{1}{e-1}}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2170,7 +2171,7 @@
       "topicName": "Permutations and Combinations",
       "difficulty": "medium",
       "question": "The number of words (with or without meaning) that can be formed from all the letters of the word \\\"LETTER\\\" in which vowels never come together is.....",
-      "explanation": "The word LETTER has 6 letters: L-2, E-2, T-2, R-1.\\nTotal vowels = 2 (E, E). Total consonants = 4 (L, L, T, T, R check: 2 L, 2 T, 1 R is 5 consonants? Wait, L, E, T, T, E, R contains L:1, E:2, T:2, R:1 -> total 6 letters. Vowels = E, E (2). Consonants = L, T, T, R (4)).\\nTotal arrangements without restriction = $\\frac{6!}{2!2!} = \\frac{720}{4} = 180$.\\nArrangements where vowels are together: treat EE as 1 block $\\implies$ 5 items (EE, L, T, T, R), with T repeating twice $\\implies \\frac{5!}{2!} = 60$.\\nWords where vowels never come together = Total - (Vowels together) = $180 - 60 = 120$.",
+      "explanation": "The word LETTER has 6 letters: L-2, E-2, T-2, R-1.\nTotal vowels = 2 (E, E). Total consonants = 4 (L, L, T, T, R check: 2 L, 2 T, 1 R is 5 consonants? Wait, L, E, T, T, E, R contains L:1, E:2, T:2, R:1 -> total 6 letters. Vowels = E, E (2). Consonants = L, T, T, R (4)).\nTotal arrangements without restriction = $\\frac{6!}{2!2!} = \\frac{720}{4} = 180$.\\nArrangements where vowels are together: treat EE as 1 block $\\implies$ 5 items (EE, L, T, T, R), with T repeating twice $\\implies \\frac{5!}{2!} = 60$.\\nWords where vowels never come together = Total - (Vowels together) = $180 - 60 = 120$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2226,7 +2227,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
       "question": "The sum of distinct values of $\\lambda$ for which the system of equations :\n$(\\lambda - 1) x + (3\\lambda + 1) y + 2\\lambda z = 0$\n$(\\lambda - 1) x + (4\\lambda - 2) y + (\\lambda + 3) z = 0$\n$2x + (3\\lambda + 1) y + 3 (\\lambda - 1) z = 0$,\\nHas non-zero solutions, is ....... .",
-      "explanation": "For non-zero solutions, the determinant of the coefficient matrix must be zero:\n$D = \\begin{vmatrix} \\lambda-1 & 3\\lambda+1 & 2\\lambda \\\\ \\lambda-1 & 4\\lambda-2 & \\lambda+3 \\\\ 2 & 3\\lambda+1 & 3(\\lambda-1) \\end{vmatrix} = 0$.\\nSolving $D = 0$ gives the values of $\\lambda$. By calculation, the distinct values are $\\lambda = 1, 2$ (or similar roots), summing up to 3.",
+      "explanation": "For non-zero solutions, the determinant of the coefficient matrix must be zero:\n$D = \\begin{vmatrix} \\lambda-1 & 3\\lambda+1 & 2\\lambda \\\\ \\lambda-1 & 4\\lambda-2 & \\lambda+3 \\\\ 2 & 3\\lambda+1 & 3(\\lambda-1) \\end{vmatrix} = 0$.\nSolving $D = 0$ gives the values of $\\lambda$. By calculation, the distinct values are $\\lambda = 1, 2$ (or similar roots), summing up to 3.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2281,8 +2282,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "If $\\vec{x}$ and $\\vec{y}$ be two non-zero vectors such that $|\\vec{x} + \\vec{y}| = |\\vec{x}|$ and $2\\vec{x} + \\lambda\\vec{y}$ is perpendicular to $\\vec{y}$, then the value of $\\lambda$ is ...... .",
-      "explanation": "Given that $|\\vec{x} + \\vec{y}| = |\\vec{x}|$.\nSquaring both sides:\n$|\\vec{x}|^2 + |\\vec{y}|^2 + 2(\\vec{x} \\cdot \\vec{y}) = |\\vec{x}|^2$\n$\\implies |\\vec{y}|^2 + 2(\\vec{x} \\cdot \\vec{y}) = 0$\n$\\implies \\vec{x} \\cdot \\vec{y} = -\\frac{|\\vec{y}|^2}{2}$  --- (1)\n\nAlso, $2\\vec{x} + \\lambda\\vec{y}$ is perpendicular to $\\vec{y}$.\nTherefore, $(2\\vec{x} + \\lambda\\vec{y}) \\cdot \\vec{y} = 0$\n$\\implies 2(\\vec{x} \\cdot \\vec{y}) + \\lambda|\\vec{y}|^2 = 0$  --- (2)\n\nSubstitute (1) into (2):\n$2 \\left(-\\frac{|\\vec{y}|^2}{2}\\right) + \\lambda|\\vec{y}|^2 = 0$\n$-|\\vec{y}|^2 + \\lambda|\\vec{y}|^2 = 0$\nSince $\\vec{y}$ is a non-zero vector, $|\\vec{y}| \\neq 0$, so dividing by $|\\vec{y}|^2$ gives:\n$-1 + \\lambda = 0 \\implies \\lambda = 1$.",
+      "question": "If $\\vec{x}$ and $\\vec{y}$ be two non-zero vectors such that $\\vec{x} + \\vec{y}| = |\\vec{x}|$ and $2\\vec{x} + \\lambda\\vec{y}$ is perpendicular to $\\vec{y}$, then the value of $\\lambda$ is ...... .",
+      "explanation": "Given that $|\\vec{x} + \\vec{y}| = |\\vec{x}|$.\nSquaring both sides:\n$|\\vec{x}|^2 + |\\vec{y}|^2 + 2(\\vec{x} \\cdot \\vec{y}) = |\\vec{x}|^2$\n$\\implies |\\vec{y}|^2 + 2(\\vec{x} \\cdot \\vec{y}) = 0$\n$\\implies \\vec{x} \\cdot \\vec{y} = -\\frac{|\\vec{y}|^2}{2}$  --- (1)\n\nAlso, $2\\vec{x} + \\lambda\\vec{y}$ is perpendicular to $\\vec{y}$.\nTherefore, $(2\\vec{x} + \\lambda\\vec{y}) \\cdot \\vec{y} = 0$\n$\\implies 2(\\vec{x} \\cdot \\vec{y}) + \\lambda|\\vec{y}|^2 = 0$  --- (2)\n\nSubstitute (1) into (2):\n$2 \\left(-\\frac{|\\vec{y}|^2}{2}\\right) + \\lambda|\\vec{y}|^2 = 0$\n$-|\\vec{y}|^2 + \\lambda|\\vec{y}|^2 = 0$\nSince $\\vec{y}$ is a non-zero vector, $\\vec{y}| \\neq 0$, so dividing by $\\vec{y}|^2$ gives:\n$-1 + \\lambda = 0 \\implies \\lambda = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

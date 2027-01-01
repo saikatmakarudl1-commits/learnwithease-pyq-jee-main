@@ -32,7 +32,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_18_s2_q01.webp"
     },
     {
       "id": "JEE_2021_MAR_18_S2_Q02",
@@ -785,8 +786,8 @@
       "topicSlug": "electrostatics",
       "topicName": "Electrostatics",
       "difficulty": "medium",
-      "question": "An infinite number of point charges, each carrying $1\\text{ \\mu C}$ charge, are placed along the y-axis at $y = 1\\text{ m}, 2\\text{ m}, 4\\text{ m}, 8\\text{ m} \\dots$. The total force on a $1\\text{ C}$ point charge, placed at the origin, is $x \\times 10^3\\text{ N}$. The value of $x$, to the nearest integer, is ___.\n[Take $\\frac{1}{4\\pi \\epsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$]",
-      "explanation": "Total force $F = \\frac{1}{4\\pi \\epsilon_0} q_0 \\sum \\frac{q_i}{y_i^2} \\hat{j}$.\nHere $q_0 = 1\\text{ C}$, $q_i = 1\\text{ \\mu C} = 10^{-6}\\text{ C}$.\n$F = 9 \\times 10^9 \\times 1 \\times 10^{-6} \\left[ \\frac{1}{1^2} + \\frac{1}{2^2} + \\frac{1}{4^2} + \\frac{1}{8^2} + \\dots \\right]$\n$F = 9 \\times 10^3 \\times \\left[ 1 + \\frac{1}{4} + \\frac{1}{16} + \\dots \\right]$\nThe geometric series sum is $\\frac{1}{1 - 1/4} = \\frac{4}{3}$.\n$F = 9 \\times 10^3 \\times \\frac{4}{3} = 12 \\times 10^3\\text{ N}$.\nThus $x = 12$.",
+      "question": "An infinite number of point charges, each carrying $1\\mu\\text{ C}$ charge, are placed along the y-axis at $y = 1\\text{ m}, 2\\text{ m}, 4\\text{ m}, 8\\text{ m} \\dots$. The total force on a $1\\text{ C}$ point charge, placed at the origin, is $x \\times 10^3\\text{ N}$. The value of $x$, to the nearest integer, is ___.\n[Take $\\frac{1}{4\\pi \\epsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$]",
+      "explanation": "Total force $F = \\frac{1}{4\\pi \\epsilon_0} q_0 \\sum \\frac{q_i}{y_i^2} \\hat{j}$.\nHere $q_0 = 1\\text{ C}$, $q_i = 1\\mu\\text{ C} = 10^{-6}\\text{ C}$.\n$F = 9 \\times 10^9 \\times 1 \\times 10^{-6} \\left[ \\frac{1}{1^2} + \\frac{1}{2^2} + \\frac{1}{4^2} + \\frac{1}{8^2} + \\dots \\right]$\n$F = 9 \\times 10^3 \\times \\left[ 1 + \\frac{1}{4} + \\frac{1}{16} + \\dots \\right]$\nThe geometric series sum is $\\frac{1}{1 - 1/4} = \\frac{4}{3}$.\n$F = 9 \\times 10^3 \\times \\frac{4}{3} = 12 \\times 10^3\\text{ N}$.\nThus $x = 12$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -822,7 +823,8 @@
         "max": 48.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_18_s2_q27.webp"
     },
     {
       "id": "JEE_2021_MAR_18_S2_Q28",
@@ -1835,8 +1837,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let a complex number be $w = 1 - \\sqrt{3}i$. Let another complex number $z$ be such that $|zw| = 1$ and $\\arg(z) - \\arg(w) = \\frac{\\pi}{2}$. Then the area of the triangle (in sq. units) with vertices origin, $z$ and $w$ is equal to",
-      "explanation": "$|w| = \\sqrt{1^2 + (-\\sqrt{3})^2} = 2$. Since $|zw|=1$, $|z| = 1/|w| = 1/2$. Area = $1/2 |z||w| \\sin(\\theta) = 1/2 (1/2)(2) \\sin(\\pi/2) = 1/2$.",
+      "question": "Let a complex number be $w = 1 - \\sqrt{3}i$. Let another complex number $z$ be such that $zw| = 1$ and $\\arg(z) - \\arg(w) = \\frac{\\pi}{2}$. Then the area of the triangle (in sq. units) with vertices origin, $z$ and $w$ is equal to",
+      "explanation": "$|w| = \\sqrt{1^2 + (-\\sqrt{3})^2} = 2$. Since $zw|=1$, $z| = 1/|w| = 1/2$. Area = $1/2 |z||w| \\sin(\\theta) = 1/2 (1/2)(2) \\sin(\\pi/2) = 1/2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1933,10 +1935,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "9/\\sqrt{2}",
-        "7\\sqrt{2}",
-        "2\\sqrt{2}",
-        "3\\sqrt{2}"
+        "$9/\\sqrt{2}$",
+        "$7\\sqrt{2}$",
+        "$2\\sqrt{2}$",
+        "$3\\sqrt{2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2338,10 +2340,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{-e^{3/2}}{(e^2+1)^2}",
-        "\\frac{-2e^2}{(1+e^2)^2}",
-        "\\frac{e^{5/2}}{(1+e^2)^2}",
-        "\\frac{5e^{1/2}}{(e^2+1)^2}"
+        "$\\frac{-e^{3/2}}{(e^2+1)^2}$",
+        "$\\frac{-2e^2}{(1+e^2)^2}$",
+        "$\\frac{e^{5/2}}{(1+e^2)^2}$",
+        "$\\frac{5e^{1/2}}{(e^2+1)^2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2364,8 +2366,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "In a triangle $ABC$, if $|\\vec{BC}| = 8, |\\vec{CA}| = 7, |\\vec{AB}| = 10$, then the projection of the vector $\\vec{AB}$ on $\\vec{AC}$ is equal to :",
-      "explanation": "Projection of $\\vec{AB}$ on $\\vec{AC}$ is $\\frac{\\vec{AB} \\cdot \\vec{AC}}{|\\vec{AC}|}$. Let $\\vec{a} = \\vec{AB}, \\vec{b} = \\vec{AC}, \\vec{c} = \\vec{BC}$. $\\vec{BC} = \\vec{AC} - \\vec{AB} = \\vec{b} - \\vec{a}$. $|\\vec{b}-\\vec{a}|^2 = 8^2 = 64$. $|\\vec{b}|^2 + |\\vec{a}|^2 - 2\\vec{a}\\cdot\\vec{b} = 64$. $7^2 + 10^2 - 2\\vec{a}\\cdot\\vec{b} = 64 \\Rightarrow 49 + 100 - 64 = 2\\vec{a}\\cdot\\vec{b} \\Rightarrow 85 = 2\\vec{a}\\cdot\\vec{b}$. Projection = $\\frac{85/2}{7} = 85/14$.",
+      "question": "In a triangle $ABC$, if $\\vec{BC}| = 8, |\\vec{CA}| = 7, |\\vec{AB}| = 10$, then the projection of the vector $\\vec{AB}$ on $\\vec{AC}$ is equal to :",
+      "explanation": "Projection of $\\vec{AB}$ on $\\vec{AC}$ is $\\frac{\\vec{AB} \\cdot \\vec{AC}}{|\\vec{AC}|}$. Let $\\vec{a} = \\vec{AB}, \\vec{b} = \\vec{AC}, \\vec{c} = \\vec{BC}$. $\\vec{BC} = \\vec{AC} - \\vec{AB} = \\vec{b} - \\vec{a}$. $\\vec{b}-\\vec{a}|^2 = 8^2 = 64$. $\\vec{b}|^2 + |\\vec{a}|^2 - 2\\vec{a}\\cdot\\vec{b} = 64$. $7^2 + 10^2 - 2\\vec{a}\\cdot\\vec{b} = 64 \\Rightarrow 49 + 100 - 64 = 2\\vec{a}\\cdot\\vec{b} \\Rightarrow 85 = 2\\vec{a}\\cdot\\vec{b}$. Projection = $\\frac{85/2}{7} = 85/14$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2395,8 +2397,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two non-zero vectors perpendicular to each other and $|\\vec{a}| = |\\vec{b}|$. If $|\\vec{a} \\times \\vec{b}| = |\\vec{a}|$, then the angle between the vectors $(\\vec{a} + \\vec{b} + (\\vec{a} \\times \\vec{b}))$ and $\\vec{a}$ is equal to :",
-      "explanation": "Given $\\vec{a} \\perp \\vec{b} \\Rightarrow \\vec{a} \\cdot \\vec{b} = 0$. $|\\vec{a}| = |\\vec{b}| = k$. $|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}| \\sin 90^\\circ = k^2$. Given $|\\vec{a} \\times \\vec{b}| = |\\vec{a}| \\Rightarrow k^2 = k \\Rightarrow k=1$. Let $\\vec{v} = \\vec{a} + \\vec{b} + (\\vec{a} \\times \\vec{b})$. We want angle $\\theta$ between $\\vec{v}$ and $\\vec{a}$. $\\cos \\theta = \\frac{\\vec{v} \\cdot \\vec{a}}{|\\vec{v}| |\\vec{a}|} = \\frac{(\\vec{a} + \\vec{b} + \\vec{a} \\times \\vec{b}) \\cdot \\vec{a}}{|\\vec{v}| |\\vec{a}|} = \\frac{|\\vec{a}|^2 + 0 + 0}{|\\vec{v}| |\\vec{a}|} = \\frac{1}{|\\vec{v}|}$. Calculate $|\\vec{v}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{a} \\times \\vec{b}|^2 = 1 + 1 + 1 = 3$. So $\\cos \\theta = 1/\\sqrt{3}$.",
+      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two non-zero vectors perpendicular to each other and $\\vec{a}| = |\\vec{b}|$. If $\\vec{a} \\times \\vec{b}| = |\\vec{a}|$, then the angle between the vectors $(\\vec{a} + \\vec{b} + (\\vec{a} \\times \\vec{b}))$ and $\\vec{a}$ is equal to :",
+      "explanation": "Given $\\vec{a} \\perp \\vec{b} \\Rightarrow \\vec{a} \\cdot \\vec{b} = 0$. $\\vec{a}| = |\\vec{b}| = k$. $\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}| \\sin 90^\\circ = k^2$. Given $\\vec{a} \\times \\vec{b}| = |\\vec{a}| \\Rightarrow k^2 = k \\Rightarrow k=1$. Let $\\vec{v} = \\vec{a} + \\vec{b} + (\\vec{a} \\times \\vec{b})$. We want angle $\\theta$ between $\\vec{v}$ and $\\vec{a}$. $\\cos \\theta = \\frac{\\vec{v} \\cdot \\vec{a}}{|\\vec{v}| |\\vec{a}|} = \\frac{(\\vec{a} + \\vec{b} + \\vec{a} \\times \\vec{b}) \\cdot \\vec{a}}{|\\vec{v}| |\\vec{a}|} = \\frac{|\\vec{a}|^2 + 0 + 0}{|\\vec{v}| |\\vec{a}|} = \\frac{1}{|\\vec{v}|}$. Calculate $\\vec{v}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{a} \\times \\vec{b}|^2 = 1 + 1 + 1 = 3$. So $\\cos \\theta = 1/\\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2431,10 +2433,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "(1) \\frac{32}{625}",
-        "(2) \\frac{80}{243}",
-        "(3) \\frac{40}{243}",
-        "(4) \\frac{128}{625}"
+        "$(1) \\frac{32}{625}$",
+        "$(2) \\frac{80}{243}$",
+        "$(3) \\frac{40}{243}$",
+        "$(4) \\frac{128}{625}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": false,
@@ -2571,7 +2573,7 @@
       "topicName": "Matrices",
       "difficulty": "medium",
       "question": "Let $I$ be an identity matrix of order $2 \\times 2$ and $P = \\begin{bmatrix} 2 & -1 \\\\ 5 & -3 \\end{bmatrix}$. Then the value of $n \\in N$ for which $P^n = 5I - 8P$ is equal to ___ .",
-      "explanation": "Characteristic equation of $P$ is $|P-\\lambda I| = 0 \\Rightarrow (2-\\lambda)(-3-\\lambda) + 5 = 0 \\Rightarrow \\lambda^2 + \\lambda - 1 = 0$. So $P^2 = I - P$. Calculating powers, $P^2 = I-P, P^3 = P-P^2 = P-(I-P) = 2P-I, P^4 = 2P^2-P = 2(I-P)-P = 2I-3P, P^5 = 2P-3P^2 = 2P-3(I-P) = 5P-3I, P^6 = 5P^2-3P = 5(I-P)-3P = 5I-8P$. Thus $n=6$.",
+      "explanation": "Characteristic equation of $P$ is $P-\\lambda I| = 0 \\Rightarrow (2-\\lambda)(-3-\\lambda) + 5 = 0 \\Rightarrow \\lambda^2 + \\lambda - 1 = 0$. So $P^2 = I - P$. Calculating powers, $P^2 = I-P, P^3 = P-P^2 = P-(I-P) = 2P-I, P^4 = 2P^2-P = 2(I-P)-P = 2I-3P, P^5 = 2P-3P^2 = 2P-3(I-P) = 5P-3I, P^6 = 5P^2-3P = 5(I-P)-3P = 5I-8P$. Thus $n=6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2682,8 +2684,8 @@
       "topicSlug": "3d-geometry",
       "topicName": "3D Geometry",
       "difficulty": "medium",
-      "question": "Let the mirror image of the point $(1, 3, a)$ with respect to the plane $\\vec{r} \\cdot (2\\hat{i} - \\hat{j} + \\hat{k}) - b = 0$ be $(-3, 5, 2)$. Then the value of $|a+b|$ is equal to ___ .",
-      "explanation": "Midpoint of $(1,3,a)$ and $(-3,5,2)$ is $(-1, 4, (a+2)/2)$, which lies on the plane. $-2 - 4 + (a+2)/2 = b \\Rightarrow (a+2)/2 - 6 = b$. Normal vector is $(2, -1, 1)$. Vector between points is $(-4, 2, 2-a)$, which must be parallel to $(2, -1, 1)$. $-4/2 = 2/-1 = (2-a)/1 \\Rightarrow -2 = 2-a \\Rightarrow a=4$. Then $b = (4+2)/2 - 6 = 3-6 = -3$. $|a+b| = |4-3| = 1$.",
+      "question": "Let the mirror image of the point $(1, 3, a)$ with respect to the plane $\\vec{r} \\cdot (2\\hat{i} - \\hat{j} + \\hat{k}) - b = 0$ be $(-3, 5, 2)$. Then the value of $a+b|$ is equal to ___ .",
+      "explanation": "Midpoint of $(1,3,a)$ and $(-3,5,2)$ is $(-1, 4, (a+2)/2)$, which lies on the plane. $-2 - 4 + (a+2)/2 = b \\Rightarrow (a+2)/2 - 6 = b$. Normal vector is $(2, -1, 1)$. Vector between points is $(-4, 2, 2-a)$, which must be parallel to $(2, -1, 1)$. $-4/2 = 2/-1 = (2-a)/1 \\Rightarrow -2 = 2-a \\Rightarrow a=4$. Then $b = (4+2)/2 - 6 = 3-6 = -3$. $a+b| = |4-3| = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2710,8 +2712,8 @@
       "topicSlug": "3d-geometry",
       "topicName": "3D Geometry",
       "difficulty": "medium",
-      "question": "Let $P$ be a plane containing the line $\\frac{x-1}{3} = \\frac{y+6}{4} = \\frac{z+5}{2}$ and parallel to the line $\\frac{x-3}{4} = \\frac{y-2}{-3} = \\frac{z+5}{7}$. If the point $(1, -1, \\alpha)$ lies on the plane $P$, then the value of $|5\\alpha|$ is equal to ___ .",
-      "explanation": "Normal vector $\\vec{n} = (3,4,2) \\times (4,-3,7) = (34, -13, -25)$. Plane equation: $34(x-1) - 13(y+6) - 25(z+5) = 0 \\Rightarrow 34x - 13y - 25z = 34 + 78 + 125 = 237$. Point $(1, -1, \\alpha)$ lies on plane: $34(1) - 13(-1) - 25\\alpha = 237 \\Rightarrow 34 + 13 - 25\\alpha = 237 \\Rightarrow 47 - 25\\alpha = 237 \\Rightarrow -25\\alpha = 190 \\Rightarrow \\alpha = -190/25 = -7.6$. $|5\\alpha| = |5 \\times -7.6| = 38$.",
+      "question": "Let $P$ be a plane containing the line $\\frac{x-1}{3} = \\frac{y+6}{4} = \\frac{z+5}{2}$ and parallel to the line $\\frac{x-3}{4} = \\frac{y-2}{-3} = \\frac{z+5}{7}$. If the point $(1, -1, \\alpha)$ lies on the plane $P$, then the value of $5\\alpha|$ is equal to ___ .",
+      "explanation": "Normal vector $\\vec{n} = (3,4,2) \\times (4,-3,7) = (34, -13, -25)$. Plane equation: $34(x-1) - 13(y+6) - 25(z+5) = 0 \\Rightarrow 34x - 13y - 25z = 34 + 78 + 125 = 237$. Point $(1, -1, \\alpha)$ lies on plane: $34(1) - 13(-1) - 25\\alpha = 237 \\Rightarrow 34 + 13 - 25\\alpha = 237 \\Rightarrow 47 - 25\\alpha = 237 \\Rightarrow -25\\alpha = 190 \\Rightarrow \\alpha = -190/25 = -7.6$. $5\\alpha| = |5 \\times -7.6| = 38$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

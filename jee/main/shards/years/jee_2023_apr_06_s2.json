@@ -625,7 +625,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_apr_06_s2_q20.webp"
     },
     {
       "id": "JEE_2023_APR_06_S2_Q21",
@@ -1861,8 +1862,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "For $\\alpha, \\beta, z \\in \\mathbb{C}$ and $\\lambda > 1$, if $\\sqrt{\\lambda - 1}$ is the radius of the circle $|z - \\alpha|^2 + |z - \\beta|^2 = 2\\lambda$, then $|\\alpha - \\beta|$ is equal to _____.",
-      "explanation": "The equation $|z - \\alpha|^2 + |z - \\beta|^2 = 2\\lambda$ represents a circle with center at the midpoint of $\\alpha$ and $\\beta$. The radius $R$ is given by $R^2 = \\lambda - \\frac{|\\alpha - \\beta|^2}{4}$. Given $R^2 = \\lambda - 1$, we get $\\frac{|\\alpha - \\beta|^2}{4} = 1$, so $|\\alpha - \\beta| = 2$.",
+      "question": "For $\\alpha, \\beta, z \\in \\mathbb{C}$ and $\\lambda > 1$, if $\\sqrt{\\lambda - 1}$ is the radius of the circle $z - \\alpha|^2 + |z - \\beta|^2 = 2\\lambda$, then $\\alpha - \\beta|$ is equal to _____.",
+      "explanation": "The equation $|z - \\alpha|^2 + |z - \\beta|^2 = 2\\lambda$ represents a circle with center at the midpoint of $\\alpha$ and $\\beta$. The radius $R$ is given by $R^2 = \\lambda - \\frac{|\\alpha - \\beta|^2}{4}$. Given $R^2 = \\lambda - 1$, we get $\\frac{|\\alpha - \\beta|^2}{4} = 1$, so $\\alpha - \\beta| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

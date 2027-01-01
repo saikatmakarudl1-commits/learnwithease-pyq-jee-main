@@ -344,7 +344,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_10_s1_q11.webp"
     },
     {
       "id": "JEE_2019_JAN_10_S1_Q12",
@@ -1925,15 +1926,15 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z_1$ and $z_2$ be any two non-zero complex numbers such that $3|z_1| = 4|z_2|$. If $z = \\frac{3z_1}{2z_2} + \\frac{2z_2}{3z_1}$ then maximum value of $|z|$ is",
-      "explanation": "Given $3|z_1| = 4|z_2|$, let $\\frac{3z_1}{2z_2} = w$. Then $|w| = \\frac{3|z_1|}{2|z_2|} = \\frac{4}{2} = 2$. Thus $z = w + \\frac{1}{w}$. The maximum value of $|z|$ can be found using triangle inequality and properties of complex numbers.",
+      "question": "Let $z_1$ and $z_2$ be any two non-zero complex numbers such that $3|z_1| = 4|z_2|$. If $z = \\frac{3z_1}{2z_2} + \\frac{2z_2}{3z_1}$ then maximum value of $z|$ is",
+      "explanation": "Given $3|z_1| = 4|z_2|$, let $\\frac{3z_1}{2z_2} = w$. Then $w| = \\frac{3|z_1|}{2|z_2|} = \\frac{4}{2} = 2$. Thus $z = w + \\frac{1}{w}$. The maximum value of $z|$ can be found using triangle inequality and properties of complex numbers.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{7}{2}",
-        "\\frac{9}{2}",
-        "\\frac{5}{2}",
-        "\\frac{1}{2}\\sqrt{17}"
+        "$\\frac{7}{2}$",
+        "$\\frac{9}{2}$",
+        "$\\frac{5}{2}$",
+        "$\\frac{1}{2}\\sqrt{17}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -1961,10 +1962,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{3}{4}",
-        "\\frac{3}{2}",
-        "\\frac{5}{4}",
-        "\\frac{7}{4}"
+        "$\\frac{3}{4}$",
+        "$\\frac{3}{2}$",
+        "$\\frac{5}{4}$",
+        "$\\frac{7}{4}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2054,10 +2055,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "4\\sqrt{2}",
-        "\\frac{1}{8}",
-        "2\\sqrt{2}",
-        "\\frac{1}{4}"
+        "$4\\sqrt{2}$",
+        "$\\frac{1}{8}$",
+        "$2\\sqrt{2}$",
+        "$\\frac{1}{4}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2086,9 +2087,9 @@
       "source": "PYQ",
       "options": [
         "\\pi",
-        "\\frac{\\pi}{2}",
-        "\\frac{3\\pi}{4}",
-        "\\frac{\\pi}{4}"
+        "$\\frac{\\pi}{2}$",
+        "$\\frac{3\\pi}{4}$",
+        "$\\frac{\\pi}{4}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2180,8 +2181,8 @@
       "options": [
         "4 units",
         "5 units",
-        "2\\sqrt{5} units",
-        "\\sqrt{57} units"
+        "$2\\sqrt{5} units$",
+        "$\\sqrt{57} units$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2267,7 +2268,7 @@
       "topicName": "Limits, Continuity and Differentiability",
       "difficulty": "medium",
       "question": "For each $t \\in \\mathbb{R}$, let $[t]$ be the greatest integer less than or equal to $t$. Then, $\\lim_{x \\to 1^+} \\frac{(1 - |x| + \\sin|1 - x|)\\sin(1 - [1 - x])}{|1 - x|[1 - x]}$ is",
-      "explanation": "As $x \\to 1^+$, let $x = 1 + h$ where $h \\to 0^+$. Then $|x| = 1 + h$, $|1 - x| = h$, and $[1 - x] = [1 - (1 + h)] = [-h] = -1$. Substituting these in the limit expression: $\\lim_{h \\to 0^+} \\frac{(1 - (1 + h) + \\sin h)\\sin(1 - (-1))}{h(-1)} = \\lim_{h \\to 0^+} \\frac{(-h + \\sin h)\\sin(2)}{-h} = \\lim_{h \\to 0^+} \\left(1 - \\frac{\\sin h}{h}\\right)\\sin 2 = (1 - 1)\\sin 2 = 0$.",
+      "explanation": "As $x \\to 1^+$, let $x = 1 + h$ where $h \\to 0^+$. Then $x| = 1 + h$, $1 - x| = h$, and $[1 - x] = [1 - (1 + h)] = [-h] = -1$. Substituting these in the limit expression: $\\lim_{h \\to 0^+} \\frac{(1 - (1 + h) + \\sin h)\\sin(1 - (-1))}{h(-1)} = \\lim_{h \\to 0^+} \\frac{(-h + \\sin h)\\sin(2)}{-h} = \\lim_{h \\to 0^+} \\left(1 - \\frac{\\sin h}{h}\\right)\\sin 2 = (1 - 1)\\sin 2 = 0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2366,7 +2367,7 @@
       "options": [
         "$2\\sqrt{21}$",
         "$\\frac{2}{3}\\sqrt{21}$",
-        "\\frac{3}{2}\\sqrt{21}",
+        "$\\frac{3}{2}\\sqrt{21}$",
         "$7\\sqrt{3}$"
       ],
       "correctIndex": 1,

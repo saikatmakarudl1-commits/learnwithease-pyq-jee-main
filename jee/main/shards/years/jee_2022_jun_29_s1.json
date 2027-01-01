@@ -21,7 +21,7 @@
       "topicName": "Electrostatics",
       "difficulty": "medium",
       "question": "Two vectors $\\vec{A}$ and $\\vec{B}$ have equal magnitudes. If magnitude of $\\vec{A} + \\vec{B}$ is equal to two times the magnitude of $\\vec{A} - \\vec{B}$, then the angle between $\\vec{A}$ and $\\vec{B}$ will be",
-      "explanation": "Let $|\\vec{A}| = |\\vec{B}| = A$. Then $|\\vec{A} + \\vec{B}| = 2|\\vec{A} - \\vec{B}|$. Squaring both sides: $A^2 + A^2 + 2A^2 \\cos \\theta = 4(A^2 + A^2 - 2A^2 \\cos \\theta)$. This simplifies to $2 + 2 \\cos \\theta = 4(2 - 2 \\cos \\theta) = 8 - 8 \\cos \\theta$. Thus $10 \\cos \\theta = 6$, so $\\cos \\theta = 3/5$.",
+      "explanation": "Let $|\\vec{A}| = |\\vec{B}| = A$. Then $\\vec{A} + \\vec{B}| = 2|\\vec{A} - \\vec{B}|$. Squaring both sides: $A^2 + A^2 + 2A^2 \\cos \\theta = 4(A^2 + A^2 - 2A^2 \\cos \\theta)$. This simplifies to $2 + 2 \\cos \\theta = 4(2 - 2 \\cos \\theta) = 8 - 8 \\cos \\theta$. Thus $10 \\cos \\theta = 6$, so $\\cos \\theta = 3/5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -219,7 +219,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_29_s1_q07.webp"
     },
     {
       "id": "JEE_2022_JUN_29_S1_Q08",
@@ -1832,7 +1833,7 @@
       "topicSlug": "quadratic-equations",
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
-      "question": "Let $\\alpha$ and $\\beta$ be the roots of the equation $x^2 + (2i - 1) = 0$. Then, the value of $|\\alpha^8 + \\beta^8|$ is equal to",
+      "question": "Let $\\alpha$ and $\\beta$ be the roots of the equation $x^2 + (2i - 1) = 0$. Then, the value of $\\alpha^8 + \\beta^8|$ is equal to",
       "explanation": "Given $x^2 = 1 - 2i$. Let $x^2 = r e^{i\\theta}$. $r = \\sqrt{1^2 + (-2)^2} = \\sqrt{5}$. $\\tan \\theta = -2$. $\\alpha^2 = 1-2i$, $\\beta^2 = -(1-2i) = -1+2i$. $\\alpha^8 = (1-2i)^4 = (1-4i-4)^2 = (-3-4i)^2 = 9 - 16 + 24i = -7 + 24i$. $\\beta^8 = (-1+2i)^4 = (1-4i-4)^2 = (-3-4i)^2 = -7 + 24i$. Wait, $\\alpha^2, \\beta^2$ are roots of $y^2 - (1-2i)y + (1-2i)^2 = 0$ is wrong. The roots are $\\pm \\sqrt{1-2i}$. So $\\alpha^2 = 1-2i$ and $\\beta^2 = -(1-2i) = -1+2i$. Then $\\alpha^8 = (1-2i)^4 = -7+24i$ and $\\beta^8 = (-1+2i)^4 = -7+24i$. Sum is $-14+48i$. Modulus is $\\sqrt{14^2 + 48^2} = \\sqrt{196 + 2304} = \\sqrt{2500} = 50$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2453,7 +2454,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $S = \\{z \\in C : |z - 2| \\le 1, z(1 + i) + \\bar{z}(1 - i) \\le 2\\}$. Let $|z - 4i|$ attains minimum and maximum values, respectively, at $z_1 \\in S$ and $z_2 \\in S$. If $5(|z_1|^2 + |z_2|^2) = \\alpha + \\beta\\sqrt{5}$, where $\\alpha$ and $\\beta$ are integers, then the value of $\\alpha + \\beta$ is equal to ______.",
+      "question": "Let $S = \\{z \\in C : |z - 2| \\le 1, z(1 + i) + \\bar{z}(1 - i) \\le 2\\}$. Let $z - 4i|$ attains minimum and maximum values, respectively, at $z_1 \\in S$ and $z_2 \\in S$. If $5(|z_1|^2 + |z_2|^2) = \\alpha + \\beta\\sqrt{5}$, where $\\alpha$ and $\\beta$ are integers, then the value of $\\alpha + \\beta$ is equal to ______.",
       "explanation": "The set $S$ is the intersection of a disk and a half-plane. Find the points on the boundary closest and farthest from $4i$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2621,7 +2622,7 @@
       "topicSlug": "functions",
       "topicName": "Functions",
       "difficulty": "hard",
-      "question": "Let $c, k \\in R$. If $f(x) = (c + 1)x^2 + (1 - c^2)x + 2k$ and $f(x + y) = f(x) + f(y) - xy$, for all $x, y \\in R$, then the value of $|2(f(1) + f(2) + f(3) + \\dots + f(20))|$ is equal to ______.",
+      "question": "Let $c, k \\in R$. If $f(x) = (c + 1)x^2 + (1 - c^2)x + 2k$ and $f(x + y) = f(x) + f(y) - xy$, for all $x, y \\in R$, then the value of $2(f(1) + f(2) + f(3) + \\dots + f(20))|$ is equal to ______.",
       "explanation": "The functional equation $f(x+y) = f(x) + f(y) - xy$ implies $f(x) = ax^2 + bx$. Compare with the given quadratic form to find $c$ and $k$.",
       "officialKeyVerified": true,
       "source": "PYQ",

@@ -404,7 +404,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_jan_27_s2_q13.webp"
     },
     {
       "id": "JEE_2024_JAN_27_S2_Q14",
@@ -726,7 +727,7 @@
       "topicName": "Waves and Sound",
       "difficulty": "medium",
       "question": "A closed organ pipe 150 cm long gives 7 beats per second with an open organ pipe of length 350 cm, both vibrating in fundamental mode. The velocity of sound is ______ $\\text{m s}^{-1}$.",
-      "explanation": "$f_c = \\frac{v}{4L_c} = \\frac{v}{4(1.5)} = \\frac{v}{6}$. $f_o = \\frac{v}{2L_o} = \\frac{v}{2(3.5)} = \\frac{v}{7}$. $|f_c - f_o| = 7 \\Rightarrow v(\\frac{1}{6} - \\frac{1}{7}) = 7 \\Rightarrow v(\\frac{1}{42}) = 7 \\Rightarrow v = 294 \\text{ m/s}$.",
+      "explanation": "$f_c = \\frac{v}{4L_c} = \\frac{v}{4(1.5)} = \\frac{v}{6}$. $f_o = \\frac{v}{2L_o} = \\frac{v}{2(3.5)} = \\frac{v}{7}$. $f_c - f_o| = 7 \\Rightarrow v(\\frac{1}{6} - \\frac{1}{7}) = 7 \\Rightarrow v(\\frac{1}{42}) = 7 \\Rightarrow v = 294 \\text{ m/s}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2262,7 +2263,7 @@
       "topicName": "Definite Integration",
       "difficulty": "medium",
       "question": "For $0 < a < 1$, the value of the integral $\\int_0^{\\pi} \\frac{dx}{1 - 2a\\cos x + a^2}$ is :",
-      "explanation": "Consider the integral $I = \\int_0^{\\pi} \\frac{dx}{1 - 2a\\cos x + a^2}$.\nUsing the substitution $\\tan \\frac{x}{2} = t$, we have $dx = \\frac{2 dt}{1 + t^2}$ and $\\cos x = \\frac{1 - t^2}{1 + t^2}$.\nThe limits change from $0$ to $\\infty$ for half-interval, or we use properties of definite integrals. Standard result for this integral is $\\frac{\\pi}{1 - a^2}$ (wait, let's verify denominator and constants).\nBy King's property or standard contour integration / formula:\n$\\int_0^{\\pi} \\frac{dx}{1 - 2a\\cos x + a^2} = \\frac{\\pi}{1 - a^2}$ for $|a| < 1$. Let's check options: option (3) is $\\frac{\\pi}{1 - a^2}$.",
+      "explanation": "Consider the integral $I = \\int_0^{\\pi} \\frac{dx}{1 - 2a\\cos x + a^2}$.\nUsing the substitution $\\tan \\frac{x}{2} = t$, we have $dx = \\frac{2 dt}{1 + t^2}$ and $\\cos x = \\frac{1 - t^2}{1 + t^2}$.\nThe limits change from $0$ to $\\infty$ for half-interval, or we use properties of definite integrals. Standard result for this integral is $\\frac{\\pi}{1 - a^2}$ (wait, let's verify denominator and constants).\nBy King's property or standard contour integration / formula:\n$\\int_0^{\\pi} \\frac{dx}{1 - 2a\\cos x + a^2} = \\frac{\\pi}{1 - a^2}$ for $a| < 1$. Let's check options: option (3) is $\\frac{\\pi}{1 - a^2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2447,8 +2448,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let the complex numbers $\\alpha$ and $\\frac{1}{\\bar{\\alpha}}$ lie on the circles $|z - z_0|^2 = 4$ and $|z - z_0|^2 = 16$ respectively, where $z_0 = 1 + i$. Then, the value of $100 |\\alpha|^2$ is__________.",
-      "explanation": "Use the property $|z-z_0|^2 = (z-z_0)(\\bar{z}-\\bar{z}_0)$. Substitute $\\alpha$ and $1/\\bar{\\alpha}$ into the circle equations and solve for $|\\alpha|^2$.",
+      "question": "Let the complex numbers $\\alpha$ and $\\frac{1}{\\bar{\\alpha}}$ lie on the circles $z - z_0|^2 = 4$ and $z - z_0|^2 = 16$ respectively, where $z_0 = 1 + i$. Then, the value of $100 |\\alpha|^2$ is__________.",
+      "explanation": "Use the property $|z-z_0|^2 = (z-z_0)(\\bar{z}-\\bar{z}_0)$. Substitute $\\alpha$ and $1/\\bar{\\alpha}$ into the circle equations and solve for $\\alpha|^2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2587,7 +2588,7 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A$ be a $2 \\times 2$ real matrix and $I$ be the identity matrix of order $2$. If the roots of the equation $|A - xI| = 0$ be $-1$ and $3$, then the sum of the diagonal elements of the matrix $A^2$ is _____.",
+      "question": "Let $A$ be a $2 \\times 2$ real matrix and $I$ be the identity matrix of order $2$. If the roots of the equation $A - xI| = 0$ be $-1$ and $3$, then the sum of the diagonal elements of the matrix $A^2$ is _____.",
       "explanation": "The roots of the characteristic equation $|A - xI| = 0$ are the eigenvalues of matrix $A$. Thus, the eigenvalues of $A$ are $\\lambda_1 = -1$ and $\\lambda_2 = 3$.\nThe eigenvalues of $A^2$ will be $\\lambda_1^2 = (-1)^2 = 1$ and $\\lambda_2^2 = 3^2 = 9$.\nThe sum of the diagonal elements of $A^2$ is equal to the trace of $A^2$, which is the sum of its eigenvalues:\n$\\text{Tr}(A^2) = 1 + 9 = 10$.",
       "officialKeyVerified": true,
       "source": "PYQ",

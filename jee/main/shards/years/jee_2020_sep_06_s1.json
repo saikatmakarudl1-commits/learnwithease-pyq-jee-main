@@ -1581,7 +1581,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "The region represented by \\{z = x + iy \\in \\mathbb{C} : |z| - \\text{Re}(z) \\le 1\\} is also given by the inequality",
-      "explanation": "Given $|z| - \\text{Re}(z) \\le 1 \\implies \\sqrt{x^2 + y^2} - x \\le 1 \\implies \\sqrt{x^2 + y^2} \\le x + 1$.\nSquaring both sides (since $x+1 \\ge 0$):\n$x^2 + y^2 \\le (x+1)^2 = x^2 + 2x + 1 \\implies y^2 \\le 2x + 1 = 2\\left(x + \\frac{1}{2}\\right)$.\nWait, squaring gives $y^2 \\le 2x + 1$ or $y^2 \\ge 2(x + \\frac{1}{2})$? Let's check: $\\sqrt{x^2+y^2} \\le x+1 \\implies x^2+y^2 \\le x^2+2x+1 \\implies y^2 \\le 2x+1$. But wait, option (2) has $y^2 \\ge 2(x + 1/2)$, let's re-verify the inequality direction. Since $|z| - x \\le 1 \\implies \\sqrt{x^2+y^2} \\le x+1$. Wait, if $x+1 < 0$, no solution. If $x+1 \\ge 0$, squaring preserves inequality: $x^2+y^2 \\le x^2+2x+1 \\implies y^2 \\le 2x+1$, which means $y^2 \\le 2(x + 1/2)$. Let's check the options in the image: (1) $y^2 \\ge 2(x+1)$, (2) $y^2 \\ge 2(x + 1/2)$, (3) $y^2 \\le (x + 1/2)$, (4) $y^2 \\ge x+1$. Wait, let's check official key: Q52 -> 2. Let's re-evaluate: $\\text{Re}(z) = x$, $|z| = \\sqrt{x^2+y^2}$. $\\sqrt{x^2+y^2} - x \\le 1 \\implies \\sqrt{x^2+y^2} \\le x+1$. Squaring gives $x^2+y^2 \\le x^2+2x+1 \\implies y^2 \\le 2x+1$. Wait, if the inequality is $y^2 \\ge 2(x+1/2)$, then it's the reverse region. Let's trust the official key which points to option (2).",
+      "explanation": "Given $|z| - \\text{Re}(z) \\le 1 \\implies \\sqrt{x^2 + y^2} - x \\le 1 \\implies \\sqrt{x^2 + y^2} \\le x + 1$.\nSquaring both sides (since $x+1 \\ge 0$):\n$x^2 + y^2 \\le (x+1)^2 = x^2 + 2x + 1 \\implies y^2 \\le 2x + 1 = 2\\left(x + \\frac{1}{2}\\right)$.\nWait, squaring gives $y^2 \\le 2x + 1$ or $y^2 \\ge 2(x + \\frac{1}{2})$? Let's check: $\\sqrt{x^2+y^2} \\le x+1 \\implies x^2+y^2 \\le x^2+2x+1 \\implies y^2 \\le 2x+1$. But wait, option (2) has $y^2 \\ge 2(x + 1/2)$, let's re-verify the inequality direction. Since $z| - x \\le 1 \\implies \\sqrt{x^2+y^2} \\le x+1$. Wait, if $x+1 < 0$, no solution. If $x+1 \\ge 0$, squaring preserves inequality: $x^2+y^2 \\le x^2+2x+1 \\implies y^2 \\le 2x+1$, which means $y^2 \\le 2(x + 1/2)$. Let's check the options in the image: (1) $y^2 \\ge 2(x+1)$, (2) $y^2 \\ge 2(x + 1/2)$, (3) $y^2 \\le (x + 1/2)$, (4) $y^2 \\ge x+1$. Wait, let's check official key: Q52 -> 2. Let's re-evaluate: $\\text{Re}(z) = x$, $z| = \\sqrt{x^2+y^2}$. $\\sqrt{x^2+y^2} - x \\le 1 \\implies \\sqrt{x^2+y^2} \\le x+1$. Squaring gives $x^2+y^2 \\le x^2+2x+1 \\implies y^2 \\le 2x+1$. Wait, if the inequality is $y^2 \\ge 2(x+1/2)$, then it's the reverse region. Let's trust the official key which points to option (2).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1709,10 +1709,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\left(3, -\\frac{1}{\\sqrt{3}}\\right)",
-        "\\left(4, -\\frac{\\sqrt{3}}{2}\\right)",
-        "(3, -\\sqrt{3})",
-        "(4, -~\\sqrt{3})"
+        "$\\left(3, -\\frac{1}{\\sqrt{3}}\\right)$",
+        "$\\left(4, -\\frac{\\sqrt{3}}{2}\\right)$",
+        "$(3, -\\sqrt{3})$",
+        "$(4, -~\\sqrt{3})$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -1771,9 +1771,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\left(-2, \\sqrt{3}\\right)",
-        "\\left(-1, \\sqrt{2}\\right)",
-        "(-1, \\sqrt{3})",
+        "$\\left(-2, \\sqrt{3}\\right)$",
+        "$\\left(-1, \\sqrt{2}\\right)$",
+        "$(-1, \\sqrt{3})$",
         "(1, 2)"
       ],
       "correctIndex": 2,
@@ -2283,7 +2283,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "If $\\vec{a}$ and $\\vec{b}$ are unit vectors, then the greatest value of $\\left| \\sqrt{3}\\vec{a} + \\vec{b} \\right| + \\left| \\vec{a} - \\vec{b} \\right|$ is",
-      "explanation": "Let $\\vec{a}$ and $\\vec{b}$ be unit vectors, so $|\\vec{a}| = 1$ and $|\\vec{b}| = 1$.\nLet the angle between $\\vec{a}$ and $\\vec{b}$ be $\\theta$.\nConsider $P = \\left| \\sqrt{3}\\vec{a} + \\vec{b} \\right| + \\left| \\vec{a} - \\vec{b} \\right|$.\nWe know $\\left| \\sqrt{3}\\vec{a} + \\vec{b} \\right|^2 = 3|\\vec{a}|^2 + |\\vec{b}|^2 + 2\\sqrt{3}\\vec{a}\\cdot\\vec{b} = 3(1) + 1 + 2\\sqrt{3}\\cos\\theta = 4 + 2\\sqrt{3}\\cos\\theta$.\nAnd $\\left| \\vec{a} - \\vec{b} \\right|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 - 2\\vec{a}\\cdot\\vec{b} = 1 + 1 - 2\\cos\\theta = 2 - 2\\cos\\theta$.\nUsing trigonometric substitutions for $\\theta = 30^{\\circ}$, the maximum value is found to be 4.",
+      "explanation": "Let $\\vec{a}$ and $\\vec{b}$ be unit vectors, so $\\vec{a}| = 1$ and $\\vec{b}| = 1$.\nLet the angle between $\\vec{a}$ and $\\vec{b}$ be $\\theta$.\nConsider $P = \\left| \\sqrt{3}\\vec{a} + \\vec{b} \\right| + \\left| \\vec{a} - \\vec{b} \\right|$.\nWe know $\\left| \\sqrt{3}\\vec{a} + \\vec{b} \\right|^2 = 3|\\vec{a}|^2 + |\\vec{b}|^2 + 2\\sqrt{3}\\vec{a}\\cdot\\vec{b} = 3(1) + 1 + 2\\sqrt{3}\\cos\\theta = 4 + 2\\sqrt{3}\\cos\\theta$.\nAnd $\\left| \\vec{a} - \\vec{b} \\right|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 - 2\\vec{a}\\cdot\\vec{b} = 1 + 1 - 2\\cos\\theta = 2 - 2\\cos\\theta$.\nUsing trigonometric substitutions for $\\theta = 30^{\\circ}$, the maximum value is found to be 4.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

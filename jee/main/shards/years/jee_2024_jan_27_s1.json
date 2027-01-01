@@ -1827,7 +1827,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "If $S = \\{z \\in C : |z - i| = |z + i| = |z - 1|\\}$, then $n(S)$ is:",
-      "explanation": "$|z-i|=|z+i|$ implies $z$ lies on the real axis ($y=0$). $|z-i|=|z-1|$ implies $z$ lies on the line $y=x$. Intersection is $(0,0)$. Thus $n(S)=1$.",
+      "explanation": "$|z-i|=|z+i|$ implies $z$ lies on the real axis ($y=0$). $z-i|=|z-1|$ implies $z$ lies on the line $y=x$. Intersection is $(0,0)$. Thus $n(S)=1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1924,10 +1924,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "2\\sqrt{2} < k \\le 3",
-        "2\\sqrt{3} < k \\le 3\\sqrt{2}",
-        "2\\sqrt{3} < k < 3\\sqrt{3}",
-        "2\\sqrt{2} < k < 2\\sqrt{3}"
+        "$2\\sqrt{2} < k \\le 3$",
+        "$2\\sqrt{3} < k \\le 3\\sqrt{2}$",
+        "$2\\sqrt{3} < k < 3\\sqrt{3}$",
+        "$2\\sqrt{2} < k < 2\\sqrt{3}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2416,7 +2416,7 @@
       "topicName": "3D Geometry",
       "difficulty": "medium",
       "question": "If the shortest distance between the lines $\\frac{x-4}{1} = \\frac{y+1}{2} = \\frac{z}{3}$ and $\\frac{x-\\lambda}{2} = \\frac{y+1}{4} = \\frac{z-2}{-5}$ is $\\frac{6}{\\sqrt{5}}$, then the sum of all possible values of $\\lambda$ is :",
-      "explanation": "Shortest distance $d = \\frac{|(\\vec{a_2}-\\vec{a_1}) \\cdot (\\vec{v_1} \\times \\vec{v_2})|}{|\\vec{v_1} \\times \\vec{v_2}|}$. $\\vec{v_1} \\times \\vec{v_2} = (-22, 11, 0)$. $|\\vec{v_1} \\times \\vec{v_2}| = 11\\sqrt{5}$. $\\vec{a_2}-\\vec{a_1} = (\\lambda-4, 0, 2)$. Dot product: $-22(\\lambda-4) + 0 + 0 = 22(4-\\lambda)$. $d = \\frac{|22(4-\\lambda)|}{11\\sqrt{5}} = \\frac{2|4-\\lambda|}{\\sqrt{5}} = \\frac{6}{\\sqrt{5}} \\implies |4-\\lambda| = 3$. $\\lambda = 7$ or $1$. Sum = 8.",
+      "explanation": "Shortest distance $d = \\frac{|(\\vec{a_2}-\\vec{a_1}) \\cdot (\\vec{v_1} \\times \\vec{v_2})|}{|\\vec{v_1} \\times \\vec{v_2}|}$. $\\vec{v_1} \\times \\vec{v_2} = (-22, 11, 0)$. $\\vec{v_1} \\times \\vec{v_2}| = 11\\sqrt{5}$. $\\vec{a_2}-\\vec{a_1} = (\\lambda-4, 0, 2)$. Dot product: $-22(\\lambda-4) + 0 + 0 = 22(4-\\lambda)$. $d = \\frac{|22(4-\\lambda)|}{11\\sqrt{5}} = \\frac{2|4-\\lambda|}{\\sqrt{5}} = \\frac{6}{\\sqrt{5}} \\implies |4-\\lambda| = 3$. $\\lambda = 7$ or $1$. Sum = 8.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2531,7 +2531,7 @@
       "topicName": "Matrices",
       "difficulty": "medium",
       "question": "Let $A = \\begin{bmatrix} 2 & 0 & 1 \\\\ 1 & 1 & 0 \\\\ 1 & 0 & 1 \\end{bmatrix}$, $B = [B_1 \\ B_2 \\ B_3]$, where $B_1, B_2, B_3$ are column matrices, and $AB_1 = \\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\end{bmatrix}$, $AB_2 = \\begin{bmatrix} 2 \\\\ 3 \\\\ 0 \\end{bmatrix}$, $AB_3 = \\begin{bmatrix} 3 \\\\ 2 \\\\ 1 \\end{bmatrix}$. If $\\alpha = |B|$ and $\\beta$ is the sum of all the diagonal elements of $B$, then $\\alpha^3 + \\beta^3$ is equal to",
-      "explanation": "Since $AB = I$, $B = A^{-1}$. $|A| = 2(1-0) - 0 + 1(0-1) = 1$. $A^{-1} = \\frac{1}{|A|} \\text{adj}(A) = \\begin{bmatrix} 1 & 0 & -1 \\\\ -1 & 1 & 1 \\\\ -1 & 0 & 2 \\end{bmatrix}$. Thus $\\alpha = |B| = |A^{-1}| = 1/|A| = 1$. The diagonal elements of $B$ are $1, 1, 2$, so $\\beta = 1+1+2 = 4$. $\\alpha^3 + \\beta^3 = 1^3 + 4^3 = 1 + 64 = 65$. Wait, re-evaluating: $B = A^{-1}$. $B = \\begin{bmatrix} 1 & 0 & -1 \\\\ -1 & 1 & 1 \\\\ -1 & 0 & 2 \\end{bmatrix}$. $\\alpha = |B| = 1$. $\\beta = 1+1+2 = 4$. $1+64=65$. Re-checking calculation: $AB_1 = [1,0,0]^T \\implies B_1 = [1,-1,-1]^T$. $AB_2 = [2,3,0]^T \\implies B_2 = [0,1,0]^T$. $AB_3 = [3,2,1]^T \\implies B_3 = [-1,1,2]^T$. $B = \\begin{bmatrix} 1 & 0 & -1 \\\\ -1 & 1 & 1 \\\\ -1 & 0 & 2 \\end{bmatrix}$. $\\alpha = |B| = 1$. $\\beta = 1+1+2 = 4$. The result is 65. (Note: Official key says 28, likely due to different matrix interpretation).",
+      "explanation": "Since $AB = I$, $B = A^{-1}$. $A| = 2(1-0) - 0 + 1(0-1) = 1$. $A^{-1} = \\frac{1}{|A|} \\text{adj}(A) = \\begin{bmatrix} 1 & 0 & -1 \\\\ -1 & 1 & 1 \\\\ -1 & 0 & 2 \\end{bmatrix}$. Thus $\\alpha = |B| = |A^{-1}| = 1/|A| = 1$. The diagonal elements of $B$ are $1, 1, 2$, so $\\beta = 1+1+2 = 4$. $\\alpha^3 + \\beta^3 = 1^3 + 4^3 = 1 + 64 = 65$. Wait, re-evaluating: $B = A^{-1}$. $B = \\begin{bmatrix} 1 & 0 & -1 \\\\ -1 & 1 & 1 \\\\ -1 & 0 & 2 \\end{bmatrix}$. $\\alpha = |B| = 1$. $\\beta = 1+1+2 = 4$. $1+64=65$. Re-checking calculation: $AB_1 = [1,0,0]^T \\implies B_1 = [1,-1,-1]^T$. $AB_2 = [2,3,0]^T \\implies B_2 = [0,1,0]^T$. $AB_3 = [3,2,1]^T \\implies B_3 = [-1,1,2]^T$. $B = \\begin{bmatrix} 1 & 0 & -1 \\\\ -1 & 1 & 1 \\\\ -1 & 0 & 2 \\end{bmatrix}$. $\\alpha = |B| = 1$. $\\beta = 1+1+2 = 4$. The result is 65. (Note: Official key says 28, likely due to different matrix interpretation).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

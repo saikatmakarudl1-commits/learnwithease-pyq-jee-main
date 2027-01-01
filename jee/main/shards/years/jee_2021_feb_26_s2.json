@@ -2144,7 +2144,7 @@
       "topicName": "Continuity and Differentiability",
       "difficulty": "medium",
       "question": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined as\n$$f(x) = \\begin{cases} 2\\sin\\left(-\\frac{\\pi x}{2}\\right), & \\text{if } x < -1 \\\\ |ax^2 + x + b|, & \\text{if } -1 \\le x \\le 1 \\\\ \\sin(\\pi x), & \\text{if } x > 1 \\end{cases}$$\nIf $f(x)$ is continuous on $\\mathbb{R}$, then $a + b$ equals :",
-      "explanation": "Continuity at $x = -1$ and $x = 1$ gives equations in $a$ and $b$. At $x = -1$, $2\\sin(\\pi/2) = |a - 1 + b| \\implies |a + b - 1| = 2$. At $x = 1$, $|a + 1 + b| = \\sin(\\pi) = 0 \\implies a + b = -1$.",
+      "explanation": "Continuity at $x = -1$ and $x = 1$ gives equations in $a$ and $b$. At $x = -1$, $2\\sin(\\pi/2) = |a - 1 + b| \\implies |a + b - 1| = 2$. At $x = 1$, $a + 1 + b| = \\sin(\\pi) = 0 \\implies a + b = -1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2481,8 +2481,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $z$ be those complex numbers which satisfy $|z + 5| \\le 4$ and $z(1 + i) + \\bar{z}(1 - i) \\ge -10$, where $i = \\sqrt{-1}$. If the maximum value of $|z + 1|^2$ is $\\alpha + \\beta\\sqrt{2}$, then the value of $(\\alpha + \\beta)$ is",
-      "explanation": "Let $z = x + iy$. The first condition gives $(x+5)^2 + y^2 \\le 16$, which is a disk with center $(-5, 0)$ and radius $4$. The second condition simplifies to $x - y \\ge -5$. The maximum value of $|z+1|^2 = (x+1)^2 + y^2$ occurs at the intersection point on the boundary, leading to $\\alpha = 40, \\beta = 8$, so $\\alpha + \\beta = 48$.",
+      "question": "Let $z$ be those complex numbers which satisfy $z + 5| \\le 4$ and $z(1 + i) + \\bar{z}(1 - i) \\ge -10$, where $i = \\sqrt{-1}$. If the maximum value of $z + 1|^2$ is $\\alpha + \\beta\\sqrt{2}$, then the value of $(\\alpha + \\beta)$ is",
+      "explanation": "Let $z = x + iy$. The first condition gives $(x+5)^2 + y^2 \\le 16$, which is a disk with center $(-5, 0)$ and radius $4$. The second condition simplifies to $x - y \\ge -5$. The maximum value of $z+1|^2 = (x+1)^2 + y^2$ occurs at the intersection point on the boundary, leading to $\\alpha = 40, \\beta = 8$, so $\\alpha + \\beta = 48$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2594,8 +2594,8 @@
       "topicSlug": "statistics",
       "topicName": "Statistics",
       "difficulty": "medium",
-      "question": "Let $X_1, X_2, \\dots, X_{18}$ be eighteen observations such that $\\sum_{i=1}^{18} (X_i - \\alpha) = 36$ and $\\sum_{i=1}^{18} (X_i - \\beta)^2 = 90$, where $\\alpha$ and $\\beta$ are distinct real numbers. If the standard deviation of these observations is $1$, then the value of $|\\alpha - \\beta|$ is _______.",
-      "explanation": "Given standard deviation $\\sigma = 1$, so $\\sigma^2 = 1$. Variance is independent of change of origin, so variance of $X_i - \\beta$ is 1. We have $\\frac{1}{18}\\sum (X_i - \\beta)^2 - \\left(\\frac{\\sum (X_i - \\beta)}{18}\\right)^2 = 1$. Given $\\sum (X_i - \\beta)^2 = 90$, so $\\frac{90}{18} - (\\text{mean})^2 = 1 \\Rightarrow 5 - \\text{mean}^2 = 1 \\Rightarrow \\text{mean}^2 = 4 \\Rightarrow \\text{mean} = \\pm 2$. Using the relation between $\\alpha$ and $\\beta$, we find $|\\alpha - \\beta| = 4$.",
+      "question": "Let $X_1, X_2, \\dots, X_{18}$ be eighteen observations such that $\\sum_{i=1}^{18} (X_i - \\alpha) = 36$ and $\\sum_{i=1}^{18} (X_i - \\beta)^2 = 90$, where $\\alpha$ and $\\beta$ are distinct real numbers. If the standard deviation of these observations is $1$, then the value of $\\alpha - \\beta|$ is _______.",
+      "explanation": "Given standard deviation $\\sigma = 1$, so $\\sigma^2 = 1$. Variance is independent of change of origin, so variance of $X_i - \\beta$ is 1. We have $\\frac{1}{18}\\sum (X_i - \\beta)^2 - \\left(\\frac{\\sum (X_i - \\beta)}{18}\\right)^2 = 1$. Given $\\sum (X_i - \\beta)^2 = 90$, so $\\frac{90}{18} - (\\text{mean})^2 = 1 \\Rightarrow 5 - \\text{mean}^2 = 1 \\Rightarrow \\text{mean}^2 = 4 \\Rightarrow \\text{mean} = \\pm 2$. Using the relation between $\\alpha$ and $\\beta$, we find $\\alpha - \\beta| = 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2678,8 +2678,8 @@
       "topicSlug": "quadratic-equations",
       "topicName": "Quadratic Equations",
       "difficulty": "hard",
-      "question": "Let $a$ be an integer such that all the real roots of the polynomial $2x^5 + 5x^4 + 10x^3 + 10x^2 + 10x + 10$ lie in the interval $(a, a + 1)$. Then, $|a|$ is equal to ______.",
-      "explanation": "Let $f(x) = 2x^5 + 5x^4 + 10x^3 + 10x^2 + 10x + 10$. Notice $f(-2) = 2(-32) + 5(16) + 10(-8) + 10(4) + 10(-2) + 10 = -64 + 80 - 80 + 40 - 20 + 10 = -4 < 0$, and $f(-1) = 2(-1) + 5(1) + 10(-1) + 10(1) + 10(-1) + 10 = 3 > 0$. By Intermediate Value Theorem, the real root lies in $(-2, -1) = (-2, -2+1)$, so $a = -2$, and $|a| = 2$.",
+      "question": "Let $a$ be an integer such that all the real roots of the polynomial $2x^5 + 5x^4 + 10x^3 + 10x^2 + 10x + 10$ lie in the interval $(a, a + 1)$. Then, $a|$ is equal to ______.",
+      "explanation": "Let $f(x) = 2x^5 + 5x^4 + 10x^3 + 10x^2 + 10x + 10$. Notice $f(-2) = 2(-32) + 5(16) + 10(-8) + 10(4) + 10(-2) + 10 = -64 + 80 - 80 + 40 - 20 + 10 = -4 < 0$, and $f(-1) = 2(-1) + 5(1) + 10(-1) + 10(1) + 10(-1) + 10 = 3 > 0$. By Intermediate Value Theorem, the real root lies in $(-2, -1) = (-2, -2+1)$, so $a = -2$, and $a| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

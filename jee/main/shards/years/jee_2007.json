@@ -459,7 +459,7 @@
       "topicName": "Simple Harmonic Motion",
       "difficulty": "medium",
       "question": "The displacement of an object attached to a spring and executing simple harmonic motion is given by $x = 2 \\times 10^{-2} \\cos \\pi t$ metres. The time at which the maximum speed first occurs is",
-      "explanation": "Velocity $v = dx/dt = -2 \\times 10^{-2} \\pi \\sin \\pi t$. Speed is maximum when $|\\sin \\pi t| = 1$, i.e., $\\pi t = \\pi/2, 3\\pi/2, \\dots$. The first occurrence is at $t = 0.5$ s.",
+      "explanation": "Velocity $v = dx/dt = -2 \\times 10^{-2} \\pi \\sin \\pi t$. Speed is maximum when $\\sin \\pi t| = 1$, i.e., $\\pi t = \\pi/2, 3\\pi/2, \\dots$. The first occurrence is at $t = 0.5$ s.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1702,7 +1702,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "medium",
       "question": "In conversion of lime-stone to lime, $\\text{CaCO}_3(\\text{s}) \\longrightarrow \\text{CaO}(\\text{s}) + \\text{CO}_2(\\text{g})$, the values of $\\Delta H^\\circ$ and $\\Delta S^\\circ$ are $+179.1 \\text{ kJ mol}^{-1}$ and $160.2 \\text{ J K}^{-1}$ respectively at $298 \\text{ K}$ and $1 \\text{ bar}$. Assuming that $\\Delta H^\\circ, \\Delta S^\\circ$ do not change with temperature, temperature above which conversion of limestone to lime will be spontaneous is",
-      "explanation": "For spontaneity, $\\Delta G < 0$, i.e., $\\Delta H - T\\Delta S < 0 \\implies T > \\frac{\\Delta H}{\\text{\\Delta S}}$.\nGiven $\\Delta H = 179.1 \\times 10^3 \\text{ J mol}^{-1}$, $\\Delta S = 160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}$.\n$T > \\frac{179.1 \\times 10^3 \\text{ J mol}^{-1}}{160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}} \\approx 1118 \\text{ K}$.",
+      "explanation": "For spontaneity, $\\Delta G < 0$, i.e., $\\Delta H - T\\Delta S < 0 \\implies T > \\frac{\\Delta H}{\\Delta\\text{ S}}$.\nGiven $\\Delta H = 179.1 \\times 10^3 \\text{ J mol}^{-1}$, $\\Delta S = 160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}$.\n$T > \\frac{179.1 \\times 10^3 \\text{ J mol}^{-1}}{160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}} \\approx 1118 \\text{ K}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2572,7 +2572,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
       "question": "If the difference between the roots of the equation $x^2 + ax + 1 = 0$ is less than $\\sqrt{5}$, then the set of possible values of $a$ is",
-      "explanation": "Let the roots be $\\alpha, \\beta$. Given $|\\alpha - \\beta| < \\sqrt{5}$. We know that $(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta = a^2 - 4$. Thus, $a^2 - 4 < 5 \\implies a^2 < 9 \\implies -3 < a < 3$. For real roots, $D = a^2 - 4 \\ge 0 \\implies |a| \\ge 2$. Combining these gives $a \\in (-3, 3)$ considering the union with real root constraints, but since $|\\alpha-\\beta|<\\sqrt{5}$ includes discriminant condition implicitly when solving for real values, $a \\in (-3, 3)$.",
+      "explanation": "Let the roots be $\\alpha, \\beta$. Given $\\alpha - \\beta| < \\sqrt{5}$. We know that $(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta = a^2 - 4$. Thus, $a^2 - 4 < 5 \\implies a^2 < 9 \\implies -3 < a < 3$. For real roots, $D = a^2 - 4 \\ge 0 \\implies |a| \\ge 2$. Combining these gives $a \\in (-3, 3)$ considering the union with real root constraints, but since $\\alpha-\\beta|<\\sqrt{5}$ includes discriminant condition implicitly when solving for real values, $a \\in (-3, 3)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2602,8 +2602,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $|z + 4| \\le 3$, then the maximum value of $|z + 1|$ is",
-      "explanation": "Given $|z + 4| \\le 3$. We need the maximum value of $|z + 1| = |(z + 4) - 3|$. By triangle inequality, $|(z + 4) - 3| \\le |z + 4| + |-3| \\le 3 + 3 = 6$. Thus, the maximum value is $6$.",
+      "question": "If $|z + 4| \\le 3$, then the maximum value of $z + 1|$ is",
+      "explanation": "Given $|z + 4| \\le 3$. We need the maximum value of $z + 1| = |(z + 4) - 3|$. By triangle inequality, $(z + 4) - 3| \\le |z + 4| + |-3| \\le 3 + 3 = 6$. Thus, the maximum value is $6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2855,10 +2855,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{3}x + y = 0",
-        "x + \\frac{\\sqrt{3}}{2} y = 0",
-        "\\frac{\\sqrt{3}}{2} x + y = 0",
-        "x + \\sqrt{3}y = 0"
+        "$\\sqrt{3}x + y = 0$",
+        "$x + \\frac{\\sqrt{3}}{2} y = 0$",
+        "$\\frac{\\sqrt{3}}{2} x + y = 0$",
+        "$x + \\sqrt{3}y = 0$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2887,7 +2887,7 @@
       "source": "PYQ",
       "options": [
         "1",
-        "\\sqrt{2}",
+        "$\\sqrt{2}$",
         "-1",
         "2"
       ],
@@ -3099,8 +3099,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A = \\begin{bmatrix} 5 & 5\\alpha & \\alpha \\\\ 0 & \\alpha & 5\\alpha \\\\ 0 & 0 & 5 \\end{bmatrix}$. If $|A^2| = 25$, then $|\\alpha|$ equals",
-      "explanation": "$|A^2| = (|A|)^2 = 25 \\implies |A| = \\pm 5$. Since $A$ is an upper triangular matrix, its determinant is the product of its diagonal elements: $|A| = 5 \\cdot \\alpha \\cdot 5 = 25\\alpha$. Therefore, $25\\alpha = \\pm 5 \\implies |\\alpha| = \\frac{5}{25} = \\frac{1}{5}$.",
+      "question": "Let $A = \\begin{bmatrix} 5 & 5\\alpha & \\alpha \\\\ 0 & \\alpha & 5\\alpha \\\\ 0 & 0 & 5 \\end{bmatrix}$. If $A^2| = 25$, then $\\alpha|$ equals",
+      "explanation": "$|A^2| = (|A|)^2 = 25 \\implies |A| = \\pm 5$. Since $A$ is an upper triangular matrix, its determinant is the product of its diagonal elements: $A| = 5 \\cdot \\alpha \\cdot 5 = 25\\alpha$. Therefore, $25\\alpha = \\pm 5 \\implies |\\alpha| = \\frac{5}{25} = \\frac{1}{5}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -3224,7 +3224,7 @@
       "topicName": "Continuity and Differentiability",
       "difficulty": "medium",
       "question": "Let $f: R \\rightarrow R$ be a function defined by $f(x) = \\text{Min}\\{x + 1, |x| + 1\\}$. Then which of the following is true?",
-      "explanation": "For $x \\ge 0$, $|x| + 1 = x + 1$, so $\\text{Min}(x+1, x+1) = x+1$.\nFor $x < 0$, $|x| + 1 = -x + 1$, so $\\text{Min}(x+1, -x+1) = x+1$ for $x \\ge -1$ and $-x+1$ for $x < -1$.\nThus $f(x) = x+1$ for $x \\ge 0$, and combining appropriately, $f(x)$ is differentiable everywhere.",
+      "explanation": "For $x \\ge 0$, $x| + 1 = x + 1$, so $\\text{Min}(x+1, x+1) = x+1$.\nFor $x < 0$, $x| + 1 = -x + 1$, so $\\text{Min}(x+1, -x+1) = x+1$ for $x \\ge -1$ and $-x+1$ for $x < -1$.\nThus $f(x) = x+1$ for $x \\ge 0$, and combining appropriately, $f(x)$ is differentiable everywhere.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -3255,7 +3255,7 @@
       "topicName": "Application of Derivatives",
       "difficulty": "medium",
       "question": "The normal to a curve at $P(x, y)$ meets the $x$-axis at $G$. If the distance of $G$ from the origin is twice the abscissa of $P$, then the curve is a",
-      "explanation": "The equation of normal at $(x, y)$ is $Y - y = -\\frac{dx}{dy}(X - x)$.\nPutting $Y = 0$, we get the $x$-intercept $X = x + y \\frac{dy}{dx}$.\nGiven distance from origin is $2x$, so $|x + y \\frac{dy}{dx}| = 2x \\implies y \\frac{dy}{dx} = x$ or $-3x$. Solving gives an ellipse.",
+      "explanation": "The equation of normal at $(x, y)$ is $Y - y = -\\frac{dx}{dy}(X - x)$.\nPutting $Y = 0$, we get the $x$-intercept $X = x + y \\frac{dy}{dx}$.\nGiven distance from origin is $2x$, so $x + y \\frac{dy}{dx}| = 2x \\implies y \\frac{dy}{dx} = x$ or $-3x$. Solving gives an ellipse.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -3533,7 +3533,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "If $\\hat{u}$ and $\\hat{v}$ are unit vectors and $\\theta$ is the acute angle between them, then $|2\\hat{u} \\times 3\\hat{v}|$ is a unit vector for",
+      "question": "If $\\hat{u}$ and $\\hat{v}$ are unit vectors and $\\theta$ is the acute angle between them, then $2\\hat{u} \\times 3\\hat{v}|$ is a unit vector for",
       "explanation": "We are given $|2\\hat{u} \\times 3\\hat{v}| = 6|\\hat{u} \\times \\hat{v}| = 6|\\hat{u}||\\hat{v}|\\sin\\theta = 6\\sin\\theta$. For this to be a unit vector, $6\\sin\\theta = 1 \\implies \\sin\\theta = \\frac{1}{6}$. Since $\\theta$ is an acute angle ($0 < \\theta < \\pi/2$), there is exactly one value of $\\theta$ for which $\\sin\\theta = \\frac{1}{6}$.",
       "officialKeyVerified": true,
       "source": "PYQ",

@@ -84,7 +84,7 @@
       "topicName": "Kinematics",
       "difficulty": "easy",
       "question": "A train starting from rest first accelerates uniformly up to a speed of $80\\text{ km/h}$ for time $t$, then it moves with a constant speed for time $3t$. The average speed of the train for this duration of journey will be (in $\\text{km/h}$) :",
-      "explanation": "Let the final velocity be $v = 80\\text{ km/h}$.\\nDistance covered during acceleration ($s_1$):\n$s_1 = \\frac{0 + v}{2} \\cdot t = \\frac{80}{2} t = 40t$.\\nDistance covered with constant speed ($s_2$):\n$s_2 = v \\cdot (3t) = 80 \\cdot 3t = 240t$.\\nTotal distance $s = s_1 + s_2 = 40t + 240t = 280t$.\\nTotal time $t_{\\text{total}} = t + 3t = 4t$.\\nAverage speed = $\\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{280t}{4t} = 70\\text{ km/h}$.",
+      "explanation": "Let the final velocity be $v = 80\\text{ km/h}$.\\nDistance covered during acceleration ($s_1$):\n$s_1 = \\frac{0 + v}{2} \\cdot t = \\frac{80}{2} t = 40t$.\\nDistance covered with constant speed ($s_2$):\n$s_2 = v \\cdot (3t) = 80 \\cdot 3t = 240t$.\nTotal distance $s = s_1 + s_2 = 40t + 240t = 280t$.\nTotal time $t_{\\text{total}} = t + 3t = 4t$.\\nAverage speed = $\\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{280t}{4t} = 70\\text{ km/h}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -146,7 +146,7 @@
       "topicName": "Work, Energy and Power",
       "difficulty": "easy",
       "question": "A bullet of mass $50\\text{ g}$ is fired with a speed $100\\text{ m/s}$ on a plywood and emerges with $40\\text{ m/s}$. The percentage loss of kinetic energy is :",
-      "explanation": "Initial kinetic energy $K_i = \\frac{1}{2} m v_i^2 = \\frac{1}{2} m (100)^2 = 5000 m$.\\nFinal kinetic energy $K_f = \\frac{1}{2} m v_f^2 = \\frac{1}{2} m (40)^2 = 800 m$.\\nLoss in kinetic energy $\\Delta K = K_i - K_f = 5000 m - 800 m = 4200 m$.\\nPercentage loss = $\\frac{\\Delta K}{K_i} \\times 100\\% = \\frac{4200 m}{5000 m} \\times 100\\% = 84\\%$.",
+      "explanation": "Initial kinetic energy $K_i = \\frac{1}{2} m v_i^2 = \\frac{1}{2} m (100)^2 = 5000 m$.\nFinal kinetic energy $K_f = \\frac{1}{2} m v_f^2 = \\frac{1}{2} m (40)^2 = 800 m$.\\nLoss in kinetic energy $\\Delta K = K_i - K_f = 5000 m - 800 m = 4200 m$.\\nPercentage loss = $\\frac{\\Delta K}{K_i} \\times 100\\% = \\frac{4200 m}{5000 m} \\times 100\\% = 84\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -764,7 +764,8 @@
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_apr_06_s1_q25.webp"
     },
     {
       "id": "JEE_2024_APR_06_S1_Q26",
@@ -812,7 +813,7 @@
       "topicName": "Magnetic Effects of Current and Magnetism",
       "difficulty": "medium",
       "question": "A circular coil having 200 turns, $2.5 \\times 10^{-4}\\text{ m}^2$ area and carrying $100\\mu\\text{A}$ current is placed in a uniform magnetic field of $1\\text{T}$. Initially the magnetic dipole moment $(\\vec{M})$ was directed along $\\vec{B}$. Amount of work, required to rotate the coil through $90^{\\circ}$ from its initial orientation such that $\\vec{M}$ becomes perpendicular to $\\vec{B}$, is ______ $\\mu\\text{J}$.",
-      "explanation": "Magnetic dipole moment $M = N I A = 200 \\times 100 \\times 10^{-6}\\text{ A} \\times 2.5 \\times 10^{-4}\\text{ m}^2 = 5 \\times 10^{-6}\\text{ A m}^2 = 5\\text{ \\mu A m}^2$.\nWork done in rotating the dipole from $\\theta_1 = 0^{\\circ}$ to $\\theta_2 = 90^{\\circ}$ in a uniform magnetic field is:\n$W = -MB(\\cos 90^{\\circ} - \\cos 0^{\\circ}) = MB = (5\\text{ \\mu A m}^2)(1\\text{ T}) = 5\\text{ \\mu J}$.",
+      "explanation": "Magnetic dipole moment $M = N I A = 200 \\times 100 \\times 10^{-6}\\text{ A} \\times 2.5 \\times 10^{-4}\\text{ m}^2 = 5 \\times 10^{-6}\\text{ A m}^2 = 5\\mu\\text{ A m}^2$.\nWork done in rotating the dipole from $\\theta_1 = 0^{\\circ}$ to $\\theta_2 = 90^{\\circ}$ in a uniform magnetic field is:\n$W = -MB(\\cos 90^{\\circ} - \\cos 0^{\\circ}) = MB = (5\\mu\\text{ A m}^2)(1\\text{ T}) = 5\\mu\\text{ J}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2085,8 +2086,8 @@
       "options": [
         "1.8",
         "1.94",
-        "\\sqrt{3.96}",
-        "\\sqrt{3.86}"
+        "$\\sqrt{3.96}$",
+        "$\\sqrt{3.86}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,

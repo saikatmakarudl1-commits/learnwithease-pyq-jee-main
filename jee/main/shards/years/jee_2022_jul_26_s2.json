@@ -646,7 +646,7 @@
       "topicName": "Vectors",
       "difficulty": "easy",
       "question": "If $\\vec{A} = 2\\hat{i} + 3\\hat{j} - \\hat{k}\\text{ m}$ and $\\vec{B} = \\hat{i} + 2\\hat{j} + 2\\hat{k}\\text{ m}$. The magnitude of component of vector $\\vec{A}$ along vector $\\vec{B}$ will be _____ $\\text{m}$.",
-      "explanation": "Component of $\\vec{A}$ along $\\vec{B}$ is given by:\n$$\\text{Component} = \\frac{\\vec{A} \\cdot \\vec{B}}{|\\vec{B}|}$|\n$$\\vec{A} \\cdot \\vec{B} = (2)(1) + (3)(2) + (-1)(2) = 2 + 6 - 2 = 6$$\n$$|\\vec{B}| = \\sqrt{1^2 + 2^2 + 2^2} = \\sqrt{1 + 4 + 4} = \\sqrt{9} = 3$$\n$$\\text{Component} = \\frac{6}{3} = 2\\text{ m}$$.",
+      "explanation": "Component of $\\vec{A}$ along $\\vec{B}$ is given by:\n$$\\text{Component} = \\frac{\\vec{A} \\cdot \\vec{B}}{|\\vec{B}|}$$\n$$\\vec{A} \\cdot \\vec{B} = (2)(1) + (3)(2) + (-1)(2) = 2 + 6 - 2 = 6$$\n$$|\\vec{B}| = \\sqrt{1^2 + 2^2 + 2^2} = \\sqrt{1 + 4 + 4} = \\sqrt{9} = 3$$\n$$\\text{Component} = \\frac{6}{3} = 2\\text{ m}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -702,7 +702,7 @@
       "topicName": "Properties of Matter",
       "difficulty": "medium",
       "question": "A uniform heavy rod of mass $20\\text{ kg}$, cross sectional area $0.4\\text{ m}^2$ and length $20\\text{ m}$ is hanging from a fixed support. Neglecting the lateral contraction, the elongation in the rod due to its own weight is $x \\times 10^{-9}\\text{ m}$. The value of $x$ is _____ . (Given: Young's modulus $Y = 2 \\times 10^{11}\\text{ N m}^{-2}$ and $g = 10\\text{ m s}^{-2}$)",
-      "explanation": "The elongation $\\Delta L$ in a hanging rod of length $L$, mass $M$, and cross-sectional area $A$ due to its own weight is given by:\n$$\\Delta L = \\frac{MgL}{2AY}$|\nGiven:\n$M = 20\\text{ kg}$\n$g = 10\\text{ m/s}^2$\n$L = 20\\text{ m}$\n$A = 0.4\\text{ m}^2$\n$Y = 2 \\times 10^{11}\\text{ N/m}^2$\n$$\\Delta L = \\frac{20 \\times 10 \\times 20}{2 \\times 0.4 \\times 2 \\times 10^{11}} = \\frac{4000}{1.6 \\times 10^{11}} = 2500 \\times 10^{-11} = 25 \\times 10^{-9}\\text{ m}$|\nThus, $x = 25$.",
+      "explanation": "The elongation $\\Delta L$ in a hanging rod of length $L$, mass $M$, and cross-sectional area $A$ due to its own weight is given by:\n$$\\Delta L = \\frac{MgL}{2AY}$$\nGiven:\n$M = 20\\text{ kg}$\n$g = 10\\text{ m/s}^2$\n$L = 20\\text{ m}$\n$A = 0.4\\text{ m}^2$\n$Y = 2 \\times 10^{11}\\text{ N/m}^2$\n$$\\Delta L = \\frac{20 \\times 10 \\times 20}{2 \\times 0.4 \\times 2 \\times 10^{11}} = \\frac{4000}{1.6 \\times 10^{11}} = 2500 \\times 10^{-11} = 25 \\times 10^{-9}\\text{ m}$$\nThus, $x = 25$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -730,7 +730,7 @@
       "topicName": "Oscillations",
       "difficulty": "medium",
       "question": "As per given figures, two springs of spring constants $K$ and $2K$ are connected to mass $m$. If the period of oscillation in figure (a) is $3\\text{ s}$, then the period of oscillation in figure (b) will be $\\sqrt{x}\\text{ s}$. The value of $x$ is _____ .",
-      "explanation": "In figure (a), the two springs are in series. The equivalent spring constant $k_1$ is:\n$$\\frac{1}{k_1} = \\frac{1}{K} + \\frac{1}{2K} = \\frac{3}{2K} \\implies k_1 = \\frac{2K}{3}$|\nThe time period $T_1 = 2\\pi \\sqrt{\\frac{m}{k_1}} = 3\\text{ s}$.\nIn figure (b), the two springs are in parallel. The equivalent spring constant $k_2$ is:\n$$k_2 = K + 2K = 3K$$\nThe time period $T_2 = 2\\pi \\sqrt{\\frac{m}{k_2}}$.\nTaking the ratio:\n$$\\frac{T_2}{T_1} = \\sqrt{\\frac{k_1}{k_2}} = \\sqrt{\\frac{2K/3}{3K}} = \\sqrt{\\frac{2}{9}} = \\frac{\\sqrt{2}}{3}$|\nGiven $T_1 = 3\\text{ s}$:\n$$T_2 = 3 \\times \\frac{\\sqrt{2}}{3} = \\sqrt{2}\\text{ s}$|\nThus, $\\sqrt{x} = \\sqrt{2} \\implies x = 2$.",
+      "explanation": "In figure (a), the two springs are in series. The equivalent spring constant $k_1$ is:\n$$\\frac{1}{k_1} = \\frac{1}{K} + \\frac{1}{2K} = \\frac{3}{2K} \\implies k_1 = \\frac{2K}{3}$$\nThe time period $T_1 = 2\\pi \\sqrt{\\frac{m}{k_1}} = 3\\text{ s}$.\nIn figure (b), the two springs are in parallel. The equivalent spring constant $k_2$ is:\n$$k_2 = K + 2K = 3K$$\nThe time period $T_2 = 2\\pi \\sqrt{\\frac{m}{k_2}}$.\nTaking the ratio:\n$$\\frac{T_2}{T_1} = \\sqrt{\\frac{k_1}{k_2}} = \\sqrt{\\frac{2K/3}{3K}} = \\sqrt{\\frac{2}{9}} = \\frac{\\sqrt{2}}{3}$$\nGiven $T_1 = 3\\text{ s}$:\n$$T_2 = 3 \\times \\frac{\\sqrt{2}}{3} = \\sqrt{2}\\text{ s}$$\nThus, $\\sqrt{x} = \\sqrt{2} \\implies x = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2022_jul_26_s2_q24.webp",
@@ -759,7 +759,7 @@
       "topicName": "Electrostatics",
       "difficulty": "medium",
       "question": "Three point charges of magnitude $5\\text{ }\\mu\\text{C}$, $0.16\\text{ }\\mu\\text{C}$ and $0.3\\text{ }\\mu\\text{C}$ are located at the vertices $A$, $B$, $C$ of a right angled triangle whose sides are $AB = 3\\text{ cm}$, $BC = 3\\sqrt{2}\\text{ cm}$ and $CA = 3\\text{ cm}$ and point $A$ is the right angle corner. Charge at point $A$ experiences _____ $\\text{N}$ of electrostatic force due to the other two charges.",
-      "explanation": "Let $q_A = 5\\text{ }\\mu\\text{C}$ at $A(0,0)$ (right angle vertex).\n$q_B = 0.16\\text{ }\\mu\\text{C}$ at $B$ (say along $x$-axis at $3\\text{ cm}$).\n$q_C = 0.3\\text{ }\\mu\\text{C}$ at $C$ (along $y$-axis at $3\\text{ cm}$, since $AB = 3$, $CA = 3$ and $BC = \\sqrt{3^2+3^2} = 3\\sqrt{2}$).\nForce on $q_A$ due to $q_B$ (along $x$-axis):\n$$F_B = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q_A q_B}{r_{AB}^2} = \\frac{9 \\times 10^9 \\times 5 \\times 10^{-6} \\times 0.16 \\times 10^{-6}}{(3 \\times 10^{-2})^2} = \\frac{7.2 \\times 10^{-3}}{9 \\times 10^{-4}} = 8\\text{ N}$|\nForce on $q_A$ due to $q_C$ (along $y$-axis):\n$$F_C = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q_A q_C}{r_{AC}^2} = \\frac{9 \\times 10^9 \\times 5 \\times 10^{-6} \\times 0.3 \\times 10^{-6}}{(3 \\times 10^{-2})^2} = \\frac{13.5 \\times 10^{-3}}{9 \\times 10^{-4}} = 15\\text{ N}$|\nNet force $= \\sqrt{F_B^2 + F_C^2} = \\sqrt{8^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17\\text{ N}$.",
+      "explanation": "Let $q_A = 5\\text{ }\\mu\\text{C}$ at $A(0,0)$ (right angle vertex).\n$q_B = 0.16\\text{ }\\mu\\text{C}$ at $B$ (say along $x$-axis at $3\\text{ cm}$).\n$q_C = 0.3\\text{ }\\mu\\text{C}$ at $C$ (along $y$-axis at $3\\text{ cm}$, since $AB = 3$, $CA = 3$ and $BC = \\sqrt{3^2+3^2} = 3\\sqrt{2}$).\nForce on $q_A$ due to $q_B$ (along $x$-axis):\n$$F_B = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q_A q_B}{r_{AB}^2} = \\frac{9 \\times 10^9 \\times 5 \\times 10^{-6} \\times 0.16 \\times 10^{-6}}{(3 \\times 10^{-2})^2} = \\frac{7.2 \\times 10^{-3}}{9 \\times 10^{-4}} = 8\\text{ N}$$\nForce on $q_A$ due to $q_C$ (along $y$-axis):\n$$F_C = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q_A q_C}{r_{AC}^2} = \\frac{9 \\times 10^9 \\times 5 \\times 10^{-6} \\times 0.3 \\times 10^{-6}}{(3 \\times 10^{-2})^2} = \\frac{13.5 \\times 10^{-3}}{9 \\times 10^{-4}} = 15\\text{ N}$$\nNet force $= \\sqrt{F_B^2 + F_C^2} = \\sqrt{8^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17\\text{ N}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -787,7 +787,7 @@
       "topicName": "Current Electricity",
       "difficulty": "medium",
       "question": "A potentiometer wire of length $300\\text{ cm}$ is connected in series with a resistance $780\\text{ }\\Omega$ and a standard cell of emf $4\\text{ V}$. A constant current flows through potentiometer wire. The length of the null point for cell of emf $20\\text{ mV}$ is found to be $60\\text{ cm}$. The resistance of the potentiometer wire is _____ $\\Omega$.",
-      "explanation": "Potential gradient $x = \\frac{E_{\\text{cell}}}{l} = \\frac{20 \\times 10^{-3}\\text{ V}}{60\\text{ cm}} = \\frac{1}{3000}\\text{ V/cm}$.\nTotal potential drop across the potentiometer wire of length $L = 300\\text{ cm}$ is:\n$$V = x \\times L = \\frac{1}{3000} \\times 300 = 0.1\\text{ V}$|\nLet $R_p$ be the resistance of the potentiometer wire. The current in the circuit is:\n$$I = \\frac{4}{780 + R_p}$|\nThe voltage drop across the wire is also given by $V = I R_p$:\n$$0.1 = \\left(\\frac{4}{780 + R_p}\\right) R_p$$\n$$0.1(780 + R_p) = 4 R_p \\implies 78 + 0.1 R_p = 4 R_p \\implies 3.9 R_p = 78 \\implies R_p = 20\\text{ }\\Omega$$.",
+      "explanation": "Potential gradient $x = \\frac{E_{\\text{cell}}}{l} = \\frac{20 \\times 10^{-3}\\text{ V}}{60\\text{ cm}} = \\frac{1}{3000}\\text{ V/cm}$.\nTotal potential drop across the potentiometer wire of length $L = 300\\text{ cm}$ is:\n$$V = x \\times L = \\frac{1}{3000} \\times 300 = 0.1\\text{ V}$$\nLet $R_p$ be the resistance of the potentiometer wire. The current in the circuit is:\n$$I = \\frac{4}{780 + R_p}$$\nThe voltage drop across the wire is also given by $V = I R_p$:\n$$0.1 = \\left(\\frac{4}{780 + R_p}\\right) R_p$$\n$$0.1(780 + R_p) = 4 R_p \\implies 78 + 0.1 R_p = 4 R_p \\implies 3.9 R_p = 78 \\implies R_p = 20\\text{ }\\Omega$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -816,7 +816,7 @@
       "topicName": "Electromagnetic Induction",
       "difficulty": "medium",
       "question": "In a coil of resistance $8\\text{ }\\Omega$, the magnetic flux due to an external magnetic field varies with time as $\\phi = \\frac{2}{3}9 - t^2$ (Note: $\\phi = \\frac{2}{3}9 - t^2$ or $\\frac{2}{3}t^3 - t^2$ depending on standard text, let's use standard formula). The value of total heat produced in the coil, till the flux becomes zero, will be _____ $\\text{J}$.",
-      "explanation": "Given $\\phi = \\frac{2}{3}t^3 - t^2$ (standard transcription for this JEE question). When flux becomes zero:\n$$\\frac{2}{3}t^3 - t^2 = 0 \\implies t^2\\left(\\frac{2}{3}t - 1\\right) = 0 \\implies t = \\frac{3}{2}\\text{ s}$|\nInduced emf $e = -\\frac{d\\phi}{dt} = -\\left(2t^2 - 2t\\right) = 2t - 2t^2$.\nHeat produced $H = \\int_0^{t} \\frac{e^2}{R} dt = \\int_0^{3/2} \\frac{(2t - 2t^2)^2}{8} dt = \\frac{4}{8} \\int_0^{3/2} t^2(1 - t)^2 dt = \\frac{1}{2} \\int_0^{3/2} (t^2 - 2t^3 + t^4) dt$\n$$= \\frac{1}{2} \\left[ \\frac{t^3}{3} - \\frac{t^4}{2} + \\frac{t^5}{5} \\right]_0^{3/2} = 2\\text{ J}$$.",
+      "explanation": "Given $\\phi = \\frac{2}{3}t^3 - t^2$ (standard transcription for this JEE question). When flux becomes zero:\n$$\\frac{2}{3}t^3 - t^2 = 0 \\implies t^2\\left(\\frac{2}{3}t - 1\\right) = 0 \\implies t = \\frac{3}{2}\\text{ s}$$\nInduced emf $e = -\\frac{d\\phi}{dt} = -\\left(2t^2 - 2t\\right) = 2t - 2t^2$.\nHeat produced $H = \\int_0^{t} \\frac{e^2}{R} dt = \\int_0^{3/2} \\frac{(2t - 2t^2)^2}{8} dt = \\frac{4}{8} \\int_0^{3/2} t^2(1 - t)^2 dt = \\frac{1}{2} \\int_0^{3/2} (t^2 - 2t^3 + t^4) dt$\n$$= \\frac{1}{2} \\left[ \\frac{t^3}{3} - \\frac{t^4}{2} + \\frac{t^5}{5} \\right]_0^{3/2} = 2\\text{ J}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1865,8 +1865,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z = x + iy$ satisfies $|z - 2| = 0$ and $|z - i| - |z + 5i| = 0$, then",
-      "explanation": "$|z-2|=0 \\Rightarrow z=2 \\Rightarrow x=2, y=0$. The second condition $|z-i| = |z+5i|$ represents the perpendicular bisector of $(0,1)$ and $(0,-5)$, which is $y = -2$. Substituting $x=2, y=-2$ into options: $2 + 2(-2) + 4 = 2 - 4 + 4 = 2 \\neq 0$. Re-reading: $|z-2|=0$ is likely a typo for $|z-2|=k$. If $z=2+iy$, then $|2+i(y-1)| = |2+i(y+5)| \\Rightarrow 4 + (y-1)^2 = 4 + (y+5)^2 \\Rightarrow y^2-2y+1 = y^2+10y+25 \\Rightarrow 12y = -24 \\Rightarrow y = -2$. So $z = x - 2i$.",
+      "question": "If $z = x + iy$ satisfies $z - 2| = 0$ and $z - i| - |z + 5i| = 0$, then",
+      "explanation": "$|z-2|=0 \\Rightarrow z=2 \\Rightarrow x=2, y=0$. The second condition $z-i| = |z+5i|$ represents the perpendicular bisector of $(0,1)$ and $(0,-5)$, which is $y = -2$. Substituting $x=2, y=-2$ into options: $2 + 2(-2) + 4 = 2 - 4 + 4 = 2 \\neq 0$. Re-reading: $z-2|=0$ is likely a typo for $z-2|=k$. If $z=2+iy$, then $2+i(y-1)| = |2+i(y+5)| \\Rightarrow 4 + (y-1)^2 = 4 + (y+5)^2 \\Rightarrow y^2-2y+1 = y^2+10y+25 \\Rightarrow 12y = -24 \\Rightarrow y = -2$. So $z = x - 2i$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2301,7 +2301,7 @@
       "topicName": "Definite Integration",
       "difficulty": "medium",
       "question": "$\\int_0^{20\\pi} |\\sin x + \\cos x|^2 dx$ is equal to:",
-      "explanation": "Expand $|\\sin x + \\cos x|^2 = \\sin^2 x + \\cos^2 x + 2\\sin x \\cos x = 1 + \\sin 2x$. The integral becomes $\\int_0^{20\\pi} (1 + \\sin 2x) dx = [x - \\frac{\\cos 2x}{2}]_0^{20\\pi} = 20\\pi - 0 = 20\\pi$. Wait, the absolute value is inside the square, so it is just $\\int_0^{20\\pi} (1 + \\sin 2x) dx = 20\\pi$. Re-evaluating: the expression is $|\\sin x + \\cos x|^2 = (\\sin x + \\cos x)^2 = 1 + \\sin 2x$. The integral is $20\\pi$. Given the options, check if the question implies $|\\sin x| + |\\cos x|$ or similar. Based on standard interpretation, the result is $20\\pi$.",
+      "explanation": "Expand $|\\sin x + \\cos x|^2 = \\sin^2 x + \\cos^2 x + 2\\sin x \\cos x = 1 + \\sin 2x$. The integral becomes $\\int_0^{20\\pi} (1 + \\sin 2x) dx = [x - \\frac{\\cos 2x}{2}]_0^{20\\pi} = 20\\pi - 0 = 20\\pi$. Wait, the absolute value is inside the square, so it is just $\\int_0^{20\\pi} (1 + \\sin 2x) dx = 20\\pi$. Re-evaluating: the expression is $\\sin x + \\cos x|^2 = (\\sin x + \\cos x)^2 = 1 + \\sin 2x$. The integral is $20\\pi$. Given the options, check if the question implies $\\sin x| + |\\cos x|$ or similar. Based on standard interpretation, the result is $20\\pi$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

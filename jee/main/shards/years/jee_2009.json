@@ -21,12 +21,12 @@
       "topicName": "Kinematics",
       "difficulty": "easy",
       "question": "A particle has an initial velocity $\\vec{u} = 3\\hat{i} + 4\\hat{j}$ and an acceleration of $\\vec{a} = 0.4\\hat{i} + 0.3\\hat{j}$. Its speed after 10 s is",
-      "explanation": "Using the equation of motion $\\vec{v} = \\vec{u} + \\vec{a}t$, we have $\\vec{v} = (3\\hat{i} + 4\\hat{j}) + (0.4\\hat{i} + 0.3\\hat{j}) \\times 10 = (3+4)\\hat{i} + (4+3)\\hat{j} = 7\\hat{i} + 7\\hat{j}$. The speed is the magnitude of velocity: $|\\vec{v}| = \\sqrt{7^2 + 7^2} = \\sqrt{49+49} = \\sqrt{98} = 7\\sqrt{2}$ units.",
+      "explanation": "Using the equation of motion $\\vec{v} = \\vec{u} + \\vec{a}t$, we have $\\vec{v} = (3\\hat{i} + 4\\hat{j}) + (0.4\\hat{i} + 0.3\\hat{j}) \\times 10 = (3+4)\\hat{i} + (4+3)\\hat{j} = 7\\hat{i} + 7\\hat{j}$. The speed is the magnitude of velocity: $\\vec{v}| = \\sqrt{7^2 + 7^2} = \\sqrt{49+49} = \\sqrt{98} = 7\\sqrt{2}$ units.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "10 units",
-        "7\\sqrt{2} units",
+        "$7\\sqrt{2} units$",
         "7 units",
         "8.5 units"
       ],
@@ -675,7 +675,7 @@
       "topicName": "Geometrical Optics",
       "difficulty": "medium",
       "question": "In an optics experiment, with the position of the object fixed, a student varies the position of a convex lens and for each position, the screen is adjusted to get a clear image of the object. A graph between the object distance $u$ and the image distance $v$, from the lens, is plotted using the same scale for the two axes. A straight line passing through the origin and making an angle of $45^\\circ$ with the x-axis meets the experimental curve at $P$. The coordinates of $P$ will be",
-      "explanation": "For a convex lens, the lens formula is given by $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$. For a real image formed by a convex lens, using sign conventions, $v$ is positive and $u$ is negative, so let $u = -x$ and $v = y$. Then $\\frac{1}{y} + \\frac{1}{x} = \\frac{1}{f}$. The line passing through the origin making $45^\\circ$ has equation $y = x$ (or magnitude-wise $|u| = |v|$). For a convex lens, the minimum distance between an object and its real image is $4f$, which occurs when $u = -2f$ and $v = 2f$. Thus, at point $P$ where the line $v = |u|$ intersects the curve, $|u| = v = 2f$. Therefore, the coordinates are $(2f, 2f)$.",
+      "explanation": "For a convex lens, the lens formula is given by $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$. For a real image formed by a convex lens, using sign conventions, $v$ is positive and $u$ is negative, so let $u = -x$ and $v = y$. Then $\\frac{1}{y} + \\frac{1}{x} = \\frac{1}{f}$. The line passing through the origin making $45^\\circ$ has equation $y = x$ (or magnitude-wise $u| = |v|$). For a convex lens, the minimum distance between an object and its real image is $4f$, which occurs when $u = -2f$ and $v = 2f$. Thus, at point $P$ where the line $v = |u|$ intersects the curve, $u| = v = 2f$. Therefore, the coordinates are $(2f, 2f)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1919,15 +1919,15 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $|z - \\frac{4}{z}| = 2$, then the maximum value of $|z|$ is equal to",
-      "explanation": "We know $|z| = |z - \\frac{4}{z} + \\frac{4}{z}| \\le |z - \\frac{4}{z}| + \\frac{4}{|z|} = 2 + \\frac{4}{|z|}$. Let $|z| = r$. Then $r \\le 2 + \\frac{4}{r} \\implies r^2 - 2r - 4 \\le 0$. Solving the inequality, $r \\in [1-\\sqrt{5}, 1+\\sqrt{5}]$. Since $|z|$ cannot be negative, max $|z| = \\sqrt{5}+1$.",
+      "question": "If $|z - \\frac{4}{z}| = 2$, then the maximum value of $z|$ is equal to",
+      "explanation": "We know $|z| = |z - \\frac{4}{z} + \\frac{4}{z}| \\le |z - \\frac{4}{z}| + \\frac{4}{|z|} = 2 + \\frac{4}{|z|}$. Let $z| = r$. Then $r \\le 2 + \\frac{4}{r} \\implies r^2 - 2r - 4 \\le 0$. Solving the inequality, $r \\in [1-\\sqrt{5}, 1+\\sqrt{5}]$. Since $z|$ cannot be negative, max $z| = \\sqrt{5}+1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{3} + 1",
-        "\\sqrt{5} + 1",
+        "$\\sqrt{3} + 1$",
+        "$\\sqrt{5} + 1$",
         "2",
-        "2 + \\sqrt{2}"
+        "$2 + \\sqrt{2}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2079,9 +2079,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "(-\\frac{5}{4}, 0)",
-        "(-\\frac{5}{3}, 0)",
-        "(-\\frac{3}{4}, 0)",
+        "$(-\\frac{5}{4}, 0)$",
+        "$(-\\frac{5}{3}, 0)$",
+        "$(-\\frac{3}{4}, 0)$",
         "(-2, 0)"
       ],
       "correctIndex": 1,
@@ -2292,8 +2292,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "easy",
-      "question": "Let $A$ be a $2 \\times 2$ matrix. Statement-1 : $\\text{adj}(\\text{adj } A) = A$. Statement-2 : $|\\text{adj } A| = |A|$.",
-      "explanation": "For a $n \\times n$ matrix, $\\text{adj}(\\text{adj } A) = |A|^{n-2} A$. For $n=2$, $\\text{adj}(\\text{adj } A) = |A|^0 A = A$. Statement-1 is true. $|\\text{adj } A| = |A|^{n-1}$. For $n=2$, $|\\text{adj } A| = |A|^{2-1} = |A|$. Statement-2 is true. However, Statement-2 is a property of the determinant of the adjoint, not the direct cause of the identity in Statement-1.",
+      "question": "Let $A$ be a $2 \\times 2$ matrix. Statement-1 : $\\text{adj}(\\text{adj } A) = A$. Statement-2 : $\\text{adj } A| = |A|$.",
+      "explanation": "For a $n \\times n$ matrix, $\\text{adj}(\\text{adj } A) = |A|^{n-2} A$. For $n=2$, $\\text{adj}(\\text{adj } A) = |A|^0 A = A$. Statement-1 is true. $\\text{adj } A| = |A|^{n-1}$. For $n=2$, $\\text{adj } A| = |A|^{2-1} = |A|$. Statement-2 is true. However, Statement-2 is a property of the determinant of the adjoint, not the direct cause of the identity in Statement-1.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2541,7 +2541,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
       "question": "The shortest distance between the line $y - x = 1$ and the curve $x = y^2$ is",
-      "explanation": "The tangent to $x=y^2$ parallel to $y=x+1$ has slope 1. $dx/dy = 2y = 1 \\implies y=1/2, x=1/4$. The distance from $(1/4, 1/2)$ to $x-y+1=0$ is $|1/4 - 1/2 + 1| / \\sqrt{1^2 + (-1)^2} = (3/4) / \\sqrt{2} = 3/(4\\sqrt{2}) = 3\\sqrt{2}/8$.",
+      "explanation": "The tangent to $x=y^2$ parallel to $y=x+1$ has slope 1. $dx/dy = 2y = 1 \\implies y=1/2, x=1/4$. The distance from $(1/4, 1/2)$ to $x-y+1=0$ is $1/4 - 1/2 + 1| / \\sqrt{1^2 + (-1)^2} = (3/4) / \\sqrt{2} = 3/(4\\sqrt{2}) = 3\\sqrt{2}/8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2727,7 +2727,7 @@
       "topicName": "Vectors",
       "difficulty": "easy",
       "question": "The projections of a vector on the three coordinate axis are $6, -3, 2$ respectively. The direction cosines of the vector are",
-      "explanation": "The projections are the components of the vector $\\vec{r} = 6\\hat{i} - 3\\hat{j} + 2\\hat{k}$. The magnitude is $|\\vec{r}| = \\sqrt{6^2 + (-3)^2 + 2^2} = \\sqrt{36 + 9 + 4} = \\sqrt{49} = 7$. The direction cosines are $(6/7, -3/7, 2/7)$.",
+      "explanation": "The projections are the components of the vector $\\vec{r} = 6\\hat{i} - 3\\hat{j} + 2\\hat{k}$. The magnitude is $\\vec{r}| = \\sqrt{6^2 + (-3)^2 + 2^2} = \\sqrt{36 + 9 + 4} = \\sqrt{49} = 7$. The direction cosines are $(6/7, -3/7, 2/7)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

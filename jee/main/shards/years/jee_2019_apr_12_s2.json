@@ -157,7 +157,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_12_s2_q05.webp"
     },
     {
       "id": "JEE_2019_APR_12_S2_Q06",
@@ -181,14 +182,15 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "$2g/r$",
+        "$\\frac{\\sqrt{3}g}{2r}$",
+        "$2g/(r\\sqrt{3})$",
+        "$(g\\sqrt{3})/r$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_12_s2_q06.webp"
     },
     {
       "id": "JEE_2019_APR_12_S2_Q07",
@@ -523,14 +525,15 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "$9.6\\text{ \\mu C}$",
-        "$5.4\\text{ \\mu C}$",
-        "$24\\text{ \\mu C}$",
-        "$13.4\\text{ \\mu C}$"
+        "$9.6\\mu\\text{ C}$",
+        "$5.4\\mu\\text{ C}$",
+        "$24\\mu\\text{ C}$",
+        "$13.4\\mu\\text{ C}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_12_s2_q17.webp"
     },
     {
       "id": "JEE_2019_APR_12_S2_Q18",
@@ -654,7 +657,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_12_s2_q21.webp"
     },
     {
       "id": "JEE_2019_APR_12_S2_Q22",
@@ -2171,7 +2175,7 @@
       "topicName": "Circles",
       "difficulty": "medium",
       "question": "A circle touching the $x$-axis at $(3, 0)$ and making an intercept of length $8$ on the $y$-axis passes through the point:",
-      "explanation": "Circle touches $x$-axis at $(3, 0)$, so center is $(3, r)$ and radius is $|r|$. Equation: $(x-3)^2 + (y-r)^2 = r^2$. Intercept on $y$-axis is $2\\sqrt{g^2-c}$ or $2\\sqrt{r^2 - (3^2+r^2-r^2)} = 8 \\Rightarrow 2\\sqrt{r^2-9} = 8 \\Rightarrow r^2-9 = 16 \\Rightarrow r^2=25 \\Rightarrow r=\\pm 5$. Center $(3, 5)$ or $(3, -5)$. Equation $(x-3)^2 + (y-5)^2 = 25$. Check points: $(3, 10) \\Rightarrow (3-3)^2 + (10-5)^2 = 25$. Correct.",
+      "explanation": "Circle touches $x$-axis at $(3, 0)$, so center is $(3, r)$ and radius is $r|$. Equation: $(x-3)^2 + (y-r)^2 = r^2$. Intercept on $y$-axis is $2\\sqrt{g^2-c}$ or $2\\sqrt{r^2 - (3^2+r^2-r^2)} = 8 \\Rightarrow 2\\sqrt{r^2-9} = 8 \\Rightarrow r^2-9 = 16 \\Rightarrow r^2=25 \\Rightarrow r=\\pm 5$. Center $(3, 5)$ or $(3, -5)$. Equation $(x-3)^2 + (y-5)^2 = 25$. Check points: $(3, 10) \\Rightarrow (3-3)^2 + (10-5)^2 = 25$. Correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

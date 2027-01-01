@@ -249,7 +249,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_24_s1_q08.webp"
     },
     {
       "id": "JEE_2022_JUN_24_S1_Q09",
@@ -393,15 +394,15 @@
       "topicSlug": "current-electricity",
       "topicName": "Current Electricity",
       "difficulty": "medium",
-      "question": "Two identical cells each of emf $1.5 \\text{ V}$ are connected in parallel across a parallel combination of two resistors each of resistance $20 \\text{ \\Omega}$. A voltmeter connected in the circuit measures $1.2 \\text{ V}$. The internal resistance of each cell is :",
-      "explanation": "Equivalent emf $E_{eq} = 1.5 \\text{ V}$. Equivalent internal resistance $r_{eq} = r/2$. External resistance $R_{eq} = 20/2 = 10 \\text{ \\Omega}$. Terminal voltage $V = E_{eq} - I r_{eq} = E_{eq} - (V/R_{eq}) r_{eq}$. $1.2 = 1.5 - (1.2/10) \\times (r/2) \\Rightarrow 0.3 = 0.06 r \\Rightarrow r = 5 \\text{ \\Omega}$.",
+      "question": "Two identical cells each of emf $1.5 \\text{ V}$ are connected in parallel across a parallel combination of two resistors each of resistance $20 \\Omega$. A voltmeter connected in the circuit measures $1.2 \\text{ V}$. The internal resistance of each cell is :",
+      "explanation": "Equivalent emf $E_{eq} = 1.5 \\text{ V}$. Equivalent internal resistance $r_{eq} = r/2$. External resistance $R_{eq} = 20/2 = 10 \\Omega$. Terminal voltage $V = E_{eq} - I r_{eq} = E_{eq} - (V/R_{eq}) r_{eq}$. $1.2 = 1.5 - (1.2/10) \\times (r/2) \\Rightarrow 0.3 = 0.06 r \\Rightarrow r = 5 \\Omega$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "$2.5 \\text{ \\Omega}$",
-        "$4 \\text{ \\Omega}$",
-        "$5 \\text{ \\Omega}$",
-        "$10 \\text{ \\Omega}$"
+        "$2.5 \\Omega$",
+        "$4 \\Omega$",
+        "$5 \\Omega$",
+        "$10 \\Omega$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -793,7 +794,8 @@
         "max": 242.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_24_s1_q26.webp"
     },
     {
       "id": "JEE_2022_JUN_24_S1_Q27",
@@ -2359,8 +2361,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\hat{a}, \\hat{b}$ be unit vectors. If $\\vec{c}$ be a vector such that the angle between $\\hat{a}$ and $\\vec{c}$ is $\\frac{\\pi}{12}$, and $\\hat{b} = \\vec{c} + 2(\\vec{c} \\times \\hat{a})$, then $|6\\vec{c}|^2$ is equal to:",
-      "explanation": "Given $\\hat{b} = \\vec{c} + 2(\\vec{c} \\times \\hat{a})$. Squaring both sides: $1 = |\\vec{c}|^2 + 4|\\vec{c} \\times \\hat{a}|^2 + 4\\vec{c} \\cdot (\\vec{c} \\times \\hat{a})$. Since $\\vec{c} \\cdot (\\vec{c} \\times \\hat{a}) = 0$, $1 = |\\vec{c}|^2 + 4|\\vec{c}|^2 \\sin^2(\\pi/12)$. Using $\\sin^2(\\pi/12) = (1 - \\cos(\\pi/6))/2 = (1 - \\sqrt{3}/2)/2 = (2-\\sqrt{3})/4$. $1 = |\\vec{c}|^2 + 4|\\vec{c}|^2(2-\\sqrt{3})/4 = |\\vec{c}|^2(1 + 2 - \\sqrt{3}) = |\\vec{c}|^2(3-\\sqrt{3})$. $|\\vec{c}|^2 = 1/(3-\\sqrt{3}) = (3+\\sqrt{3})/6$. Then $|6\\vec{c}|^2 = 36|\\vec{c}|^2 = 36(3+\\sqrt{3})/6 = 6(3+\\sqrt{3})$.",
+      "question": "Let $\\hat{a}, \\hat{b}$ be unit vectors. If $\\vec{c}$ be a vector such that the angle between $\\hat{a}$ and $\\vec{c}$ is $\\frac{\\pi}{12}$, and $\\hat{b} = \\vec{c} + 2(\\vec{c} \\times \\hat{a})$, then $6\\vec{c}|^2$ is equal to:",
+      "explanation": "Given $\\hat{b} = \\vec{c} + 2(\\vec{c} \\times \\hat{a})$. Squaring both sides: $1 = |\\vec{c}|^2 + 4|\\vec{c} \\times \\hat{a}|^2 + 4\\vec{c} \\cdot (\\vec{c} \\times \\hat{a})$. Since $\\vec{c} \\cdot (\\vec{c} \\times \\hat{a}) = 0$, $1 = |\\vec{c}|^2 + 4|\\vec{c}|^2 \\sin^2(\\pi/12)$. Using $\\sin^2(\\pi/12) = (1 - \\cos(\\pi/6))/2 = (1 - \\sqrt{3}/2)/2 = (2-\\sqrt{3})/4$. $1 = |\\vec{c}|^2 + 4|\\vec{c}|^2(2-\\sqrt{3})/4 = |\\vec{c}|^2(1 + 2 - \\sqrt{3}) = |\\vec{c}|^2(3-\\sqrt{3})$. $\\vec{c}|^2 = 1/(3-\\sqrt{3}) = (3+\\sqrt{3})/6$. Then $6\\vec{c}|^2 = 36|\\vec{c}|^2 = 36(3+\\sqrt{3})/6 = 6(3+\\sqrt{3})$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

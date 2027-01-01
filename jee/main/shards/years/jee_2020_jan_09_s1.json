@@ -768,7 +768,8 @@
         "max": 12.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_jan_09_s1_q25.webp"
     },
     {
       "id": "JEE_2020_JAN_09_S1_Q26",
@@ -1132,7 +1133,7 @@
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
       "question": "For the following reactions\n$$\\text{A} \\xrightarrow{700 \\text{ K}} \\text{Product}$$\n$$\\text{A} \\xrightarrow[\\text{catalyst}]{500 \\text{ K}} \\text{Product}$$\nIt was found that the $E_a$ is decreased by $30 \\text{ kJ/mol}$ in the presence of catalyst. If the rate remains unchanged, the activation energy for catalysed reaction is (Assume pre-exponential factor is same)",
-      "explanation": "Since the rate remains unchanged at different temperatures with and without catalyst, we can equate the rate constants (or Arrhenius equations) assuming the pre-exponential factor $A$ is the same.\nLet $E_{a_1}$ be the activation energy without catalyst at $T_1 = 700\\text{ K}$, and $E_{a_2}$ be the activation energy with catalyst at $T_2 = 500\\text{ K}$.\nWe are given $E_{a_1} - E_{a_2} = 30 \\text{ kJ/mol}$, so $E_{a_1} = E_{a_2} + 30$.\nUsing Arrhenius equation for equal rates:\n$$\\frac{-E_{a_1}}{RT_1} = \\frac{-E_{a_2}}{RT_2}$$\n$$\\frac{E_{a_1}}{700} = \\frac{E_{a_2}}{500}$$\n$$\\frac{E_{a_2} + 30}{7} = \\frac{E_{a_2}}{5}$$\n$$5E_{a_2} + 150 = 7E_{a_2}$$\n$$2E_{a_2} = 150 \\implies E_{a_2} = 75 \\text{ kJ/mol}$.",
+      "explanation": "Since the rate remains unchanged at different temperatures with and without catalyst, we can equate the rate constants (or Arrhenius equations) assuming the pre-exponential factor $A$ is the same.\nLet $E_{a_1}$ be the activation energy without catalyst at $T_1 = 700\\text{ K}$, and $E_{a_2}$ be the activation energy with catalyst at $T_2 = 500\\text{ K}$.\nWe are given $E_{a_1} - E_{a_2} = 30 \\text{ kJ/mol}$, so $E_{a_1} = E_{a_2} + 30$.\nUsing Arrhenius equation for equal rates:\n$$\\frac{-E_{a_1}}{RT_1} = \\frac{-E_{a_2}}{RT_2}$$\n$$\\frac{E_{a_1}}{700} = \\frac{E_{a_2}}{500}$$\n$$\\frac{E_{a_2} + 30}{7} = \\frac{E_{a_2}}{5}$$\n$$5E_{a_2} + 150 = 7E_{a_2}$$\n$$2E_{a_2} = 150 \\implies E_{a_2} = 75 \\text{ kJ/mol}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1526,7 +1527,7 @@
       "topicName": "Biomolecules",
       "difficulty": "easy",
       "question": "The mass percentage of nitrogen in histamine is ________",
-      "explanation": "Chemical formula of histamine is $\\text{C}_5\\text{H}_9\\text{N}_3$. Molar mass = $(5 \\times 12) + (9 \\times 1) + (3 \\times 14) = 60 + 9 + 42 = 111\\text{ g/mol}$.\\nMass percentage of $\\text{N} = \\frac{3 \\times 14}{111} \\times 100 = \\frac{42}{111} \\times 100 = 37.84\\%$.",
+      "explanation": "Chemical formula of histamine is $\\text{C}_5\\text{H}_9\\text{N}_3$. Molar mass = $(5 \\times 12) + (9 \\times 1) + (3 \\times 14) = 60 + 9 + 42 = 111\\text{ g/mol}$.\nMass percentage of $\\text{N} = \\frac{3 \\times 14}{111} \\times 100 = \\frac{42}{111} \\times 100 = 37.84\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1584,8 +1585,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z$ be a complex number such that $\\left|\\frac{z-i}{z+2i}\\right| = 1$ and $|z| = \\frac{5}{2}$. Then, the value of $|z+3i|$ is",
-      "explanation": "From $\\left|\\frac{z-i}{z+2i}\\right| = 1$, we get $|z-i| = |z+2i| \\implies y = -\\frac{1}{2}$.\nGiven $|z| = \\frac{5}{2} \\implies x^2 + y^2 = \\frac{25}{4} \\implies x^2 + \\frac{1}{4} = \\frac{25}{4} \\implies x^2 = 6 \\implies x = \\pm \\sqrt{6}$.\nNow, $|z+3i|^2 = x^2 + (y+3)^2 = 6 + \\left(-\\frac{1}{2} + 3\\right)^2 = 6 + \\frac{25}{4} = \\frac{49}{4}$.\nThus, $|z+3i| = \\frac{7}{2}$.",
+      "question": "Let $z$ be a complex number such that $\\left|\\frac{z-i}{z+2i}\\right| = 1$ and $z| = \\frac{5}{2}$. Then, the value of $z+3i|$ is",
+      "explanation": "From $\\left|\\frac{z-i}{z+2i}\\right| = 1$, we get $z-i| = |z+2i| \\implies y = -\\frac{1}{2}$.\nGiven $|z| = \\frac{5}{2} \\implies x^2 + y^2 = \\frac{25}{4} \\implies x^2 + \\frac{1}{4} = \\frac{25}{4} \\implies x^2 = 6 \\implies x = \\pm \\sqrt{6}$.\nNow, $|z+3i|^2 = x^2 + (y+3)^2 = 6 + \\left(-\\frac{1}{2} + 3\\right)^2 = 6 + \\frac{25}{4} = \\frac{49}{4}$.\nThus, $|z+3i| = \\frac{7}{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1616,7 +1617,7 @@
       "topicName": "Permutations and Combinations",
       "difficulty": "medium",
       "question": "If the number of five digit numbers with distinct digits and $2$ at the $10^{\\text{th}}$ place is $336k$, then $k$ is equal to:",
-      "explanation": "Digit at $10^{\\text{th}}$ place is fixed as 2 (1 choice).\\nTotal digits available = 10. Remaining digits = 9.\nFor the 5-digit number, the ten-thousandths place cannot be 0.\nCase 1: 0 is used at one of the remaining places (thousands, hundreds, units). Remaining 4 places from 8 non-zero digits and 0 (excluding 2 and 0 if 0 is placed):\\nNumber of ways = $3 \\times \\binom{8}{1} \\times P(8, 3) = 3 \\times 8 \\times 336 = 8064$.\\nAlternatively, total selections: $P(9,4) - P(8,3) = 3024 - 336 = 2688$.\\nTotal numbers = $2688 = 336 \\times 8 \\implies k = 8$.",
+      "explanation": "Digit at $10^{\\text{th}}$ place is fixed as 2 (1 choice).\nTotal digits available = 10. Remaining digits = 9.\nFor the 5-digit number, the ten-thousandths place cannot be 0.\nCase 1: 0 is used at one of the remaining places (thousands, hundreds, units). Remaining 4 places from 8 non-zero digits and 0 (excluding 2 and 0 if 0 is placed):\\nNumber of ways = $3 \\times \\binom{8}{1} \\times P(8, 3) = 3 \\times 8 \\times 336 = 8064$.\\nAlternatively, total selections: $P(9,4) - P(8,3) = 3024 - 336 = 2688$.\nTotal numbers = $2688 = 336 \\times 8 \\implies k = 8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1833,7 +1834,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
       "question": "If $A = \\begin{bmatrix} 1 & 1 & 2 \\\\ 1 & 3 & 4 \\\\ 1 & -1 & 3 \\end{bmatrix}$, $B = \\text{adj} A$ and $C = 3A$, then $\\frac{|\\text{adj} B|}{|C|}$ is equal to:",
-      "explanation": "Calculate $|A| = 1(9+4) - 1(3-4) + 2(-1-3) = 13 + 1 - 8 = 6$. $|B| = |\\text{adj} A| = |A|^{3-1} = 6^2 = 36$. $|\\text{adj} B| = |B|^{3-1} = 36^2 = 1296$. $|C| = |3A| = 3^3 |A| = 27 \\times 6 = 162$. Ratio = $\\frac{1296}{162} = 8$.",
+      "explanation": "Calculate $|A| = 1(9+4) - 1(3-4) + 2(-1-3) = 13 + 1 - 8 = 6$. $B| = |\\text{adj} A| = |A|^{3-1} = 6^2 = 36$. $\\text{adj} B| = |B|^{3-1} = 36^2 = 1296$. $C| = |3A| = 3^3 |A| = 27 \\times 6 = 162$. Ratio = $\\frac{1296}{162} = 8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1930,10 +1931,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{b+a}{b-a}",
+        "$\\frac{b+a}{b-a}$",
         "1",
-        "\\frac{b-c}{c-a}",
-        "\\frac{c-a}{b-c}"
+        "$\\frac{b-c}{c-a}$",
+        "$\\frac{c-a}{b-c}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -1961,10 +1962,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{5}{6\\pi}",
-        "\\frac{1}{54\\pi}",
-        "\\frac{1}{36\\pi}",
-        "\\frac{1}{18\\pi}"
+        "$\\frac{5}{6\\pi}$",
+        "$\\frac{1}{54\\pi}$",
+        "$\\frac{1}{36\\pi}$",
+        "$\\frac{1}{18\\pi}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -1992,10 +1993,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\left(\\frac{x-3}{x+4}\\right)^{1/7} + C",
-        "\\left(\\frac{x-3}{x+4}\\right)^{-1/7} + C",
-        "\\frac{1}{2} \\left(\\frac{x-3}{x+4}\\right)^{3/7} + C",
-        "- \\frac{1}{13} \\left(\\frac{x-3}{x+4}\\right)^{-13/7} + C"
+        "$\\left(\\frac{x-3}{x+4}\\right)^{1/7} + C$",
+        "$\\left(\\frac{x-3}{x+4}\\right)^{-1/7} + C$",
+        "$\\frac{1}{2} \\left(\\frac{x-3}{x+4}\\right)^{3/7} + C$",
+        "$- \\frac{1}{13} \\left(\\frac{x-3}{x+4}\\right)^{-13/7} + C$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,

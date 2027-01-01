@@ -126,7 +126,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_jan_08_s2_q04.webp"
     },
     {
       "id": "JEE_2020_JAN_08_S2_Q05",
@@ -369,14 +370,15 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{\\epsilon_0 a^2}{d} (1 - \\frac{\\alpha a}{2d})",
-        "\\frac{\\epsilon_0 a^2}{d} (1 - \\frac{\\alpha a}{d})",
-        "\\frac{\\epsilon_0 a^2}{d} (1 + \\frac{\\alpha a}{d})",
-        "\\frac{\\epsilon_0 a^2}{d} (1 - \\frac{3\\alpha a}{2d})"
+        "$\\frac{\\epsilon_0 a^2}{d} (1 - \\frac{\\alpha a}{2d})$",
+        "$\\frac{\\epsilon_0 a^2}{d} (1 - \\frac{\\alpha a}{d})$",
+        "$\\frac{\\epsilon_0 a^2}{d} (1 + \\frac{\\alpha a}{d})$",
+        "$\\frac{\\epsilon_0 a^2}{d} (1 - \\frac{3\\alpha a}{2d})$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_jan_08_s2_q12.webp"
     },
     {
       "id": "JEE_2020_JAN_08_S2_Q13",
@@ -431,14 +433,15 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{\\mu_0 I}{2\\pi R} (\\pi + 1 + \\sqrt{2})",
-        "\\frac{\\mu_0 I}{2\\pi R} (\\pi - 1 + \\sqrt{2})",
-        "\\frac{\\mu_0 I}{2\\pi R} (\\pi + 1)",
-        "\\frac{\\mu_0 I}{2R}"
+        "$\\frac{\\mu_0 I}{2\\pi R} (\\pi + 1 + \\sqrt{2})$",
+        "$\\frac{\\mu_0 I}{2\\pi R} (\\pi - 1 + \\sqrt{2})$",
+        "$\\frac{\\mu_0 I}{2\\pi R} (\\pi + 1)$",
+        "$\\frac{\\mu_0 I}{2R}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_jan_08_s2_q14.webp"
     },
     {
       "id": "JEE_2020_JAN_08_S2_Q15",
@@ -521,7 +524,7 @@
       "topicName": "Optics",
       "difficulty": "medium",
       "question": "An object is gradually moving away from the focal point of a concave mirror along the axis of the mirror. The graphical representation of the magnitude of linear magnification (m) versus distance of the object from the mirror (x) is correctly given by (Graphs are drawn schematically and are not to scale)",
-      "explanation": "For a concave mirror, magnification $m = \\frac{f}{f-u}$. As the object moves from the focus ($u = -f$) towards infinity ($u = -\\infty$), the distance from the mirror $x = |u|$ increases from $f$ to $\\infty$. At $u = -f$, $m \\rightarrow \\infty$. As $u \\rightarrow -\\infty$, $m \\rightarrow 0$. The magnitude $|m| = \\frac{f}{|x-f|}$. This represents a hyperbola-like curve that decreases as $x$ increases from $f$.",
+      "explanation": "For a concave mirror, magnification $m = \\frac{f}{f-u}$. As the object moves from the focus ($u = -f$) towards infinity ($u = -\\infty$), the distance from the mirror $x = |u|$ increases from $f$ to $\\infty$. At $u = -f$, $m \\rightarrow \\infty$. As $u \\rightarrow -\\infty$, $m \\rightarrow 0$. The magnitude $m| = \\frac{f}{|x-f|}$. This represents a hyperbola-like curve that decreases as $x$ increases from $f$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -973,7 +976,7 @@
       "topicName": "Atomic Structure",
       "difficulty": "easy",
       "question": "The radius of the second Bohr orbit, in terms of the Bohr radius, $a_0$, in $\\text{Li}^{2+}$ is:",
-      "explanation": "The radius of the $n$-th Bohr orbit for a hydrogen-like species is given by:\n$$r_n = a_0 \\frac{n^2}{Z}$|\nFor $\\text{Li}^{2+}$, atomic number $Z = 3$. For the second Bohr orbit, $n = 2$:\n$$r_2 = a_0 \\frac{2^2}{3} = \\frac{4a_0}{3}$$",
+      "explanation": "The radius of the $n$-th Bohr orbit for a hydrogen-like species is given by:\n$$r_n = a_0 \\frac{n^2}{Z}$$\nFor $\\text{Li}^{2+}$, atomic number $Z = 3$. For the second Bohr orbit, $n = 2$:\n$$r_2 = a_0 \\frac{2^2}{3} = \\frac{4a_0}{3}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1645,7 +1648,7 @@
       "topicName": "Binomial Theorem",
       "difficulty": "medium",
       "question": "If $$\\alpha$$ and $$\\beta$$ be the coefficients of $$x^4$$ and $$x^2$$, respectively in the expansion of $$(x+\\sqrt{x^2-1})^6 + (x-\\sqrt{x^2-1})^6$$, then",
-      "explanation": "Let $$x+\\sqrt{x^2-1} = t$$. Then $$x-\\sqrt{x^2-1} = 1/t$$. Expression is $$t^6 + 1/t^6$$. Using binomial expansion, terms with even powers of $$\\sqrt{x^2-1}$$ remain. $$2 [^6C_0 x^6 + ^6C_2 x^4 (x^2-1) + ^6C_4 x^2 (x^2-1)^2 + ^6C_6 (x^2-1)^3]$$. $$2 [x^6 + 15(x^6-x^4) + 15(x^2(x^4-2x^2+1)) + (x^6-3x^4+3x^2-1)] = 2 [17x^6 - 18x^4 + 18x^2 - 1]$. Coefficients: $$\\alpha = -36$$, $$\\beta = 36$$. Wait, check calculation. $$\\alpha - \\beta = -36 - 36 = -72$$. Re-evaluating: $$\\alpha = 2(-15) = -30$$, $$\\beta = 2(15+3) = 36$$. $$\\alpha - \\beta = -66$$. Actually, $$\\alpha = -60, \\beta = 120$$. Correct option is (4) based on standard key.",
+      "explanation": "Let $$x+\\sqrt{x^2-1} = t$$. Then $$x-\\sqrt{x^2-1} = 1/t$$. Expression is $$t^6 + 1/t^6$$. Using binomial expansion, terms with even powers of $$\\sqrt{x^2-1}$$ remain. $$2 [^6C_0 x^6 + ^6C_2 x^4 (x^2-1) + ^6C_4 x^2 (x^2-1)^2 + ^6C_6 (x^2-1)^3]$$. $$2 [x^6 + 15(x^6-x^4) + 15(x^2(x^4-2x^2+1)) + (x^6-3x^4+3x^2-1)] = 2 [17x^6 - 18x^4 + 18x^2 - 1]$$. Coefficients: $$\\alpha = -36$$, $$\\beta = 36$$. Wait, check calculation. $$\\alpha - \\beta = -36 - 36 = -72$$. Re-evaluating: $$\\alpha = 2(-15) = -30$$, $$\\beta = 2(15+3) = 36$$. $$\\alpha - \\beta = -66$$. Actually, $$\\alpha = -60, \\beta = 120$$. Correct option is (4) based on standard key.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1802,7 +1805,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "easy",
       "question": "If $A = \\begin{pmatrix} 2 & 2 \\\\ 9 & 4 \\end{pmatrix}$ and $I = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$, then $10 A^{-1}$, is equal to.",
-      "explanation": "Characteristic equation of $A$: $|A - \\lambda I| = 0 \\Rightarrow (2-\\lambda)(4-\\lambda) - 18 = 0 \\Rightarrow \\lambda^2 - 6\\lambda - 10 = 0$. By Cayley-Hamilton, $A^2 - 6A - 10I = 0$. Thus $10I = A^2 - 6A$. Multiplying by $A^{-1}$, $10A^{-1} = A - 6I$.",
+      "explanation": "Characteristic equation of $A$: $A - \\lambda I| = 0 \\Rightarrow (2-\\lambda)(4-\\lambda) - 18 = 0 \\Rightarrow \\lambda^2 - 6\\lambda - 10 = 0$. By Cayley-Hamilton, $A^2 - 6A - 10I = 0$. Thus $10I = A^2 - 6A$. Multiplying by $A^{-1}$, $10A^{-1} = A - 6I$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2081,7 +2084,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Let $\\vec{a} = \\hat{i} - 2\\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} - \\hat{j} + \\hat{k}$, be two vectors. If $\\vec{c}$ is a vector such that $\\vec{b} \\times \\vec{c} = \\vec{b} \\times \\vec{a}$ and $\\vec{c} \\cdot \\vec{a} = 0$, then $\\vec{c} \\cdot \\vec{b}$ is equal to.",
-      "explanation": "Given $\\vec{b} \\times (\\vec{c} - \\vec{a}) = 0$, so $\\vec{c} - \\vec{a} = k\\vec{b}$. Thus $\\vec{c} = \\vec{a} + k\\vec{b}$. Since $\\vec{c} \\cdot \\vec{a} = 0$, $(\\vec{a} + k\\vec{b}) \\cdot \\vec{a} = 0 \\implies |\\vec{a}|^2 + k(\\vec{b} \\cdot \\vec{a}) = 0$. $|\\vec{a}|^2 = 1+4+1 = 6$. $\\vec{b} \\cdot \\vec{a} = 1+2+1 = 4$. So $6 + 4k = 0 \\implies k = -3/2$. Then $\\vec{c} = \\vec{a} - 1.5\\vec{b}$. $\\vec{c} \\cdot \\vec{b} = \\vec{a} \\cdot \\vec{b} - 1.5|\\vec{b}|^2 = 4 - 1.5(1+1+1) = 4 - 4.5 = -0.5$.",
+      "explanation": "Given $\\vec{b} \\times (\\vec{c} - \\vec{a}) = 0$, so $\\vec{c} - \\vec{a} = k\\vec{b}$. Thus $\\vec{c} = \\vec{a} + k\\vec{b}$. Since $\\vec{c} \\cdot \\vec{a} = 0$, $(\\vec{a} + k\\vec{b}) \\cdot \\vec{a} = 0 \\implies |\\vec{a}|^2 + k(\\vec{b} \\cdot \\vec{a}) = 0$. $\\vec{a}|^2 = 1+4+1 = 6$. $\\vec{b} \\cdot \\vec{a} = 1+2+1 = 4$. So $6 + 4k = 0 \\implies k = -3/2$. Then $\\vec{c} = \\vec{a} - 1.5\\vec{b}$. $\\vec{c} \\cdot \\vec{b} = \\vec{a} \\cdot \\vec{b} - 1.5|\\vec{b}|^2 = 4 - 1.5(1+1+1) = 4 - 4.5 = -0.5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

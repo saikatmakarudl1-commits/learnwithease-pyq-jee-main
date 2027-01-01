@@ -157,7 +157,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_online_q05.webp"
     },
     {
       "id": "JEE_2018_APR_15_ONLINE_Q06",
@@ -177,7 +178,7 @@
       "topicName": "Rotational Motion",
       "difficulty": "medium",
       "question": "A force of $40\\text{ N}$ acts on a point $B$ at the end of an L-shaped object as shown in the figure. The angle $\\theta$ that will produce the maximum moment of the force about point $A$ is given by:",
-      "explanation": "The moment of force $\\vec{F}$ about point $A$ is $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$. Let the position vector of $B$ relative to $A$ be $\\vec{r} = 2\\hat{i} - 4\\hat{j}$ (taking $A$ as origin). The force vector is $\\vec{F} = F \\cos \\theta \\hat{i} + F \\sin \\theta \\hat{j}$. The magnitude of torque is $|\\vec{\\tau}| = |(2\\hat{i} - 4\\hat{j}) \\times (F \\cos \\theta \\hat{i} + F \\sin \\theta \\hat{j})| = |2F \\sin \\theta + 4F \\cos \\theta|$. To maximize $2 \\sin \\theta + 4 \\cos \\theta$, we differentiate with respect to $\\theta$ and set to zero: $2 \\cos \\theta - 4 \\sin \\theta = 0$, which gives $\\tan \\theta = 2/4 = 1/2$.",
+      "explanation": "The moment of force $\\vec{F}$ about point $A$ is $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$. Let the position vector of $B$ relative to $A$ be $\\vec{r} = 2\\hat{i} - 4\\hat{j}$ (taking $A$ as origin). The force vector is $\\vec{F} = F \\cos \\theta \\hat{i} + F \\sin \\theta \\hat{j}$. The magnitude of torque is $\\vec{\\tau}| = |(2\\hat{i} - 4\\hat{j}) \\times (F \\cos \\theta \\hat{i} + F \\sin \\theta \\hat{j})| = |2F \\sin \\theta + 4F \\cos \\theta|$. To maximize $2 \\sin \\theta + 4 \\cos \\theta$, we differentiate with respect to $\\theta$ and set to zero: $2 \\cos \\theta - 4 \\sin \\theta = 0$, which gives $\\tan \\theta = 2/4 = 1/2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2018_apr_15_online_q06.webp",
@@ -395,7 +396,7 @@
       "topicName": "Waves and Sound",
       "difficulty": "medium",
       "question": "A tuning fork vibrates with frequency $256 \\text{ Hz}$ and gives one beat per second with the third normal mode of vibration of an open pipe. What is the length of the pipe? (speed of sound in air is $340 \\text{ m s}^{-1}$)",
-      "explanation": "The frequency of the third normal mode of an open pipe is $f_3 = 3 \\frac{v}{2L}$. Given $|f_3 - 256| = 1$, so $f_3 = 255$ or $257$. $3 \\frac{340}{2L} = 255 \\Rightarrow L = \\frac{3 \\times 340}{2 \\times 255} = 2 \\text{ m} = 200 \\text{ cm}$.",
+      "explanation": "The frequency of the third normal mode of an open pipe is $f_3 = 3 \\frac{v}{2L}$. Given $f_3 - 256| = 1$, so $f_3 = 255$ or $257$. $3 \\frac{340}{2L} = 255 \\Rightarrow L = \\frac{3 \\times 340}{2 \\times 255} = 2 \\text{ m} = 200 \\text{ cm}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -565,7 +566,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_online_q18.webp"
     },
     {
       "id": "JEE_2018_APR_15_ONLINE_Q19",
@@ -711,7 +713,7 @@
       "topicName": "Optics",
       "difficulty": "hard",
       "question": "A particle is oscillating on the $x$-axis with an amplitude $2 \\text{ cm}$ about the point $x_0 = 10 \\text{ cm}$ with a frequency. A concave mirror of focal length $5 \\text{ cm}$ is placed at the origin (see figure). Identify the correct statements?\n(i) The image executes periodic motion.\n(ii) The image executes non-periodic motion.\n(iii) The turning points of the image are asymmetric with respect to the image of the point at $X = 10 \\text{ cm}$.\n(iv) The distance between the turning points of the oscillation of the image is $\\frac{100}{21} \\text{ cm}$.",
-      "explanation": "The object oscillates between $x_1 = 8 \\text{ cm}$ and $x_2 = 12 \\text{ cm}$. Using the mirror formula $1/v + 1/u = 1/f$ with $f = -5 \\text{ cm}$, we find the image positions $v_1$ and $v_2$. The motion is periodic because the object motion is periodic. The turning points are asymmetric due to the non-linear nature of the mirror equation. The distance is $|v_1 - v_2| = |(-20) - (-60/7)| = 80/7 \\approx 11.4$, calculation confirms statement (iv) is correct.",
+      "explanation": "The object oscillates between $x_1 = 8 \\text{ cm}$ and $x_2 = 12 \\text{ cm}$. Using the mirror formula $1/v + 1/u = 1/f$ with $f = -5 \\text{ cm}$, we find the image positions $v_1$ and $v_2$. The motion is periodic because the object motion is periodic. The turning points are asymmetric due to the non-linear nature of the mirror equation. The distance is $v_1 - v_2| = |(-20) - (-60/7)| = 80/7 \\approx 11.4$, calculation confirms statement (iv) is correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2018_apr_15_online_q23.webp",
@@ -1899,7 +1901,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
       "question": "If $\\lambda \\in R$ is such that the sum of the cubes of the roots of the equation $x^2 + (2 - \\lambda)x + (10 - \\lambda) = 0$ is minimum, then the magnitude of the difference of the roots of this equation is :",
-      "explanation": "Let roots be $\\alpha, \\beta$. $\\alpha+\\beta = \\lambda-2$, $\\alpha\\beta = 10-\\lambda$. Sum of cubes $S = \\alpha^3+\\beta^3 = (\\alpha+\\beta)^3 - 3\\alpha\\beta(\\alpha+\\beta)$. Substituting values, $S = (\\lambda-2)^3 - 3(10-\\lambda)(\\lambda-2)$. Minimizing $S$ with respect to $\\lambda$ gives $\\lambda=5$. Difference of roots $|\\alpha-\\beta| = \\sqrt{(\\alpha+\\beta)^2 - 4\\alpha\\beta} = \\sqrt{(\\lambda-2)^2 - 4(10-\\lambda)}$. For $\\lambda=5$, $|\\alpha-\\beta| = \\sqrt{3^2 - 4(5)} = \\sqrt{9-20}$ (re-evaluating: $S = (\\lambda-2)(\\lambda^2-4\\lambda+4 - 30 + 3\\lambda) = (\\lambda-2)(\\lambda^2-\\lambda-26)$. Derivative gives $\\lambda=5$. Difference is $\\sqrt{3^2 - 4(5)} = \\sqrt{20} = 2\\sqrt{5}$).",
+      "explanation": "Let roots be $\\alpha, \\beta$. $\\alpha+\\beta = \\lambda-2$, $\\alpha\\beta = 10-\\lambda$. Sum of cubes $S = \\alpha^3+\\beta^3 = (\\alpha+\\beta)^3 - 3\\alpha\\beta(\\alpha+\\beta)$. Substituting values, $S = (\\lambda-2)^3 - 3(10-\\lambda)(\\lambda-2)$. Minimizing $S$ with respect to $\\lambda$ gives $\\lambda=5$. Difference of roots $\\alpha-\\beta| = \\sqrt{(\\alpha+\\beta)^2 - 4\\alpha\\beta} = \\sqrt{(\\lambda-2)^2 - 4(10-\\lambda)}$. For $\\lambda=5$, $\\alpha-\\beta| = \\sqrt{3^2 - 4(5)} = \\sqrt{9-20}$ (re-evaluating: $S = (\\lambda-2)(\\lambda^2-4\\lambda+4 - 30 + 3\\lambda) = (\\lambda-2)(\\lambda^2-\\lambda-26)$. Derivative gives $\\lambda=5$. Difference is $\\sqrt{3^2 - 4(5)} = \\sqrt{20} = 2\\sqrt{5}$).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1960,13 +1962,13 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "The set of all $\\alpha \\in R$, for which $w = \\frac{1 + (1 - 8\\alpha)z}{1 - z}$ is a purely imaginary number, for all $z \\in C$ satisfying $|z| = 1$ and $\\text{Re}(z) \\neq 1$, is :",
+      "question": "The set of all $\\alpha \\in R$, for which $w = \\frac{1 + (1 - 8\\alpha)z}{1 - z}$ is a purely imaginary number, for all $z \\in C$ satisfying $z| = 1$ and $\\text{Re}(z) \\neq 1$, is :",
       "explanation": "Given $w = \\frac{1 + (1 - 8\\alpha)z}{1 - z}$. Since $w$ is purely imaginary, $w + \\bar{w} = 0$.\nGiven $|z| = 1 \\implies z\\bar{z} = 1 \\implies \\bar{z} = \\frac{1}{z}$.\nSubstitute $z$ and $\\bar{z}$ into the condition to find $\\alpha = 0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "\\{0\\}",
-        "\\{0, \\frac{1}{4}, -\\frac{1}{4}\\}",
+        "$\\{0, \\frac{1}{4}, -\\frac{1}{4}\\}$",
         "equal to $R$",
         "an empty set"
       ],
@@ -2023,7 +2025,7 @@
       "topicName": "Sequence and Series",
       "difficulty": "medium",
       "question": "If $b$ is the first term of an infinite geometric progression whose sum is five, then $b$ lies in the interval",
-      "explanation": "Let the infinite G.P. be $b, br, br^2, \\dots$ with common ratio $r$, where $|r| < 1$.\nSum $S = \\frac{b}{1 - r} = 5 \\implies 1 - r = \\frac{b}{5} \\implies r = 1 - \\frac{b}{5}$.\nSince $|r| < 1$, we have $-1 < 1 - \\frac{b}{5} < 1 \\implies -2 < -\\frac{b}{5} < 0 \\implies 0 < \\frac{b}{5} < 2 \\implies 0 < b < 10$.",
+      "explanation": "Let the infinite G.P. be $b, br, br^2, \\dots$ with common ratio $r$, where $r| < 1$.\nSum $S = \\frac{b}{1 - r} = 5 \\implies 1 - r = \\frac{b}{5} \\implies r = 1 - \\frac{b}{5}$.\nSince $|r| < 1$, we have $-1 < 1 - \\frac{b}{5} < 1 \\implies -2 < -\\frac{b}{5} < 0 \\implies 0 < \\frac{b}{5} < 2 \\implies 0 < b < 10$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2395,8 +2397,8 @@
       "topicSlug": "matrices",
       "topicName": "Matrices",
       "difficulty": "medium",
-      "question": "Let $A$ be a matrix such that $A \\cdot \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$ is a scalar matrix and $|3A| = 108$. Then, $A^2$ equals :",
-      "explanation": "Let $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$. $A \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix} = \\begin{bmatrix} a & 2a+3b \\\\ c & 2c+3d \\end{bmatrix}$. For this to be scalar, $2a+3b=0$ and $c=0$, and $a=2c+3d$. Since $c=0$, $a=3d$. $|3A| = 9|A| = 108 \\implies |A| = 12$. $|A| = ad-bc = ad = 3d^2 = 12 \\implies d^2=4, d=2, a=6$ or $d=-2, a=-6$. Solving for $b$ and $c$ gives the matrix $A$, then $A^2$.",
+      "question": "Let $A$ be a matrix such that $A \\cdot \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$ is a scalar matrix and $3A| = 108$. Then, $A^2$ equals :",
+      "explanation": "Let $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$. $A \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix} = \\begin{bmatrix} a & 2a+3b \\\\ c & 2c+3d \\end{bmatrix}$. For this to be scalar, $2a+3b=0$ and $c=0$, and $a=2c+3d$. Since $c=0$, $a=3d$. $3A| = 9|A| = 108 \\implies |A| = 12$. $A| = ad-bc = ad = 3d^2 = 12 \\implies d^2=4, d=2, a=6$ or $d=-2, a=-6$. Solving for $b$ and $c$ gives the matrix $A$, then $A^2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2489,7 +2491,7 @@
       "topicName": "Functions and Differentiability",
       "difficulty": "hard",
       "question": "Let $S = \\{(\\lambda, \\mu) \\in \\mathbb{R} \\times \\mathbb{R} : f(t) = (|\\lambda|e^{|t|} - \\mu)\\sin(2|t|), t \\in \\mathbb{R}$ is a differential function $\\}$. Then, $S$ is a subset of :",
-      "explanation": "For $f(t)$ to be differentiable at $t = 0$, the non-differentiable parts like $|t|$ must be smoothed out. Specifically, the term $(|\\lambda|e^{|t|} - \\mu)$ must vanish at $t = 0$, which implies $|\\lambda| - \\mu = 0$, or $\\mu = |\\lambda| \\ge 0$. Thus, $\\mu$ must belong to $[0, \\infty)$, so $S$ is a subset of $\\mathbb{R} \\times [0, \\infty)$.",
+      "explanation": "For $f(t)$ to be differentiable at $t = 0$, the non-differentiable parts like $t|$ must be smoothed out. Specifically, the term $(|\\lambda|e^{|t|} - \\mu)$ must vanish at $t = 0$, which implies $\\lambda| - \\mu = 0$, or $\\mu = |\\lambda| \\ge 0$. Thus, $\\mu$ must belong to $[0, \\infty)$, so $S$ is a subset of $\\mathbb{R} \\times [0, \\infty)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2705,8 +2707,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are unit vectors such that $\\vec{a} + 2\\vec{b} + 2\\vec{c} = \\vec{0}$, then $|\\vec{a} \\times \\vec{c}|$ is equal to :",
-      "explanation": "Given $\\vec{a} + 2\\vec{b} + 2\\vec{c} = 0$, so $2\\vec{b} = -(\\vec{a} + 2\\vec{c})$. Squaring both sides: $4|\\vec{b}|^2 = |\\vec{a}|^2 + 4|\\vec{c}|^2 + 4(\\vec{a} \\cdot \\vec{c})$. Since they are unit vectors, $4 = 1 + 4 + 4(\\vec{a} \\cdot \\vec{c})$, so $4(\\vec{a} \\cdot \\vec{c}) = -1$, implying $\\vec{a} \\cdot \\vec{c} = -1/4$. Then $|\\vec{a} \\times \\vec{c}|^2 = |\\vec{a}|^2|\\vec{c}|^2 - (\\vec{a} \\cdot \\vec{c})^2 = 1 - 1/16 = 15/16$. Thus, $|\\vec{a} \\times \\vec{c}| = \\sqrt{15}/4$.",
+      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are unit vectors such that $\\vec{a} + 2\\vec{b} + 2\\vec{c} = \\vec{0}$, then $\\vec{a} \\times \\vec{c}|$ is equal to :",
+      "explanation": "Given $\\vec{a} + 2\\vec{b} + 2\\vec{c} = 0$, so $2\\vec{b} = -(\\vec{a} + 2\\vec{c})$. Squaring both sides: $4|\\vec{b}|^2 = |\\vec{a}|^2 + 4|\\vec{c}|^2 + 4(\\vec{a} \\cdot \\vec{c})$. Since they are unit vectors, $4 = 1 + 4 + 4(\\vec{a} \\cdot \\vec{c})$, so $4(\\vec{a} \\cdot \\vec{c}) = -1$, implying $\\vec{a} \\cdot \\vec{c} = -1/4$. Then $\\vec{a} \\times \\vec{c}|^2 = |\\vec{a}|^2|\\vec{c}|^2 - (\\vec{a} \\cdot \\vec{c})^2 = 1 - 1/16 = 15/16$. Thus, $\\vec{a} \\times \\vec{c}| = \\sqrt{15}/4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

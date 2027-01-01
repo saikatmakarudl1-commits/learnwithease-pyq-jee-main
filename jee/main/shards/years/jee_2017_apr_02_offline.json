@@ -1340,8 +1340,8 @@
       "source": "PYQ",
       "options": [
         "$2\\sqrt{2}a$",
-        "\\sqrt{2}a",
-        "\\frac{a}{\\sqrt{2}}",
+        "$\\sqrt{2}a$",
+        "$\\frac{a}{\\sqrt{2}}$",
         "$2a$"
       ],
       "correctIndex": 2,
@@ -2676,8 +2676,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "hard",
-      "question": "Given $\\vec{a} = 2\\hat{i} + \\hat{j} - 2\\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j}$. Let $\\vec{c}$ be a vector such that $|\\vec{c} - \\vec{a}| = 3, |(\\vec{a} \\times \\vec{b}) \\times \\vec{c}| = 3$ and the angle between $\\vec{c}$ and $\\vec{a} \\times \\vec{b}$ be $30^\\circ$. Then $\\vec{a} \\cdot \\vec{c}$ is equal to:",
-      "explanation": "Calculate $\\vec{a} \\times \\vec{b} = 2\\hat{i} - 2\\hat{j} + \\hat{k}$. Magnitude is 3. $|(\\vec{a} \\times \\vec{b}) \\times \\vec{c}| = |\\vec{a} \\times \\vec{b}| |\\vec{c}| \\sin 30^\\circ = 3 |\\vec{c}| (1/2) = 3 \\implies |\\vec{c}| = 2$. $|\\vec{c}-\\vec{a}|^2 = |\\vec{c}|^2 + |\\vec{a}|^2 - 2\\vec{a}\\cdot\\vec{c} = 9 \\implies 4 + 9 - 2\\vec{a}\\cdot\\vec{c} = 9 \\implies 2\\vec{a}\\cdot\\vec{c} = 4 \\implies \\vec{a}\\cdot\\vec{c} = 2$.",
+      "question": "Given $\\vec{a} = 2\\hat{i} + \\hat{j} - 2\\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j}$. Let $\\vec{c}$ be a vector such that $\\vec{c} - \\vec{a}| = 3, |(\\vec{a} \\times \\vec{b}) \\times \\vec{c}| = 3$ and the angle between $\\vec{c}$ and $\\vec{a} \\times \\vec{b}$ be $30^\\circ$. Then $\\vec{a} \\cdot \\vec{c}$ is equal to:",
+      "explanation": "Calculate $\\vec{a} \\times \\vec{b} = 2\\hat{i} - 2\\hat{j} + \\hat{k}$. Magnitude is 3. $(\\vec{a} \\times \\vec{b}) \\times \\vec{c}| = |\\vec{a} \\times \\vec{b}| |\\vec{c}| \\sin 30^\\circ = 3 |\\vec{c}| (1/2) = 3 \\implies |\\vec{c}| = 2$. $\\vec{c}-\\vec{a}|^2 = |\\vec{c}|^2 + |\\vec{a}|^2 - 2\\vec{a}\\cdot\\vec{c} = 9 \\implies 4 + 9 - 2\\vec{a}\\cdot\\vec{c} = 9 \\implies 2\\vec{a}\\cdot\\vec{c} = 4 \\implies \\vec{a}\\cdot\\vec{c} = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

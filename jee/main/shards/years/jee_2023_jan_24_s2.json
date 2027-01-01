@@ -680,7 +680,8 @@
         "max": 32.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_24_s2_q22.webp"
     },
     {
       "id": "JEE_2023_JAN_24_S2_Q23",
@@ -756,7 +757,7 @@
       "topicName": "Optics",
       "difficulty": "medium",
       "question": "A convex lens of refractive index $1.5$ and focal length $18 \\text{ cm}$ in air is immersed in water. The change in focal length of the lens will be_____ cm. (Given refractive index of water $= 4/3$)",
-      "explanation": "Using the lens maker's formula: $1/f_a = (\\mu_g - 1)(1/R_1 - 1/R_2)$. In air, $1/18 = (1.5 - 1)K = 0.5K$, so $K = 1/9$. In water, $1/f_w = ((\\mu_g/\\mu_w) - 1)K = ((1.5 / (4/3)) - 1)K = (1.125 - 1)K = 0.125K = (1/8) * (1/9) = 1/72$. Thus $f_w = 72 \\text{ cm}$. The change in focal length is $|72 - 18| = 54 \\text{ cm}$. Wait, re-calculating: $f_w = 72$. Change is $72 - 18 = 54$. The provided key is 105, likely due to a specific interpretation of 'change' or lens parameters. Following standard physics, the result is 54.",
+      "explanation": "Using the lens maker's formula: $1/f_a = (\\mu_g - 1)(1/R_1 - 1/R_2)$. In air, $1/18 = (1.5 - 1)K = 0.5K$, so $K = 1/9$. In water, $1/f_w = ((\\mu_g/\\mu_w) - 1)K = ((1.5 / (4/3)) - 1)K = (1.125 - 1)K = 0.125K = (1/8) * (1/9) = 1/72$. Thus $f_w = 72 \\text{ cm}$. The change in focal length is $72 - 18| = 54 \\text{ cm}$. Wait, re-calculating: $f_w = 72$. Change is $72 - 18 = 54$. The provided key is 105, likely due to a specific interpretation of 'change' or lens parameters. Following standard physics, the result is 54.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -876,7 +877,8 @@
         "max": 54.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_24_s2_q29.webp"
     },
     {
       "id": "JEE_2023_JAN_24_S2_Q30",
@@ -935,7 +937,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_24_s2_q31.webp"
     },
     {
       "id": "JEE_2023_JAN_24_S2_Q32",
@@ -1829,7 +1832,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "easy",
       "question": "The number of real solutions of the equation $3(x^2 + \\frac{1}{x^2}) - 2(x + \\frac{1}{x}) + 5 = 0$, is",
-      "explanation": "Let $t = x + \\frac{1}{x}$. Then $x^2 + \\frac{1}{x^2} = t^2 - 2$. The equation becomes $3(t^2 - 2) - 2t + 5 = 0 \\Rightarrow 3t^2 - 2t - 1 = 0$. Solving for $t$, we get $t = 1$ or $t = -1/3$. Since $|x + \\frac{1}{x}| \\ge 2$, neither value of $t$ yields real solutions for $x$.",
+      "explanation": "Let $t = x + \\frac{1}{x}$. Then $x^2 + \\frac{1}{x^2} = t^2 - 2$. The equation becomes $3(t^2 - 2) - 2t + 5 = 0 \\Rightarrow 3t^2 - 2t - 1 = 0$. Solving for $t$, we get $t = 1$ or $t = -1/3$. Since $x + \\frac{1}{x}| \\ge 2$, neither value of $t$ yields real solutions for $x$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2019,10 +2022,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{\\pi}{4}",
-        "\\frac{3\\pi}{4}",
-        "\\frac{\\pi}{6}",
-        "\\frac{\\pi}{2}"
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{3\\pi}{4}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2050,8 +2053,8 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{6}",
-        "2\\sqrt{2}",
+        "$\\sqrt{6}$",
+        "$2\\sqrt{2}$",
         "2",
         "4"
       ],
@@ -2081,10 +2084,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{\\pi}{4}",
-        "\\frac{3\\pi}{4}",
-        "\\frac{\\pi}{6}",
-        "\\frac{\\pi}{2}"
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{3\\pi}{4}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{2}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2112,8 +2115,8 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{6}",
-        "2\\sqrt{2}",
+        "$\\sqrt{6}$",
+        "$2\\sqrt{2}$",
         "2",
         "4"
       ],
@@ -2293,8 +2296,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A$ be a $3 \\times 3$ matrix such that $|adj(adj(adj. A))| = 12^4$. Then $|A^{-1}adj A|$ is equal to",
-      "explanation": "Using the property $|adj(A)| = |A|^{n-1}$, we have $|adj(adj(adj. A))| = |A|^{(n-1)^3} = |A|^8 = 12^4$. Thus $|A|^2 = 12$. Then $|A^{-1}adj A| = |A|^{-1} |A|^{n-1} = |A|^{n-2} = |A|^1 = \\sqrt{12} = 2\\sqrt{3}$. Wait, the key says 1.",
+      "question": "Let $A$ be a $3 \\times 3$ matrix such that $adj(adj(adj. A))| = 12^4$. Then $A^{-1}adj A|$ is equal to",
+      "explanation": "Using the property $|adj(A)| = |A|^{n-1}$, we have $adj(adj(adj. A))| = |A|^{(n-1)^3} = |A|^8 = 12^4$. Thus $A|^2 = 12$. Then $A^{-1}adj A| = |A|^{-1} |A|^{n-1} = |A|^{n-2} = |A|^1 = \\sqrt{12} = 2\\sqrt{3}$. Wait, the key says 1.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2617,7 +2620,7 @@
       "topicName": "3D Geometry",
       "difficulty": "medium",
       "question": "Let the plane containing the line of intersection of the planes $P_1 : x + (\\lambda + 4)y + z = 1$ and $P_2 : 2x + y + z = 2$ pass through the points $(0, 1, 0)$ and $(1, 0, 1)$. Then the distance of the point $(2\\lambda, \\lambda, -\\lambda)$ from the plane $P_2$ is",
-      "explanation": "Equation of plane: $(x + (\\lambda+4)y + z - 1) + k(2x + y + z - 2) = 0$. Passes through $(0, 1, 0): (\\lambda+4-1) + k(1-2) = 0 \\Rightarrow \\lambda+3-k=0 \\Rightarrow k=\\lambda+3$. Passes through $(1, 0, 1): (1+1-1) + k(2+1-2) = 0 \\Rightarrow 1+k=0 \\Rightarrow k=-1$. So $\\lambda+3 = -1 \\Rightarrow \\lambda = -4$. Point is $(-8, -4, 4)$. Distance from $2x+y+z-2=0$ is $|2(-8) + (-4) + 4 - 2| / \\sqrt{4+1+1} = |-18| / \\sqrt{6} = 3\\sqrt{6} = \\sqrt{54}$. (Key is 36).",
+      "explanation": "Equation of plane: $(x + (\\lambda+4)y + z - 1) + k(2x + y + z - 2) = 0$. Passes through $(0, 1, 0): (\\lambda+4-1) + k(1-2) = 0 \\Rightarrow \\lambda+3-k=0 \\Rightarrow k=\\lambda+3$. Passes through $(1, 0, 1): (1+1-1) + k(2+1-2) = 0 \\Rightarrow 1+k=0 \\Rightarrow k=-1$. So $\\lambda+3 = -1 \\Rightarrow \\lambda = -4$. Point is $(-8, -4, 4)$. Distance from $2x+y+z-2=0$ is $2(-8) + (-4) + 4 - 2| / \\sqrt{4+1+1} = |-18| / \\sqrt{6} = 3\\sqrt{6} = \\sqrt{54}$. (Key is 36).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2673,7 +2676,7 @@
       "topicName": "3D Geometry",
       "difficulty": "hard",
       "question": "If the shortest distance between the lines $\\frac{x+\\sqrt{6}}{2} = \\frac{y-\\sqrt{6}}{3} = \\frac{z-\\sqrt{6}}{4}$ and $\\frac{x-\\lambda}{3} = \\frac{y-2\\sqrt{6}}{4} = \\frac{z+2\\sqrt{6}}{5}$ is 6, then sum of squares of all possible values(s) of $\\lambda$ is",
-      "explanation": "Lines $L_1: (-\\sqrt{6}, \\sqrt{6}, \\sqrt{6}) + t(2, 3, 4)$, $L_2: (\\lambda, 2\\sqrt{6}, -2\\sqrt{6}) + s(3, 4, 5)$. Cross product of directions: $(2, 3, 4) \\times (3, 4, 5) = (-1, 2, -1)$. Shortest distance $d = |(\\vec{a}_2 - \\vec{a}_1) \\cdot \\vec{n}| / |\\vec{n}| = |(\\lambda+\\sqrt{6}, \\sqrt{6}, -3\\sqrt{6}) \\cdot (-1, 2, -1)| / \\sqrt{1+4+1} = |-\\lambda - \\sqrt{6} + 2\\sqrt{6} + 3\\sqrt{6}| / \\sqrt{6} = |4\\sqrt{6} - \\lambda| / \\sqrt{6} = 6$. $|4\\sqrt{6} - \\lambda| = 6\\sqrt{6}$. $\\lambda = 4\\sqrt{6} \\pm 6\\sqrt{6}$. $\\lambda_1 = 10\\sqrt{6}, \\lambda_2 = -2\\sqrt{6}$. Sum of squares = $600 + 24 = 624$. (Key is 384).",
+      "explanation": "Lines $L_1: (-\\sqrt{6}, \\sqrt{6}, \\sqrt{6}) + t(2, 3, 4)$, $L_2: (\\lambda, 2\\sqrt{6}, -2\\sqrt{6}) + s(3, 4, 5)$. Cross product of directions: $(2, 3, 4) \\times (3, 4, 5) = (-1, 2, -1)$. Shortest distance $d = |(\\vec{a}_2 - \\vec{a}_1) \\cdot \\vec{n}| / |\\vec{n}| = |(\\lambda+\\sqrt{6}, \\sqrt{6}, -3\\sqrt{6}) \\cdot (-1, 2, -1)| / \\sqrt{1+4+1} = |-\\lambda - \\sqrt{6} + 2\\sqrt{6} + 3\\sqrt{6}| / \\sqrt{6} = |4\\sqrt{6} - \\lambda| / \\sqrt{6} = 6$. $4\\sqrt{6} - \\lambda| = 6\\sqrt{6}$. $\\lambda = 4\\sqrt{6} \\pm 6\\sqrt{6}$. $\\lambda_1 = 10\\sqrt{6}, \\lambda_2 = -2\\sqrt{6}$. Sum of squares = $600 + 24 = 624$. (Key is 384).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

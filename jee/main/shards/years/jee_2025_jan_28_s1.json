@@ -21,7 +21,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Let $O$ be the origin, the point $A$ be $z_1 = \\sqrt{3} + 2\\sqrt{2}i$, the point $B$ ($z_2$) be such that $\\sqrt{3}|z_2| = |z_1|$ and $\\arg(z_2) = \\arg(z_1) + \\frac{\\pi}{6}$. Then",
-      "explanation": "Given $z_1 = \\sqrt{3} + 2\\sqrt{2}i$, we have $|z_1| = \\sqrt{3 + 8} = \\sqrt{11}$. Thus $|z_2| = \\frac{|z_1|}{\\sqrt{3}} = \\sqrt{\\frac{11}{3}}$. The angle between $OA$ and $OB$ is $\\frac{\\pi}{6} = 30^\\circ$. The lengths of sides are $OA = |z_1| = \\sqrt{11}$ and $OB = |z_2| = \\sqrt{\\frac{11}{3}}$. Using properties of complex numbers and triangle geometry, one can show that $\\triangle ABO$ is an obtuse angled isosceles triangle.",
+      "explanation": "Given $z_1 = \\sqrt{3} + 2\\sqrt{2}i$, we have $z_1| = \\sqrt{3 + 8} = \\sqrt{11}$. Thus $z_2| = \\frac{|z_1|}{\\sqrt{3}} = \\sqrt{\\frac{11}{3}}$. The angle between $OA$ and $OB$ is $\\frac{\\pi}{6} = 30^\\circ$. The lengths of sides are $OA = |z_1| = \\sqrt{11}$ and $OB = |z_2| = \\sqrt{\\frac{11}{3}}$. Using properties of complex numbers and triangle geometry, one can show that $\\triangle ABO$ is an obtuse angled isosceles triangle.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -306,8 +306,8 @@
       "options": [
         "1",
         "0",
-        "\\frac{32}{65}",
-        "\\frac{33}{65}"
+        "$\\frac{32}{65}$",
+        "$\\frac{33}{65}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -552,10 +552,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "$3a_{99} - 100$",
+        "$3a_{100} - 100$",
+        "$3a_{99} + 100$",
+        "$3a_{100} + 100$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -752,7 +752,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$, $\\vec{b} = 2\\hat{i} + 2\\hat{j} + \\hat{k}$ and $\\vec{d} = \\vec{a} \\times \\vec{b}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\cdot \\vec{c} = |\\vec{c}|$, $|\\vec{c} - 2\\vec{a}|^2 = 8$ and the angle between $\\vec{d}$ and $\\vec{c}$ is $\\frac{\\pi}{4}$, then $|10 - 3\\vec{b} \\cdot \\vec{c}| + |\\vec{d} \\times \\vec{c}|^2$ is equal to",
+      "question": "Let $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$, $\\vec{b} = 2\\hat{i} + 2\\hat{j} + \\hat{k}$ and $\\vec{d} = \\vec{a} \\times \\vec{b}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\cdot \\vec{c} = |\\vec{c}|$, $\\vec{c} - 2\\vec{a}|^2 = 8$ and the angle between $\\vec{d}$ and $\\vec{c}$ is $\\frac{\\pi}{4}$, then $10 - 3\\vec{b} \\cdot \\vec{c}| + |\\vec{d} \\times \\vec{c}|^2$ is equal to",
       "explanation": "Applying vector properties and given dot/cross products, we solve for $\\vec{c}$ and evaluate the expression to be 6.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -917,7 +917,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_28_s1_q30.webp"
     },
     {
       "id": "JEE_2025_JAN_28_S1_Q31",
@@ -936,7 +937,7 @@
       "topicSlug": "work-energy-and-power",
       "topicName": "Work, Energy and Power",
       "difficulty": "easy",
-      "question": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.<br>Assertion A: In a central force field, the work done is independent of the path chosen. Reason R: Every force encountered in mechanics does not have an associated potential energy. In the light of the above statements, choose the most appropriate answer from the options given below",
+      "question": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\nAssertion A: In a central force field, the work done is independent of the path chosen. Reason R: Every force encountered in mechanics does not have an associated potential energy. In the light of the above statements, choose the most appropriate answer from the options given below",
       "explanation": "A central force is conservative, hence the work done by a central force is independent of the path, making Assertion A true. Reason R states that every force encountered in mechanics does not have an associated potential energy (non-conservative forces exist), which is also a true statement independently, but it is not the correct explanation for Assertion A.",
       "officialKeyVerified": true,
       "source": "PYQ",

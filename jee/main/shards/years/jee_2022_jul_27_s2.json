@@ -250,7 +250,8 @@
       "correctIndex": 0,
       "gate2027InSyllabus": false,
       "jee2027InSyllabus": false,
-      "outOfSyllabusReason": "Carnot Engine / Doppler / Potentiometer / Cyclotron / Earth's Magnetism removed"
+      "outOfSyllabusReason": "Carnot Engine / Doppler / Potentiometer / Cyclotron / Earth's Magnetism removed",
+      "diagramPath": "jee/main/assets/jee_2022_jul_27_s2_q08.webp"
     },
     {
       "id": "JEE_2022_JUL_27_S2_Q09",
@@ -367,10 +368,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{3} : 4",
-        "4 : \\sqrt{3}",
-        "\\sqrt{3} : 2",
-        "2 : \\sqrt{3}"
+        "$\\sqrt{3} : 4$",
+        "$4 : \\sqrt{3}$",
+        "$\\sqrt{3} : 2$",
+        "$2 : \\sqrt{3}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -394,7 +395,7 @@
       "topicName": "Magnetic Effects of Current and Magnetism",
       "difficulty": "medium",
       "question": "A cyclotron is used to accelerate protons. If the operating magnetic field is $1.0\\text{ T}$ and the radius of the cyclotron 'dees' is $60\\text{ cm}$, the kinetic energy of the accelerated protons in $\\text{MeV}$ will be :\n[use $m_p = 1.6 \\times 10^{-27}\\text{ kg}, e = 1.6 \\times 10^{-19}\\text{ C}$]",
-      "explanation": "The maximum kinetic energy of the protons in a cyclotron is given by:\n$$K_{\\max} = \\frac{q^2 B^2 R^2}{2m_p}$|\nGiven $B = 1.0\\text{ T}$, $R = 0.6\\text{ m}$, $q = 1.6 \\times 10^{-19}\\text{ C}$, and $m_p = 1.6 \\times 10^{-27}\\text{ kg}$.\n$$K_{\\max} = \\frac{(1.6 \\times 10^{-19})^2 (1.0)^2 (0.6)^2}{2 \\times 1.6 \\times 10^{-27}} = \\frac{2.56 \\times 10^{-38} \\times 0.36}{3.2 \\times 10^{-27}} = 2.88 \\times 10^{-12}\\text{ J}$|\nConverting to $\\text{MeV}$:\n$$K_{\\max} = \\frac{2.88 \\times 10^{-12}}{1.6 \\times 10^{-13}} = 18\\text{ MeV}$$",
+      "explanation": "The maximum kinetic energy of the protons in a cyclotron is given by:\n$$K_{\\max} = \\frac{q^2 B^2 R^2}{2m_p}$$\nGiven $B = 1.0\\text{ T}$, $R = 0.6\\text{ m}$, $q = 1.6 \\times 10^{-19}\\text{ C}$, and $m_p = 1.6 \\times 10^{-27}\\text{ kg}$.\n$$K_{\\max} = \\frac{(1.6 \\times 10^{-19})^2 (1.0)^2 (0.6)^2}{2 \\times 1.6 \\times 10^{-27}} = \\frac{2.56 \\times 10^{-38} \\times 0.36}{3.2 \\times 10^{-27}} = 2.88 \\times 10^{-12}\\text{ J}$$\nConverting to $\\text{MeV}$:\n$$K_{\\max} = \\frac{2.88 \\times 10^{-12}}{1.6 \\times 10^{-13}} = 18\\text{ MeV}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -488,7 +489,7 @@
       "topicName": "Wave Optics",
       "difficulty": "medium",
       "question": "Two coherent sources of light interfere. The intensity ratio of two sources is $1 : 4$. For this interference pattern if the value of $\\frac{I_{\\max}+I_{\\min}}{I_{\\max}-I_{\\min}}$ is equal to $\\frac{2\\alpha+1}{\\beta+3}$, then $\\frac{\\alpha}{\\beta}$ will be",
-      "explanation": "Let intensities be $I_1 = I$ and $I_2 = 4I$. Then amplitudes are proportional to $\\sqrt{I_1} = a$ and $\\sqrt{I_2} = 2a$.\n$$I_{\\max} = (a + 2a)^2 = 9a^2$$\n$$I_{\\min} = (2a - a)^2 = a^2$$\n$$\\frac{I_{\\max} + I_{\\min}}{I_{\\max} - I_{\\min}} = \\frac{9a^2 + a^2}{9a^2 - a^2} = \\frac{10}{8} = \\frac{5}{4}$|\nGiven expression is $\\frac{2\\alpha+1}{\\beta+3} = \\frac{5}{4}$. Comparing gives $2\\alpha+1 = 5 \\implies \\alpha = 2$ and $\\beta+3 = 4 \\implies \\beta = 1$.\nThus, $\\frac{\\alpha}{\\beta} = \\frac{2}{1} = 2$.",
+      "explanation": "Let intensities be $I_1 = I$ and $I_2 = 4I$. Then amplitudes are proportional to $\\sqrt{I_1} = a$ and $\\sqrt{I_2} = 2a$.\n$$I_{\\max} = (a + 2a)^2 = 9a^2$$\n$$I_{\\min} = (2a - a)^2 = a^2$$\n$$\\frac{I_{\\max} + I_{\\min}}{I_{\\max} - I_{\\min}} = \\frac{9a^2 + a^2}{9a^2 - a^2} = \\frac{10}{8} = \\frac{5}{4}$$\nGiven expression is $\\frac{2\\alpha+1}{\\beta+3} = \\frac{5}{4}$. Comparing gives $2\\alpha+1 = 5 \\implies \\alpha = 2$ and $\\beta+3 = 4 \\implies \\beta = 1$.\nThus, $\\frac{\\alpha}{\\beta} = \\frac{2}{1} = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -550,7 +551,7 @@
       "topicName": "Atoms and Nuclei",
       "difficulty": "easy",
       "question": "The activity of a radioactive material is $6.4 \\times 10^{-4}$ curie. Its half life is $5$ days. The activity will become $5 \\times 10^{-6}$ curie after",
-      "explanation": "The activity relation is given by:\n$$A = A_0 \\left(\\frac{1}{2}\\right)^{t/T_{1/2}}$|\nGiven $A_0 = 6.4 \\times 10^{-4}$, $A = 5 \\times 10^{-6}$, and $T_{1/2} = 5$ days.\n$$\\frac{5 \\times 10^{-6}}{6.4 \\times 10^{-4}} = \\left(\\frac{1}{2}\\right)^{t/5}$|\n$$\\frac{5}{640} = \\left(\\frac{1}{2}\\right)^{t/5} \\implies \\frac{1}{128} = \\left(\\frac{1}{2}\\right)^{t/5}$|\n$$\\left(\\frac{1}{2}\\right)^7 = \\left(\\frac{1}{2}\\right)^{t/5} \\implies \\frac{t}{5} = 7 \\implies t = 35\\text{ days}$$",
+      "explanation": "The activity relation is given by:\n$$A = A_0 \\left(\\frac{1}{2}\\right)^{t/T_{1/2}}$$\nGiven $A_0 = 6.4 \\times 10^{-4}$, $A = 5 \\times 10^{-6}$, and $T_{1/2} = 5$ days.\n$$\\frac{5 \\times 10^{-6}}{6.4 \\times 10^{-4}} = \\left(\\frac{1}{2}\\right)^{t/5}$$\n$$\\frac{5}{640} = \\left(\\frac{1}{2}\\right)^{t/5} \\implies \\frac{1}{128} = \\left(\\frac{1}{2}\\right)^{t/5}$$\n$$\\left(\\frac{1}{2}\\right)^7 = \\left(\\frac{1}{2}\\right)^{t/5} \\implies \\frac{t}{5} = 7 \\implies t = 35\\text{ days}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -712,7 +713,8 @@
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jul_27_s2_q23.webp"
     },
     {
       "id": "JEE_2022_JUL_27_S2_Q24",
@@ -2024,7 +2026,7 @@
       "topicSlug": "parabola",
       "topicName": "Parabola",
       "difficulty": "medium",
-      "question": "If the length of the latus rectum of a parabola, whose focus is $(a, a)$ and the tangent at its vertex is $x + y = a$, is 16, then $|a|$ is equal to",
+      "question": "If the length of the latus rectum of a parabola, whose focus is $(a, a)$ and the tangent at its vertex is $x + y = a$, is 16, then $a|$ is equal to",
       "explanation": "The distance from the focus to the tangent at the vertex is $a_{parabola} = \\frac{|a+a-a|}{\\sqrt{1^2+1^2}} = \\frac{|a|}{\\sqrt{2}}$. The length of the latus rectum is $4a_{parabola} = 16$. Thus $\\frac{4|a|}{\\sqrt{2}} = 16 \\Rightarrow |a| = 4\\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2243,7 +2245,7 @@
       "topicName": "Definite Integration",
       "difficulty": "medium",
       "question": "$\\int_{0}^{2} (|2x^2 - 3x| + [x - 1/2])dx$, where $[t]$ is the greatest integer function, is equal to",
-      "explanation": "Split the integral at $x=0.5, 1, 1.5, 2$. Evaluate $|2x^2-3x|$ and $[x-0.5]$ in each interval. Summing the parts gives $19/12$.",
+      "explanation": "Split the integral at $x=0.5, 1, 1.5, 2$. Evaluate $2x^2-3x|$ and $[x-0.5]$ in each interval. Summing the parts gives $19/12$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2316,7 +2318,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jul_27_s2_q76.webp"
     },
     {
       "id": "JEE_2022_JUL_27_S2_Q77",
@@ -2516,8 +2519,8 @@
       "topicSlug": "coordinate-geometry",
       "topicName": "Coordinate Geometry",
       "difficulty": "hard",
-      "question": "A common tangent $T$ to the curves $C_1 : \\frac{x^2}{4} + \\frac{y^2}{9} = 1$ and $C_2 : \\frac{x^2}{4^2} - \\frac{y^2}{14^3} = 1$ does not pass through the fourth quadrant. If $T$ touches $C_1$ at $(x_1, y_1)$ and $C_2$ at $(x_2, y_2)$, then $|2x_1 + x_2|$ is equal to _______.",
-      "explanation": "Tangent to $C_1$ is $y = mx \\pm \\sqrt{4m^2+9}$. Tangent to $C_2$ is $y = mx \\pm \\sqrt{16m^2-143}$. Equating constants: $4m^2+9 = 16m^2-143 \\Rightarrow 12m^2 = 152$, $m^2 = 38/3$. The points of contact are found using standard formulas $x_1 = -a^2m/c$ and $x_2 = -a^2m/c$. Calculating $|2x_1 + x_2|$ yields 20.",
+      "question": "A common tangent $T$ to the curves $C_1 : \\frac{x^2}{4} + \\frac{y^2}{9} = 1$ and $C_2 : \\frac{x^2}{4^2} - \\frac{y^2}{14^3} = 1$ does not pass through the fourth quadrant. If $T$ touches $C_1$ at $(x_1, y_1)$ and $C_2$ at $(x_2, y_2)$, then $2x_1 + x_2|$ is equal to _______.",
+      "explanation": "Tangent to $C_1$ is $y = mx \\pm \\sqrt{4m^2+9}$. Tangent to $C_2$ is $y = mx \\pm \\sqrt{16m^2-143}$. Equating constants: $4m^2+9 = 16m^2-143 \\Rightarrow 12m^2 = 152$, $m^2 = 38/3$. The points of contact are found using standard formulas $x_1 = -a^2m/c$ and $x_2 = -a^2m/c$. Calculating $2x_1 + x_2|$ yields 20.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2713,8 +2716,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "hard",
-      "question": "Let $\\vec{a}, \\vec{b}, \\vec{c}$ be three non-coplanar vectors such that $\\vec{a} \\times \\vec{b} = 4\\vec{c}, \\vec{b} \\times \\vec{c} = 9\\vec{a}$ and $\\vec{c} \\times \\vec{a} = \\alpha\\vec{b}, \\alpha > 0$. If $|\\vec{a}| + |\\vec{b}| + |\\vec{c}| = 36$, then $\\alpha$ is equal to \\_\\_\\_\\_\\_\\_.",
-      "explanation": "Given $\\vec{a} \\times \\vec{b} = 4\\vec{c}$, $\\vec{b} \\times \\vec{c} = 9\\vec{a}$, $\\vec{c} \\times \\vec{a} = \\alpha\\vec{b}$. Taking magnitudes: $|\\vec{a}||\\vec{b}|\\sin\\theta_3 = 4|\\vec{c}|$, $|\\vec{b}||\\vec{c}|\\sin\\theta_1 = 9|\\vec{a}|$, $|\\vec{c}||\\vec{a}|\\sin\\theta_2 = \\alpha|\\vec{b}|$. Since they are orthogonal (implied by cross product relations), $|\\vec{a}||\\vec{b}| = 4|\\vec{c}|$, $|\\vec{b}||\\vec{c}| = 9|\\vec{a}|$, $|\\vec{c}||\\vec{a}| = \\alpha|\\vec{b}|$. Multiplying: $(|\\vec{a}||\\vec{b}||\\vec{c}|)^2 = 36\\alpha |\\vec{a}||\\vec{b}||\\vec{c}| \\implies |\\vec{a}||\\vec{b}||\\vec{c}| = 36\\alpha$. Also $|\\vec{a}|^2 = \\frac{4\\alpha|\\vec{c}|}{|\\vec{b}|} \\dots$ solving gives $|\\vec{a}| = 6, |\\vec{b}| = 4, |\\vec{c}| = 6$ (or similar). Sum is $6+4+6=16$. Actually, $\\alpha = 36$.",
+      "question": "Let $\\vec{a}, \\vec{b}, \\vec{c}$ be three non-coplanar vectors such that $\\vec{a} \\times \\vec{b} = 4\\vec{c}, \\vec{b} \\times \\vec{c} = 9\\vec{a}$ and $\\vec{c} \\times \\vec{a} = \\alpha\\vec{b}, \\alpha > 0$. If $\\vec{a}| + |\\vec{b}| + |\\vec{c}| = 36$, then $\\alpha$ is equal to \\_\\_\\_\\_\\_\\_.",
+      "explanation": "Given $\\vec{a} \\times \\vec{b} = 4\\vec{c}$, $\\vec{b} \\times \\vec{c} = 9\\vec{a}$, $\\vec{c} \\times \\vec{a} = \\alpha\\vec{b}$. Taking magnitudes: $\\vec{a}||\\vec{b}|\\sin\\theta_3 = 4|\\vec{c}|$, $\\vec{b}||\\vec{c}|\\sin\\theta_1 = 9|\\vec{a}|$, $\\vec{c}||\\vec{a}|\\sin\\theta_2 = \\alpha|\\vec{b}|$. Since they are orthogonal (implied by cross product relations), $\\vec{a}||\\vec{b}| = 4|\\vec{c}|$, $\\vec{b}||\\vec{c}| = 9|\\vec{a}|$, $\\vec{c}||\\vec{a}| = \\alpha|\\vec{b}|$. Multiplying: $(|\\vec{a}||\\vec{b}||\\vec{c}|)^2 = 36\\alpha |\\vec{a}||\\vec{b}||\\vec{c}| \\implies |\\vec{a}||\\vec{b}||\\vec{c}| = 36\\alpha$. Also $\\vec{a}|^2 = \\frac{4\\alpha|\\vec{c}|}{|\\vec{b}|} \\dots$ solving gives $\\vec{a}| = 6, |\\vec{b}| = 4, |\\vec{c}| = 6$ (or similar). Sum is $6+4+6=16$. Actually, $\\alpha = 36$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

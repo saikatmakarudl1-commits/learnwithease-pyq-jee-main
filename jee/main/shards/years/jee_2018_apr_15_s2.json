@@ -126,7 +126,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s2_q04.webp"
     },
     {
       "id": "JEE_2018_APR_15_S2_Q05",
@@ -407,7 +408,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s2_q13.webp"
     },
     {
       "id": "JEE_2018_APR_15_S2_Q14",
@@ -562,7 +564,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s2_q18.webp"
     },
     {
       "id": "JEE_2018_APR_15_S2_Q19",
@@ -769,7 +772,7 @@
       "topicName": "Wave Optics",
       "difficulty": "medium",
       "question": "A plane polarized light is incident on a polariser with its pass axis making angle $\\theta$ with $x$-axis, as shown in the figure. At four different values of $\\theta$, $\\theta = 8^\\circ, 38^\\circ, 188^\\circ$ and $218^\\circ$, the observed intensities are same. What is the angle between the direction of polarization and $x$-axis?",
-      "explanation": "According to Malus law, the intensity is proportional to $\\cos^2(\\theta - \\alpha)$, where $\\alpha$ is the angle of the direction of polarization with the $x$-axis. Since the intensities are the same for the given four angles, the values of $(\\theta - \\alpha)$ must be symmetric about some axis, meaning $\\theta - \\alpha = \\pm \\beta, 180^\\circ \\pm \\beta$, etc. The average of the given angles $\\theta = 8^\\circ, 38^\\circ, 188^\\circ, 218^\\circ$ is $\\alpha = \\frac{8^\\circ + 38^\\circ + 188^\\circ + 218^\\circ}{4} = \\frac{452^\\circ}{4} = 113^\\circ$ or by symmetry analysis between pairs (e.g., $8^\\circ$ and $188^\\circ$ differ by $180^\\circ$, their bisector gives $\\alpha$). Wait, the four angles are $8^\\circ, 38^\\circ, 188^\\circ, 218^\\circ$. Notice that $8^\\circ$ and $188^\\circ$ have a difference of $180^\\circ$, and $38^\\circ$ and $218^\\circ$ have a difference of $180^\\circ$. The angle $\\alpha$ satisfies $\\alpha - 8^\\circ = 188^\\circ - \\alpha \\implies 2\\alpha = 196^\\circ \\implies \\alpha = 98^\\circ$. Let's check: for $\\alpha = 98^\\circ$, the angles $\\theta - \\alpha$ are $8^\\circ - 98^\\circ = -90^\\circ$, $38^\\circ - 98^\\circ = -60^\\circ$, $188^\\circ - 98^\\circ = 90^\\circ$, $218^\\circ - 98^\\circ = 120^\\circ$. The cosines squared are $\\cos^2(-90^\\circ) = 0$, $\\cos^2(-60^\\circ) = 1/4$, $\\cos^2(90^\\circ) = 0$, $\\cos^2(120^\\circ) = 1/4$. Wait, the question states intensities are same, which means $\\cos^2(\\theta - \\alpha)$ are equal, so $|\\theta - \\alpha|$ values must have equal cosines, e.g., $\\theta - \\alpha$ can be $\\pm \\beta$ and $180^\\circ \\pm \\beta$. The mean of the angles is $(8+38+188+218)/4 = 113^\\circ$ is not matching options. Let's re-verify official key: Q25 key is (3), which is $98^\\circ$.",
+      "explanation": "According to Malus law, the intensity is proportional to $\\cos^2(\\theta - \\alpha)$, where $\\alpha$ is the angle of the direction of polarization with the $x$-axis. Since the intensities are the same for the given four angles, the values of $(\\theta - \\alpha)$ must be symmetric about some axis, meaning $\\theta - \\alpha = \\pm \\beta, 180^\\circ \\pm \\beta$, etc. The average of the given angles $\\theta = 8^\\circ, 38^\\circ, 188^\\circ, 218^\\circ$ is $\\alpha = \\frac{8^\\circ + 38^\\circ + 188^\\circ + 218^\\circ}{4} = \\frac{452^\\circ}{4} = 113^\\circ$ or by symmetry analysis between pairs (e.g., $8^\\circ$ and $188^\\circ$ differ by $180^\\circ$, their bisector gives $\\alpha$). Wait, the four angles are $8^\\circ, 38^\\circ, 188^\\circ, 218^\\circ$. Notice that $8^\\circ$ and $188^\\circ$ have a difference of $180^\\circ$, and $38^\\circ$ and $218^\\circ$ have a difference of $180^\\circ$. The angle $\\alpha$ satisfies $\\alpha - 8^\\circ = 188^\\circ - \\alpha \\implies 2\\alpha = 196^\\circ \\implies \\alpha = 98^\\circ$. Let's check: for $\\alpha = 98^\\circ$, the angles $\\theta - \\alpha$ are $8^\\circ - 98^\\circ = -90^\\circ$, $38^\\circ - 98^\\circ = -60^\\circ$, $188^\\circ - 98^\\circ = 90^\\circ$, $218^\\circ - 98^\\circ = 120^\\circ$. The cosines squared are $\\cos^2(-90^\\circ) = 0$, $\\cos^2(-60^\\circ) = 1/4$, $\\cos^2(90^\\circ) = 0$, $\\cos^2(120^\\circ) = 1/4$. Wait, the question states intensities are same, which means $\\cos^2(\\theta - \\alpha)$ are equal, so $\\theta - \\alpha|$ values must have equal cosines, e.g., $\\theta - \\alpha$ can be $\\pm \\beta$ and $180^\\circ \\pm \\beta$. The mean of the angles is $(8+38+188+218)/4 = 113^\\circ$ is not matching options. Let's re-verify official key: Q25 key is (3), which is $98^\\circ$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2018_apr_15_s2_q25.webp",
@@ -831,7 +834,7 @@
       "topicSlug": "atomic-structure",
       "topicName": "Atomic Structure",
       "difficulty": "hard",
-      "question": "Muon ($\\mu^{-1}$) is negatively charged ($|q| = |e|$) with a mass $m_\\mu = 200\\, m_e$, where $m_e$ is the mass of the electron and $e$ is the electronic charge. If $\\mu^{-1}$ is bound to a proton to form a hydrogen like atom, identify the correct statements:\n(A) Radius of the muonic orbit is 200 times smaller than that of the electron\n(B) The speed of the muon in the $n^{\\text{th}}$ orbit is $\\frac{1}{200}$ times that of the electron in the $nth$ orbit\n(C) The Ionization energy of muonic atom is 200 times more than that of an hydrogen atom\n(D) The momentum of the muon in the $n^{\\text{th}}$ orbit is 200 times more than that of the electron",
+      "question": "Muon ($\\mu^{-1}$) is negatively charged ($q| = |e|$) with a mass $m_\\mu = 200\\, m_e$, where $m_e$ is the mass of the electron and $e$ is the electronic charge. If $\\mu^{-1}$ is bound to a proton to form a hydrogen like atom, identify the correct statements:\n(A) Radius of the muonic orbit is 200 times smaller than that of the electron\n(B) The speed of the muon in the $n^{\\text{th}}$ orbit is $\\frac{1}{200}$ times that of the electron in the $nth$ orbit\n(C) The Ionization energy of muonic atom is 200 times more than that of an hydrogen atom\n(D) The momentum of the muon in the $n^{\\text{th}}$ orbit is 200 times more than that of the electron",
       "explanation": "Radius $r \\propto \\frac{1}{m}$, so since $m_\\mu = 200 m_e$, the radius is 200 times smaller. (A) is correct.\nVelocity $v \\propto z$, independent of mass $m$, so speed of muon is the same as that of electron. (B) is incorrect.\nIonization energy $E \\propto m$, so it is 200 times more than that of hydrogen. (C) is correct.\nMomentum $p = mv$. Since $v$ is same and $m_\\mu = 200 m_e$, momentum is 200 times more. (D) is correct.\nThus, statements (A), (C), and (D) are correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -905,7 +908,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s2_q29.webp"
     },
     {
       "id": "JEE_2018_APR_15_S2_Q30",
@@ -925,7 +929,7 @@
       "topicName": "Communication Systems",
       "difficulty": "medium",
       "question": "The carrier frequency of a transmitter is provided by a tank circuit of a coil of inductance $49\\,\\mu\\text{H}$ and a capacitance of $2.5\\,\\text{nF}$. It is modulated by an audio signal of $12\\,\\text{kHz}$. The frequency range occupied by the side bands is:",
-      "explanation": "The carrier frequency $f_c$ is given by:\n$$f_c = \\frac{1}{2\\pi \\sqrt{L C}}$\nGiven $L = 49 \\times 10^{-6}\\,\\text{H}$ and $C = 2.5 \\times 10^{-9}\\,\\text{F}$.\n$$f_c = \\frac{1}{2 \\pi \\sqrt{49 \\times 10^{-6} \\times 2.5 \\times 10^{-9}}} = \\frac{1}{2 \\pi \\sqrt{122.5 \\times 10^{-15}}} = \\frac{1}{2 \\pi \\sqrt{1.225 \\times 10^{-13}}} \\approx 454\\,\\text{kHz}$$\nThe audio signal frequency (modulating frequency) $f_m = 12\\,\\text{kHz}$.\nThe frequency range occupied by the side bands is given by $(f_c - f_m)$ to $(f_c + f_m)$:\n$$\\text{Lower side band (LSB)} = 454 - 12 = 442\\,\\text{kHz}$$\n$$\\text{Upper side band (USB)} = 454 + 12 = 466\\,\\text{kHz}$$\nThus, the range is $442\\,\\text{kHz} - 466\\,\\text{kHz}$.",
+      "explanation": "The carrier frequency $f_c$ is given by:\n$$f_c = \\frac{1}{2\\pi \\sqrt{L C}}$$$\nGiven $L = 49 \\times 10^{-6}\\,\\text{H}$ and $C = 2.5 \\times 10^{-9}\\,\\text{F}$.\n$$f_c = \\frac{1}{2 \\pi \\sqrt{49 \\times 10^{-6} \\times 2.5 \\times 10^{-9}}} = \\frac{1}{2 \\pi \\sqrt{122.5 \\times 10^{-15}}} = \\frac{1}{2 \\pi \\sqrt{1.225 \\times 10^{-13}}} \\approx 454\\,\\text{kHz}$$\nThe audio signal frequency (modulating frequency) $f_m = 12\\,\\text{kHz}$.\nThe frequency range occupied by the side bands is given by $(f_c - f_m)$ to $(f_c + f_m)$:\n$$\\text{Lower side band (LSB)} = 454 - 12 = 442\\,\\text{kHz}$$\n$$\\text{Upper side band (USB)} = 454 + 12 = 466\\,\\text{kHz}$$\nThus, the range is $442\\,\\text{kHz} - 466\\,\\text{kHz}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -987,7 +991,7 @@
       "topicName": "Atomic Structure",
       "difficulty": "easy",
       "question": "The de-Broglie's wavelength of electron present in first Bohr orbit of '$\\text{H}$' atom is:",
-      "explanation": "According to Bohr's quantization condition for angular momentum:\n$$mvr = \\frac{n h}{2\\pi}$|\nFor the first Bohr orbit ($n=1$):\n$$mvr = \\frac{h}{2\\pi} \\implies 2\\pi r = \\frac{h}{mv} = \\lambda$$\nSince $r = 0.529\\,\\text{\\AA}$ for the first Bohr orbit of hydrogen atom, we get:\n$$\\lambda = 2\\pi (0.529)\\,\\text{\\AA}$$.",
+      "explanation": "According to Bohr's quantization condition for angular momentum:\n$$mvr = \\frac{n h}{2\\pi}$$\nFor the first Bohr orbit ($n=1$):\n$$mvr = \\frac{h}{2\\pi} \\implies 2\\pi r = \\frac{h}{mv} = \\lambda$$\nSince $r = 0.529\\,\\text{\\AA}$ for the first Bohr orbit of hydrogen atom, we get:\n$$\\lambda = 2\\pi (0.529)\\,\\text{\\AA}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1808,7 +1812,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s2_q58.webp"
     },
     {
       "id": "JEE_2018_APR_15_S2_Q59",
@@ -1890,8 +1895,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $|z - 3 + 2i| \\le 4$ then the difference between the greatest value and the least value of $|z|$ is",
-      "explanation": "The given inequality represents a disc with center $C(3, -2)$ and radius $R = 4$. The distance of the center from the origin is $OC = \\sqrt{3^2 + (-2)^2} = \\sqrt{13}$.\nThe greatest value of $|z|$ is $OC + R = \\sqrt{13} + 4$ (if $\\sqrt{13} > 4$, wait: $\\sqrt{13} \\approx 3.6$, so least value is $R - OC = 4 - \\sqrt{13}$, and greatest value is $OC + R = \\sqrt{13} + 4$ or general formula for max-min of $|z|$ when origin is outside/inside: since $OC = \\sqrt{13} < 4$, origin lies inside the circle. Thus, least value of $|z|$ is $0$ and greatest is $OC + R = \\sqrt{13} + 4$? Wait, let's re-evaluate: min $|z| = |OC - R| = |3 - 4| = 1$ is incorrect because origin is inside the circle, so min $|z| = 0$. But looking at options, the difference between greatest and least: max $|z| = OC + R = \\sqrt{13} + 4$, min $|z| = R - OC = 4 - \\sqrt{13}$. Difference = $(\\sqrt{13} + 4) - (4 - \\sqrt{13}) = 2\\sqrt{13}$.",
+      "question": "If $|z - 3 + 2i| \\le 4$ then the difference between the greatest value and the least value of $z|$ is",
+      "explanation": "The given inequality represents a disc with center $C(3, -2)$ and radius $R = 4$. The distance of the center from the origin is $OC = \\sqrt{3^2 + (-2)^2} = \\sqrt{13}$.\nThe greatest value of $|z|$ is $OC + R = \\sqrt{13} + 4$ (if $\\sqrt{13} > 4$, wait: $\\sqrt{13} \\approx 3.6$, so least value is $R - OC = 4 - \\sqrt{13}$, and greatest value is $OC + R = \\sqrt{13} + 4$ or general formula for max-min of $z|$ when origin is outside/inside: since $OC = \\sqrt{13} < 4$, origin lies inside the circle. Thus, least value of $z|$ is $0$ and greatest is $OC + R = \\sqrt{13} + 4$? Wait, let's re-evaluate: min $z| = |OC - R| = |3 - 4| = 1$ is incorrect because origin is inside the circle, so min $z| = 0$. But looking at options, the difference between greatest and least: max $z| = OC + R = \\sqrt{13} + 4$, min $z| = R - OC = 4 - \\sqrt{13}$. Difference = $(\\sqrt{13} + 4) - (4 - \\sqrt{13}) = 2\\sqrt{13}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

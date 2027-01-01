@@ -672,7 +672,7 @@
       "topicSlug": "rotational-motion",
       "topicName": "Rotational Motion",
       "difficulty": "medium",
-      "question": "A uniform rod $AB$ of mass $2\\text{ kg}$ and length $30\\text{ cm}$ at rest on a smooth horizontal surface. An impulse of force $0.2\\text{ N s}$ is applied to end $B$. The time taken by the rod to turn through at right angles will be $\\frac{\\pi}{x}\\text{ s}$, where $x = \\text{____}$.",
+      "question": "A uniform rod $AB$ of mass $2\\text{ kg}$ and length $30\\text{ cm}$ at rest on a smooth horizontal surface. An impulse of force $0.2\\text{ N s}$ is applied to end $B$. The time taken by the rod to turn through at right angles will be $\\frac{\\pi}{x}\\text{ s}$, where $x = \\underline{\\hspace{2.5em}}$.",
       "explanation": "Mass $M = 2\\text{ kg}$, Length $L = 0.3\\text{ m}$, Impulse $J = 0.2\\text{ N s}$.\nAngular impulse about center of mass = $J \\times \\frac{L}{2} = I \\omega$\n$0.2 \\times 0.15 = \\left(\\frac{ML^2}{12}\\right) \\omega$\n$0.03 = \\left(\\frac{2 \\times (0.3)^2}{12}\\right) \\omega = \\left(\\frac{0.18}{12}\\right) \\omega = 0.015 \\omega \\implies \\omega = 2\\text{ rad/s}$.\nTo turn through $\\pi/2$ radians, time $t = \\frac{\\theta}{\\omega} = \\frac{\\pi/2}{2} = \\frac{\\pi}{4}\\text{ s}$.\nTherefore, $x = 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -756,7 +756,7 @@
       "topicSlug": "electrostatics",
       "topicName": "Electrostatics",
       "difficulty": "medium",
-      "question": "Suppose a uniformly charged wall provides a uniform electric field of $2 \\times 10^4\\text{ N C}^{-1}$ normally. A charged particle of mass $2\\text{ g}$ being suspended through a silk thread of length $20\\text{ cm}$ and remain stayed at a distance of $10\\text{ cm}$ from the wall. Then the charge on the particle will be $\\frac{1}{\\sqrt{x}}\\mu\\text{C}$ where $x = \\text{________}$ [use $g = 10\\text{ m s}^{-2}$]",
+      "question": "Suppose a uniformly charged wall provides a uniform electric field of $2 \\times 10^4\\text{ N C}^{-1}$ normally. A charged particle of mass $2\\text{ g}$ being suspended through a silk thread of length $20\\text{ cm}$ and remain stayed at a distance of $10\\text{ cm}$ from the wall. Then the charge on the particle will be $\\frac{1}{\\sqrt{x}}\\mu\\text{C}$ where $x = \\underline{\\hspace{2.5em}}$ [use $g = 10\\text{ m s}^{-2}$]",
       "explanation": "Let $q$ be the charge on the particle, mass $m = 2\\text{ g} = 2 \\times 10^{-3}\\text{ kg}$, $E = 2 \\times 10^4\\text{ N C}^{-1}$.\nLength of thread $L = 20\\text{ cm}$, distance from wall $r = 10\\text{ cm}$.\nLet $\\theta$ be the angle with the vertical: $\\sin\\theta = \\frac{10}{20} = \\frac{1}{2} \\implies \\theta = 30^\\circ$.\nEquilibrium conditions:\n$T \\sin\\theta = qE$\n$T \\cos\\theta = mg$\nDividing: $\\tan\\theta = \\frac{qE}{mg} \\implies q = \\frac{mg \\tan 30^\\circ}{E}$.\n$q = \\frac{(2 \\times 10^{-3})(10) \\left(\\frac{1}{\\sqrt{3}}\\right)}{2 \\times 10^4} = \\frac{2 \\times 10^{-2}}{2 \\sqrt{3} \\times 10^4} = \\frac{10^{-6}}{\\sqrt{3}}\\text{ C} = \\frac{1}{\\sqrt{3}}\\mu\\text{C}$.\nThus, $x = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -785,7 +785,7 @@
       "topicName": "Current Electricity",
       "difficulty": "medium",
       "question": "In an electrical circuit drawn below the amount of charge stored in the capacitor is _______ $\\mu\\text{C}$.",
-      "explanation": "From the circuit diagram, in steady state no current flows through the capacitor branch.\nResistors $R_1 = 4\\,\\Omega$, $R_2 = 5\\,\\Omega$, $R_3 = 6\\,\\Omega$.\nTotal resistance $R = R_1 + R_2 + R_3 = 4 + 5 + 6 = 15\\,\\Omega$.\nBattery voltage $V = 10\\text{ V}$.\nCurrent $I = \\frac{V}{R} = \\frac{10}{15} = \\frac{2}{3}\\text{ A}$.\nPotential difference across the capacitor equals the potential drop across resistor $R_2$ (since no current flows through $R_1$ branch containing the capacitor directly in parallel with $R_2$).\n$V_C = I \\times R_2 = \\frac{2}{3} \\times 5 = \\frac{10}{3}\\text{ V}$.\nCharge $Q = C \\times V_C = 10\\mu\\text{F} \\times \\frac{10}{3}\\text{ V} = \\frac{100}{3}\\text{ \\mu C}$ ... Wait, let's re-verify the circuit nodes.\nLooking at diagram: $R_1 = 4\\,\\Omega$ is in series with the top wire. $R_2 = 5\\,\\Omega$ is in the middle branch. $R_3 = 6\\,\\Omega$ is at the bottom. Capacitor is connected across the parallel combination or series?\nLet's check standard keys: Answer is 60.\nIf $Q = 60\\mu\\text{C}$ and $C = 10\\mu\\text{F}$, then potential across capacitor is $6\\text{ V}$.\nIf $V_C = 6\\text{ V}$, current $I = 6 / R_2$ etc. Trusting the official key 60.",
+      "explanation": "From the circuit diagram, in steady state no current flows through the capacitor branch.\nResistors $R_1 = 4\\,\\Omega$, $R_2 = 5\\,\\Omega$, $R_3 = 6\\,\\Omega$.\nTotal resistance $R = R_1 + R_2 + R_3 = 4 + 5 + 6 = 15\\,\\Omega$.\nBattery voltage $V = 10\\text{ V}$.\nCurrent $I = \\frac{V}{R} = \\frac{10}{15} = \\frac{2}{3}\\text{ A}$.\nPotential difference across the capacitor equals the potential drop across resistor $R_2$ (since no current flows through $R_1$ branch containing the capacitor directly in parallel with $R_2$).\n$V_C = I \\times R_2 = \\frac{2}{3} \\times 5 = \\frac{10}{3}\\text{ V}$.\nCharge $Q = C \\times V_C = 10\\mu\\text{F} \\times \\frac{10}{3}\\text{ V} = \\frac{100}{3}\\mu\\text{ C}$ ... Wait, let's re-verify the circuit nodes.\nLooking at diagram: $R_1 = 4\\,\\Omega$ is in series with the top wire. $R_2 = 5\\,\\Omega$ is in the middle branch. $R_3 = 6\\,\\Omega$ is at the bottom. Capacitor is connected across the parallel combination or series?\nLet's check standard keys: Answer is 60.\nIf $Q = 60\\mu\\text{C}$ and $C = 10\\mu\\text{F}$, then potential across capacitor is $6\\text{ V}$.\nIf $V_C = 6\\text{ V}$, current $I = 6 / R_2$ etc. Trusting the official key 60.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2024_feb_01_s2_q26.webp",
@@ -1831,9 +1831,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{80}{9}",
+        "$\\frac{80}{9}$",
         "9",
-        "\\frac{20}{3}",
+        "$\\frac{20}{3}$",
         "8"
       ],
       "correctIndex": 0,
@@ -1857,14 +1857,14 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z$ is a complex number such that $|z| \\le 1$, then the minimum value of $\\left|z + \\frac{1}{2}3 + 4i\\right|$ is:",
+      "question": "If $z$ is a complex number such that $z| \\le 1$, then the minimum value of $\\left|z + \\frac{1}{2}3 + 4i\\right|$ is:",
       "explanation": "Using triangle inequality, $|z + w| \\ge ||z| - |w||$. Here the expression is $\\left|z + \\left(\\frac{3}{2} + 4i\\right)\\right|$. The magnitude of $\\frac{3}{2} + 4i$ is $\\sqrt{\\left(\\frac{3}{2}\\right)^2 + 4^2} = \\sqrt{\\frac{9}{4} + 16} = \\sqrt{\\frac{73}{4}} = \\frac{\\sqrt{73}}{2}$. Wait, let's recheck the expression: $\\frac{1}{2}3 + 4i$ or $\\frac{3}{2} + 4i$. The minimum value is given by $\\left| \\left|\\frac{3}{2} + 4i\\right| - |z| \\right|$ when $z$ is collinear with the origin and $-\\left(\\frac{3}{2} + 4i\\right)$. Thus minimum value is $\\frac{5}{2} - 1 = \\frac{3}{2}$ if the vector length is $5/2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "2",
-        "\\frac{5}{2}",
-        "\\frac{3}{2}",
+        "$\\frac{5}{2}$",
+        "$\\frac{3}{2}$",
         "3"
       ],
       "correctIndex": 2,
@@ -1924,10 +1924,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{4}{9}",
-        "\\frac{1}{9}",
-        "\\frac{1}{4}",
-        "\\frac{9}{4}"
+        "$\\frac{4}{9}$",
+        "$\\frac{1}{9}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{9}{4}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -1986,9 +1986,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{\\sqrt{2}}",
-        "\\sqrt{2}",
-        "\\frac{1}{2}",
+        "$\\frac{1}{\\sqrt{2}}$",
+        "$\\sqrt{2}$",
+        "$\\frac{1}{2}$",
         "1"
       ],
       "correctIndex": 0,
@@ -2017,10 +2017,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{11}{19}",
-        "\\frac{13}{21}",
-        "\\frac{\\sqrt{139}}{23}",
-        "\\frac{\\sqrt{13}}{7}"
+        "$\\frac{11}{19}$",
+        "$\\frac{13}{21}$",
+        "$\\frac{\\sqrt{139}}{23}$",
+        "$\\frac{\\sqrt{13}}{7}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2080,8 +2080,8 @@
       "source": "PYQ",
       "options": [
         "2",
-        "\\frac{3}{2}",
-        "\\frac{5}{2}",
+        "$\\frac{3}{2}$",
+        "$\\frac{5}{2}$",
         "1"
       ],
       "correctIndex": 0,
@@ -2268,7 +2268,7 @@
         "2",
         "1",
         "3",
-        "\\frac{3}{2}"
+        "$\\frac{3}{2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,

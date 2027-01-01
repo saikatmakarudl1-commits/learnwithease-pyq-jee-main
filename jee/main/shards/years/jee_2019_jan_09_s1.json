@@ -221,7 +221,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_09_s1_q07.webp"
     },
     {
       "id": "JEE_2019_JAN_09_S1_Q08",
@@ -502,7 +503,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_09_s1_q16.webp"
     },
     {
       "id": "JEE_2019_JAN_09_S1_Q17",
@@ -1899,7 +1901,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Let $\\alpha$ and $\\beta$ be the roots of the equation $x^2 + 2x + 2 = 0$, then $\\alpha^{15} + \\beta^{15}$ is equal to",
-      "explanation": "The equation is $x^2 + 2x + 2 = 0 \\implies (x+1)^2 + 1 = 0 \\implies x + 1 = \\pm i \\implies x = -1 \\pm i$. \nLet $\\alpha = -1 + i = \\sqrt{2}e^{i3\\pi/4}$ and $\\beta = -1 - i = \\sqrt{2}e^{-i3\\pi/4}$.\\nThen $\\alpha^{15} = (-\\sqrt{2})^{15} e^{i 45\\pi/4} = 2^{15/2} \\left(\\cos\\frac{45\\pi}{4} + i\\sin\\frac{45\\pi}{4}\\right)$.\nUsing polar form and periodic properties, $\\alpha^{15} + \\beta^{15} = 2 \\times 2^{15/2} \\cos\\left(\\frac{45\\pi}{4}\\right) = 2^{17/2} \\left(-\\frac{1}{\\sqrt{2}}\\right) = 2^8 (-1) = -256$.",
+      "explanation": "The equation is $x^2 + 2x + 2 = 0 \\implies (x+1)^2 + 1 = 0 \\implies x + 1 = \\pm i \\implies x = -1 \\pm i$. \nLet $\\alpha = -1 + i = \\sqrt{2}e^{i3\\pi/4}$ and $\\beta = -1 - i = \\sqrt{2}e^{-i3\\pi/4}$.\nThen $\\alpha^{15} = (-\\sqrt{2})^{15} e^{i 45\\pi/4} = 2^{15/2} \\left(\\cos\\frac{45\\pi}{4} + i\\sin\\frac{45\\pi}{4}\\right)$.\nUsing polar form and periodic properties, $\\alpha^{15} + \\beta^{15} = 2 \\times 2^{15/2} \\cos\\left(\\frac{45\\pi}{4}\\right) = 2^{17/2} \\left(-\\frac{1}{\\sqrt{2}}\\right) = 2^8 (-1) = -256$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2706,7 +2708,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{a} = \\hat{i} - \\hat{j}$, $\\vec{b} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{c}$ be a vector such that $\\vec{a} \\times \\vec{c} + \\vec{b} = \\vec{0}$ and $\\vec{a} \\cdot \\vec{c} = 4$, then $|\\vec{c}|^2$ is equal to:",
+      "question": "Let $\\vec{a} = \\hat{i} - \\hat{j}$, $\\vec{b} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{c}$ be a vector such that $\\vec{a} \\times \\vec{c} + \\vec{b} = \\vec{0}$ and $\\vec{a} \\cdot \\vec{c} = 4$, then $\\vec{c}|^2$ is equal to:",
       "explanation": "Given $\\vec{a} \\times \\vec{c} + \\vec{b} = \\vec{0} \\implies \\vec{a} \\times \\vec{c} = -\\vec{b}$.\nTaking cross product with $\\vec{a}$ on both sides: $\\vec{a} \\times (\\vec{a} \\times \\vec{c}) = -\\vec{a} \\times \\vec{b}$.\nUsing vector triple product: $(\\vec{a} \\cdot \\vec{c})\\vec{a} - (\\vec{a} \\cdot \\vec{a})\\vec{c} = -(\\vec{a} \\times \\vec{b})$.\nWe have $\\vec{a} = \\hat{i} - \\hat{j} \\implies \\vec{a} \\cdot \\vec{a} = 1^2 + (-1)^2 = 2$.\nGiven $\\vec{a} \\cdot \\vec{c} = 4$, so $4\\vec{a} - 2\\vec{c} = -(\\vec{a} \\times \\vec{b})$.\nLet's calculate $\\vec{a} \\times \\vec{b}$:\n$\\vec{a} \\times \\vec{b} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 1 & -1 & 0 \\\\ 1 & 1 & 1 \\end{vmatrix} = \\hat{i}(-1 - 0) - \\hat{j}(1 - 0) + \\hat{k}(1 - (-1)) = -\\hat{i} - \\hat{j} + 2\\hat{k}$.\nThus, $-(\\vec{a} \\times \\vec{b}) = \\hat{i} + \\hat{j} - 2\\hat{k}$.\nTherefore, $4(\\hat{i} - \\hat{j}) - 2\\vec{c} = \\hat{i} + \\hat{j} - 2\\hat{k}$.\n$2\\vec{c} = 4(\\hat{i} - \\hat{j}) - (\\hat{i} + \\hat{j} - 2\\hat{k}) = 3\\hat{i} - 5\\hat{j} + 2\\hat{k}$.\n$\\vec{c} = \\frac{3}{2}\\hat{i} - \\frac{5}{2}\\hat{j} + \\hat{k}$.\nNow, $|\\vec{c}|^2 = \\left(\\frac{3}{2}\\right)^2 + \\left(-\\frac{5}{2}\\right)^2 + (1)^2 = \\frac{9}{4} + \\frac{25}{4} + 1 = \\frac{34}{4} + 1 = \\frac{17}{2} + 1 = \\frac{19}{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",

@@ -2327,8 +2327,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 4\\hat{k}, \\vec{b} = \\hat{i} - 2\\hat{j} - 2\\hat{k}$ and $\\vec{c} = -\\hat{i} + 4\\hat{j} + 3\\hat{k}$. If $\\vec{d}$ is a vector perpendicular to both $\\vec{b}$ and $\\vec{c}$, and $\\vec{a} \\cdot \\vec{d} = 18$, then $|\\vec{a} \\times \\vec{d}|^2$ is equal to",
-      "explanation": "$\\vec{d} = k(\\vec{b} \\times \\vec{c})$. $\\vec{b} \\times \\vec{c} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 1 & -2 & -2 \\\\ -1 & 4 & 3 \\end{vmatrix} = 2\\hat{i} - 1\\hat{j} + 2\\hat{k}$. So $\\vec{d} = k(2\\hat{i} - \\hat{j} + 2\\hat{k})$. $\\vec{a} \\cdot \\vec{d} = k(4 - 3 + 8) = 9k = 18 \\Rightarrow k=2$. Thus $\\vec{d} = 4\\hat{i} - 2\\hat{j} + 4\\hat{k}$. Then $|\\vec{a} \\times \\vec{d}|^2 = |\\vec{a}|^2 |\\vec{d}|^2 - (\\vec{a} \\cdot \\vec{d})^2 = (29)(36) - 18^2 = 1044 - 324 = 720$.",
+      "question": "Let $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 4\\hat{k}, \\vec{b} = \\hat{i} - 2\\hat{j} - 2\\hat{k}$ and $\\vec{c} = -\\hat{i} + 4\\hat{j} + 3\\hat{k}$. If $\\vec{d}$ is a vector perpendicular to both $\\vec{b}$ and $\\vec{c}$, and $\\vec{a} \\cdot \\vec{d} = 18$, then $\\vec{a} \\times \\vec{d}|^2$ is equal to",
+      "explanation": "$\\vec{d} = k(\\vec{b} \\times \\vec{c})$. $\\vec{b} \\times \\vec{c} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 1 & -2 & -2 \\\\ -1 & 4 & 3 \\end{vmatrix} = 2\\hat{i} - 1\\hat{j} + 2\\hat{k}$. So $\\vec{d} = k(2\\hat{i} - \\hat{j} + 2\\hat{k})$. $\\vec{a} \\cdot \\vec{d} = k(4 - 3 + 8) = 9k = 18 \\Rightarrow k=2$. Thus $\\vec{d} = 4\\hat{i} - 2\\hat{j} + 4\\hat{k}$. Then $\\vec{a} \\times \\vec{d}|^2 = |\\vec{a}|^2 |\\vec{d}|^2 - (\\vec{a} \\cdot \\vec{d})^2 = (29)(36) - 18^2 = 1044 - 324 = 720$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

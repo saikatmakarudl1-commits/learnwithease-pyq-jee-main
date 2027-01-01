@@ -1661,7 +1661,7 @@
       "topicName": "Solutions",
       "difficulty": "medium",
       "question": "A company dissolves 'x' amount of $\\text{CO}_2$ at $298\\text{ K}$ in $1\\text{ litre}$ of water to prepare soda water. $X = \\times 10^{-3}\\text{ g}$. (nearest integer)\n(Given: partial pressure of $\\text{CO}_2$ at $298\\text{ K} = 0.835\\text{ bar}$. Henry's law constant for $\\text{CO}_2$ at $298\\text{ K} = 1.67\\text{ kbar}$. Atomic mass of H, C and O is $1$, $12$, and $16\\text{ g mol}^{-1}$, respectively)",
-      "explanation": "According to Henry's law: $P = K_H \\chi$\n$0.835\\text{ bar} = (1.67 \\times 10^3\\text{ bar}) \\times \\chi_{\\text{CO}_2}$\n$\\chi_{\\text{CO}_2} = \\frac{0.835}{1670} = 0.5 \\times 10^{-3} = 5 \\times 10^{-4}$.\\nMoles of water in $1\\text{ L}$ = $\\frac{1000}{18} = 55.56$.\n$\\frac{n_{\\text{CO}_2}}{n_{\\text{CO}_2} + 55.56} \\approx \\frac{n_{\\text{CO}_2}}{55.56} = 5 \\times 10^{-4}\n$n_{\\text{CO}_2} = 55.56 \\times 5 \\times 10^{-4} = 0.02778\\text{ moles}$.\\nMass of $\\text{CO}_2 = 0.02778 \\times 44 = 1.222\\text{ g} = 1222 \\times 10^{-3}\\text{ g}$ (\\approx $1221$).",
+      "explanation": "According to Henry's law: $P = K_H \\chi$\n$0.835\\text{ bar} = (1.67 \\times 10^3\\text{ bar}) \\times \\chi_{\\text{CO}_2}$\n$\\chi_{\\text{CO}_2} = \\frac{0.835}{1670} = 0.5 \\times 10^{-3} = 5 \\times 10^{-4}$.\\nMoles of water in $1\\text{ L}$ = $\\frac{1000}{18} = 55.56$.\n$\\frac{n_{\\text{CO}_2}}{n_{\\text{CO}_2} + 55.56} \\approx \\frac{n_{\\text{CO}_2}}{55.56} = 5 \\times 10^{-4}\n$n_{\\text{CO}_2} = 55.56 \\times 5 \\times 10^{-4} = 0.02778\\text{ moles}$.\nMass of $\\text{CO}_2 = 0.02778 \\times 44 = 1.222\\text{ g} = 1222 \\times 10^{-3}\\text{ g}$ (\\approx $1221$).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1717,7 +1717,7 @@
       "topicName": "Surface Chemistry",
       "difficulty": "easy",
       "question": "When $200\\text{ mL}$ of $0.2\\text{ M}$ acetic acid is shaken with $0.6\\text{ g}$ of wood charcoal, the final concentration of acetic acid after adsorption is $0.1\\text{ M}$. The mass of acetic acid adsorbed per gram of carbon is ___ g.",
-      "explanation": "Initial moles of acetic acid = $\\frac{200}{1000} \\times 0.2 = 0.04\\text{ moles}$.\\nFinal moles of acetic acid = $\\frac{200}{1000} \\times 0.1 = 0.02\\text{ moles}$.\\nMoles adsorbed = $0.04 - 0.02 = 0.02\\text{ moles}$.\\nMass of acetic acid adsorbed = $0.02 \\times 60 = 1.2\\text{ g}$.\\nMass of charcoal = $0.6\\text{ g}$.\\nAdsorption per gram = $\\frac{1.2}{0.6} = 2\\text{ g}$.",
+      "explanation": "Initial moles of acetic acid = $\\frac{200}{1000} \\times 0.2 = 0.04\\text{ moles}$.\nFinal moles of acetic acid = $\\frac{200}{1000} \\times 0.1 = 0.02\\text{ moles}$.\\nMoles adsorbed = $0.04 - 0.02 = 0.02\\text{ moles}$.\nMass of acetic acid adsorbed = $0.02 \\times 60 = 1.2\\text{ g}$.\nMass of charcoal = $0.6\\text{ g}$.\\nAdsorption per gram = $\\frac{1.2}{0.6} = 2\\text{ g}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1865,10 +1865,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "$\\pi$",
-        "$P$",
-        "...",
-        "$10$"
+        "30",
+        "32",
+        "36",
+        "40"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2325,7 +2325,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\hat{a}$ and $\\hat{b}$ be two unit vectors such that $|(\\hat{a} + \\hat{b}) + 2(\\hat{a} \\times \\hat{b})| = 2$. If $\\theta \\in (0, \\pi)$ is the angle between $\\hat{a}$ and $\\hat{b}$, then among the statements:\n$(S1) : 2|\\hat{a} \\times \\hat{b}| = |\\hat{a} - \\hat{b}|$\n$(S2) :$ The projection of $\\hat{a}$ on $(\\hat{a} + \\hat{b})$ is $\\frac{1}{2}$",
+      "question": "Let $\\hat{a}$ and $\\hat{b}$ be two unit vectors such that $(\\hat{a} + \\hat{b}) + 2(\\hat{a} \\times \\hat{b})| = 2$. If $\\theta \\in (0, \\pi)$ is the angle between $\\hat{a}$ and $\\hat{b}$, then among the statements:\n$(S1) : 2|\\hat{a} \\times \\hat{b}| = |\\hat{a} - \\hat{b}|$\n$(S2) :$ The projection of $\\hat{a}$ on $(\\hat{a} + \\hat{b})$ is $\\frac{1}{2}$",
       "explanation": "Square the given vector equation to find $\\cos \\theta$ and verify both statements $(S1)$ and $(S2)$ geometrically and algebraically.",
       "officialKeyVerified": true,
       "source": "PYQ",

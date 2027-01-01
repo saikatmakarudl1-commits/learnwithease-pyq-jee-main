@@ -1921,7 +1921,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Let $z \\neq -i$ be any complex number such that $\\frac{z-i}{z+i}$ is a purely imaginary number. Then $z + \\frac{1}{z}$ is:",
-      "explanation": "Let $\\frac{z-i}{z+i} = ki$ where $k \\in \\mathbb{R}$. Then $z-i = ki(z+i) = kiz - k$. $z(1-ki) = i-k$. $z = \\frac{i-k}{1-ki} = \\frac{i-k}{1-ki} \\cdot \\frac{1+ki}{1+ki} = \\frac{i-k+ki^2-k^2i}{1+k^2} = \\frac{-k-k^2i+i}{1+k^2} = \\frac{-k + i(1-k^2)}{1+k^2}$. $|z|^2 = \\frac{k^2 + (1-k^2)^2}{(1+k^2)^2} = \\frac{k^2 + 1 - 2k^2 + k^4}{(1+k^2)^2} = \\frac{k^4 - k^2 + 1}{(1+k^2)^2}$. This implies $|z|=1$. Thus $z\\bar{z}=1$, so $\\bar{z}=1/z$. $z+1/z = z+\\bar{z} = 2\\text{Re}(z) = \\frac{-2k}{1+k^2}$, which is a real number.",
+      "explanation": "Let $\\frac{z-i}{z+i} = ki$ where $k \\in \\mathbb{R}$. Then $z-i = ki(z+i) = kiz - k$. $z(1-ki) = i-k$. $z = \\frac{i-k}{1-ki} = \\frac{i-k}{1-ki} \\cdot \\frac{1+ki}{1+ki} = \\frac{i-k+ki^2-k^2i}{1+k^2} = \\frac{-k-k^2i+i}{1+k^2} = \\frac{-k + i(1-k^2)}{1+k^2}$. $z|^2 = \\frac{k^2 + (1-k^2)^2}{(1+k^2)^2} = \\frac{k^2 + 1 - 2k^2 + k^4}{(1+k^2)^2} = \\frac{k^4 - k^2 + 1}{(1+k^2)^2}$. This implies $z|=1$. Thus $z\\bar{z}=1$, so $\\bar{z}=1/z$. $z+1/z = z+\\bar{z} = 2\\text{Re}(z) = \\frac{-2k}{1+k^2}$, which is a real number.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2200,7 +2200,7 @@
       "topicSlug": "parabola",
       "topicName": "Parabola",
       "difficulty": "medium",
-      "question": "Two tangents are drawn from a point $(-2, -1)$ to the curve, $y^2 = 4x$. If $\\alpha$ is the angle between them, then $|\\tan \\alpha|$ is equal to:",
+      "question": "Two tangents are drawn from a point $(-2, -1)$ to the curve, $y^2 = 4x$. If $\\alpha$ is the angle between them, then $\\tan \\alpha|$ is equal to:",
       "explanation": "For the parabola $y^2 = 4x$ ($a=1$) and point $(x_1, y_1) = (-2, -1)$:\nThe combined equation of pair of tangents or angle formula can be used.\nAlternatively, let slope be $m$. Tangent is $y = mx + \\frac{1}{m}$.\nPassing through $(-2, -1)$: $-1 = -2m + \\frac{1}{m} \\implies -m = -2m^2 + 1 \\implies 2m^2 - m - 1 = 0$.\n$(2m + 1)(m - 1) = 0 \\implies m_1 = 1, m_2 = -1/2$.\nThe angle $\\alpha$ between lines with slopes $m_1$ and $m_2$ is given by:\n$\\tan \\alpha = \\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right| = \\left|\\frac{1 - (-1/2)}{1 + (1)(-1/2)}\\right| = \\left|\\frac{3/2}{1/2}\\right| = 3$.\nThus, $|\\tan \\alpha| = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2696,8 +2696,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "If $\\hat{x}$, $\\hat{y}$ and $\\hat{z}$ are three unit vectors in three-dimensional space, then the minimum value of $|\\hat{x} + \\hat{y}|^2 + |\\hat{y} + \\hat{z}|^2 + |\\hat{z} + \\hat{x}|^2$ is:",
-      "explanation": "$|\\hat{x} + \\hat{y}|^2 + |\\hat{y} + \\hat{z}|^2 + |\\hat{z} + \\hat{x}|^2 = 3(|\\hat{x}|^2 + |\\hat{y}|^2 + |\\hat{z}|^2) + 2(\\hat{x}\\cdot\\hat{y} + \\hat{y}\\cdot\\hat{z} + \\hat{z}\\cdot\\hat{x}) = 3(3) + 2(\\hat{x}\\cdot\\hat{y} + \\hat{y}\\cdot\\hat{z} + \\hat{z}\\cdot\\hat{x}) = 9 + (|\\hat{x}+\\hat{y}+\\hat{z}|^2 - 3)$. For minimum value, since $|\\hat{x}+\\hat{y}+\\hat{z}|^2 \\ge 0$, the minimum is $9 - 3 = 6$? Wait, let's check: $9 + |\\hat{x}+\\hat{y}+\\hat{z}|^2 - 3 = 6 + |\\hat{x}+\\hat{y}+\\hat{z}|^2$. Minimum value is 6 when sum is 0? Wait, the official key is 3. Let's re-verify: $|\\hat{x} + \\hat{y}|^2 = 2 + 2\\hat{x}\\cdot\\hat{y}$. Sum = $6 + 2(\\hat{x}\\cdot\\hat{y} + \\hat{y}\\cdot\\hat{z} + \\hat{z}\\cdot\\hat{x})$. Since $(\\hat{x}+\\hat{y}+\\hat{z})^2 = 3 + 2(\\Sigma) \\ge 0 \\implies 2\\Sigma \\ge -3$. Thus min sum = $6 - 3 = 3$.",
+      "question": "If $\\hat{x}$, $\\hat{y}$ and $\\hat{z}$ are three unit vectors in three-dimensional space, then the minimum value of $\\hat{x} + \\hat{y}|^2 + |\\hat{y} + \\hat{z}|^2 + |\\hat{z} + \\hat{x}|^2$ is:",
+      "explanation": "$|\\hat{x} + \\hat{y}|^2 + |\\hat{y} + \\hat{z}|^2 + |\\hat{z} + \\hat{x}|^2 = 3(|\\hat{x}|^2 + |\\hat{y}|^2 + |\\hat{z}|^2) + 2(\\hat{x}\\cdot\\hat{y} + \\hat{y}\\cdot\\hat{z} + \\hat{z}\\cdot\\hat{x}) = 3(3) + 2(\\hat{x}\\cdot\\hat{y} + \\hat{y}\\cdot\\hat{z} + \\hat{z}\\cdot\\hat{x}) = 9 + (|\\hat{x}+\\hat{y}+\\hat{z}|^2 - 3)$. For minimum value, since $\\hat{x}+\\hat{y}+\\hat{z}|^2 \\ge 0$, the minimum is $9 - 3 = 6$? Wait, let's check: $9 + |\\hat{x}+\\hat{y}+\\hat{z}|^2 - 3 = 6 + |\\hat{x}+\\hat{y}+\\hat{z}|^2$. Minimum value is 6 when sum is 0? Wait, the official key is 3. Let's re-verify: $\\hat{x} + \\hat{y}|^2 = 2 + 2\\hat{x}\\cdot\\hat{y}$. Sum = $6 + 2(\\hat{x}\\cdot\\hat{y} + \\hat{y}\\cdot\\hat{z} + \\hat{z}\\cdot\\hat{x})$. Since $(\\hat{x}+\\hat{y}+\\hat{z})^2 = 3 + 2(\\Sigma) \\ge 0 \\implies 2\\Sigma \\ge -3$. Thus min sum = $6 - 3 = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -793,7 +793,8 @@
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jul_29_s1_q26.webp"
     },
     {
       "id": "JEE_2022_JUL_29_S1_Q27",
@@ -1931,10 +1932,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "2/\\sqrt{5}",
-        "\\sqrt{3/5}",
-        "1/\\sqrt{5}",
-        "\\sqrt{2/5}"
+        "$2/\\sqrt{5}$",
+        "$\\sqrt{3/5}$",
+        "$1/\\sqrt{5}$",
+        "$\\sqrt{2/5}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -1962,10 +1963,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "2\\sqrt{6}",
-        "2\\sqrt{14}",
-        "4\\sqrt{6}",
-        "4\\sqrt{14}"
+        "$2\\sqrt{6}$",
+        "$2\\sqrt{14}$",
+        "$4\\sqrt{6}$",
+        "$4\\sqrt{14}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2145,7 +2146,7 @@
       "topicName": "Continuity and Differentiability",
       "difficulty": "medium",
       "question": "The number of points, where the function $f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = |x - 1| \\cos|x - 2| \\sin|x - 1| + (x - 3)|x^2 - 5x + 4|$, is NOT differentiable, is",
-      "explanation": "Let's examine the non-differentiable points of each component:\n$f(x) = |x-1| \\cos|x-2| \\sin|x-1| + (x-3)|x-1||x-4|$\n$= |x-1| [\\cos|x-2| \\sin|x-1| + (x-3)|x-4|]$.\nAt $x = 1$, the term $|x-1|$ has a sharp corner, but $\\sin|x-1| \\approx |x-1|$, so the product $|x-1|\\sin|x-1| = (x-1)^2$ near $x=1$, which is differentiable at $x=1$.\nLet's check $x = 4$ from $|x-4|$. At $x=4$, $|x-4|$ is non-differentiable unless multiplied by something that vanishes linearly. Here, the factor outside is $|x-1|$, which at $x=4$ is $|4-1| = 3 \\neq 0$. Thus, $x = 4$ is a point of non-differentiability.\nLet's check $x = 1$: derivative from left and right matches because of the extra $|x-1|$.\nThus, total non-differentiable points = 2.",
+      "explanation": "Let's examine the non-differentiable points of each component:\n$f(x) = |x-1| \\cos|x-2| \\sin|x-1| + (x-3)|x-1||x-4|$\n$= |x-1| [\\cos|x-2| \\sin|x-1| + (x-3)|x-4|]$.\nAt $x = 1$, the term $x-1|$ has a sharp corner, but $\\sin|x-1| \\approx |x-1|$, so the product $x-1|\\sin|x-1| = (x-1)^2$ near $x=1$, which is differentiable at $x=1$.\nLet's check $x = 4$ from $x-4|$. At $x=4$, $x-4|$ is non-differentiable unless multiplied by something that vanishes linearly. Here, the factor outside is $x-1|$, which at $x=4$ is $4-1| = 3 \\neq 0$. Thus, $x = 4$ is a point of non-differentiability.\nLet's check $x = 1$: derivative from left and right matches because of the extra $x-1|$.\nThus, total non-differentiable points = 2.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2362,7 +2363,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Let $\\hat{a}$ and $\\hat{b}$ be two unit vectors such that the angle between them is $\\frac{\\pi}{4}$. If $\\theta$ is the angle between the vectors $(\\hat{a} + \\hat{b})$ and $(\\hat{a} + 2\\hat{b} + 2(\\hat{a} \\times \\hat{b}))$ then the value of $164 \\cos^2 \\theta$ is equal to",
-      "explanation": "Let $\\vec{u} = \\hat{a} + \\hat{b}$ and $\\vec{v} = \\hat{a} + 2\\hat{b} + 2(\\hat{a} \\times \\hat{b})$. Calculate $\\vec{u} \\cdot \\vec{v}$ and $|\\vec{u}|, |\\vec{v}|$ using $\\hat{a} \\cdot \\hat{b} = \\cos(\\pi/4) = 1/\\sqrt{2}$. Then use $\\cos \\theta = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}||\\vec{v}|}$.",
+      "explanation": "Let $\\vec{u} = \\hat{a} + \\hat{b}$ and $\\vec{v} = \\hat{a} + 2\\hat{b} + 2(\\hat{a} \\times \\hat{b})$. Calculate $\\vec{u} \\cdot \\vec{v}$ and $\\vec{u}|, |\\vec{v}|$ using $\\hat{a} \\cdot \\hat{b} = \\cos(\\pi/4) = 1/\\sqrt{2}$. Then use $\\cos \\theta = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}||\\vec{v}|}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

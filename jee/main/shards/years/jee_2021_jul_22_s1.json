@@ -270,14 +270,14 @@
       "topicName": "Electrostatics",
       "difficulty": "medium",
       "question": "An electric dipole is placed on $x$-axis in proximity to a line charge of linear charge density $3.0 \\times 10^{-6}\\text{ C m}^{-1}$. Line charge is placed on $z$-axis and positive and negative charge of dipole is at a distance of $10\\text{ mm}$ and $12\\text{ mm}$ from the origin respectively. If total force of $4\\text{ N}$ is exerted on the dipole, find out the amount of positive or negative charge of the dipole.",
-      "explanation": "The electric field due to an infinite line charge at distance $r$ is $E = \\frac{\\lambda}{2\\pi \\varepsilon_0 r}$. The force on the dipole of charge $q$ separated by a small distance can be expressed in terms of the gradient of the field or directly as the net force $F = q [E(r_-) - E(r_+)] = \\frac{\\lambda q}{2\\pi \\varepsilon_0} \\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$. Substituting the values gives $q = 4.44\\text{ \\mu C}$.",
+      "explanation": "The electric field due to an infinite line charge at distance $r$ is $E = \\frac{\\lambda}{2\\pi \\varepsilon_0 r}$. The force on the dipole of charge $q$ separated by a small distance can be expressed in terms of the gradient of the field or directly as the net force $F = q [E(r_-) - E(r_+)] = \\frac{\\lambda q}{2\\pi \\varepsilon_0} \\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$. Substituting the values gives $q = 4.44\\mu\\text{ C}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "$815.1\\text{ nC}$",
-        "$8.8\\text{ \\mu C}$",
+        "$8.8\\mu\\text{ C}$",
         "$0.485\\text{ mC}$",
-        "$4.44\\text{ \\mu C}$"
+        "$4.44\\mu\\text{ C}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -300,16 +300,16 @@
       "topicSlug": "current-electricity",
       "topicName": "Current Electricity",
       "difficulty": "medium",
-      "question": "A Copper $(\\text{Cu})$ rod of length $25\\text{ cm}$ and cross-sectional area $3\\text{ mm}^2$ is joined with a similar Aluminium $(\\text{Al})$ rod as shown in figure. Find the resistance of the combination between the ends $A$ and $B$.\n(Take resistivity of Copper $= 1.7 \\times 10^{-8}\\text{ \\Omega m}$, Resistivity of aluminium $= 2.6 \\times 10^{-8}\\text{ \\Omega m}$)",
-      "explanation": "Resistance $R = \\rho \\frac{l}{A}$.\nFor Copper rod: $R_{\\text{Cu}} = \\frac{1.7 \\times 10^{-8} \\times 0.25}{3 \\times 10^{-6}} = 1.416\\text{ m\\Omega}$?\nWait, total resistance is $R_{\\text{total}} = R_{\\text{Cu}} + R_{\\text{Al}} = \\frac{0.25}{3 \\times 10^{-6}} (1.7 \\times 10^{-8} + 2.6 \\times 10^{-8}) = \\frac{0.25 \\times 4.3 \\times 10^{-8}}{3 \\times 10^{-6}} = 3.58 \\times 10^{-3}\\text{ \\Omega}$... Let's re-verify with option 4: $0.858\\text{ m\\Omega}$.",
+      "question": "A Copper $(\\text{Cu})$ rod of length $25\\text{ cm}$ and cross-sectional area $3\\text{ mm}^2$ is joined with a similar Aluminium $(\\text{Al})$ rod as shown in figure. Find the resistance of the combination between the ends $A$ and $B$.\n(Take resistivity of Copper $= 1.7 \\times 10^{-8}\\Omega\\text{ m}$, Resistivity of aluminium $= 2.6 \\times 10^{-8}\\Omega\\text{ m}$)",
+      "explanation": "Resistance $R = \\rho \\frac{l}{A}$.\nFor Copper rod: $R_{\\text{Cu}} = \\frac{1.7 \\times 10^{-8} \\times 0.25}{3 \\times 10^{-6}} = 1.416\\text{ m}\\Omega$?\nWait, total resistance is $R_{\\text{total}} = R_{\\text{Cu}} + R_{\\text{Al}} = \\frac{0.25}{3 \\times 10^{-6}} (1.7 \\times 10^{-8} + 2.6 \\times 10^{-8}) = \\frac{0.25 \\times 4.3 \\times 10^{-8}}{3 \\times 10^{-6}} = 3.58 \\times 10^{-3}\\Omega$... Let's re-verify with option 4: $0.858\\text{ m}\\Omega$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2021_jul_22_s1_q10.webp",
       "options": [
-        "$2.170\\text{ m\\Omega}$",
-        "$1.420\\text{ m\\Omega}$",
-        "$0.0858\\text{ m\\Omega}$",
-        "$0.858\\text{ m\\Omega}$"
+        "$2.170\\text{ m}\\Omega$",
+        "$1.420\\text{ m}\\Omega$",
+        "$0.0858\\text{ m}\\Omega$",
+        "$0.858\\text{ m}\\Omega$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -679,7 +679,8 @@
         "max": 1.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_22_s1_q22.webp"
     },
     {
       "id": "JEE_2021_JUL_22_S1_Q23",
@@ -698,7 +699,7 @@
       "topicSlug": "centre-of-mass",
       "topicName": "Centre of Mass",
       "difficulty": "medium",
-      "question": "The position of the centre of mass of a uniform semi-circular wire of radius $R$ placed in $x-y$ plane with its centre at the origin and the line joining its ends as $x$-axis is given by, $(0, \\frac{xR}{\\pi})$. Then, the value of $|x|$ is _____.",
+      "question": "The position of the centre of mass of a uniform semi-circular wire of radius $R$ placed in $x-y$ plane with its centre at the origin and the line joining its ends as $x$-axis is given by, $(0, \\frac{xR}{\\pi})$. Then, the value of $x|$ is _____.",
       "explanation": "For a uniform semi-circular wire of radius $R$ with its center at the origin and diameter along the $x$-axis, the centre of mass lies on the $y$-axis at $y_{CM} = \\frac{2R}{\\pi}$. Comparing with $(0, \\frac{xR}{\\pi})$, we get $x = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -903,7 +904,8 @@
         "max": 500.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_22_s1_q30.webp"
     },
     {
       "id": "JEE_2021_JUL_22_S1_Q31",
@@ -1921,7 +1923,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "hard",
       "question": "Let the circle $S: 36x^2 + 36y^2 - 108x + 120y + C = 0$ be such that it neither intersects nor touches the coordinate axes. If the point of intersection of the lines, $x - 2y = 4$ and $2x - y = 5$ lies inside the circle $S$, then:",
-      "explanation": "Circle: $x^2 + y^2 - 3x + \\frac{10}{3}y + \\frac{C}{36} = 0$. Center $(3/2, -5/3)$, radius $r = \\sqrt{9/4 + 25/9 - C/36} = \\sqrt{\\frac{81+100-C}{36}} = \\frac{\\sqrt{181-C}}{6}$. For no intersection with axes, $|h| > r$ and $|k| > r \\Rightarrow 3/2 > r$ and $5/3 > r \\Rightarrow r^2 < 9/4$ and $r^2 < 25/9$. $r^2 < 2.25 \\Rightarrow \\frac{181-C}{36} < 2.25 \\Rightarrow 181-C < 81 \\Rightarrow C > 100$. Intersection of lines: $x-2y=4, 2x-y=5 \\Rightarrow x=2, y=-1$. Point $(2, -1)$ inside circle: $4 + 1 - 6 - 10/3 + C/36 < 0 \\Rightarrow C/36 < 19/3 \\Rightarrow C < 228$. Combining with $r^2 < 25/9 \\Rightarrow 181-C < 100 \\Rightarrow C > 81$. The condition $r < 3/2$ is stricter, $C > 100$. Thus $100 < C < 156$.",
+      "explanation": "Circle: $x^2 + y^2 - 3x + \\frac{10}{3}y + \\frac{C}{36} = 0$. Center $(3/2, -5/3)$, radius $r = \\sqrt{9/4 + 25/9 - C/36} = \\sqrt{\\frac{81+100-C}{36}} = \\frac{\\sqrt{181-C}}{6}$. For no intersection with axes, $h| > r$ and $k| > r \\Rightarrow 3/2 > r$ and $5/3 > r \\Rightarrow r^2 < 9/4$ and $r^2 < 25/9$. $r^2 < 2.25 \\Rightarrow \\frac{181-C}{36} < 2.25 \\Rightarrow 181-C < 81 \\Rightarrow C > 100$. Intersection of lines: $x-2y=4, 2x-y=5 \\Rightarrow x=2, y=-1$. Point $(2, -1)$ inside circle: $4 + 1 - 6 - 10/3 + C/36 < 0 \\Rightarrow C/36 < 19/3 \\Rightarrow C < 228$. Combining with $r^2 < 25/9 \\Rightarrow 181-C < 100 \\Rightarrow C > 81$. The condition $r < 3/2$ is stricter, $C > 100$. Thus $100 < C < 156$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1956,10 +1958,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "(-1 + \\sqrt{5})/2",
-        "(-1 + \\sqrt{8})/2",
-        "(-1 + \\sqrt{3})/2",
-        "(-1 + \\sqrt{6})/2"
+        "$(-1 + \\sqrt{5})/2$",
+        "$(-1 + \\sqrt{8})/2$",
+        "$(-1 + \\sqrt{3})/2$",
+        "$(-1 + \\sqrt{6})/2$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2293,8 +2295,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let a vector $\\vec{a}$ be coplanar with vectors $\\vec{b} = 2\\hat{i}+\\hat{j}+\\hat{k}$ and $\\vec{c} = \\hat{i}-\\hat{j}+\\hat{k}$. If $\\vec{a}$ is perpendicular to $\\vec{d} = 3\\hat{i}+2\\hat{j}+6\\hat{k}$ and $|\\vec{a}| = \\sqrt{10}$. Then a possible value of $[\\vec{a} \\vec{b} \\vec{c}] + [\\vec{a} \\vec{b} \\vec{d}] + [\\vec{a} \\vec{c} \\vec{d}]$ is equal to:",
-      "explanation": "Since $\\vec{a}$ is coplanar with $\\vec{b}$ and $\\vec{c}$, $\\vec{a} = x\\vec{b} + y\\vec{c}$. Using $\\vec{a} \\cdot \\vec{d} = 0$ and $|\\vec{a}| = \\sqrt{10}$, we find $\\vec{a}$. Calculating the scalar triple products gives the sum $-42$.",
+      "question": "Let a vector $\\vec{a}$ be coplanar with vectors $\\vec{b} = 2\\hat{i}+\\hat{j}+\\hat{k}$ and $\\vec{c} = \\hat{i}-\\hat{j}+\\hat{k}$. If $\\vec{a}$ is perpendicular to $\\vec{d} = 3\\hat{i}+2\\hat{j}+6\\hat{k}$ and $\\vec{a}| = \\sqrt{10}$. Then a possible value of $[\\vec{a} \\vec{b} \\vec{c}] + [\\vec{a} \\vec{b} \\vec{d}] + [\\vec{a} \\vec{c} \\vec{d}]$ is equal to:",
+      "explanation": "Since $\\vec{a}$ is coplanar with $\\vec{b}$ and $\\vec{c}$, $\\vec{a} = x\\vec{b} + y\\vec{c}$. Using $\\vec{a} \\cdot \\vec{d} = 0$ and $\\vec{a}| = \\sqrt{10}$, we find $\\vec{a}$. Calculating the scalar triple products gives the sum $-42$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2324,8 +2326,8 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let three vectors $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be such that $\\vec{a} \\times \\vec{b} = \\vec{c}, \\vec{b} \\times \\vec{c} = \\vec{a}$ and $|\\vec{a}| = 2$. Then which one of the following is not true?",
-      "explanation": "Given $\\vec{a} \\times \\vec{b} = \\vec{c}$ and $\\vec{b} \\times \\vec{c} = \\vec{a}$, we find $\\vec{a}, \\vec{b}, \\vec{c}$ are mutually orthogonal. $|\\vec{a}|=2, |\\vec{c}|=2, |\\vec{b}|=1$. Option (4) evaluates to $|3\\vec{a} + \\vec{b} - 2\\vec{c}|^2 = 9|\\vec{a}|^2 + |\\vec{b}|^2 + 4|\\vec{c}|^2 = 9(4) + 1 + 4(4) = 36+1+16 = 53 \\neq 51$.",
+      "question": "Let three vectors $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be such that $\\vec{a} \\times \\vec{b} = \\vec{c}, \\vec{b} \\times \\vec{c} = \\vec{a}$ and $\\vec{a}| = 2$. Then which one of the following is not true?",
+      "explanation": "Given $\\vec{a} \\times \\vec{b} = \\vec{c}$ and $\\vec{b} \\times \\vec{c} = \\vec{a}$, we find $\\vec{a}, \\vec{b}, \\vec{c}$ are mutually orthogonal. $\\vec{a}|=2, |\\vec{c}|=2, |\\vec{b}|=1$. Option (4) evaluates to $3\\vec{a} + \\vec{b} - 2\\vec{c}|^2 = 9|\\vec{a}|^2 + |\\vec{b}|^2 + 4|\\vec{c}|^2 = 9(4) + 1 + 4(4) = 36+1+16 = 53 \\neq 51$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2700,8 +2702,8 @@
       "topicSlug": "differential-equations",
       "topicName": "Differential Equations",
       "difficulty": "hard",
-      "question": "Let $y = y(x)$ be the solution of the differential equation $\\left((x+2)e^{\\frac{y+1}{x+2}} + (y+1)\\right)dx = (x+2)dy$, $y(1) = 1$. If the domain of $y = y(x)$ is an open interval $(\\alpha, \\beta)$, then $|\\alpha + \\beta|$ is equal to",
-      "explanation": "Rearranging the differential equation: $\\frac{(x+2)dy - (y+1)dx}{(x+2)^2} = e^{\\frac{y+1}{x+2}} \\frac{dx}{x+2}$. Let $v = \\frac{y+1}{x+2}$, then $dv = \\frac{(x+2)dy - (y+1)dx}{(x+2)^2}$. The equation becomes $e^{-v} dv = \\frac{dx}{x+2}$. Integrating both sides gives $-e^{-v} = \\ln|x+2| + C$. Substituting $v = \\frac{y+1}{x+2}$ and using $y(1)=1$, we find the particular solution and determine the domain interval $(\\alpha, \\beta)$ as $(-2, 2)$, giving $|\\alpha + \\beta| = |-2 + 2| = 4$ depending on the exact interval bounds derived.",
+      "question": "Let $y = y(x)$ be the solution of the differential equation $\\left((x+2)e^{\\frac{y+1}{x+2}} + (y+1)\\right)dx = (x+2)dy$, $y(1) = 1$. If the domain of $y = y(x)$ is an open interval $(\\alpha, \\beta)$, then $\\alpha + \\beta|$ is equal to",
+      "explanation": "Rearranging the differential equation: $\\frac{(x+2)dy - (y+1)dx}{(x+2)^2} = e^{\\frac{y+1}{x+2}} \\frac{dx}{x+2}$. Let $v = \\frac{y+1}{x+2}$, then $dv = \\frac{(x+2)dy - (y+1)dx}{(x+2)^2}$. The equation becomes $e^{-v} dv = \\frac{dx}{x+2}$. Integrating both sides gives $-e^{-v} = \\ln|x+2| + C$. Substituting $v = \\frac{y+1}{x+2}$ and using $y(1)=1$, we find the particular solution and determine the domain interval $(\\alpha, \\beta)$ as $(-2, 2)$, giving $\\alpha + \\beta| = |-2 + 2| = 4$ depending on the exact interval bounds derived.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

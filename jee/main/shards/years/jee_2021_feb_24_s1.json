@@ -343,7 +343,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_feb_24_s1_q11.webp"
     },
     {
       "id": "JEE_2021_FEB_24_S1_Q12",
@@ -644,7 +645,7 @@
       "topicName": "Laws of Motion",
       "difficulty": "easy",
       "question": "The coefficient of static friction between a wooden block of mass $0.5\\text{ kg}$ and a vertical rough wall is $0.2$. The magnitude of the horizontal force that should be applied on the block to keep it adhere to the wall will be______$\\text{N}$. $g = 10\\text{ m s}^{-2}$",
-      "explanation": "Let the horizontal force applied be $F$.\nNormal force $N = F$.\nMaximum static friction $f_s = \\mu N = \\mu F$.\nFor the block to remain stationary against gravity:\n$$f_s \\ge mg \\implies \\mu F \\ge mg \\implies F \\ge \\frac{mg}{\\mu}$|\nMinimum horizontal force required:\n$$F_{\\text{min}} = \\frac{0.5 \\times 10}{0.2} = \\frac{5}{0.2} = 25\\text{ N}$$",
+      "explanation": "Let the horizontal force applied be $F$.\nNormal force $N = F$.\nMaximum static friction $f_s = \\mu N = \\mu F$.\nFor the block to remain stationary against gravity:\n$$f_s \\ge mg \\implies \\mu F \\ge mg \\implies F \\ge \\frac{mg}{\\mu}$$\nMinimum horizontal force required:\n$$F_{\\text{min}} = \\frac{0.5 \\times 10}{0.2} = \\frac{5}{0.2} = 25\\text{ N}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1370,10 +1371,10 @@
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2021_feb_24_s1_q45.webp",
       "options": [
-        "Major product among the corresponding rearranged carbocation/elimination/substitution pathways",
-        "...",
-        "...",
-        "..."
+        "Structure (1)",
+        "Structure (2)",
+        "Structure (3)",
+        "Structure (4)"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2058,8 +2059,8 @@
       "options": [
         "25",
         "30",
-        "20\\sqrt{3}",
-        "25\\sqrt{3}"
+        "$20\\sqrt{3}$",
+        "$25\\sqrt{3}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2539,8 +2540,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "hard",
-      "question": "Let $P = \\begin{pmatrix} 3 & -1 & -2 \\\\ 2 & 0 & \\alpha \\\\ 3 & -5 & 0 \\end{pmatrix}$, where $\\alpha \\in \\mathbb{R}$. Suppose $Q = [q_{ij}]$ is a matrix satisfying $PQ = kI_3$ for some non-zero $k \\in \\mathbb{R}$. If $q_{23} = -\\frac{k}{8}$ and $|Q| = \\frac{k^2}{2}$, then $\\alpha^2 + k^2$ is equal to_________.",
-      "explanation": "$PQ = kI \\Rightarrow Q = kP^{-1}$. $|Q| = k^3 |P^{-1}| = k^3/|P| = k^2/2 \\Rightarrow |P| = 2k$. $|P| = 3(0 - (-5\\alpha)) - (-1)(0 - 3\\alpha) + (-2)(-10 - 0) = 15\\alpha + 3\\alpha + 20 = 18\\alpha + 20$. So $18\\alpha + 20 = 2k$. Also $q_{23} = k(P^{-1})_{23} = k \\cdot \\frac{-1}{|P|} (3\\alpha - (-4)) = -k/8$. Solving these gives $\\alpha=1, k=19$ or similar. Result is 17.",
+      "question": "Let $P = \\begin{pmatrix} 3 & -1 & -2 \\\\ 2 & 0 & \\alpha \\\\ 3 & -5 & 0 \\end{pmatrix}$, where $\\alpha \\in \\mathbb{R}$. Suppose $Q = [q_{ij}]$ is a matrix satisfying $PQ = kI_3$ for some non-zero $k \\in \\mathbb{R}$. If $q_{23} = -\\frac{k}{8}$ and $Q| = \\frac{k^2}{2}$, then $\\alpha^2 + k^2$ is equal to_________.",
+      "explanation": "$PQ = kI \\Rightarrow Q = kP^{-1}$. $Q| = k^3 |P^{-1}| = k^3/|P| = k^2/2 \\Rightarrow |P| = 2k$. $P| = 3(0 - (-5\\alpha)) - (-1)(0 - 3\\alpha) + (-2)(-10 - 0) = 15\\alpha + 3\\alpha + 20 = 18\\alpha + 20$. So $18\\alpha + 20 = 2k$. Also $q_{23} = k(P^{-1})_{23} = k \\cdot \\frac{-1}{|P|} (3\\alpha - (-4)) = -k/8$. Solving these gives $\\alpha=1, k=19$ or similar. Result is 17.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2679,8 +2680,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let three vectors $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be such that $\\vec{c}$ is coplanar with $\\vec{a}$ and $\\vec{b}, \\vec{a} \\cdot \\vec{c} = 7$ and $\\vec{b}$ is perpendicular to $\\vec{c}$, where $\\vec{a} = -\\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = 2\\hat{i} + \\hat{k}$, then the value of $|2\\vec{a} + \\vec{b} + \\vec{c}|^2$ is",
-      "explanation": "Since $\\vec{c}$ is coplanar with $\\vec{a}$ and $\\vec{b}$, $\\vec{c} = x\\vec{a} + y\\vec{b}$. Using $\\vec{b} \\cdot \\vec{c} = 0$ and $\\vec{a} \\cdot \\vec{c} = 7$, we solve for $x$ and $y$. Substituting these into the expression $|2\\vec{a} + \\vec{b} + \\vec{c}|^2$ yields 75.",
+      "question": "Let three vectors $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be such that $\\vec{c}$ is coplanar with $\\vec{a}$ and $\\vec{b}, \\vec{a} \\cdot \\vec{c} = 7$ and $\\vec{b}$ is perpendicular to $\\vec{c}$, where $\\vec{a} = -\\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = 2\\hat{i} + \\hat{k}$, then the value of $2\\vec{a} + \\vec{b} + \\vec{c}|^2$ is",
+      "explanation": "Since $\\vec{c}$ is coplanar with $\\vec{a}$ and $\\vec{b}$, $\\vec{c} = x\\vec{a} + y\\vec{b}$. Using $\\vec{b} \\cdot \\vec{c} = 0$ and $\\vec{a} \\cdot \\vec{c} = 7$, we solve for $x$ and $y$. Substituting these into the expression $2\\vec{a} + \\vec{b} + \\vec{c}|^2$ yields 75.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

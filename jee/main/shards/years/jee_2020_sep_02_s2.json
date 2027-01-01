@@ -1654,8 +1654,8 @@
       "options": [
         "$-\\frac{121}{10}$",
         "$\\frac{121}{10}$",
-        "-\\frac{72}{5}",
-        "-\\frac{72}{5}"
+        "$-\\frac{72}{5}$",
+        "$-\\frac{72}{5}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -1897,7 +1897,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
       "question": "Let $A = \\{X = (x, y, z)^T : PX = 0 \\text{ and } x^2 + y^2 + z^2 = 1\\}$ where $P = \\begin{bmatrix} 1 & 2 & 1 \\\\ -2 & 3 & -4 \\\\ 1 & 9 & -1 \\end{bmatrix}$, then the set $A$",
-      "explanation": "The system $PX=0$ has non-trivial solutions if $|P|=0$. Calculating $|P| = 1(-3+36) - 2(2+4) + 1(-18-3) = 33 - 12 - 21 = 0$. The system has infinitely many solutions. Solving $x+2y+z=0$ and $-2x+3y-4z=0$, we get $x = -11k, y = 2k, z = 7k$. Substituting into $x^2+y^2+z^2=1$, we get $k^2(121+4+49)=1 \\Rightarrow 174k^2=1$, which gives two values for $k$, hence two points.",
+      "explanation": "The system $PX=0$ has non-trivial solutions if $P|=0$. Calculating $P| = 1(-3+36) - 2(2+4) + 1(-18-3) = 33 - 12 - 21 = 0$. The system has infinitely many solutions. Solving $x+2y+z=0$ and $-2x+3y-4z=0$, we get $x = -11k, y = 2k, z = 7k$. Substituting into $x^2+y^2+z^2=1$, we get $k^2(121+4+49)=1 \\Rightarrow 174k^2=1$, which gives two values for $k$, hence two points.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

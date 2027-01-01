@@ -250,7 +250,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_31_s1_q08.webp"
     },
     {
       "id": "JEE_2023_JAN_31_S1_Q09",
@@ -793,7 +794,8 @@
         "max": 640.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_31_s1_q26.webp"
     },
     {
       "id": "JEE_2023_JAN_31_S1_Q27",
@@ -1300,7 +1302,7 @@
       "topicSlug": "d-and-f-block-elements",
       "topicName": "d and f Block Elements",
       "difficulty": "easy",
-      "question": "$Nd^{2+} = \\text{______}$",
+      "question": "$Nd^{2+} = \\underline{\\hspace{2em}}$",
       "explanation": "The atomic number of Neodymium (Nd) is 60. Its electronic configuration is $[Xe] 4f^4 6s^2$. When it forms $Nd^{2+}$, two electrons are lost from the outermost $6s$ orbital, leaving the configuration as $[Xe] 4f^4$ or simply $4f^4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1551,7 +1553,7 @@
       "topicName": "Some Basic Concepts of Chemistry",
       "difficulty": "medium",
       "question": "On complete combustion, $0.492\\text{ g}$ of an organic compound gave $0.792\\text{ g}$ of $\\text{CO}_2$. The \\% of carbon in the organic compound is (Nearest integer)",
-      "explanation": "Mass of $\\text{CO}_2 = 0.792\\text{ g}$.\\nMoles of $\\text{CO}_2 = \\frac{0.792}{44} = 0.018\\text{ mol}$.\\nMass of Carbon = $0.018 \\times 12 = 0.216\\text{ g}$.\\nPercentage of Carbon = $\\frac{0.216}{0.492} \\times 100 = 43.9 \\approx 44\\%$.",
+      "explanation": "Mass of $\\text{CO}_2 = 0.792\\text{ g}$.\\nMoles of $\\text{CO}_2 = \\frac{0.792}{44} = 0.018\\text{ mol}$.\nMass of Carbon = $0.018 \\times 12 = 0.216\\text{ g}$.\\nPercentage of Carbon = $\\frac{0.216}{0.492} \\times 100 = 43.9 \\approx 44\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1862,7 +1864,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "hard",
       "question": "For all $z \\in \\mathbb{C}$ on the curve $C_1: |z| = 4$, let the locus of the point $z + \\frac{1}{z}$ be the curve $C_2$. Then",
-      "explanation": "Let $w = z + \\frac{1}{z}$. Since $|z| = 4$, we can write $z = 4e^{i\\theta}$.\nThen $w = 4e^{i\\theta} + \\frac{1}{4}e^{-i\\theta} = \\left(4 + \\frac{1}{4}\\right)\\cos\\theta + i\\left(4 - \\frac{1}{4}\\right)\\sin\\theta$.\nThis represents an ellipse $C_2$ with semi-major axis $\\frac{17}{4}$ and semi-minor axis $\\frac{15}{4}$.\nAnalyzing the intersection of $|z| = 4$ and this ellipse gives 4 intersection points.",
+      "explanation": "Let $w = z + \\frac{1}{z}$. Since $z| = 4$, we can write $z = 4e^{i\\theta}$.\nThen $w = 4e^{i\\theta} + \\frac{1}{4}e^{-i\\theta} = \\left(4 + \\frac{1}{4}\\right)\\cos\\theta + i\\left(4 - \\frac{1}{4}\\right)\\sin\\theta$.\nThis represents an ellipse $C_2$ with semi-major axis $\\frac{17}{4}$ and semi-minor axis $\\frac{15}{4}$.\nAnalyzing the intersection of $|z| = 4$ and this ellipse gives 4 intersection points.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2178,9 +2180,9 @@
       "source": "PYQ",
       "options": [
         "\\(\\left\\{\\frac{5}{26}, \\frac{2}{5}, \\frac{9}{29}, \\frac{27}{109}, \\frac{18}{89}, \\frac{9}{53}\\right\\}\\)",
-        "\\(\\left[\\frac{5}{26}, \\frac{2}{5}\\right]\\)",
+        "$\\(\\left[\\frac{5}{26}, \\frac{2}{5}\\right]\\)$",
         "\\(\\left\\{\\frac{5}{37}, \\frac{2}{5}, \\frac{9}{29}, \\frac{27}{109}, \\frac{18}{89}, \\frac{9}{53}\\right\\}\\)",
-        "\\(\\left[\\frac{5}{37}, \\frac{2}{5}\\right]\\)"
+        "$\\(\\left[\\frac{5}{37}, \\frac{2}{5}\\right]\\)$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2358,7 +2360,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{a} = 2\\hat{i} + \\hat{j} + \\hat{k}$, and $\\vec{b}$ and $\\vec{c}$ be two nonzero vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{a} + \\vec{b} - \\vec{c}$ and $\\vec{b} \\cdot \\vec{c} = 0$. Consider the following two statements: A: $|\\vec{a} + \\lambda\\vec{c}| \\geq |\\vec{a}|$ for all $\\lambda \\in \\mathbb{R}$. B: $\\vec{a}$ and $\\vec{c}$ are always parallel.",
+      "question": "Let $\\vec{a} = 2\\hat{i} + \\hat{j} + \\hat{k}$, and $\\vec{b}$ and $\\vec{c}$ be two nonzero vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{a} + \\vec{b} - \\vec{c}$ and $\\vec{b} \\cdot \\vec{c} = 0$. Consider the following two statements: A: $\\vec{a} + \\lambda\\vec{c}| \\geq |\\vec{a}|$ for all $\\lambda \\in \\mathbb{R}$. B: $\\vec{a}$ and $\\vec{c}$ are always parallel.",
       "explanation": "From $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{a} + \\vec{b} - \\vec{c}$, we get $2\\vec{c} = 0$, but $\\vec{c}$ is non-zero. Wait, the equation implies $\\vec{c} = 0$. Re-reading: $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{a} + \\vec{b} - \\vec{c}$ implies $2\\vec{c} = 0$. If $\\vec{c}$ is non-zero, there might be a typo in the question text provided. Assuming standard interpretation, (A) is true if $\\vec{a} \\cdot \\vec{c} = 0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2647,7 +2649,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "easy",
-      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors such that $|\\vec{a}| = \\sqrt{14}$, $|\\vec{b}| = \\sqrt{6}$ and $|\\vec{a} \\times \\vec{b}| = \\sqrt{48}$. Then $(\\vec{a} \\cdot \\vec{b})^2$ is equal to _____ .",
+      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors such that $\\vec{a}| = \\sqrt{14}$, $\\vec{b}| = \\sqrt{6}$ and $\\vec{a} \\times \\vec{b}| = \\sqrt{48}$. Then $(\\vec{a} \\cdot \\vec{b})^2$ is equal to _____ .",
       "explanation": "$|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2 |\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2$. $48 = (14)(6) - (\\vec{a} \\cdot \\vec{b})^2$. $48 = 84 - (\\vec{a} \\cdot \\vec{b})^2$. $(\\vec{a} \\cdot \\vec{b})^2 = 84 - 48 = 36$.",
       "officialKeyVerified": true,
       "source": "PYQ",

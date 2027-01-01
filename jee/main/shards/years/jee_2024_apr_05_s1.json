@@ -684,7 +684,8 @@
         "max": 240.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_apr_05_s1_q22.webp"
     },
     {
       "id": "JEE_2024_APR_05_S1_Q23",
@@ -2054,8 +2055,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A$ and $B$ be two square matrices of order 3 such that $|A| = 3$ and $|B| = 2$. Then $|A^T A (\\text{adj}(2A))^{-1} (\\text{adj}(4B)) (\\text{adj}(AB))^{-1} A A^T|$ is equal to :",
-      "explanation": "Using properties of determinants: $|A^T A| = |A|^2 = 9$. $|\\text{adj}(2A)| = |2A|^{3-1} = |2A|^2 = (2^3 |A|)^2 = 24^2 = 576$. $|\\text{adj}(4B)| = |4B|^2 = (4^3 |B|)^2 = 64^2 \\cdot 2^2 = 16384$. $|\\text{adj}(AB)| = |AB|^2 = (|A||B|)^2 = 6^2 = 36$. The expression simplifies to $|A|^2 \\cdot \\frac{1}{576} \\cdot 16384 \\cdot \\frac{1}{36} \\cdot |A|^2 = 9 \\cdot \\frac{16384}{20736} \\cdot 9 = 64$.",
+      "question": "Let $A$ and $B$ be two square matrices of order 3 such that $A| = 3$ and $B| = 2$. Then $A^T A (\\text{adj}(2A))^{-1} (\\text{adj}(4B)) (\\text{adj}(AB))^{-1} A A^T|$ is equal to :",
+      "explanation": "Using properties of determinants: $|A^T A| = |A|^2 = 9$. $\\text{adj}(2A)| = |2A|^{3-1} = |2A|^2 = (2^3 |A|)^2 = 24^2 = 576$. $\\text{adj}(4B)| = |4B|^2 = (4^3 |B|)^2 = 64^2 \\cdot 2^2 = 16384$. $\\text{adj}(AB)| = |AB|^2 = (|A||B|)^2 = 6^2 = 36$. The expression simplifies to $A|^2 \\cdot \\frac{1}{576} \\cdot 16384 \\cdot \\frac{1}{36} \\cdot |A|^2 = 9 \\cdot \\frac{16384}{20736} \\cdot 9 = 64$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2626,7 +2627,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
       "question": "The number of distinct real roots of the equation $|x||x + 2| - 5|x + 1| - 1 = 0$ is \\_",
-      "explanation": "Let $x$ be a real number. Let's analyze cases or substitute $|x| = t \\ge 0$.\nSince $|x||x+2| = |x^2 + 2x|$, let's check intervals for $x$:\nCase 1: $x \\ge 0$\n$x(x+2) - 5(x+1) - 1 = 0 \\implies x^2 + 2x - 5x - 5 - 1 = 0 \\implies x^2 - 3x - 6 = 0$.\n$x = \\frac{3 \\pm \\sqrt{9 + 24}}{2} = \\frac{3 \\pm \\sqrt{33}}{2}$. Since $x \\ge 0$, $x = \\frac{3 + \\sqrt{33}}{2}$ (valid since $\\sqrt{33} > 3$) and $x = \\frac{3 - \\sqrt{33}}{2}$ (rejected since $< 0$).\n\nCase 2: $-2 \\le x < 0$\n$-x(x+2) - 5(x+1) - 1 = 0 \\implies -x^2 - 2x - 5x - 5 - 1 = 0 \\implies -x^2 - 7x - 6 = 0 \\implies x^2 + 7x + 6 = 0$.\n$(x+1)(x+6) = 0 \\implies x = -1$ or $x = -6$. Since $-2 \\le x < 0$, $x = -1$ is valid, $x = -6$ is rejected.\n\nCase 3: $x < -2$\n$-x(-(x+2)) - 5(-(x+1)) - 1 = 0 \\implies x(x+2) + 5(x+1) - 1 = 0 \\implies x^2 + 2x + 5x + 5 - 1 = 0 \\implies x^2 + 7x + 4 = 0$.\n$x = \\frac{-7 \\pm \\sqrt{49 - 16}}{2} = \\frac{-7 \\pm \\sqrt{33}}{2}$. Since $\\sqrt{33} \\approx 5.74$, $\\frac{-7 + 5.74}{2} = -0.63$ (not $< -2$) and $\\frac{-7 - 5.74}{2} = -6.37$ (valid since $< -2$).\nThus, the distinct valid roots are $x = \\frac{3 + \\sqrt{33}}{2}$, $x = -1$, and $x = \\frac{-7 - \\sqrt{33}}{2}$.\nTotal number of distinct real roots is 3.",
+      "explanation": "Let $x$ be a real number. Let's analyze cases or substitute $x| = t \\ge 0$.\nSince $|x||x+2| = |x^2 + 2x|$, let's check intervals for $x$:\nCase 1: $x \\ge 0$\n$x(x+2) - 5(x+1) - 1 = 0 \\implies x^2 + 2x - 5x - 5 - 1 = 0 \\implies x^2 - 3x - 6 = 0$.\n$x = \\frac{3 \\pm \\sqrt{9 + 24}}{2} = \\frac{3 \\pm \\sqrt{33}}{2}$. Since $x \\ge 0$, $x = \\frac{3 + \\sqrt{33}}{2}$ (valid since $\\sqrt{33} > 3$) and $x = \\frac{3 - \\sqrt{33}}{2}$ (rejected since $< 0$).\n\nCase 2: $-2 \\le x < 0$\n$-x(x+2) - 5(x+1) - 1 = 0 \\implies -x^2 - 2x - 5x - 5 - 1 = 0 \\implies -x^2 - 7x - 6 = 0 \\implies x^2 + 7x + 6 = 0$.\n$(x+1)(x+6) = 0 \\implies x = -1$ or $x = -6$. Since $-2 \\le x < 0$, $x = -1$ is valid, $x = -6$ is rejected.\n\nCase 3: $x < -2$\n$-x(-(x+2)) - 5(-(x+1)) - 1 = 0 \\implies x(x+2) + 5(x+1) - 1 = 0 \\implies x^2 + 2x + 5x + 5 - 1 = 0 \\implies x^2 + 7x + 4 = 0$.\n$x = \\frac{-7 \\pm \\sqrt{49 - 16}}{2} = \\frac{-7 \\pm \\sqrt{33}}{2}$. Since $\\sqrt{33} \\approx 5.74$, $\\frac{-7 + 5.74}{2} = -0.63$ (not $< -2$) and $\\frac{-7 - 5.74}{2} = -6.37$ (valid since $< -2$).\nThus, the distinct valid roots are $x = \\frac{3 + \\sqrt{33}}{2}$, $x = -1$, and $x = \\frac{-7 - \\sqrt{33}}{2}$.\nTotal number of distinct real roots is 3.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

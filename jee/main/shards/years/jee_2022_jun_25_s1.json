@@ -83,7 +83,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Which of the following relations is true for two unit vector $\\hat{A}$ and $\\hat{B}$ making an angle $\\theta$ to each other?",
-      "explanation": "Using vector addition/subtraction properties: $|\\hat{A} + \\hat{B}| = 2\\cos(\\theta/2)$ and $|\\hat{A} - \\hat{B}| = 2\\sin(\\theta/2)$. Thus, $\\frac{|\\hat{A} - \\hat{B}|}{|\\hat{A} + \\hat{B}|} = \\tan(\\theta/2)$, which implies $|\\hat{A} - \\hat{B}| = |\\hat{A} + \\hat{B}| \\tan(\\theta/2)$.",
+      "explanation": "Using vector addition/subtraction properties: $|\\hat{A} + \\hat{B}| = 2\\cos(\\theta/2)$ and $\\hat{A} - \\hat{B}| = 2\\sin(\\theta/2)$. Thus, $\\frac{|\\hat{A} - \\hat{B}|}{|\\hat{A} + \\hat{B}|} = \\tan(\\theta/2)$, which implies $\\hat{A} - \\hat{B}| = |\\hat{A} + \\hat{B}| \\tan(\\theta/2)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2673,7 +2673,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\theta$ be the angle between the vectors $\\vec{a}$ and $\\vec{b}$, where $|\\vec{a}| = 4$, $|\\vec{b}| = 3$ and $\\theta \\in (\\frac{\\pi}{4}, \\frac{\\pi}{3})$. Then $|(\\vec{a} - \\vec{b}) \\times (\\vec{a} + \\vec{b})|^2 + 4(\\vec{a} \\cdot \\vec{b})^2$ is equal to ______",
+      "question": "Let $\\theta$ be the angle between the vectors $\\vec{a}$ and $\\vec{b}$, where $\\vec{a}| = 4$, $\\vec{b}| = 3$ and $\\theta \\in (\\frac{\\pi}{4}, \\frac{\\pi}{3})$. Then $(\\vec{a} - \\vec{b}) \\times (\\vec{a} + \\vec{b})|^2 + 4(\\vec{a} \\cdot \\vec{b})^2$ is equal to ______",
       "explanation": "Simplify the vector expression: $(\\vec{a}-\\vec{b}) \\times (\\vec{a}+\\vec{b}) = 2(\\vec{a} \\times \\vec{b})$. Its magnitude squared is $4|\\vec{a} \\times \\vec{b}|^2 = 4|\\vec{a}|^2|\\vec{b}|^2 \\sin^2\\theta$. Adding $4(\\vec{a} \\cdot \\vec{b})^2 = 4|\\vec{a}|^2|\\vec{b}|^2 \\cos^2\\theta$ gives $4|\\vec{a}|^2|\\vec{b}|^2 = 4(16)(9) = 576$.",
       "officialKeyVerified": true,
       "source": "PYQ",

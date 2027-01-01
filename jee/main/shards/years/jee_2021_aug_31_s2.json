@@ -990,12 +990,12 @@
       "topicName": "Hydrogen",
       "difficulty": "medium",
       "question": "Which one of the following statements is incorrect ?",
-      "explanation": "At around $2000 \\text{ K}$, the thermal dissociation of dihydrogen into its atoms is negligible (actually around $0.081 \\text{%}$ or similar very small value, not $8.1 \\text{%}$). Thus, statement (2) is incorrect.",
+      "explanation": "At around $2000 \\text{ K}$, the thermal dissociation of dihydrogen into its atoms is negligible (actually around $0.081 \\%$ or similar very small value, not $8.1 \\%$). Thus, statement (2) is incorrect.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "Atomic hydrogen is produced when $\\text{H}_2$ molecules at a high temperature are irradiated with UV radiation.",
-        "At around $2000 \\text{ K}$, the dissociation of dihydrogen into its atoms is nearly $8.1 \\text{%}$",
+        "At around $2000 \\text{ K}$, the dissociation of dihydrogen into its atoms is nearly $8.1 \\%$",
         "Bond dissociation enthalpy of $\\text{H}_2$ is highest among diatomic gaseous molecules which contain a single bond.",
         "Dihydrogen is produced on reacting zinc with $\\text{HCl}$ as well as $\\text{NaOH}_{\\text{(aq)}}$."
       ],
@@ -1893,7 +1893,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z$ is a complex number such that $\\frac{z - i}{z - 1}$ is purely imaginary, then the minimum value of $|z - (3 + 3i)|$ is :",
+      "question": "If $z$ is a complex number such that $\\frac{z - i}{z - 1}$ is purely imaginary, then the minimum value of $z - (3 + 3i)|$ is :",
       "explanation": "Since $\\frac{z - i}{z - 1}$ is purely imaginary, the real part is zero, which represents a circle with diameter endpoints $(0,1)$ and $(1,0)$, excluding the point $(1,0)$. The center of this circle is $(\\frac{1}{2}, \\frac{1}{2})$ and its radius is $r = \\frac{1}{\\sqrt{2}}$. The minimum distance from the point $(3+3)$ to the circle is the distance from the center to $(3,3)$ minus the radius: $D = \\sqrt{(3 - \\frac{1}{2})^2 + (3 - \\frac{1}{2})^2} - \\frac{1}{\\sqrt{2}} = \\sqrt{\\frac{25}{4} + \\frac{25}{4}} - \\frac{1}{\\sqrt{2}} = \\frac{5\\sqrt{2}}{2} - \\frac{\\sqrt{2}}{2} = \\frac{4\\sqrt{2}}{2} = 2\\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",

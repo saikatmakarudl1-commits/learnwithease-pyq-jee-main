@@ -282,7 +282,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_sep_03_s1_q09.webp"
     },
     {
       "id": "JEE_2020_SEP_03_S1_Q10",
@@ -313,7 +314,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_sep_03_s1_q10.webp"
     },
     {
       "id": "JEE_2020_SEP_03_S1_Q11",
@@ -581,14 +583,14 @@
       "topicName": "Semiconductor Devices",
       "difficulty": "medium",
       "question": "When a diode is forward biased, it has a voltage drop of $0.5\\text{ V}$. The safe limit of current through the diode is $10\\text{ mA}$. If a battery of emf $1.5\\text{ V}$ is used in the circuit, the value of minimum resistance to be connected in series with the diode so that the current does not exceed the safe limit is :",
-      "explanation": "Let the series resistance be $R$. The voltage across the resistance $R$ is $V_R = E - V_d = 1.5\\text{ V} - 0.5\\text{ V} = 1.0\\text{ V}$.\nUsing Ohm's law, $R = \\frac{V_R}{I} = \\frac{1.0\\text{ V}}{10 \\times 10^{-3}\\text{ A}} = \\frac{1.0}{0.01} = 100\\text{ \\Omega}$.",
+      "explanation": "Let the series resistance be $R$. The voltage across the resistance $R$ is $V_R = E - V_d = 1.5\\text{ V} - 0.5\\text{ V} = 1.0\\text{ V}$.\nUsing Ohm's law, $R = \\frac{V_R}{I} = \\frac{1.0\\text{ V}}{10 \\times 10^{-3}\\text{ A}} = \\frac{1.0}{0.01} = 100\\Omega$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "$300\\text{ \\Omega}$",
-        "$50\\text{ \\Omega}$",
-        "$100\\text{ \\Omega}$",
-        "$200\\text{ \\Omega}$"
+        "$300\\Omega$",
+        "$50\\Omega$",
+        "$100\\Omega$",
+        "$200\\Omega$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -1764,7 +1766,7 @@
       "topicName": "Limits",
       "difficulty": "medium",
       "question": "Let $[t]$ denote the greatest integer $\\le t$. If $\\lambda \\in R - \\{0, 1\\}$, $\\lim_{x \\to 0} \\left| \\frac{1-x+|x|}{\\lambda-x+[x]} \\right| = L$, then $L$ is equal to",
-      "explanation": "For $x \\to 0^+$, limit is $|(1-x+x)/(\\lambda-x+0)| = |1/\\lambda|$. For $x \\to 0^-$, limit is $|(1-x-x)/(\\lambda-x-1)| = |1/(\\lambda-1)|$. Equating $|1/\\lambda| = |1/(\\lambda-1)| \\Rightarrow \\lambda^2 = (\\lambda-1)^2 \\Rightarrow \\lambda = 1/2$. Then $L = |1/(1/2)| = 2$.",
+      "explanation": "For $x \\to 0^+$, limit is $(1-x+x)/(\\lambda-x+0)| = |1/\\lambda|$. For $x \\to 0^-$, limit is $(1-x-x)/(\\lambda-x-1)| = |1/(\\lambda-1)|$. Equating $1/\\lambda| = |1/(\\lambda-1)| \\Rightarrow \\lambda^2 = (\\lambda-1)^2 \\Rightarrow \\lambda = 1/2$. Then $L = |1/(1/2)| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1919,7 +1921,7 @@
       "topicName": "Differential Equations",
       "difficulty": "hard",
       "question": "If $y^2 + \\log_e(\\cos^2 x) = y, x \\in (-\\frac{\\pi}{2}, \\frac{\\pi}{2})$ then :",
-      "explanation": "Differentiating $y^2 + 2\\ln(\\cos x) = y$ gives $2yy' - 2\\tan x = y'$. At $x=0$, $y(0)^2 = y(0) \\Rightarrow y=0$ or $1$. If $y=0$, $y'(0)=0$. Differentiating again: $2(y')^2 + 2yy'' - 2\\sec^2 x = y''$. At $x=0, y=0$, $0 + 0 - 2 = y''(0) \\Rightarrow y''(0) = -2$. Thus $|y''(0)| = 2$.",
+      "explanation": "Differentiating $y^2 + 2\\ln(\\cos x) = y$ gives $2yy' - 2\\tan x = y'$. At $x=0$, $y(0)^2 = y(0) \\Rightarrow y=0$ or $1$. If $y=0$, $y'(0)=0$. Differentiating again: $2(y')^2 + 2yy'' - 2\\sec^2 x = y''$. At $x=0, y=0$, $0 + 0 - 2 = y''(0) \\Rightarrow y''(0) = -2$. Thus $y''(0)| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

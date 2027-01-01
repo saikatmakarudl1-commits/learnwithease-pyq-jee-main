@@ -1956,7 +1956,7 @@
       "topicName": "Circle",
       "difficulty": "hard",
       "question": "Let $C$ be a circle with radius $\\sqrt{10}$ units and centre at the origin. Let the line $x + y = 2$ intersects the circle $C$ at the points $P$ and $Q$. Let $MN$ be a chord of $C$ of length 2 unit and slope -1. Then, a distance (in units) between the chord $PQ$ and the chord $MN$ is",
-      "explanation": "Circle $C: x^2 + y^2 = 10$, radius $R = \\sqrt{10}$. Line $PQ: x + y = 2$. Distance of chord $PQ$ from origin is $d_1 = \\frac{|0+0-2|}{\\sqrt{1^2+1^2}} = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$. Chord $MN$ has length $2$, so half-length is $1$. The distance of chord $MN$ from the center is $d_2 = \\sqrt{R^2 - (1)^2} = \\sqrt{10 - 1} = 3$. Since both chords have slope $-1$ (parallel lines), the distance between $PQ$ and $MN$ can be $|d_2 \\pm d_1| = |3 - \\sqrt{2}|$ or $3 + \\sqrt{2}$.",
+      "explanation": "Circle $C: x^2 + y^2 = 10$, radius $R = \\sqrt{10}$. Line $PQ: x + y = 2$. Distance of chord $PQ$ from origin is $d_1 = \\frac{|0+0-2|}{\\sqrt{1^2+1^2}} = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$. Chord $MN$ has length $2$, so half-length is $1$. The distance of chord $MN$ from the center is $d_2 = \\sqrt{R^2 - (1)^2} = \\sqrt{10 - 1} = 3$. Since both chords have slope $-1$ (parallel lines), the distance between $PQ$ and $MN$ can be $d_2 \\pm d_1| = |3 - \\sqrt{2}|$ or $3 + \\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2704,7 +2704,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "In a tournament, a team plays 10 matches with probabilities of winning and losing each match as $1/3$ and $2/3$ respectively. Let $x$ be the number of matches that the team wins, and $y$ be the number of matches that team loses. If the probability $P(|x - y| \\le 2)$ is $p$, then $3^9 p$ equals _________",
-      "explanation": "Since $x+y=10$, $|x-y| = |x-(10-x)| = |2x-10| \\le 2 \\implies |x-5| \\le 1 \\implies x \\in \\{4, 5, 6\\}$. Calculate $P(x=4) + P(x=5) + P(x=6)$ using binomial distribution.",
+      "explanation": "Since $x+y=10$, $x-y| = |x-(10-x)| = |2x-10| \\le 2 \\implies |x-5| \\le 1 \\implies x \\in \\{4, 5, 6\\}$. Calculate $P(x=4) + P(x=5) + P(x=6)$ using binomial distribution.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

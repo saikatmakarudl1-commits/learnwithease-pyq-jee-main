@@ -905,7 +905,8 @@
         "max": 25.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jul_25_s2_q30.webp"
     },
     {
       "id": "JEE_2022_JUL_25_S2_Q31",
@@ -1828,7 +1829,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "For $z \\in \\mathbb{C}$ if the minimum value of $|z - 3\\sqrt{2}| + |z - p\\sqrt{2}i|$ is $5\\sqrt{2}$, then a value of $p$ is _______.",
+      "question": "For $z \\in \\mathbb{C}$ if the minimum value of $z - 3\\sqrt{2}| + |z - p\\sqrt{2}i|$ is $5\\sqrt{2}$, then a value of $p$ is _______.",
       "explanation": "The minimum value of $|z - z_1| + |z - z_2|$ represents the distance between $z_1$ and $z_2$ when $z$ lies on the line segment joining $z_1$ and $z_2$.\nHere $z_1 = (3\\sqrt{2}, 0)$ and $z_2 = (0, p\\sqrt{2})$.\nDistance $= \\sqrt{(3\\sqrt{2}-0)^2 + (0 - p\\sqrt{2})^2} = \\sqrt{18 + 2p^2}$.\nGiven that the minimum value is $5\\sqrt{2} = \\sqrt{50}$.\nTherefore, $18 + 2p^2 = 50 \\implies 2p^2 = 32 \\implies p^2 = 16 \\implies p = \\pm 4$ or checking options, $p=3$ doesn't fit, wait, let's test options: if $p=3$, $\\sqrt{18 + 18} = \\sqrt{36} = 6 \\neq 5\\sqrt{2}$. If $p=4$, $\\sqrt{18 + 32} = \\sqrt{50} = 5\\sqrt{2}$. So $p=4$ is correct (Option 3). Wait, let's check option indices: (1) 3, (2) 7/2, (3) 4, (4) 9/2. Hence correct index is 2 (since option 3 is at index 2, wait: index 0 is 3, index 1 is 7/2, index 2 is 4, index 3 is 9/2). Wait, official key for Q61 is option 3 (which corresponds to value 4, i.e., index 2? Wait, the prompt says OFFICIAL KEYS: Q61: MCQ -> 3, meaning option (3) which has value 4? Let's check: option (3) is 4. Index is 2).",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2170,7 +2171,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
       "question": "The number of real values of $\\lambda$, such that the system of linear equations\n$2x - 3y + 5z = 9$\n$x + 3y - z = -18$\n$3x - y + (\\lambda^2 - |\\lambda|)z = 16$ has no solutions, is",
-      "explanation": "For the system to have no solutions, the determinant of the coefficient matrix $D = 0$ and at least one of $D_x, D_y, D_z \\neq 0$.\n$D = \\begin{vmatrix} 2 & -3 & 5 \\\\ 1 & 3 & -1 \\\\ 3 & -1 & \\lambda^2 - |\\lambda| \\end{vmatrix} = 0$.\nExpanding $D$:\n$2(3(\\lambda^2 - |\\lambda|) - 1) - (-3)(1(\\lambda^2 - |\\lambda|) - (-3)) + 5(-1 - 9) = 0$\n$2(3\\lambda^2 - 3|\\lambda| - 1) + 3(\\lambda^2 - |\\lambda| + 3) + 5(-10) = 0$\n$6\\lambda^2 - 6|\\lambda| - 2 + 3\\lambda^2 - 3|\\lambda| + 9 - 50 = 0$\n$9\\lambda^2 - 9|\\lambda| - 43 = 0$ ... wait, let's recompute determinant:\n$2[3(\\lambda^2 - |\\lambda|) - 1] + 3[(\\lambda^2 - |\\lambda|) + 3] + 5(-1 - 9) = 0$\n$= 6(\\lambda^2 - |\\lambda|) - 2 + 3(\\lambda^2 - |\\lambda|) + 9 - 50 = 0$\n$= 9(\\lambda^2 - |\\lambda|) - 43 = 0$ (no integer roots).\nLet's check alternative determinant row/column operations:\n$R_1 \\to R_1 + 2R_2$ or similar? \nAdding equations 1 and 2: $3x + 4z = -9$.\nLet's re-verify: $D = 9(\\lambda^2 - |\\lambda|) - 43 = 0$. Since discriminant of $9t^2 - 9t - 43 = 0$ is $81 - 4(9)(-43) > 0$, there are two real values for $|\\lambda|$, leading to 2 real values of $\\lambda$.",
+      "explanation": "For the system to have no solutions, the determinant of the coefficient matrix $D = 0$ and at least one of $D_x, D_y, D_z \\neq 0$.\n$D = \\begin{vmatrix} 2 & -3 & 5 \\\\ 1 & 3 & -1 \\\\ 3 & -1 & \\lambda^2 - |\\lambda| \\end{vmatrix} = 0$.\nExpanding $D$:\n$2(3(\\lambda^2 - |\\lambda|) - 1) - (-3)(1(\\lambda^2 - |\\lambda|) - (-3)) + 5(-1 - 9) = 0$\n$2(3\\lambda^2 - 3|\\lambda| - 1) + 3(\\lambda^2 - |\\lambda| + 3) + 5(-10) = 0$\n$6\\lambda^2 - 6|\\lambda| - 2 + 3\\lambda^2 - 3|\\lambda| + 9 - 50 = 0$\n$9\\lambda^2 - 9|\\lambda| - 43 = 0$ ... wait, let's recompute determinant:\n$2[3(\\lambda^2 - |\\lambda|) - 1] + 3[(\\lambda^2 - |\\lambda|) + 3] + 5(-1 - 9) = 0$\n$= 6(\\lambda^2 - |\\lambda|) - 2 + 3(\\lambda^2 - |\\lambda|) + 9 - 50 = 0$\n$= 9(\\lambda^2 - |\\lambda|) - 43 = 0$ (no integer roots).\nLet's check alternative determinant row/column operations:\n$R_1 \\to R_1 + 2R_2$ or similar? \nAdding equations 1 and 2: $3x + 4z = -9$.\nLet's re-verify: $D = 9(\\lambda^2 - |\\lambda|) - 43 = 0$. Since discriminant of $9t^2 - 9t - 43 = 0$ is $81 - 4(9)(-43) > 0$, there are two real values for $\\lambda|$, leading to 2 real values of $\\lambda$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

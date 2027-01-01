@@ -20,8 +20,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "If $\\vec{A}$ and $\\vec{B}$ are two vectors satisfying the relation $\\vec{A} \\cdot \\vec{B} = |\\vec{A} \\times \\vec{B}|$. Then the value of $|\\vec{A} - \\vec{B}|$ will be:",
-      "explanation": "Given $AB \\cos \\theta = AB \\sin \\theta$, so $\\tan \\theta = 1$, which means $\\theta = 45^\\circ$. The magnitude $|\\vec{A} - \\vec{B}| = \\sqrt{A^2 + B^2 - 2AB \\cos 45^\\circ} = \\sqrt{A^2 + B^2 - 2AB(1/\\sqrt{2})} = \\sqrt{A^2 + B^2 - \\sqrt{2}AB}$.",
+      "question": "If $\\vec{A}$ and $\\vec{B}$ are two vectors satisfying the relation $\\vec{A} \\cdot \\vec{B} = |\\vec{A} \\times \\vec{B}|$. Then the value of $\\vec{A} - \\vec{B}|$ will be:",
+      "explanation": "Given $AB \\cos \\theta = AB \\sin \\theta$, so $\\tan \\theta = 1$, which means $\\theta = 45^\\circ$. The magnitude $\\vec{A} - \\vec{B}| = \\sqrt{A^2 + B^2 - 2AB \\cos 45^\\circ} = \\sqrt{A^2 + B^2 - 2AB(1/\\sqrt{2})} = \\sqrt{A^2 + B^2 - \\sqrt{2}AB}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -125,7 +125,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s1_q04.webp"
     },
     {
       "id": "JEE_2021_JUL_20_S1_Q05",
@@ -436,7 +437,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s1_q14.webp"
     },
     {
       "id": "JEE_2021_JUL_20_S1_Q15",
@@ -672,7 +674,7 @@
       "topicSlug": "electrostatics",
       "topicName": "Electrostatics",
       "difficulty": "medium",
-      "question": "A body having specific charge $8 \\text{ } \\mu\\text{C g}^{-1}$ is resting on a frictionless plane at a distance $10 \\text{ cm}$ from the wall (as shown in the figure). It starts moving towards the wall when a uniform electric field of $100 \\text{ V m}^{-1}$ is applied horizontally towards the wall. If the collision of the body with the wall is perfectly elastic, then the time period of the motion will be $____\\text{s}$.",
+      "question": "A body having specific charge $8 \\text{ } \\mu\\text{C g}^{-1}$ is resting on a frictionless plane at a distance $10 \\text{ cm}$ from the wall (as shown in the figure). It starts moving towards the wall when a uniform electric field of $100 \\text{ V m}^{-1}$ is applied horizontally towards the wall. If the collision of the body with the wall is perfectly elastic, then the time period of the motion will be $\\underline{\\hspace{2em}}\\text{s}$.",
       "explanation": "Specific charge $q/m = 8 \\times 10^{-6} \\text{ C/g} = 8 \\times 10^{-3} \\text{ C/kg}$. Acceleration $a = \\frac{qE}{m} = (8 \\times 10^{-3}) \\times 100 = 0.8 \\text{ m/s}^2$. Time to reach wall $t = \\sqrt{\\frac{2d}{a}} = \\sqrt{\\frac{2 \\times 0.1}{0.8}} = \\sqrt{0.25} = 0.5 \\text{ s}$. Total time period $T = 2t = 1 \\text{ s}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -757,7 +759,7 @@
       "topicSlug": "thermodynamics",
       "topicName": "Thermodynamics",
       "difficulty": "medium",
-      "question": "In the reported figure, heat energy absorbed by a system in going through a cyclic process is $____\\pi \\text{J}$.",
+      "question": "In the reported figure, heat energy absorbed by a system in going through a cyclic process is $\\underline{\\hspace{2em}}\\pi \\text{J}$.",
       "explanation": "The heat absorbed in a cyclic process is equal to the work done, which is the area of the ellipse in the $P-V$ diagram. Area $= \\pi \\times a \\times b$. Given the axes values, the area calculates to $100\\pi \\text{ J}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1633,7 +1635,7 @@
       "topicSlug": "chemical-equilibrium",
       "topicName": "Chemical Equilibrium",
       "difficulty": "medium",
-      "question": "In an equilibrium mixture, $2\\text{ SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{ SO}_3(g)$ the partial pressures are\n$P_{\\text{SO}_3} = 43\\text{ kPa}; P_{\\text{O}_2} = 530\\text{ Pa}$ and\n$P_{\\text{SO}_2} = 45\\text{ kPa}$. The equilibrium constant\n$K_p = \\text{______} \\times 10^{-2}$. (Nearest integer)",
+      "question": "In an equilibrium mixture, $2\\text{ SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{ SO}_3(g)$ the partial pressures are\n$P_{\\text{SO}_3} = 43\\text{ kPa}; P_{\\text{O}_2} = 530\\text{ Pa}$ and\n$P_{\\text{SO}_2} = 45\\text{ kPa}$. The equilibrium constant\n$K_p = \\underline{\\hspace{2em}} \\times 10^{-2}$. (Nearest integer)",
       "explanation": "Given pressures:\n$P_{\\text{SO}_3} = 43\\text{ kPa} = 43 \\times 10^3\\text{ Pa}$ (or convert all to kPa: $P_{\\text{O}_2} = 530\\text{ Pa} = 0.53\\text{ kPa}$, $P_{\\text{SO}_2} = 45\\text{ kPa}$, $P_{\\text{SO}_3} = 43\\text{ kPa}$).\n$$K_p = \\frac{(P_{\\text{SO}_3})^2}{(P_{\\text{SO}_2})^2 (P_{\\text{O}_2})} = \\frac{(43)^2}{(45)^2 \\times 0.53} = \\frac{1849}{2025 \\times 0.53} = \\frac{1849}{1073.25} \\approx 1.72 = 172 \\times 10^{-2}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1717,7 +1719,7 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "The inactivation rate of a viral preparation is proportional to the amount of virus. In the first minute after preparation, 10% of the virus is inactivated. The rate constant for viral inactivation is $___ \\times 10^{-3} \\text{ min}^{-1}$. (Nearest integer) [Use : $\\ln 10 = 2.303$; $\\log_{10} 3 = 0.477$ property of logarithm: $\\log x^y = y \\log x$]",
+      "question": "The inactivation rate of a viral preparation is proportional to the amount of virus. In the first minute after preparation, 10% of the virus is inactivated. The rate constant for viral inactivation is $\\underline{\\hspace{2em}} \\times 10^{-3} \\text{ min}^{-1}$. (Nearest integer) [Use : $\\ln 10 = 2.303$; $\\log_{10} 3 = 0.477$ property of logarithm: $\\log x^y = y \\log x$]",
       "explanation": "The reaction follows first-order kinetics. The rate constant $k = \\frac{2.303}{t} \\log \\left( \\frac{A_0}{A_t} \\right)$. Given $t = 1$ min, $A_0 = 100$, $A_t = 90$ (since 10% is inactivated). So, $k = 2.303 \\log \\left( \\frac{100}{90} \\right) = 2.303 (\\log 10 - \\log 9) = 2.303 (1 - 2 \\log 3) = 2.303 (1 - 2 \\times 0.477) = 2.303 (1 - 0.954) = 2.303 \\times 0.046 = 0.105938 \\text{ min}^{-1} \\approx 106 \\times 10^{-3} \\text{ min}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1891,7 +1893,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z$ and $\\omega$ are two complex numbers such that $|z\\omega| = 1$ and $\\arg(z) - \\arg(\\omega) = \\frac{3\\pi}{2}$, then $\\arg\\left(\\frac{1 - 2\\bar{z}\\omega}{1 + 3\\bar{z}\\omega}\\right)$ is:\n(Here $\\arg(z)$ denotes the principal argument of complex number $z$)",
+      "question": "If $z$ and $\\omega$ are two complex numbers such that $z\\omega| = 1$ and $\\arg(z) - \\arg(\\omega) = \\frac{3\\pi}{2}$, then $\\arg\\left(\\frac{1 - 2\\bar{z}\\omega}{1 + 3\\bar{z}\\omega}\\right)$ is:\n(Here $\\arg(z)$ denotes the principal argument of complex number $z$)",
       "explanation": "Given $|z\\omega| = 1$ and $\\arg(z) - \\arg(\\omega) = \\frac{3\\pi}{2}$. Let $\\bar{z}\\omega = re^{i\\theta}$. We can find the argument and simplify the expression to get the principal argument.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2206,10 +2208,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "-\\frac{20}{27}",
-        "\\frac{88}{27}",
-        "-\\frac{88}{27}",
-        "\\frac{20}{27}"
+        "$-\\frac{20}{27}$",
+        "$\\frac{88}{27}$",
+        "$-\\frac{88}{27}$",
+        "$\\frac{20}{27}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2330,10 +2332,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{8}(\\pi - 1)",
-        "\\frac{1}{12}(\\pi - 3)",
-        "\\frac{1}{4}(\\pi - 2)",
-        "\\frac{1}{6}(\\pi - 1)"
+        "$\\frac{1}{8}(\\pi - 1)$",
+        "$\\frac{1}{12}(\\pi - 3)$",
+        "$\\frac{1}{4}(\\pi - 2)$",
+        "$\\frac{1}{6}(\\pi - 1)$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2387,15 +2389,15 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{a} = 2\\hat{i} + \\hat{j} - 2\\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\cdot \\vec{c} = |\\vec{c}|$, $|\\vec{c} - \\vec{a}| = 2\\sqrt{2}$ and the angle between $(\\vec{a} \\times \\vec{b})$ and $\\vec{c}$ is $\\frac{\\pi}{6}$, then the value of $|(\\vec{a} \\times \\vec{b}) \\times \\vec{c}|$ is:",
-      "explanation": "From $|\\vec{c} - \\vec{a}|^2 = 8$, we get $|\\vec{c}|^2 - 2\\vec{a}\\cdot\\vec{c} + |\\vec{a}|^2 = 8$. Since $\\vec{a}\\cdot\\vec{c} = |\\vec{c}|$ and $|\\vec{a}| = 3$, we find $|\\vec{c}| = 1$. Then we calculate the cross product magnitude using the given angle $\\pi/6$.",
+      "question": "Let $\\vec{a} = 2\\hat{i} + \\hat{j} - 2\\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\cdot \\vec{c} = |\\vec{c}|$, $\\vec{c} - \\vec{a}| = 2\\sqrt{2}$ and the angle between $(\\vec{a} \\times \\vec{b})$ and $\\vec{c}$ is $\\frac{\\pi}{6}$, then the value of $(\\vec{a} \\times \\vec{b}) \\times \\vec{c}|$ is:",
+      "explanation": "From $|\\vec{c} - \\vec{a}|^2 = 8$, we get $\\vec{c}|^2 - 2\\vec{a}\\cdot\\vec{c} + |\\vec{a}|^2 = 8$. Since $\\vec{a}\\cdot\\vec{c} = |\\vec{c}|$ and $\\vec{a}| = 3$, we find $\\vec{c}| = 1$. Then we calculate the cross product magnitude using the given angle $\\pi/6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{2}{3}",
+        "$\\frac{2}{3}$",
         "4",
         "3",
-        "\\frac{3}{2}"
+        "$\\frac{3}{2}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2423,10 +2425,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{2}{3}",
-        "\\frac{3}{4}",
-        "\\frac{3}{11}",
-        "\\frac{3}{2}"
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{3}{11}$",
+        "$\\frac{3}{2}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2617,8 +2619,8 @@
       "topicSlug": "application-of-integrals",
       "topicName": "Application of Integrals",
       "difficulty": "hard",
-      "question": "Let $T$ be the tangent to the ellipse $E: x^2 + 4y^2 = 5$ at the point $P(1, 1)$. If the area of the region bounded by the tangent $T$, ellipse $E$, lines $x = 1$ and $x = \\sqrt{5}$ is $\\alpha \\sqrt{5} + \\beta + \\gamma \\cos^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)$, then $|\\alpha + \\beta + \\gamma|$ is equal to______.",
-      "explanation": "Equation of ellipse: $\\frac{x^2}{5} + \\frac{4y^2}{5} = 1$.\nTangent at $P(1, 1)$ is $x(1) + 4y(1) = 5 \\implies x + 4y = 5 \\implies y = \\frac{5 - x}{4}$.\nThe region is bounded between $x = 1$ and $x = \\sqrt{5}$ by the tangent line above and the ellipse below.\nArea = $\\int_{1}^{\\sqrt{5}} \\left( \\frac{5-x}{4} - \\frac{\\sqrt{5-x^2}}{2} \\right) dx$\n$= \\left[ \\frac{5x - \\frac{x^2}{2}}{4} \\right]_1^{\\sqrt{5}} - \\frac{1}{2} \\int_{1}^{\\sqrt{5}} \\sqrt{5-x^2} dx$\n$= \\frac{1}{4} \\left( 5\\sqrt{5} - \\frac{5}{2} - (5 - \\frac{1}{2}) \\right) - \\frac{1}{2} \\left[ \\frac{x}{2}\\sqrt{5-x^2} + \\frac{5}{2}\\sin^{-1}\\left(\\frac{x}{\\sqrt{5}}\\right) \\right]_1^{\\sqrt{5}}$\n$= \\frac{5\\sqrt{5} - 6.5}{4} - \\frac{1}{2} \\left( 0 + \\frac{5}{2}\\frac{\\pi}{2} - \\left(\\frac{1}{2}\\sqrt{4} + \\frac{5}{2}\\sin^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)\\right) \\right)$,\nMatching coefficients gives $\\alpha, \\beta, \\gamma$ and $|\\alpha + \\beta + \\gamma| = 1.25$.",
+      "question": "Let $T$ be the tangent to the ellipse $E: x^2 + 4y^2 = 5$ at the point $P(1, 1)$. If the area of the region bounded by the tangent $T$, ellipse $E$, lines $x = 1$ and $x = \\sqrt{5}$ is $\\alpha \\sqrt{5} + \\beta + \\gamma \\cos^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)$, then $\\alpha + \\beta + \\gamma|$ is equal to______.",
+      "explanation": "Equation of ellipse: $\\frac{x^2}{5} + \\frac{4y^2}{5} = 1$.\nTangent at $P(1, 1)$ is $x(1) + 4y(1) = 5 \\implies x + 4y = 5 \\implies y = \\frac{5 - x}{4}$.\nThe region is bounded between $x = 1$ and $x = \\sqrt{5}$ by the tangent line above and the ellipse below.\nArea = $\\int_{1}^{\\sqrt{5}} \\left( \\frac{5-x}{4} - \\frac{\\sqrt{5-x^2}}{2} \\right) dx$\n$= \\left[ \\frac{5x - \\frac{x^2}{2}}{4} \\right]_1^{\\sqrt{5}} - \\frac{1}{2} \\int_{1}^{\\sqrt{5}} \\sqrt{5-x^2} dx$\n$= \\frac{1}{4} \\left( 5\\sqrt{5} - \\frac{5}{2} - (5 - \\frac{1}{2}) \\right) - \\frac{1}{2} \\left[ \\frac{x}{2}\\sqrt{5-x^2} + \\frac{5}{2}\\sin^{-1}\\left(\\frac{x}{\\sqrt{5}}\\right) \\right]_1^{\\sqrt{5}}$\n$= \\frac{5\\sqrt{5} - 6.5}{4} - \\frac{1}{2} \\left( 0 + \\frac{5}{2}\\frac{\\pi}{2} - \\left(\\frac{1}{2}\\sqrt{4} + \\frac{5}{2}\\sin^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)\\right) \\right)$,\nMatching coefficients gives $\\alpha, \\beta, \\gamma$ and $\\alpha + \\beta + \\gamma| = 1.25$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

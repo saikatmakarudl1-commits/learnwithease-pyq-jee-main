@@ -52,7 +52,7 @@
       "topicName": "Kinematics",
       "difficulty": "easy",
       "question": "A particle is moving along a circular path with a constant speed of $10 \\text{ ms}^{-1}$. What is the magnitude of the change in velocity of the particle, when it moves through an angle of $60^\\circ$ around the centre of the circle?",
-      "explanation": "The magnitude of change in velocity for a particle moving in a circle with constant speed $v$ through an angle $\\theta$ is given by $|\\Delta \\vec{v}| = 2v \\sin(\\theta/2)$. Here $v = 10 \\text{ m/s}$ and $\\theta = 60^\\circ$. Thus, $|\\Delta \\vec{v}| = 2(10) \\sin(30^\\circ) = 20(0.5) = 10 \\text{ m/s}$.",
+      "explanation": "The magnitude of change in velocity for a particle moving in a circle with constant speed $v$ through an angle $\\theta$ is given by $\\Delta \\vec{v}| = 2v \\sin(\\theta/2)$. Here $v = 10 \\text{ m/s}$ and $\\theta = 60^\\circ$. Thus, $\\Delta \\vec{v}| = 2(10) \\sin(30^\\circ) = 20(0.5) = 10 \\text{ m/s}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -156,7 +156,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_11_s1_q05.webp"
     },
     {
       "id": "JEE_2019_JAN_11_S1_Q06",
@@ -187,7 +188,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_11_s1_q06.webp"
     },
     {
       "id": "JEE_2019_JAN_11_S1_Q07",
@@ -1927,7 +1929,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Let $\\left(-2 - \\frac{1}{3}i\\right)^3 = \\frac{x+iy}{27}$ ($i = \\sqrt{-1}$), where $x$ and $y$ are real numbers then $y - x$ equals",
-      "explanation": "We have $\\left(-2 - \\frac{1}{3}i\\right)^3 = \\frac{(-6-i)^3}{27} = \\frac{-\\left(6+i\\right)^3}{27}$. \nNow, $(6+i)^3 = 6^3 + 3(6)^2(i) + 3(6)(i^2) + i^3 = 216 + 108i - 108 - i = 108 + 107i$. \nThus, $\\frac{x+iy}{27} = \\frac{-(108+107i)}{27} = \\frac{-108 - 107i}{27} \\implies x = -108, y = -107$. \\nThen $y - x = -107 - (-108) = 1$. Wait, let's re-expand: \n$(6+i)^3 = 216 + 3(36)i + 3(6)(-1) - i = 216 + 108i - 18 - i = 198 + 107i$. \nSo $\\frac{-(198+107i)}{27} = \\frac{x+iy}{27} \\implies x = -198, y = -107$. \n$y - x = -107 - (-198) = 91$.",
+      "explanation": "We have $\\left(-2 - \\frac{1}{3}i\\right)^3 = \\frac{(-6-i)^3}{27} = \\frac{-\\left(6+i\\right)^3}{27}$. \nNow, $(6+i)^3 = 6^3 + 3(6)^2(i) + 3(6)(i^2) + i^3 = 216 + 108i - 108 - i = 108 + 107i$. \nThus, $\\frac{x+iy}{27} = \\frac{-(108+107i)}{27} = \\frac{-108 - 107i}{27} \\implies x = -108, y = -107$. \nThen $y - x = -107 - (-108) = 1$. Wait, let's re-expand: \n$(6+i)^3 = 216 + 3(36)i + 3(6)(-1) - i = 216 + 108i - 18 - i = 198 + 107i$. \nSo $\\frac{-(198+107i)}{27} = \\frac{x+iy}{27} \\implies x = -198, y = -107$. \n$y - x = -107 - (-198) = 91$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1989,14 +1991,14 @@
       "topicName": "Sequence and Series",
       "difficulty": "medium",
       "question": "The sum of an infinite geometric series with positive terms is 3 and the sum of the cubes of its terms is $\\frac{27}{19}$. Then the common ratio of this series is:",
-      "explanation": "Let the first term be $a$ and common ratio be $r$ ($0 < r < 1$). \\nSum of series = $\\frac{a}{1-r} = 3 \\implies a = 3(1-r)$. \\nSum of cubes: the terms are $a, ar, ar^2, \\dots$, so the cubes are $a^3, a^3r^3, a^3r^6, \\dots$ which form a G.P. with first term $a^3$ and common ratio $r^3$. \\nSum = $\\frac{a^3}{1-r^3} = \\frac{27}{19}$. \nSubstitute $a = 3(1-r)$: \n$\\frac{27(1-r)^3}{1-r^3} = \\frac{27}{19} \\implies \\frac{(1-r)^3}{(1-r)(1+r+r^2)} = \\frac{1}{19}$. \nSince $r \\neq 1$, $\\frac{(1-r)^2}{1+r+r^2} = \\frac{1}{19} \\implies 19(1 - 2r + r^2) = 1 + r + r^2 \\implies 18r^2 - 39r + 18 = 0$. \\nDivide by 3: $6r^2 - 13r + 6 = 0 \\implies (2r - 3)(3r - 2) = 0$. \nSince $0 < r < 1$, $r = \\frac{2}{3}$ or $r = \\frac{3}{2}$? Wait, let's re-factor: $6r^2 - 9r - 4r + 6 = 0 \\implies 3r(2r-3) - 2(2r-3) = 0 \\implies (3r-2)(2r-3) = 0$. \nThus $r = \\frac{2}{3}$ or $r = \\frac{3}{2}$. Since $r < 1$, $r = \\frac{2}{3}$. Wait, let's check options: Option 1 is 2/3? Let's check the official key: Q64 key is 2. Option (2) is $\\frac{1}{3}$. Let's re-verify the calculation: \n$19(1-r)^2 = 1+r+r^2 \\implies 19(1 - 2r + r^2) = 1 + r + r^2 \\implies 18r^2 - 39r + 18 = 0$. \\nRoots of $6r^2 - 13r + 6 = 0$ are $\\frac{13 \\pm \\sqrt{169 - 144}}{12} = \\frac{13 \\pm 5}{12}$, so $r = \\frac{18}{12} = \\frac{3}{2}$ (rejected) or $r = \\frac{8}{12} = \\frac{2}{3}$. Wait, why does the official key say 2 (which corresponds to 1/3)? Let's re-read carefully: sum of cubes is $\\frac{27}{19}$. \nIf $r = 1/3$, $a = 3(1 - 1/3) = 2$. \\nSum of series = $\\frac{2}{1 - 1/3} = 3$. \\nSum of cubes = $\\frac{2^3}{1 - (1/3)^3} = \\frac{8}{1 - 1/27} = \\frac{8}{26/27} = \\frac{216}{26} = \\frac{108}{13} \\neq \\frac{27}{19}$. \\nAh, let's check $r = 2/3$: $a = 3(1 - 2/3) = 1$. Sum = $1/(1-2/3) = 3$. \\nSum of cubes = $\\frac{1^3}{1 - (2/3)^3} = \\frac{1}{1 - 8/27} = \\frac{27}{19}$. Perfect! So $r = 2/3$, which is option (1). Wait, the prompt says OFFICIAL KEYS: Q64: MCQ -> 2. Let's check what option (2) is in the text: \n(1) \\frac{2}{3} (2) \\frac{1}{3} (3) \\frac{4}{5} (4) \\frac{1}{2}. Wait, let's check the option layout from the raw text: \n`(1) \\frac{2}{3} (2) \\frac{1}{3} (3) \\frac{4}{5} (4) \\frac{1}{2}`. Thus correctIndex for $2/3$ is 0.",
+      "explanation": "Let the first term be $a$ and common ratio be $r$ ($0 < r < 1$). \\nSum of series = $\\frac{a}{1-r} = 3 \\implies a = 3(1-r)$. \\nSum of cubes: the terms are $a, ar, ar^2, \\dots$, so the cubes are $a^3, a^3r^3, a^3r^6, \\dots$ which form a G.P. with first term $a^3$ and common ratio $r^3$. \\nSum = $\\frac{a^3}{1-r^3} = \\frac{27}{19}$. \nSubstitute $a = 3(1-r)$: \n$\\frac{27(1-r)^3}{1-r^3} = \\frac{27}{19} \\implies \\frac{(1-r)^3}{(1-r)(1+r+r^2)} = \\frac{1}{19}$. \nSince $r \\neq 1$, $\\frac{(1-r)^2}{1+r+r^2} = \\frac{1}{19} \\implies 19(1 - 2r + r^2) = 1 + r + r^2 \\implies 18r^2 - 39r + 18 = 0$. \nDivide by 3: $6r^2 - 13r + 6 = 0 \\implies (2r - 3)(3r - 2) = 0$. \nSince $0 < r < 1$, $r = \\frac{2}{3}$ or $r = \\frac{3}{2}$? Wait, let's re-factor: $6r^2 - 9r - 4r + 6 = 0 \\implies 3r(2r-3) - 2(2r-3) = 0 \\implies (3r-2)(2r-3) = 0$. \nThus $r = \\frac{2}{3}$ or $r = \\frac{3}{2}$. Since $r < 1$, $r = \\frac{2}{3}$. Wait, let's check options: Option 1 is 2/3? Let's check the official key: Q64 key is 2. Option (2) is $\\frac{1}{3}$. Let's re-verify the calculation: \n$19(1-r)^2 = 1+r+r^2 \\implies 19(1 - 2r + r^2) = 1 + r + r^2 \\implies 18r^2 - 39r + 18 = 0$. \\nRoots of $6r^2 - 13r + 6 = 0$ are $\\frac{13 \\pm \\sqrt{169 - 144}}{12} = \\frac{13 \\pm 5}{12}$, so $r = \\frac{18}{12} = \\frac{3}{2}$ (rejected) or $r = \\frac{8}{12} = \\frac{2}{3}$. Wait, why does the official key say 2 (which corresponds to 1/3)? Let's re-read carefully: sum of cubes is $\\frac{27}{19}$. \nIf $r = 1/3$, $a = 3(1 - 1/3) = 2$. \\nSum of series = $\\frac{2}{1 - 1/3} = 3$. \\nSum of cubes = $\\frac{2^3}{1 - (1/3)^3} = \\frac{8}{1 - 1/27} = \\frac{8}{26/27} = \\frac{216}{26} = \\frac{108}{13} \\neq \\frac{27}{19}$. \\nAh, let's check $r = 2/3$: $a = 3(1 - 2/3) = 1$. Sum = $1/(1-2/3) = 3$. \\nSum of cubes = $\\frac{1^3}{1 - (2/3)^3} = \\frac{1}{1 - 8/27} = \\frac{27}{19}$. Perfect! So $r = 2/3$, which is option (1). Wait, the prompt says OFFICIAL KEYS: Q64: MCQ -> 2. Let's check what option (2) is in the text: \n(1) \\frac{2}{3} (2) \\frac{1}{3} (3) \\frac{4}{5} (4) \\frac{1}{2}. Wait, let's check the option layout from the raw text: \n`(1) \\frac{2}{3} (2) \\frac{1}{3} (3) \\frac{4}{5} (4) \\frac{1}{2}`. Thus correctIndex for $2/3$ is 0.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{2}{3}",
-        "\\frac{1}{3}",
-        "\\frac{4}{5}",
-        "\\frac{1}{2}"
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{1}{2}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2181,8 +2183,8 @@
       "options": [
         "1",
         "2",
-        "2\\sqrt{2}",
-        "\\sqrt{2}"
+        "$2\\sqrt{2}$",
+        "$\\sqrt{2}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2210,10 +2212,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{\\sqrt{5}}{2}",
-        "2\\sqrt{5}",
-        "\\frac{\\sqrt{5}}{4}",
-        "4\\sqrt{5}"
+        "$\\frac{\\sqrt{5}}{2}$",
+        "$2\\sqrt{5}$",
+        "$\\frac{\\sqrt{5}}{4}$",
+        "$4\\sqrt{5}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2241,10 +2243,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{4x^2} + \\frac{1}{2y^2} = 1",
-        "\\frac{x^2}{4} + \\frac{y^2}{2} = 1",
-        "\\frac{1}{2x^2} + \\frac{1}{4y^2} = 1",
-        "\\frac{x^2}{2} + \\frac{y^2}{4} = 1"
+        "$\\frac{1}{4x^2} + \\frac{1}{2y^2} = 1$",
+        "$\\frac{x^2}{4} + \\frac{y^2}{2} = 1$",
+        "$\\frac{1}{2x^2} + \\frac{1}{4y^2} = 1$",
+        "$\\frac{x^2}{2} + \\frac{y^2}{4} = 1$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2362,7 +2364,7 @@
       "topicSlug": "statistics",
       "topicName": "Statistics",
       "difficulty": "medium",
-      "question": "The outcome of each of 30 items was observed; 10 items gave an outcome $\\frac{1}{2} - d$ each, 10 items gave outcome $\\frac{1}{2}$ each and the remaining 10 items gave outcome $\\frac{1}{2} + d$ each. If the variance of this outcome data is $\\frac{4}{3}$ then $|d|$ equals:",
+      "question": "The outcome of each of 30 items was observed; 10 items gave an outcome $\\frac{1}{2} - d$ each, 10 items gave outcome $\\frac{1}{2}$ each and the remaining 10 items gave outcome $\\frac{1}{2} + d$ each. If the variance of this outcome data is $\\frac{4}{3}$ then $d|$ equals:",
       "explanation": "The observations are: $\\frac{1}{2}-d$ (10 times), $\\frac{1}{2}$ (10 times), and $\\frac{1}{2}+d$ (10 times). Mean $\\bar{x} = \\frac{10(\\frac{1}{2}-d) + 10(\\frac{1}{2}) + 10(\\frac{1}{2}+d)}{30} = \\frac{1}{2}$. Variance $\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{N} = \\frac{10((-d)^2 + 0^2 + d^2)}{30} = \\frac{20d^2}{30} = \\frac{2d^2}{3}$. Given variance is $\\frac{4}{3}$, so $\\frac{2d^2}{3} = \\frac{4}{3} \\implies d^2 = 2 \\implies |d| = \\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2393,7 +2395,7 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A = \\begin{pmatrix} 0 & 2q & r \\\\ p & q & -r \\\\ p & -q & r \\end{pmatrix}$. If $AA^T = I_3$, then $|p|$ is:",
+      "question": "Let $A = \\begin{pmatrix} 0 & 2q & r \\\\ p & q & -r \\\\ p & -q & r \\end{pmatrix}$. If $AA^T = I_3$, then $p|$ is:",
       "explanation": "Given $AA^T = I_3$, we have: $$\\begin{pmatrix} 0 & 2q & r \\\\ p & q & -r \\\\ p & -q & r \\end{pmatrix} \\begin{pmatrix} 0 & p & p \\\\ 2q & q & -q \\\\ r & -r & r \\end{pmatrix} = \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$$ Multiplying the first row with the first column: $4q^2 + r^2 = 1$. Second row with second column: $p^2 + q^2 + r^2 = 1$. First row with third column: $0 - 2q^2 + r^2 = 0 \\implies r^2 = 2q^2$. Substituting $r^2 = 2q^2$ into the first equation: $4q^2 + 2q^2 = 1 \\implies 6q^2 = 1 \\implies q^2 = 1/6$, so $r^2 = 1/3$. Now from $p^2 + q^2 + r^2 = 1$: $p^2 + 1/6 + 1/3 = 1 \\implies p^2 + 1/2 = 1 \\implies p^2 = 1/2 \\implies |p| = \\frac{1}{\\sqrt{2}}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2487,7 +2489,7 @@
       "topicName": "Continuity and Differentiability",
       "difficulty": "hard",
       "question": "Let $f(x) = \\begin{cases} -1, & -2 \\le x < 0 \\\\ x^2 - 1, & 0 \\le x \\le 2 \\end{cases}$ and $g(x) = |f(x)| + f(|x|)$. Then, in the interval $(-2, 2)$, $g$ is:",
-      "explanation": "First, let's find $f(|x|)$ and $|f(x)|$. For $x \\in (-2, 2)$: When $-2 < x < 0$, $|x| = -x \\in (0, 2)$, so $f(|x|) = (-x)^2 - 1 = x^2 - 1$. When $0 \\le x < 2$, $|x| = x \\in [0, 2)$, so $f(|x|) = x^2 - 1$. Thus $f(|x|) = x^2 - 1$ for all $x \\in (-2, 2)$. Next, $|f(x)|$: When $-2 < x < 0$, $f(x) = -1 \\implies |f(x)| = 1$. When $0 \\le x < 2$, $f(x) = x^2 - 1 \\implies |f(x)| = |x^2 - 1|$. Therefore, $g(x) = |x^2 - 1| + x^2 - 1$ for $0 \\le x < 2$, and $g(x) = 1 + x^2 - 1 = x^2$ for $-2 < x < 0$. Let's analyze $g(x)$ around $x = 0$ and $x = 1$. At $x = 0$, $g(0^+) = |0 - 1| + 0 - 1 = 0$, and $g(0^-) = 0^2 = 0$ (continuous at 0). At $x = 1$, $g(x) = 2(x^2 - 1)$ for $x \\ge 1$ and $g(x) = 0$ for $x < 1$ near 1. Thus $g(x)$ is not differentiable at $x = 1$ (one point).",
+      "explanation": "First, let's find $f(|x|)$ and $f(x)|$. For $x \\in (-2, 2)$: When $-2 < x < 0$, $x| = -x \\in (0, 2)$, so $f(|x|) = (-x)^2 - 1 = x^2 - 1$. When $0 \\le x < 2$, $x| = x \\in [0, 2)$, so $f(|x|) = x^2 - 1$. Thus $f(|x|) = x^2 - 1$ for all $x \\in (-2, 2)$. Next, $f(x)|$: When $-2 < x < 0$, $f(x) = -1 \\implies |f(x)| = 1$. When $0 \\le x < 2$, $f(x) = x^2 - 1 \\implies |f(x)| = |x^2 - 1|$. Therefore, $g(x) = |x^2 - 1| + x^2 - 1$ for $0 \\le x < 2$, and $g(x) = 1 + x^2 - 1 = x^2$ for $-2 < x < 0$. Let's analyze $g(x)$ around $x = 0$ and $x = 1$. At $x = 0$, $g(0^+) = |0 - 1| + 0 - 1 = 0$, and $g(0^-) = 0^2 = 0$ (continuous at 0). At $x = 1$, $g(x) = 2(x^2 - 1)$ for $x \\ge 1$ and $g(x) = 0$ for $x < 1$ near 1. Thus $g(x)$ is not differentiable at $x = 1$ (one point).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2766,7 +2768,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "hard",
       "question": "The direction ratios of normal to the plane through the points $(0, -1, 0)$ and $(0, 0, 1)$ and making an angle $\\frac{\\pi}{4}$ with the plane $y - z + 5 = 0$ are:",
-      "explanation": "Equation of a plane passing through $(0, -1, 0)$ and $(0, 0, 1)$ can be obtained by taking a general point $(x, y, z)$ and using coplanarity with vectors connecting these points.\nVector along the line joining $(0, -1, 0)$ and $(0, 0, 1)$ is $\\vec{v} = (0, 1, 1)$.\nLet the normal to the plane be $\\vec{n} = (a, b, c)$. Since the plane passes through $(0, -1, 0)$, its equation is $a(x - 0) + b(y + 1) + c(z - 0) = 0 \\implies ax + by + b + cz = 0$.\nSince it passes through $(0, 0, 1)$, we have $b(1) + c(1) = 0 \\implies c = -b$.\nThus, normal is $\\vec{n} = (a, b, -b)$.\nThe normal of the given plane $y - z + 5 = 0$ is $\\vec{n}_1 = (0, 1, -1)$.\nGiven that the angle between the planes is $\\frac{\\pi}{4}$, so $|\\cos\\frac{\\pi}{4}| = \\frac{|a(0) + b(1) + (-b)(-1)|}{\\sqrt{a^2 + b^2 + b^2} \\sqrt{0^2 + 1^2 + (-1)^2}}$\n$\\implies \\frac{1}{\\sqrt{2}} = \\frac{2b}{\\sqrt{a^2 + 2b^2} \\sqrt{2}}$\n$\\implies \\sqrt{a^2 + 2b^2} = 2b \\implies a^2 + 2b^2 = 4b^2 \\implies a^2 = 2b^2 \\implies a = \\pm \\sqrt{2} b$.\nThus, direction ratios $(a, b, c) = (\\pm\\sqrt{2}b, b, -b) \\propto (\\pm\\sqrt{2}, 1, -1)$ or multiplying by $\\sqrt{2}$ gives $(\\pm 2, \\sqrt{2}, -\\sqrt{2})$.\nLet's check the options given in text: \n1) $2, \\sqrt{2}, -\\sqrt{2}$\n2) $\\sqrt{2}, -\\sqrt{2}, \\sqrt{2}$ (wait, let's check signs: $(\\pm\\sqrt{2}, 1, -1)$ matches $\\sqrt{2}, 1, -1$ and $-\\sqrt{2}, 1, -1$ or similar). Looking at the options list from the raw text:\nOption 1: $2, \\sqrt{2}, -\\sqrt{2}$ (which is $\\sqrt{2}$ times $(\\sqrt{2}, 1, -1)$? Wait, $\\sqrt{2}(\\sqrt{2}, 1, -1) = (2, \\sqrt{2}, -\\sqrt{2})$).\nOption 2: $\\sqrt{2}, -\\sqrt{2}, \\sqrt{2}$ ? Wait, let's check which sets are valid: $(\\sqrt{2}, 1, -1)$, $(-\\sqrt{2}, 1, -1)$, $(2, \\sqrt{2}, -\\sqrt{2})$, etc.\nBased on official key, option 2 and 3 are correct.",
+      "explanation": "Equation of a plane passing through $(0, -1, 0)$ and $(0, 0, 1)$ can be obtained by taking a general point $(x, y, z)$ and using coplanarity with vectors connecting these points.\nVector along the line joining $(0, -1, 0)$ and $(0, 0, 1)$ is $\\vec{v} = (0, 1, 1)$.\nLet the normal to the plane be $\\vec{n} = (a, b, c)$. Since the plane passes through $(0, -1, 0)$, its equation is $a(x - 0) + b(y + 1) + c(z - 0) = 0 \\implies ax + by + b + cz = 0$.\nSince it passes through $(0, 0, 1)$, we have $b(1) + c(1) = 0 \\implies c = -b$.\nThus, normal is $\\vec{n} = (a, b, -b)$.\nThe normal of the given plane $y - z + 5 = 0$ is $\\vec{n}_1 = (0, 1, -1)$.\nGiven that the angle between the planes is $\\frac{\\pi}{4}$, so $\\cos\\frac{\\pi}{4}| = \\frac{|a(0) + b(1) + (-b)(-1)|}{\\sqrt{a^2 + b^2 + b^2} \\sqrt{0^2 + 1^2 + (-1)^2}}$\n$\\implies \\frac{1}{\\sqrt{2}} = \\frac{2b}{\\sqrt{a^2 + 2b^2} \\sqrt{2}}$\n$\\implies \\sqrt{a^2 + 2b^2} = 2b \\implies a^2 + 2b^2 = 4b^2 \\implies a^2 = 2b^2 \\implies a = \\pm \\sqrt{2} b$.\nThus, direction ratios $(a, b, c) = (\\pm\\sqrt{2}b, b, -b) \\propto (\\pm\\sqrt{2}, 1, -1)$ or multiplying by $\\sqrt{2}$ gives $(\\pm 2, \\sqrt{2}, -\\sqrt{2})$.\nLet's check the options given in text: \n1) $2, \\sqrt{2}, -\\sqrt{2}$\n2) $\\sqrt{2}, -\\sqrt{2}, \\sqrt{2}$ (wait, let's check signs: $(\\pm\\sqrt{2}, 1, -1)$ matches $\\sqrt{2}, 1, -1$ and $-\\sqrt{2}, 1, -1$ or similar). Looking at the options list from the raw text:\nOption 1: $2, \\sqrt{2}, -\\sqrt{2}$ (which is $\\sqrt{2}$ times $(\\sqrt{2}, 1, -1)$? Wait, $\\sqrt{2}(\\sqrt{2}, 1, -1) = (2, \\sqrt{2}, -\\sqrt{2})$).\nOption 2: $\\sqrt{2}, -\\sqrt{2}, \\sqrt{2}$ ? Wait, let's check which sets are valid: $(\\sqrt{2}, 1, -1)$, $(-\\sqrt{2}, 1, -1)$, $(2, \\sqrt{2}, -\\sqrt{2})$, etc.\nBased on official key, option 2 and 3 are correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

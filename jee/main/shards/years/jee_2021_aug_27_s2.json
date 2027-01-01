@@ -344,7 +344,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_aug_27_s2_q11.webp"
     },
     {
       "id": "JEE_2021_AUG_27_S2_Q12",
@@ -796,7 +797,8 @@
         "max": 9.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_aug_27_s2_q26.webp"
     },
     {
       "id": "JEE_2021_AUG_27_S2_Q27",
@@ -2049,7 +2051,7 @@
       "topicName": "Sets and Relations",
       "difficulty": "medium",
       "question": "Let $Z$ be the set of all integers, $A = \\{(x,y) \\in Z \\times Z : (x-2)^2 + y^2 \\le 4\\}$, $B = \\{(x,y) \\in Z \\times Z : x^2 + y^2 \\le 4\\}$ and $C = \\{(x,y) \\in Z \\times Z : (x-2)^2 + (y-2)^2 \\le 4\\}$. If the total number of relations from $A \\cap B$ to $A \\cap C$ is $2^p$, then the value of $p$ is:",
-      "explanation": "To find $A \\cap B$, we look for integer points satisfying both $(x-2)^2 + y^2 \\le 4$ and $x^2 + y^2 \\le 4$. Checking lattice points:\nFor $B$: $x^2 + y^2 \\le 4$, the points are $(\\pm 2, 0), (\\pm 1, 0), (0, \\pm 2), (0, \\pm 1), (0,0), (\\pm 1, \\pm 1), (\\pm 1, \\mp 1)$. Total 13 points.\nIntersection with $A$: Checking which of these also satisfy $(x-2)^2 + y^2 \\le 4$. We get $A \\cap B = \\{(0,0), (1,0), (2,0), (1,1), (1,-1)\\}$, so $|A \\cap B| = 5$.\nSimilarly, for $A \\cap C$, checking lattice points satisfying both $(x-2)^2 + y^2 \\le 4$ and $(x-2)^2 + (y-2)^2 \\le 4$, we get $|A \\cap C| = 5$.\nTotal relations = $2^{|A \\cap B| \\times |A \\cap C|} = 2^{5 \\times 5} = 2^{25}$. Thus, $p = 25$.",
+      "explanation": "To find $A \\cap B$, we look for integer points satisfying both $(x-2)^2 + y^2 \\le 4$ and $x^2 + y^2 \\le 4$. Checking lattice points:\nFor $B$: $x^2 + y^2 \\le 4$, the points are $(\\pm 2, 0), (\\pm 1, 0), (0, \\pm 2), (0, \\pm 1), (0,0), (\\pm 1, \\pm 1), (\\pm 1, \\mp 1)$. Total 13 points.\nIntersection with $A$: Checking which of these also satisfy $(x-2)^2 + y^2 \\le 4$. We get $A \\cap B = \\{(0,0), (1,0), (2,0), (1,1), (1,-1)\\}$, so $A \\cap B| = 5$.\nSimilarly, for $A \\cap C$, checking lattice points satisfying both $(x-2)^2 + y^2 \\le 4$ and $(x-2)^2 + (y-2)^2 \\le 4$, we get $A \\cap C| = 5$.\nTotal relations = $2^{|A \\cap B| \\times |A \\cap C|} = 2^{5 \\times 5} = 2^{25}$. Thus, $p = 25$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2452,8 +2454,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z_1$ and $z_2$ be two complex numbers such that $\\arg(z_1 - z_2) = \\frac{\\pi}{4}$ and $z_1, z_2$ satisfy the equation $|z - 3| = \\text{Re}(z)$. Then the imaginary part of $z_1 + z_2$ is equal to",
-      "explanation": "Let $z = x + iy$. The equation $|z-3| = \\text{Re}(z)$ gives $(x-3)^2 + y^2 = x^2 \\implies y^2 - 6x + 9 = 0$. Using the argument condition and solving for the points $z_1$ and $z_2$, the sum of their imaginary parts turns out to be $6$.",
+      "question": "Let $z_1$ and $z_2$ be two complex numbers such that $\\arg(z_1 - z_2) = \\frac{\\pi}{4}$ and $z_1, z_2$ satisfy the equation $z - 3| = \\text{Re}(z)$. Then the imaginary part of $z_1 + z_2$ is equal to",
+      "explanation": "Let $z = x + iy$. The equation $z-3| = \\text{Re}(z)$ gives $(x-3)^2 + y^2 = x^2 \\implies y^2 - 6x + 9 = 0$. Using the argument condition and solving for the points $z_1$ and $z_2$, the sum of their imaginary parts turns out to be $6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2564,8 +2566,8 @@
       "topicSlug": "coordinate-geometry",
       "topicName": "Coordinate Geometry",
       "difficulty": "hard",
-      "question": "Two circles each of radius 5 units touch each other at the point $(1, 2)$. If the equation of their common tangent is $4x + 3y = 10$, and $C_1(\\alpha, \\beta)$ and $C_2(\\gamma, \\delta)$, $C_1 \\neq C_2$ are their centres, then $|(\\alpha + \\beta)(\\gamma + \\delta)|$ is equal to",
-      "explanation": "The common tangent is $4x + 3y = 10$. The line connecting the centers is perpendicular to the tangent and passes through $(1, 2)$. Slope of tangent is $-4/3$, so slope of line of centers is $3/4$. Equation: $y - 2 = \\frac{3}{4}(x - 1) \\Rightarrow 3x - 4y + 5 = 0$. Centers are at distance 5 from $(1, 2)$ along this line. Unit vector along line is $(\\frac{4}{5}, \\frac{3}{5})$. Centers are $(1, 2) \\pm 5(\\frac{4}{5}, \\frac{3}{5}) = (1 \\pm 4, 2 \\pm 3)$. $C_1 = (5, 5)$ and $C_2 = (-3, -1)$. $\\alpha=5, \\beta=5, \\gamma=-3, \\delta=-1$. $|(5+5)(-3-1)| = |10 \\times -4| = 40$.",
+      "question": "Two circles each of radius 5 units touch each other at the point $(1, 2)$. If the equation of their common tangent is $4x + 3y = 10$, and $C_1(\\alpha, \\beta)$ and $C_2(\\gamma, \\delta)$, $C_1 \\neq C_2$ are their centres, then $(\\alpha + \\beta)(\\gamma + \\delta)|$ is equal to",
+      "explanation": "The common tangent is $4x + 3y = 10$. The line connecting the centers is perpendicular to the tangent and passes through $(1, 2)$. Slope of tangent is $-4/3$, so slope of line of centers is $3/4$. Equation: $y - 2 = \\frac{3}{4}(x - 1) \\Rightarrow 3x - 4y + 5 = 0$. Centers are at distance 5 from $(1, 2)$ along this line. Unit vector along line is $(\\frac{4}{5}, \\frac{3}{5})$. Centers are $(1, 2) \\pm 5(\\frac{4}{5}, \\frac{3}{5}) = (1 \\pm 4, 2 \\pm 3)$. $C_1 = (5, 5)$ and $C_2 = (-3, -1)$. $\\alpha=5, \\beta=5, \\gamma=-3, \\delta=-1$. $(5+5)(-3-1)| = |10 \\times -4| = 40$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

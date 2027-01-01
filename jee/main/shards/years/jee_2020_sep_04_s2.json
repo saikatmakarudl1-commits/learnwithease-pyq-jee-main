@@ -672,8 +672,8 @@
       "topicSlug": "thermodynamics",
       "topicName": "Thermodynamics",
       "difficulty": "medium",
-      "question": "The change in the magnitude of the volume of an ideal gas when a small additional pressure $\\Delta P$ is applied at a constant temperature, is the same as the change when the temperature is reduced by a small quantity $\\Delta T$ at constant pressure. The initial temperature and pressure of the gas were $300\\text{ K}$ and $2\\text{ atm}$ respectively. If $|\\Delta T| = C|\\Delta P|$ then value of $\\text{C}$ in $(\\text{K}/\\text{atm})$ is __________",
-      "explanation": "For an ideal gas $PV = nRT$. At constant temperature, $V \\Delta P + P \\Delta V_1 = 0 \\implies |\\Delta V_1| = \\frac{V \\Delta P}{P}$. At constant pressure, $P \\Delta V_2 = nR \\Delta T \\implies |\\Delta V_2| = \\frac{nR \\Delta T}{P} = \\frac{V \\Delta T}{T}$. Given $|\\Delta V_1| = |\\Delta V_2| \\implies \\frac{V \\Delta P}{P} = \\frac{V \\Delta T}{T} \\implies \\frac{\\Delta T}{\\Delta P} = \\frac{T}{P} = \\frac{300}{2} = 150\\text{ K/atm}$.",
+      "question": "The change in the magnitude of the volume of an ideal gas when a small additional pressure $\\Delta P$ is applied at a constant temperature, is the same as the change when the temperature is reduced by a small quantity $\\Delta T$ at constant pressure. The initial temperature and pressure of the gas were $300\\text{ K}$ and $2\\text{ atm}$ respectively. If $\\Delta T| = C|\\Delta P|$ then value of $\\text{C}$ in $(\\text{K}/\\text{atm})$ is __________",
+      "explanation": "For an ideal gas $PV = nRT$. At constant temperature, $V \\Delta P + P \\Delta V_1 = 0 \\implies |\\Delta V_1| = \\frac{V \\Delta P}{P}$. At constant pressure, $P \\Delta V_2 = nR \\Delta T \\implies |\\Delta V_2| = \\frac{nR \\Delta T}{P} = \\frac{V \\Delta T}{T}$. Given $\\Delta V_1| = |\\Delta V_2| \\implies \\frac{V \\Delta P}{P} = \\frac{V \\Delta T}{T} \\implies \\frac{\\Delta T}{\\Delta P} = \\frac{T}{P} = \\frac{300}{2} = 150\\text{ K/atm}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -941,7 +941,7 @@
       "topicName": "Chemical Equilibrium",
       "difficulty": "easy",
       "question": "If the equilibrium constant for $A \\rightleftharpoons B + C$ is $K_{\\text{eq}}^{(1)}$ and that of $B + C \\rightleftharpoons P$ is $K_{\\text{eq}}^{(2)}$, the equilibrium constant for $A \\rightleftharpoons P$ is :",
-      "explanation": "When two or more chemical equations are added to give a net equation, their respective equilibrium constants are multiplied to obtain the equilibrium constant of the net reaction.\n1) $A \\rightleftharpoons B + C \\quad K_{\\text{eq}}^{(1)} = \\frac{[B][C]}{[A]}$\n2) $B + C \\rightleftharpoons P \\quad K_{\\text{eq}}^{(2)} = \\frac{[P]}{[B][C]}$\\nNet: $A \\rightleftharpoons P \\quad K_{\\text{eq}} = \\frac{[P]}{[A]} = K_{\\text{eq}}^{(1)} \\times K_{\\text{eq}}^{(2)}$",
+      "explanation": "When two or more chemical equations are added to give a net equation, their respective equilibrium constants are multiplied to obtain the equilibrium constant of the net reaction.\n1) $A \\rightleftharpoons B + C \\quad K_{\\text{eq}}^{(1)} = \\frac{[B][C]}{[A]}$\n2) $B + C \\rightleftharpoons P \\quad K_{\\text{eq}}^{(2)} = \\frac{[P]}{[B][C]}$\nNet: $A \\rightleftharpoons P \\quad K_{\\text{eq}} = \\frac{[P]}{[A]} = K_{\\text{eq}}^{(1)} \\times K_{\\text{eq}}^{(2)}$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1252,7 +1252,7 @@
       "topicName": "Hydrocarbons",
       "difficulty": "medium",
       "question": "The major product [B] in the following reaction is : \n$$\\text{CH}_{3}-\\text{CH}_{2}-\\text{CH}(\\text{CH}_{3})-\\text{CH}_{2}-\\text{OCH}_{2}-\\text{CH}_{3} \\xrightarrow[\\text{Heat}]{\\text{HI}} [A] \\text{ alcohol} \\xrightarrow[\\Delta]{\\text{H}_{2}\\text{SO}_{4}} [B]$$",
-      "explanation": "Cleavage of ether with HI yields an alcohol and an alkyl iodide via $S_N2$ mechanism where the less hindered alkyl group forms the iodide: \n$$\\text{CH}_{3}-\\text{CH}_{2}-\\text{CH}(\\text{CH}_{3})-\\text{CH}_{2}-\\text{OH} + \\text{CH}_{3}\\text{CH}_{2}\\text{I}$$ \nHere alcohol [A] is 3-methylbutan-1-ol (Wait, structure is $\\text{CH}_3-\\text{CH}_2-\\text{CH}(\\text{CH}_3)-\\text{CH}_2-\\text{OH}$). On dehydration with $\\text{H}_2\\text{SO}_4$, carbocation rearrangement occurs from $1^}^{\\circ}$ to more stable $3^}^{\\circ}$ carbocation, giving the major alkene product as $\\text{CH}_3-\\text{CH}=\\text{C}(\\text{CH}_3)_2$ (2-methylbut-2-ene).",
+      "explanation": "Cleavage of ether with HI yields an alcohol and an alkyl iodide via $S_N2$ mechanism where the less hindered alkyl group forms the iodide: \n$$\\text{CH}_{3}-\\text{CH}_{2}-\\text{CH}(\\text{CH}_{3})-\\text{CH}_{2}-\\text{OH} + \\text{CH}_{3}\\text{CH}_{2}\\text{I}$$ \nHere alcohol [A] is 3-methylbutan-1-ol (Wait, structure is $\\text{CH}_3-\\text{CH}_2-\\text{CH}(\\text{CH}_3)-\\text{CH}_2-\\text{OH}$). On dehydration with $\\text{H}_2\\text{SO}_4$, carbocation rearrangement occurs from $1^{\\circ}$ to more stable $3^{\\circ}$ carbocation, giving the major alkene product as $\\text{CH}_3-\\text{CH}=\\text{C}(\\text{CH}_3)_2$ (2-methylbut-2-ene).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1678,8 +1678,8 @@
       "options": [
         "$-2$",
         "$-4$",
-        "\\sqrt{14}",
-        "\\sqrt{15}"
+        "$\\sqrt{14}$",
+        "$\\sqrt{15}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -1954,7 +1954,7 @@
       "topicName": "Limits, Continuity and Differentiability",
       "difficulty": "medium",
       "question": "The function $f(x) = \\begin{cases} \\frac{\\pi}{4} + \\tan^{-1} x, & |x| \\le 1 \\\\ \\frac{1}{2} (|x| - 1), & |x| > 1 \\end{cases}$ is :",
-      "explanation": "Let's check continuity at $x = 1$ and $x = -1$.\nAt $x = 1$:\n$f(1) = \\frac{\\pi}{4} + \\tan^{-1}(1) = \\frac{\\pi}{4} + \\frac{\\pi}{4} = \\frac{\\pi}{2}$.\n$\\lim_{x \\to 1^+} f(x) = \\lim_{x \\to 1^+} \\frac{1}{2}(x - 1) = 0$.\nSince $\\frac{\\pi}{2} \\neq 0$, $f$ is discontinuous at $x = 1$. Wait, let's re-read the options or function definition. Ah, option (1) says continuous on $\\mathbb{R}$? Wait, let's check left and right limits carefully. If $f$ is discontinuous at $1$, then let's re-verify the function expression. For $|x|>1$, $f(x) = \\frac{1}{2}(|x|-1)$. At $x=1$, $|1|-1 = 0$. So $\\lim_{x \\to 1^+} f(x) = 0$, but $f(1) = \\pi/2$. Thus it is discontinuous at $x = 1$. Wait, let's check official key: (1). Wait, option 1 says continuous on $\\mathbb{R}$? Let's check the text from continuation: \"(1) continuous on $\\mathbb{R}$ and differentiable on $\\mathbb{R} \\setminus \\{-1, 1\\}$\". Wait, if $f(1) = \\pi/4 + \\pi/4 = \\pi/2$, how can it be continuous? Let's check if the function is $\\frac{\\pi}{4} \\sgn(x)$ or something, or maybe at $x = 1$, $\\frac{\\pi}{4} + \\tan^{-1}(1) = \\pi/2$. Wait, $\\tan^{-1}(1) = \\pi/4$, so $\\pi/4 + \\pi/4 = \\pi/2$. But for $|x|>1$, $\\frac{1}{2}(|x|-1)$ at $1$ is $0$. Wait! Is the function continuous everywhere? Let's check option 1: continuous on $\\mathbb{R}$ and differentiable on $\\mathbb{R} \\setminus \\{-1, 1\\}$.",
+      "explanation": "Let's check continuity at $x = 1$ and $x = -1$.\nAt $x = 1$:\n$f(1) = \\frac{\\pi}{4} + \\tan^{-1}(1) = \\frac{\\pi}{4} + \\frac{\\pi}{4} = \\frac{\\pi}{2}$.\n$\\lim_{x \\to 1^+} f(x) = \\lim_{x \\to 1^+} \\frac{1}{2}(x - 1) = 0$.\nSince $\\frac{\\pi}{2} \\neq 0$, $f$ is discontinuous at $x = 1$. Wait, let's re-read the options or function definition. Ah, option (1) says continuous on $\\mathbb{R}$? Wait, let's check left and right limits carefully. If $f$ is discontinuous at $1$, then let's re-verify the function expression. For $x|>1$, $f(x) = \\frac{1}{2}(|x|-1)$. At $x=1$, $1|-1 = 0$. So $\\lim_{x \\to 1^+} f(x) = 0$, but $f(1) = \\pi/2$. Thus it is discontinuous at $x = 1$. Wait, let's check official key: (1). Wait, option 1 says continuous on $\\mathbb{R}$? Let's check the text from continuation: \"(1) continuous on $\\mathbb{R}$ and differentiable on $\\mathbb{R} \\setminus \\{-1, 1\\}$\". Wait, if $f(1) = \\pi/4 + \\pi/4 = \\pi/2$, how can it be continuous? Let's check if the function is $\\frac{\\pi}{4} \\operatorname{sgn}(x)$ or something, or maybe at $x = 1$, $\\frac{\\pi}{4} + \\tan^{-1}(1) = \\pi/2$. Wait, $\\tan^{-1}(1) = \\pi/4$, so $\\pi/4 + \\pi/4 = \\pi/2$. But for $x|>1$, $\\frac{1}{2}(|x|-1)$ at $1$ is $0$. Wait! Is the function continuous everywhere? Let's check option 1: continuous on $\\mathbb{R}$ and differentiable on $\\mathbb{R} \\setminus \\{-1, 1\\}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2109,7 +2109,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "The distance of the point $(1, -2, 3)$ from the plane $x - y + z = 5$ measured parallel to the line $\\frac{x}{2} = \\frac{y}{3} = \\frac{z}{-6}$ is:",
-      "explanation": "The line passing through $(1, -2, 3)$ and parallel to $\\frac{x}{2} = \\frac{y}{3} = \\frac{z}{-6}$ has equations $\\frac{x - 1}{2} = \\frac{y + 2}{3} = \\frac{z - 3}{-6} = r$. Any point on this line is $(2r + 1, 3r - 2, -6r + 3)$. For this point to lie on the plane $x - y + z = 5$: $(2r + 1) - (3r - 2) + (-6r + 3) = 5 \\implies -7r + 6 = 5 \\implies r = \\frac{1}{7}$. The distance is $|r| \\sqrt{2^2 + 3^2 + (-6)^2} = \\frac{1}{7} \\sqrt{4 + 9 + 36} = \\frac{7}{7} = 1$.",
+      "explanation": "The line passing through $(1, -2, 3)$ and parallel to $\\frac{x}{2} = \\frac{y}{3} = \\frac{z}{-6}$ has equations $\\frac{x - 1}{2} = \\frac{y + 2}{3} = \\frac{z - 3}{-6} = r$. Any point on this line is $(2r + 1, 3r - 2, -6r + 3)$. For this point to lie on the plane $x - y + z = 5$: $(2r + 1) - (3r - 2) + (-6r + 3) = 5 \\implies -7r + 6 = 5 \\implies r = \\frac{1}{7}$. The distance is $r| \\sqrt{2^2 + 3^2 + (-6)^2} = \\frac{1}{7} \\sqrt{4 + 9 + 36} = \\frac{7}{7} = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2199,7 +2199,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
       "question": "Let $PQ$ be a diameter of the circle $x^2 + y^2 = 9$. If $\\alpha$ and $\\beta$ are the lengths of the perpendiculars from $P$ and $Q$ on the straight line, $x + y = 2$ respectively, then the maximum value of $\\alpha\\beta$ is _______",
-      "explanation": "Let the center of the circle be $C(0,0)$ and radius $R = 3$. The distance from the center to the line $x + y = 2$ is $d = \\frac{|0 + 0 - 2|}{\\sqrt{1^2 + 1^2}} = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$. Since $PQ$ is a diameter, the perpendicular distances from $P$ and $Q$ to the line are $\\alpha = |d - 3 \\cos\\theta|$ and $\\beta = |d + 3 \\cos\\theta|$ (or vice versa), where $\\theta$ is the angle the diameter makes with the normal to the line. Thus, $\\alpha\\beta = |d^2 - 9\\cos^2\\theta| = |2 - 9\\cos^2\\theta|$. To maximize $\\alpha\\beta$, we choose $\\cos^2\\theta = 0$, giving maximum value $= |2 - 0| = 2$ or when $\\cos^2\\theta = 1$, giving $|2 - 9| = 7$. Thus the maximum value is $7$.",
+      "explanation": "Let the center of the circle be $C(0,0)$ and radius $R = 3$. The distance from the center to the line $x + y = 2$ is $d = \\frac{|0 + 0 - 2|}{\\sqrt{1^2 + 1^2}} = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$. Since $PQ$ is a diameter, the perpendicular distances from $P$ and $Q$ to the line are $\\alpha = |d - 3 \\cos\\theta|$ and $\\beta = |d + 3 \\cos\\theta|$ (or vice versa), where $\\theta$ is the angle the diameter makes with the normal to the line. Thus, $\\alpha\\beta = |d^2 - 9\\cos^2\\theta| = |2 - 9\\cos^2\\theta|$. To maximize $\\alpha\\beta$, we choose $\\cos^2\\theta = 0$, giving maximum value $= |2 - 0| = 2$ or when $\\cos^2\\theta = 1$, giving $2 - 9| = 7$. Thus the maximum value is $7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

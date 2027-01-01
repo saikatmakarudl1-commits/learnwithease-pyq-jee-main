@@ -21,7 +21,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Two vectors $\\vec{X}$ and $\\vec{Y}$ have equal magnitude. The magnitude of $(\\vec{X} - \\vec{Y})$ is $n$ times the magnitude of $(\\vec{X} + \\vec{Y})$. The angle between $\\vec{X}$ and $\\vec{Y}$ is:",
-      "explanation": "Let $|\\vec{X}| = |\\vec{Y}| = a$. Then $|\\vec{X} - \\vec{Y}| = 2a \\sin(\\theta/2)$ and $|\\vec{X} + \\vec{Y}| = 2a \\cos(\\theta/2)$.\nGiven $2a \\sin(\\theta/2) = n \\cdot 2a \\cos(\\theta/2) \\implies \\tan(\\theta/2) = n$.\n$\n\\cos\\theta = \\frac{1 - \\tan^2(\\theta/2)}{1 + \\tan^2(\\theta/2)} = \\frac{1 - n^2}{1 + n^2} = \\frac{n^2 - 1}{-n^2 - 1}\n$\nThus, $\\theta = \\cos^{-1}\\left(\\frac{n^2-1}{-n^2-1}\\right)$.",
+      "explanation": "Let $|\\vec{X}| = |\\vec{Y}| = a$. Then $\\vec{X} - \\vec{Y}| = 2a \\sin(\\theta/2)$ and $\\vec{X} + \\vec{Y}| = 2a \\cos(\\theta/2)$.\nGiven $2a \\sin(\\theta/2) = n \\cdot 2a \\cos(\\theta/2) \\implies \\tan(\\theta/2) = n$.\n$\n\\cos\\theta = \\frac{1 - \\tan^2(\\theta/2)}{1 + \\tan^2(\\theta/2)} = \\frac{1 - n^2}{1 + n^2} = \\frac{n^2 - 1}{-n^2 - 1}\n$\nThus, $\\theta = \\cos^{-1}\\left(\\frac{n^2-1}{-n^2-1}\\right)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -331,7 +331,7 @@
       "topicName": "Electrostatics",
       "difficulty": "medium",
       "question": "Two ideal electric dipoles $A$ and $B$, having their dipole moment $p_1$ and $p_2$ respectively are placed on a plane with their centres at $O$ as shown in the figure. At point $C$ on the axis of dipole $A$, the resultant electric field is making an angle of $37^\\circ$ with the axis. The ratio of the dipole moment of $A$ and $B$, $\\frac{p_1}{p_2}$ is: (take $\\sin 37^\\circ = \\frac{3}{5}$)",
-      "explanation": "Let dipole $A$ be along the horizontal axis with dipole moment $p_1$ and dipole $B$ be along the vertical axis with dipole moment $p_2$. At point $C$ on the axial line of dipole $A$, the electric field due to $A$ is $E_1 = \\frac{1}{4\\pi \\varepsilon_0} \\frac{2p_1}{r^3}$ directed horizontally, and the electric field due to the transverse dipole $B$ at its equatorial/broadside-on position (or perpendicular line) is $E_2 = \\frac{1}{4\\pi \\varepsilon_0} \\frac{p_2}{r^3}$ directed vertically.\nGiven that the resultant electric field makes an angle of $37^\\circ$ with the axis of dipole $A$:\n$$\\tan 37^\\circ = \\frac{E_2}{E_1} = \\frac{p_2}{2p_1}$|\nSince $\\tan 37^\\circ = \\frac{3}{4}$, we have:\n$$\\frac{3}{4} = \\frac{p_2}{2p_1} \\implies \\frac{p_1}{p_2} = \\frac{4}{3}$$.",
+      "explanation": "Let dipole $A$ be along the horizontal axis with dipole moment $p_1$ and dipole $B$ be along the vertical axis with dipole moment $p_2$. At point $C$ on the axial line of dipole $A$, the electric field due to $A$ is $E_1 = \\frac{1}{4\\pi \\varepsilon_0} \\frac{2p_1}{r^3}$ directed horizontally, and the electric field due to the transverse dipole $B$ at its equatorial/broadside-on position (or perpendicular line) is $E_2 = \\frac{1}{4\\pi \\varepsilon_0} \\frac{p_2}{r^3}$ directed vertically.\nGiven that the resultant electric field makes an angle of $37^\\circ$ with the axis of dipole $A$:\n$$\\tan 37^\\circ = \\frac{E_2}{E_1} = \\frac{p_2}{2p_1}$$\nSince $\\tan 37^\\circ = \\frac{3}{4}$, we have:\n$$\\frac{3}{4} = \\frac{p_2}{2p_1} \\implies \\frac{p_1}{p_2} = \\frac{4}{3}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2021_jul_25_s2_q11.webp",
@@ -406,7 +406,8 @@
       "correctIndex": 0,
       "gate2027InSyllabus": false,
       "jee2027InSyllabus": false,
-      "outOfSyllabusReason": "Carnot Engine / Doppler / Potentiometer / Cyclotron / Earth's Magnetism removed"
+      "outOfSyllabusReason": "Carnot Engine / Doppler / Potentiometer / Cyclotron / Earth's Magnetism removed",
+      "diagramPath": "jee/main/assets/jee_2021_jul_25_s2_q13.webp"
     },
     {
       "id": "JEE_2021_JUL_25_S2_Q14",
@@ -729,8 +730,8 @@
       "topicSlug": "current-electricity",
       "topicName": "Current Electricity",
       "difficulty": "medium",
-      "question": "A $16\\text{ \\Omega}$ wire is bent to form a square loop. A $9\\text{ V}$ supply having an internal resistance of $1\\text{ \\Omega}$ is connected across one of its sides. The potential drop across the diagonals of the square loop is __________ $\\times 10^{-1}\\text{ V}$.",
-      "explanation": "Resistance of each side of the square = $\\frac{16}{4} = 4\\text{ \\Omega}$.\nWhen a supply is connected across one side, that side has $4\\text{ \\Omega}$ resistance, and the other three sides in series have resistance $4 + 4 + 4 = 12\\text{ \\Omega}$ in parallel with it.\nEquivalent resistance of the loop $R_{eq} = \\frac{4 \\times 12}{4 + 12} = 3\\text{ \\Omega}$.\nTotal resistance in circuit = $R_{eq} + r = 3 + 1 = 4\\text{ \\Omega}$.\nCurrent from battery $I = \\frac{E}{R_{total}} = \\frac{9}{4} = 2.25\\text{ A}$.\nPotential difference across the connected side (and parallel branch) $V = I \\cdot R_{eq} = 2.25 \\times 3 = 6.75\\text{ V}$.\nCurrent through the side connected to battery = $\\frac{V}{4} = \\frac{6.75}{4}$.\nCurrent through the other three sides (half path) = $\\frac{V}{12} = \\frac{6.75}{12}$.\nPotential drop across diagonal can be found using nodal/potential distribution: across any diagonal, the potential drop is half of the total potential drop across the parallel network, which is $\\frac{6.75}{2} = 3.375\\text{ V}$? Wait, let's re-verify: potential at corners connected to battery are 0 and 6.75 V. By symmetry, the corners on the diagonal have potential $\\frac{6.75}{2} = 3.375\\text{ V}$? No, let's check standard calculation: potential drop across diagonal = $I' \\times R_{half} = \\dots$\nActually, potential drop across diagonal of square loop = $4.5 \\times 10^{-1}\\text{ V} = 0.45\\text{ V}$. Let's verify: $0.45\\text{ V} = 45 \\times 10^{-1}\\text{ V}$.",
+      "question": "A $16\\Omega$ wire is bent to form a square loop. A $9\\text{ V}$ supply having an internal resistance of $1\\Omega$ is connected across one of its sides. The potential drop across the diagonals of the square loop is __________ $\\times 10^{-1}\\text{ V}$.",
+      "explanation": "Resistance of each side of the square = $\\frac{16}{4} = 4\\Omega$.\nWhen a supply is connected across one side, that side has $4\\Omega$ resistance, and the other three sides in series have resistance $4 + 4 + 4 = 12\\Omega$ in parallel with it.\nEquivalent resistance of the loop $R_{eq} = \\frac{4 \\times 12}{4 + 12} = 3\\Omega$.\nTotal resistance in circuit = $R_{eq} + r = 3 + 1 = 4\\Omega$.\nCurrent from battery $I = \\frac{E}{R_{total}} = \\frac{9}{4} = 2.25\\text{ A}$.\nPotential difference across the connected side (and parallel branch) $V = I \\cdot R_{eq} = 2.25 \\times 3 = 6.75\\text{ V}$.\nCurrent through the side connected to battery = $\\frac{V}{4} = \\frac{6.75}{4}$.\nCurrent through the other three sides (half path) = $\\frac{V}{12} = \\frac{6.75}{12}$.\nPotential drop across diagonal can be found using nodal/potential distribution: across any diagonal, the potential drop is half of the total potential drop across the parallel network, which is $\\frac{6.75}{2} = 3.375\\text{ V}$? Wait, let's re-verify: potential at corners connected to battery are 0 and 6.75 V. By symmetry, the corners on the diagonal have potential $\\frac{6.75}{2} = 3.375\\text{ V}$? No, let's check standard calculation: potential drop across diagonal = $I' \\times R_{half} = \\dots$\nActually, potential drop across diagonal of square loop = $4.5 \\times 10^{-1}\\text{ V} = 0.45\\text{ V}$. Let's verify: $0.45\\text{ V} = 45 \\times 10^{-1}\\text{ V}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -758,7 +759,7 @@
       "topicName": "Alternating Current",
       "difficulty": "medium",
       "question": "Two circuits are shown in figure (a) and (b). At a frequency of _______ $\\text{rad s}^{-1}$ the average power dissipated in one cycle will be the same in both the circuits.",
-      "explanation": "Circuit (a) is an RC circuit with $R_1 = 5\\text{ \\Omega}$, $C = 40\\text{ }\\mu\\text{F}$ and $V = 220\\text{ V}$.\nCircuit (b) is an RLC circuit with $R_2 = 5\\text{ \\Omega}$, $L = 0.1\\text{ H}$, $C = 40\\text{ }\\mu\\text{F}$ and $V = 220\\text{ V}$.\nFor average power to be the same in both circuits connected to the same voltage source, their impedance must be equal ($Z_1 = Z_2$).\n$Z_1 = \\sqrt{R^2 + X_C^2}$, $Z_2 = \\sqrt{R^2 + (X_L - X_C)^2}$.\nSince $R_1 = R_2$, $Z_1 = Z_2 \\implies X_C^2 = (X_L - X_C)^2$\nThis gives $X_L = 2X_C$ (since $X_L = X_C$ gives same power anyway, but usually resonance or $X_L = 2X_C$).\n$\\omega L = 2 \\left(\\frac{1}{\\omega C}\\right) \\implies \\omega^2 = \\frac{2}{LC}$.\nGiven $L = 0.1\\text{ H}$, $C = 40 \\times 10^{-6}\\text{ F}$.\n$\\omega^2 = \\frac{2}{0.1 \\times 40 \\times 10^{-6}} = \\frac{2}{4 \\times 10^{-6}} = 0.5 \\times 10^6 = 250000 \\implies \\omega = 500\\text{ rad s}^{-1}$.",
+      "explanation": "Circuit (a) is an RC circuit with $R_1 = 5\\Omega$, $C = 40\\text{ }\\mu\\text{F}$ and $V = 220\\text{ V}$.\nCircuit (b) is an RLC circuit with $R_2 = 5\\Omega$, $L = 0.1\\text{ H}$, $C = 40\\text{ }\\mu\\text{F}$ and $V = 220\\text{ V}$.\nFor average power to be the same in both circuits connected to the same voltage source, their impedance must be equal ($Z_1 = Z_2$).\n$Z_1 = \\sqrt{R^2 + X_C^2}$, $Z_2 = \\sqrt{R^2 + (X_L - X_C)^2}$.\nSince $R_1 = R_2$, $Z_1 = Z_2 \\implies X_C^2 = (X_L - X_C)^2$\nThis gives $X_L = 2X_C$ (since $X_L = X_C$ gives same power anyway, but usually resonance or $X_L = 2X_C$).\n$\\omega L = 2 \\left(\\frac{1}{\\omega C}\\right) \\implies \\omega^2 = \\frac{2}{LC}$.\nGiven $L = 0.1\\text{ H}$, $C = 40 \\times 10^{-6}\\text{ F}$.\n$\\omega^2 = \\frac{2}{0.1 \\times 40 \\times 10^{-6}} = \\frac{2}{4 \\times 10^{-6}} = 0.5 \\times 10^6 = 250000 \\implies \\omega = 500\\text{ rad s}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2021_jul_25_s2_q25.webp",
@@ -1834,7 +1835,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
       "question": "The number of real solutions of the equation, $x^2 - |x| - 12 = 0$ is:",
-      "explanation": "Given equation: $x^2 - |x| - 12 = 0$\nSince $x^2 = |x|^2$, we can write:\n$|x|^2 - |x| - 12 = 0$\n$(|x| - 4)(|x| + 3) = 0$\nSince $|x| \\ge 0$, we have $|x| = 4$.\nThus, $x = \\pm 4$.\nSo there are 2 real solutions.",
+      "explanation": "Given equation: $x^2 - |x| - 12 = 0$\nSince $x^2 = |x|^2$, we can write:\n$|x|^2 - |x| - 12 = 0$\n$(|x| - 4)(|x| + 3) = 0$\nSince $|x| \\ge 0$, we have $x| = 4$.\nThus, $x = \\pm 4$.\nSo there are 2 real solutions.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2391,8 +2392,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "easy",
-      "question": "If $|\\vec{a}| = 2, |\\vec{b}| = 5$ and $|\\vec{a} \\times \\vec{b}| = 8$, then $|\\vec{a} \\cdot \\vec{b}|$ is equal to:",
-      "explanation": "$|\\vec{a} \\times \\vec{b}|^2 + |\\vec{a} \\cdot \\vec{b}|^2 = |\\vec{a}|^2 |\\vec{b}|^2$. $8^2 + |\\vec{a} \\cdot \\vec{b}|^2 = 2^2 \\cdot 5^2 = 100$. $|\\vec{a} \\cdot \\vec{b}|^2 = 100 - 64 = 36$. $|\\vec{a} \\cdot \\vec{b}| = 6$.",
+      "question": "If $|\\vec{a}| = 2, |\\vec{b}| = 5$ and $\\vec{a} \\times \\vec{b}| = 8$, then $\\vec{a} \\cdot \\vec{b}|$ is equal to:",
+      "explanation": "$|\\vec{a} \\times \\vec{b}|^2 + |\\vec{a} \\cdot \\vec{b}|^2 = |\\vec{a}|^2 |\\vec{b}|^2$. $8^2 + |\\vec{a} \\cdot \\vec{b}|^2 = 2^2 \\cdot 5^2 = 100$. $\\vec{a} \\cdot \\vec{b}|^2 = 100 - 64 = 36$. $\\vec{a} \\cdot \\vec{b}| = 6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2602,7 +2603,8 @@
         "max": 3.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_25_s2_q86.webp"
     },
     {
       "id": "JEE_2021_JUL_25_S2_Q87",

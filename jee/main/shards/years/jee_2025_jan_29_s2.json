@@ -56,10 +56,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{6}",
-        "-\\sqrt{6}",
-        "-\\sqrt{3}",
-        "\\sqrt{3}"
+        "$\\sqrt{6}$",
+        "$-\\sqrt{6}$",
+        "$-\\sqrt{3}$",
+        "$\\sqrt{3}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -87,10 +87,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{\\sqrt{3}+1}{10(4+\\sqrt{3})}",
-        "\\frac{5-\\sqrt{3}}{2\\sqrt{2}}",
-        "\\frac{9\\sqrt{3}+3}{10(4+\\sqrt{3})}",
-        "\\frac{4-\\sqrt{2}}{14}"
+        "$\\frac{\\sqrt{3}+1}{10(4+\\sqrt{3})}$",
+        "$\\frac{5-\\sqrt{3}}{2\\sqrt{2}}$",
+        "$\\frac{9\\sqrt{3}+3}{10(4+\\sqrt{3})}$",
+        "$\\frac{4-\\sqrt{2}}{14}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -181,9 +181,9 @@
       "source": "PYQ",
       "options": [
         "2",
-        "\\frac{5}{2}",
-        "\\frac{1}{2}",
-        "\\frac{13}{6}"
+        "$\\frac{5}{2}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{13}{6}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -330,7 +330,7 @@
       "topicSlug": "integral-calculus-area",
       "topicName": "Integral Calculus - Area",
       "difficulty": "medium",
-      "question": "Let the area enclosed between the curves $|y| = 1 - x^2$ and $x^2 + y^2 = 1$ be $\\alpha$. If $9\\alpha = \\beta\\pi + \\gamma$; $\\beta, \\gamma$ are integers, then the value of $|\\beta - \\gamma|$ equals.",
+      "question": "Let the area enclosed between the curves $|y| = 1 - x^2$ and $x^2 + y^2 = 1$ be $\\alpha$. If $9\\alpha = \\beta\\pi + \\gamma$; $\\beta, \\gamma$ are integers, then the value of $\\beta - \\gamma|$ equals.",
       "explanation": "Find the intersection points of $|y| = 1 - x^2$ and $x^2 + y^2 = 1$, integrate to find the area $\\alpha$, then solve for $\\beta$ and $\\gamma$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -459,10 +459,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{3}",
-        "2\\sqrt{2}",
-        "2\\sqrt{3}",
-        "4\\sqrt{2}"
+        "$\\sqrt{3}$",
+        "$2\\sqrt{2}$",
+        "$2\\sqrt{3}$",
+        "$4\\sqrt{2}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -490,8 +490,8 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{10}",
-        "2\\sqrt{3}",
+        "$\\sqrt{10}$",
+        "$2\\sqrt{3}$",
         "2",
         "3"
       ],
@@ -875,7 +875,7 @@
       "topicSlug": "thermodynamics",
       "topicName": "Thermodynamics",
       "difficulty": "medium",
-      "question": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R).<br>Assertion (A) : With the increase in the pressure of an ideal gas, the volume falls off more rapidly in an isothermal process in comparison to the adiabatic process.<br>Reason (R) : In isothermal process, $PV = \\text{constant}$, while in adiabatic process $PV^{\\gamma} = \\text{constant}$. Here $\\gamma$ is the ratio of specific heats, P is the pressure and V is the volume of the ideal gas. In the light of the above statements, choose the correct answer from the options given below :",
+      "question": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A) : With the increase in the pressure of an ideal gas, the volume falls off more rapidly in an isothermal process in comparison to the adiabatic process.\nReason (R) : In isothermal process, $PV = \\text{constant}$, while in adiabatic process $PV^{\\gamma} = \\text{constant}$. Here $\\gamma$ is the ratio of specific heats, P is the pressure and V is the volume of the ideal gas. In the light of the above statements, choose the correct answer from the options given below :",
       "explanation": "For an isothermal process, $P V = \\text{constant}$, so $\\frac{dV}{dP} = -\\frac{V}{P}$. For an adiabatic process, $P V^{\\gamma} = \\text{constant}$, so $\\frac{dV}{dP} = -\\frac{V}{\\gamma P}$. Since $\\gamma > 1$, the magnitude of $\\frac{dV}{dP}$ is greater in the isothermal process than in the adiabatic process, meaning volume falls off more rapidly with pressure in the isothermal process. Thus, both Assertion and Reason are true, and Reason correctly explains Assertion.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1286,10 +1286,10 @@
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2025_jan_29_s2_q42.webp",
       "options": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "$500R(\\ln 3 + \\ln 4)$",
+        "$450R(\\ln 4 - \\ln 3)$",
+        "$500R\\ln 2$",
+        "$400R\\ln 4$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,

@@ -94,7 +94,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_29_s2_q03.webp"
     },
     {
       "id": "JEE_2022_JUN_29_S2_Q04",
@@ -177,7 +178,7 @@
       "topicName": "Gravitation",
       "difficulty": "medium",
       "question": "The time period of a satellite revolving around earth in a given orbit is $7$ hours. If the radius of orbit is increased to three times its previous value, then approximate new time period of the satellite will be",
-      "explanation": "According to Kepler's Third Law, $T^2 \\propto R^3$.\n$$\\frac{T_2}{T_1} = \\left(\\frac{R_2}{R_1}\\right)^{3/2}$|\nGiven $T_1 = 7\\text{ hours}$, $R_2 = 3R_1$.\n$$T_2 = 7 \\times (3)^{3/2} = 7 \\times 3\\sqrt{3} = 21 \\times 1.732 \\approx 36.37\\text{ hours} \\approx 36\\text{ hours}$.",
+      "explanation": "According to Kepler's Third Law, $T^2 \\propto R^3$.\n$$\\frac{T_2}{T_1} = \\left(\\frac{R_2}{R_1}\\right)^{3/2}$$\nGiven $T_1 = 7\\text{ hours}$, $R_2 = 3R_1$.\n$$T_2 = 7 \\times (3)^{3/2} = 7 \\times 3\\sqrt{3} = 21 \\times 1.732 \\approx 36.37\\text{ hours} \\approx 36\\text{ hours}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -270,7 +271,7 @@
       "topicName": "Kinetic Theory of Gases",
       "difficulty": "easy",
       "question": "A vessel contains $16\\text{ g}$ of hydrogen and $128\\text{ g}$ of oxygen at standard temperature and pressure. The volume of the vessel in $\\text{cm}^3$ is :",
-      "explanation": "Moles of $\\text{H}_2 = \\frac{16}{2} = 8\\text{ moles}$.\\nMoles of $\\text{O}_2 = \\frac{128}{32} = 4\\text{ moles}$.\\nTotal moles $n = 8 + 4 = 12\\text{ moles}$.\nAt STP, volume of 1 mole of gas $= 22.4\\text{ liters} = 22.4 \\times 10^3\\text{ cm}^3$.\\nTotal volume $V = 12 \\times 22.4 \\times 10^3\\text{ cm}^3 = 268.8 \\times 10^3\\text{ cm}^3 \\approx 27 \\times 10^4\\text{ cm}^3$.",
+      "explanation": "Moles of $\\text{H}_2 = \\frac{16}{2} = 8\\text{ moles}$.\\nMoles of $\\text{O}_2 = \\frac{128}{32} = 4\\text{ moles}$.\nTotal moles $n = 8 + 4 = 12\\text{ moles}$.\nAt STP, volume of 1 mole of gas $= 22.4\\text{ liters} = 22.4 \\times 10^3\\text{ cm}^3$.\nTotal volume $V = 12 \\times 22.4 \\times 10^3\\text{ cm}^3 = 268.8 \\times 10^3\\text{ cm}^3 \\approx 27 \\times 10^4\\text{ cm}^3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -363,7 +364,7 @@
       "topicName": "Electrostatics",
       "difficulty": "easy",
       "question": "If the electric potential at any point $(x, y, z)\\text{ m}$ in space is given by $V = 3x^2\\text{ volt}$. The electric field at the point $(1, 0, 3)\\text{ m}$ will be :",
-      "explanation": "Electric field $\\vec{E} = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j} + \\frac{\\partial V}{\\partial z}\\hat{k}\\right)$\\nHere $V = 3x^2 \\implies \\frac{\\partial V}{\\partial x} = 6x$.\nAt point $(1, 0, 3)$, $E_x = -6(1) = -6\\text{ Vm}^{-1}$.\nThus, $\\vec{E} = -6\\hat{i}\\text{ Vm}^{-1}$, which is $6\\text{ Vm}^{-1}$ directed along the negative $x$-axis.",
+      "explanation": "Electric field $\\vec{E} = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j} + \\frac{\\partial V}{\\partial z}\\hat{k}\\right)$\nHere $V = 3x^2 \\implies \\frac{\\partial V}{\\partial x} = 6x$.\nAt point $(1, 0, 3)$, $E_x = -6(1) = -6\\text{ Vm}^{-1}$.\nThus, $\\vec{E} = -6\\hat{i}\\text{ Vm}^{-1}$, which is $6\\text{ Vm}^{-1}$ directed along the negative $x$-axis.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1860,8 +1861,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $\\arg(z)$ represent the principal argument of the complex number $z$. Then, $|z| = 3$ and $\\arg(z - 1) - \\arg(z + 1) = \\frac{\\pi}{4}$ intersect:",
-      "explanation": "The locus of points $z$ such that $\\arg(z-1) - \\arg(z+1) = \\frac{\\pi}{4}$ is an arc of a circle passing through $(1,0)$ and $(-1,0)$. The circle $|z| = 3$ does not intersect this arc within the required domain or the specific geometry yields no intersection points.",
+      "question": "Let $\\arg(z)$ represent the principal argument of the complex number $z$. Then, $z| = 3$ and $\\arg(z - 1) - \\arg(z + 1) = \\frac{\\pi}{4}$ intersect:",
+      "explanation": "The locus of points $z$ such that $\\arg(z-1) - \\arg(z+1) = \\frac{\\pi}{4}$ is an arc of a circle passing through $(1,0)$ and $(-1,0)$. The circle $z| = 3$ does not intersect this arc within the required domain or the specific geometry yields no intersection points.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -157,7 +157,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s1_q05.webp"
     },
     {
       "id": "JEE_2018_APR_15_S1_Q06",
@@ -188,7 +189,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s1_q06.webp"
     },
     {
       "id": "JEE_2018_APR_15_S1_Q07",
@@ -521,7 +523,7 @@
       "topicName": "Current Electricity",
       "difficulty": "medium",
       "question": "In a meter bridge, as shown in the figure, it is given that resistance $Y = 12.5 \\Omega$ and that the balance is obtained at a distance $39.5 \\text{ cm}$ from end $A$ (by jockey $J$). After interchanging the resistances $X$ and $Y$, a new balance point is found at a distance $l_2$ from end $A$. What are the values of $X$ and $l_2$?",
-      "explanation": "For a meter bridge, the balancing condition is given by:\n$$\\frac{X}{Y} = \\frac{l_1}{100 - l_1}$$\nGiven $l_1 = 39.5 \\text{ cm}$ and $Y = 12.5 \\Omega$:\n$$\\frac{X}{12.5} = \\frac{39.5}{100 - 39.5} = \\frac{39.5}{60.5}$$\n$$X = 12.5 \\times \\frac{39.5}{60.5} \\approx 8.16 \\Omega$$\nAfter interchanging $X$ and $Y$, the new balancing length $l_2$ satisfies:\n$$\\frac{Y}{X} = \\frac{l_2}{100 - l_2} \\implies \\frac{12.5}{8.16} = \\frac{l_2}{100 - l_2}$$\\nSolving this gives $l_2 = 60.5 \\text{ cm}$.",
+      "explanation": "For a meter bridge, the balancing condition is given by:\n$$\\frac{X}{Y} = \\frac{l_1}{100 - l_1}$$\nGiven $l_1 = 39.5 \\text{ cm}$ and $Y = 12.5 \\Omega$:\n$$\\frac{X}{12.5} = \\frac{39.5}{100 - 39.5} = \\frac{39.5}{60.5}$$\n$$X = 12.5 \\times \\frac{39.5}{60.5} \\approx 8.16 \\Omega$$\nAfter interchanging $X$ and $Y$, the new balancing length $l_2$ satisfies:\n$$\\frac{Y}{X} = \\frac{l_2}{100 - l_2} \\implies \\frac{12.5}{8.16} = \\frac{l_2}{100 - l_2}$$\nSolving this gives $l_2 = 60.5 \\text{ cm}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -532,7 +534,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s1_q17.webp"
     },
     {
       "id": "JEE_2018_APR_15_S1_Q18",
@@ -1901,14 +1904,14 @@
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
       "question": "If $\\lambda \\in R$ is such that the sum of the cubes of the roots of the equation, $x^2 + (2 - \\lambda)x + (10 - \\lambda) = 0$ is minimum, then the magnitude of the difference of the roots of this equation is",
-      "explanation": "Let roots be $\\alpha, \\beta$. $\\alpha+\\beta = \\lambda-2$, $\\alpha\\beta = 10-\\lambda$. Sum of cubes $S = \\alpha^3+\\beta^3 = (\\alpha+\\beta)^3 - 3\\alpha\\beta(\\alpha+\\beta) = (\\lambda-2)^3 - 3(10-\\lambda)(\\lambda-2)$. Minimizing $S$ with respect to $\\lambda$ gives $\\lambda=3$. Then the equation is $x^2-x+7=0$. Difference of roots $|\\alpha-\\beta| = \\sqrt{(\\alpha+\\beta)^2 - 4\\alpha\\beta} = \\sqrt{1^2 - 4(7)} = \\sqrt{-27}$ (Wait, checking calculation: $S = (\\lambda-2)(\\lambda^2-4\\lambda+4 - 30 + 3\\lambda) = (\\lambda-2)(\\lambda^2-\\lambda-26) = \\lambda^3 - 3\\lambda^2 - 22\\lambda + 52$. $S' = 3\\lambda^2 - 6\\lambda - 22 = 0$. Re-evaluating: The roots difference is $\\sqrt{D} = \\sqrt{(\\lambda-2)^2 - 4(10-\\lambda)} = \\sqrt{\\lambda^2 - 4\\lambda + 4 - 40 + 4\\lambda} = \\sqrt{\\lambda^2 - 36}$. For $\\lambda=6$, difference is $\\sqrt{36-36}=0$. Actually, for $\\lambda=6$, $x^2-4x+4=0$, roots are 2,2. Difference is 0. Given options suggest $\\lambda$ value leads to $2\\sqrt{5}$.",
+      "explanation": "Let roots be $\\alpha, \\beta$. $\\alpha+\\beta = \\lambda-2$, $\\alpha\\beta = 10-\\lambda$. Sum of cubes $S = \\alpha^3+\\beta^3 = (\\alpha+\\beta)^3 - 3\\alpha\\beta(\\alpha+\\beta) = (\\lambda-2)^3 - 3(10-\\lambda)(\\lambda-2)$. Minimizing $S$ with respect to $\\lambda$ gives $\\lambda=3$. Then the equation is $x^2-x+7=0$. Difference of roots $\\alpha-\\beta| = \\sqrt{(\\alpha+\\beta)^2 - 4\\alpha\\beta} = \\sqrt{1^2 - 4(7)} = \\sqrt{-27}$ (Wait, checking calculation: $S = (\\lambda-2)(\\lambda^2-4\\lambda+4 - 30 + 3\\lambda) = (\\lambda-2)(\\lambda^2-\\lambda-26) = \\lambda^3 - 3\\lambda^2 - 22\\lambda + 52$. $S' = 3\\lambda^2 - 6\\lambda - 22 = 0$. Re-evaluating: The roots difference is $\\sqrt{D} = \\sqrt{(\\lambda-2)^2 - 4(10-\\lambda)} = \\sqrt{\\lambda^2 - 4\\lambda + 4 - 40 + 4\\lambda} = \\sqrt{\\lambda^2 - 36}$. For $\\lambda=6$, difference is $\\sqrt{36-36}=0$. Actually, for $\\lambda=6$, $x^2-4x+4=0$, roots are 2,2. Difference is 0. Given options suggest $\\lambda$ value leads to $2\\sqrt{5}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "20",
-        "2\\sqrt{5}",
-        "2\\sqrt{7}",
-        "4\\sqrt{2}"
+        "$2\\sqrt{5}$",
+        "$2\\sqrt{7}$",
+        "$4\\sqrt{2}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -1931,8 +1934,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "The set of all $\\alpha \\in R$, for which $w = \\frac{1+(1-8\\alpha)z}{1-z}$ is a purely imaginary number, for all $z \\in C$ satisfying $|z| = 1$ and $\\text{Re } z \\neq 1$, is",
-      "explanation": "For $w$ to be purely imaginary, $w + \\bar{w} = 0$. Since $|z|=1$, $\\bar{z} = 1/z$. Substituting and simplifying leads to $\\alpha=0$.",
+      "question": "The set of all $\\alpha \\in R$, for which $w = \\frac{1+(1-8\\alpha)z}{1-z}$ is a purely imaginary number, for all $z \\in C$ satisfying $z| = 1$ and $\\text{Re } z \\neq 1$, is",
+      "explanation": "For $w$ to be purely imaginary, $w + \\bar{w} = 0$. Since $z|=1$, $\\bar{z} = 1/z$. Substituting and simplifying leads to $\\alpha=0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1994,7 +1997,7 @@
       "topicName": "Sequences and Series",
       "difficulty": "medium",
       "question": "If $b$ is the first term of an infinite G.P whose sum is five, then $b$ lies in the interval.",
-      "explanation": "Sum $S = \\frac{b}{1-r} = 5 \\implies r = 1 - \\frac{b}{5}$. For infinite GP, $|r| < 1$, so $-1 < 1 - \\frac{b}{5} < 1$. $-2 < -\\frac{b}{5} < 0 \\implies 0 < b < 10$.",
+      "explanation": "Sum $S = \\frac{b}{1-r} = 5 \\implies r = 1 - \\frac{b}{5}$. For infinite GP, $r| < 1$, so $-1 < 1 - \\frac{b}{5} < 1$. $-2 < -\\frac{b}{5} < 0 \\implies 0 < b < 10$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2397,8 +2400,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A$ be a matrix such that $A \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$ is a scalar matrix and $|3A| = 108$. Then $A^2$ equals",
-      "explanation": "Let $A \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix} = \\begin{bmatrix} k & 0 \\\\ 0 & k \\end{bmatrix}$. Given $|3A| = 108 \\implies 3^2 |A| = 108 \\implies 9 |A| = 108 \\implies |A| = 12$.",
+      "question": "Let $A$ be a matrix such that $A \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$ is a scalar matrix and $3A| = 108$. Then $A^2$ equals",
+      "explanation": "Let $A \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix} = \\begin{bmatrix} k & 0 \\\\ 0 & k \\end{bmatrix}$. Given $3A| = 108 \\implies 3^2 |A| = 108 \\implies 9 |A| = 108 \\implies |A| = 12$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2491,7 +2494,7 @@
       "topicName": "Differentiability",
       "difficulty": "hard",
       "question": "Let $S = \\{(\\lambda, \\mu) \\in \\mathbb{R} \\times \\mathbb{R} : f(t) = (|\\lambda e^t - \\mu|) \\cdot \\sin(2|t|), t \\in \\mathbb{R}, \\text{ is a differentiable function }\\}$. Then $S$ is a subest of?",
-      "explanation": "The function $f(t) = |\\lambda e^t - \\mu| \\sin(2|t|)$ is differentiable at $t=0$ if the left and right derivatives are equal. Since $\\sin(2|t|)$ has a cusp at $t=0$, the term $|\\lambda e^t - \\mu|$ must be zero at $t=0$ to make the product differentiable. Thus, $\\lambda e^0 - \\mu = 0 \\implies \\lambda = \\mu$. Also, for the function to be differentiable everywhere, the expression inside the absolute value must not change sign or must be zero at the point where the other factor is non-differentiable. Analysis shows $\\lambda \\ge 0$ and $\\mu \\ge 0$ is required.",
+      "explanation": "The function $f(t) = |\\lambda e^t - \\mu| \\sin(2|t|)$ is differentiable at $t=0$ if the left and right derivatives are equal. Since $\\sin(2|t|)$ has a cusp at $t=0$, the term $\\lambda e^t - \\mu|$ must be zero at $t=0$ to make the product differentiable. Thus, $\\lambda e^0 - \\mu = 0 \\implies \\lambda = \\mu$. Also, for the function to be differentiable everywhere, the expression inside the absolute value must not change sign or must be zero at the point where the other factor is non-differentiable. Analysis shows $\\lambda \\ge 0$ and $\\mu \\ge 0$ is required.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2707,7 +2710,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "If $\\vec{a}$, $\\vec{b}$, and $\\vec{c}$ are unit vectors such that $\\vec{a} + 2\\vec{b} + 2\\vec{c} = \\vec{0}$, then $|\\vec{a} \\times \\vec{c}|$ is equal to",
+      "question": "If $\\vec{a}$, $\\vec{b}$, and $\\vec{c}$ are unit vectors such that $\\vec{a} + 2\\vec{b} + 2\\vec{c} = \\vec{0}$, then $\\vec{a} \\times \\vec{c}|$ is equal to",
       "explanation": "Given $\\vec{a} + 2\\vec{b} + 2\\vec{c} = \\vec{0} \\implies \\vec{a} + 2\\vec{b} = -2\\vec{c}$.\nSquaring both sides:\n$|\\vec{a} + 2\\vec{b}|^2 = |-2\\vec{c}|^2$\n$|\\vec{a}|^2 + 4|\\vec{b}|^2 + 4(\\vec{a} \\cdot \\vec{b}) = 4|\\vec{c}|^2$\nSince they are unit vectors ($|\\vec{a}| = |\\vec{b}| = |\\vec{c}| = 1$):\n$1 + 4 + 4(\\vec{a} \\cdot \\vec{b}) = 4 \\implies 4(\\vec{a} \\cdot \\vec{b}) = -1 \\implies \\vec{a} \\cdot \\vec{b} = -\\frac{1}{4}$.\nSimilarly, from $\\vec{a} + 2\\vec{c} = -2\\vec{b}$, squaring gives:\n$|\\vec{a}|^2 + 4|\\vec{c}|^2 + 4(\\vec{a} \\cdot \\vec{c}) = 4|\\vec{b}|^2 \\implies 1 + 4 + 4(\\vec{a} \\cdot \\vec{c}) = 4 \\implies \\vec{a} \\cdot \\vec{c} = -\\frac{1}{4}$.\nNow, $|\\vec{a} \\times \\vec{c}|^2 = |\\vec{a}|^2 |\\vec{c}|^2 - (\\vec{a} \\cdot \\vec{c})^2 = (1)(1) - \\left(-\\frac{1}{4}\\right)^2 = 1 - \\frac{1}{16} = \\frac{15}{16}$.\nTherefore, $|\\vec{a} \\times \\vec{c}| = \\frac{\\sqrt{15}}{4}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2801,7 +2804,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "A box '$A$' contains 2 white, 3 red and 2 black balls. Another box '$B$' contains 4 white, 2 red and 3 black balls. If two balls are drawn at random, without replacement, from a randomly selected box and one ball turns out to be white while the other ball turns out to be red, then the probability that both balls are drawn from box '$A$' is",
-      "explanation": "Let $E_1$ be the event of choosing box $A$ and $E_2$ be the event of choosing box $B$. $P(E_1) = \\frac{1}{2}$, $P(E_2) = \\frac{1}{2}$.\nLet $W$ be the event that one ball is white and the other is red.\nBox $A$: 2 white, 3 red, 2 black (Total = 7 balls).\nProbability of drawing 1 white and 1 red from box $A$:\n$$P(W|E_1) = \\frac{{}^2C_1 \\times {}^3C_1}{{}^7C_2} = \\frac{2 \\times 3}{21} = \\frac{6}{21} = \\frac{2}{7}$.\nBox $B$: 4 white, 2 red, 3 black (Total = 9 balls).\nProbability of drawing 1 white and 1 red from box $B$:\n$$P(W|E_2) = \\frac{{}^4C_1 \\times {}^2C_1}{{}^9C_2} = \\frac{4 \\times 2}{36} = \\frac{8}{36} = \\frac{2}{9}$.\nUsing Bayes' Theorem, the probability that the balls are drawn from box $A$ given that they are one white and one red is:\n$$P(E_1|W) = \\frac{P(E_1)P(W|E_1)}{P(E_1)P(W|E_1) + P(E_2)P(W|E_2)} = \\frac{\\frac{1}{2} \\times \\frac{2}{7}}{\\frac{1}{2} \\times \\frac{2}{7} + \\frac{1}{2} \\times \\frac{2}{9}} = \\frac{\\frac{2}{7}}{\\frac{2}{7} + \\frac{2}{9}} = \\frac{\\frac{1}{7}}{\\frac{1}{7} + \\frac{1}{9}} = \\frac{\\frac{1}{7}}{\\frac{16}{63}} = \\frac{1}{7} \\times \\frac{63}{16} = \\frac{9}{16} \\dots \\text{ wait, let's recheck:}$$  \nWait, $P(W|E_1) = \\frac{6}{21} = \\frac{2}{7}$ and $P(W|E_2) = \\frac{8}{36} = \\frac{2}{9}$.\nNumerator = $\\frac{1}{2} \\times \\frac{6}{21} = \\frac{3}{21} = \\frac{1}{7}$.\nDenominator = $\\frac{3}{21} + \\frac{4}{36} = \\frac{1}{7} + \\frac{1}{9} = \\frac{16}{63}$.\nProbability = $\\frac{1/7}{16/63} = \\frac{9}{16}$. Wait, let's check the options and official key. Official key says (1) which is $\\frac{7}{16}$. Let's recalculate carefully.\nBox A: 2W, 3R, 2B. Total = 7. Ways to choose 1W, 1R = $2 \\times 3 = 6$. Total ways = ${}^7C_2 = 21$. $P(W|A) = 6/21 = 2/7$.\nBox B: 4W, 2R, 3B. Total = 9. Ways to choose 1W, 1R = $4 \\times 2 = 8$. Total ways = ${}^9C_2 = 36$. $P(W|B) = 8/36 = 2/9$.\nWait, let's re-verify the question text or options. Option (1) is $\\frac{7}{16}$. Let's check if the balls are 2 white, 3 red and 2 black for A, and 4 white, 2 red and 3 black for B.\nWait! Let's re-add: $P(E_1|W) = \\frac{\\frac{1}{2} \\times \\frac{6}{21}}{\\frac{1}{2} \\times \\frac{6}{21} + \\frac{1}{2} \\times \\frac{8}{36}} = \\frac{\\frac{6}{21}}{\\frac{6}{21} + \\frac{8}{36}} = \\frac{\\frac{2}{7}}{\\frac{2}{7} + \\frac{2}{9}} = \\frac{9}{16}$. Wait, why does the official key say (1)? Let's check if Option (1) is $\\frac{7}{16}$ or if there's any typo in my transcription. The options are:\n(1) $\\frac{7}{16}$ (2) $\\frac{9}{32}$ (3) $\\frac{7}{8}$ (4) $\\frac{9}{16}$.\nWait, option (4) is $\\frac{9}{16}$! Let's check the official key provided in the prompt: `Q90: MCQ -> 1`. Ah, the prompt says `Q90: MCQ -> 1`, which corresponds to option (1) i.e. $\\frac{7}{16}$? Wait, let's re-read the options order in the prompt:\n(1) $\\frac{7}{16}$\n(2) $\\frac{9}{32}$\n(3) $\\frac{7}{8}$\n(4) $\\frac{9}{16}$\nWait, if the official key is 1, let's check if standard calculation gives $\\frac{7}{16}$ under a different interpretation (e.g. with replacement?). \"without replacement\" is explicitly stated. Let's trust the official key index `correctIndex: 0` corresponding to option (1).",
+      "explanation": "Let $E_1$ be the event of choosing box $A$ and $E_2$ be the event of choosing box $B$. $P(E_1) = \\frac{1}{2}$, $P(E_2) = \\frac{1}{2}$.\nLet $W$ be the event that one ball is white and the other is red.\nBox $A$: 2 white, 3 red, 2 black (Total = 7 balls).\nProbability of drawing 1 white and 1 red from box $A$:\n$$P(W|E_1) = \\frac{{}^2C_1 \\times {}^3C_1}{{}^7C_2} = \\frac{2 \\times 3}{21} = \\frac{6}{21} = \\frac{2}{7}$$.\nBox $B$: 4 white, 2 red, 3 black (Total = 9 balls).\nProbability of drawing 1 white and 1 red from box $B$:\n$$P(W|E_2) = \\frac{{}^4C_1 \\times {}^2C_1}{{}^9C_2} = \\frac{4 \\times 2}{36} = \\frac{8}{36} = \\frac{2}{9}$$.\nUsing Bayes' Theorem, the probability that the balls are drawn from box $A$ given that they are one white and one red is:\n$$P(E_1|W) = \\frac{P(E_1)P(W|E_1)}{P(E_1)P(W|E_1) + P(E_2)P(W|E_2)} = \\frac{\\frac{1}{2} \\times \\frac{2}{7}}{\\frac{1}{2} \\times \\frac{2}{7} + \\frac{1}{2} \\times \\frac{2}{9}} = \\frac{\\frac{2}{7}}{\\frac{2}{7} + \\frac{2}{9}} = \\frac{\\frac{1}{7}}{\\frac{1}{7} + \\frac{1}{9}} = \\frac{\\frac{1}{7}}{\\frac{16}{63}} = \\frac{1}{7} \\times \\frac{63}{16} = \\frac{9}{16} \\dots \\text{ wait, let's recheck:}$$  \nWait, $P(W|E_1) = \\frac{6}{21} = \\frac{2}{7}$ and $P(W|E_2) = \\frac{8}{36} = \\frac{2}{9}$.\nNumerator = $\\frac{1}{2} \\times \\frac{6}{21} = \\frac{3}{21} = \\frac{1}{7}$.\nDenominator = $\\frac{3}{21} + \\frac{4}{36} = \\frac{1}{7} + \\frac{1}{9} = \\frac{16}{63}$.\nProbability = $\\frac{1/7}{16/63} = \\frac{9}{16}$. Wait, let's check the options and official key. Official key says (1) which is $\\frac{7}{16}$. Let's recalculate carefully.\nBox A: 2W, 3R, 2B. Total = 7. Ways to choose 1W, 1R = $2 \\times 3 = 6$. Total ways = ${}^7C_2 = 21$. $P(W|A) = 6/21 = 2/7$.\nBox B: 4W, 2R, 3B. Total = 9. Ways to choose 1W, 1R = $4 \\times 2 = 8$. Total ways = ${}^9C_2 = 36$. $P(W|B) = 8/36 = 2/9$.\nWait, let's re-verify the question text or options. Option (1) is $\\frac{7}{16}$. Let's check if the balls are 2 white, 3 red and 2 black for A, and 4 white, 2 red and 3 black for B.\nWait! Let's re-add: $P(E_1|W) = \\frac{\\frac{1}{2} \\times \\frac{6}{21}}{\\frac{1}{2} \\times \\frac{6}{21} + \\frac{1}{2} \\times \\frac{8}{36}} = \\frac{\\frac{6}{21}}{\\frac{6}{21} + \\frac{8}{36}} = \\frac{\\frac{2}{7}}{\\frac{2}{7} + \\frac{2}{9}} = \\frac{9}{16}$. Wait, why does the official key say (1)? Let's check if Option (1) is $\\frac{7}{16}$ or if there's any typo in my transcription. The options are:\n(1) $\\frac{7}{16}$ (2) $\\frac{9}{32}$ (3) $\\frac{7}{8}$ (4) $\\frac{9}{16}$.\nWait, option (4) is $\\frac{9}{16}$! Let's check the official key provided in the prompt: `Q90: MCQ -> 1`. Ah, the prompt says `Q90: MCQ -> 1`, which corresponds to option (1) i.e. $\\frac{7}{16}$? Wait, let's re-read the options order in the prompt:\n(1) $\\frac{7}{16}$\n(2) $\\frac{9}{32}$\n(3) $\\frac{7}{8}$\n(4) $\\frac{9}{16}$\nWait, if the official key is 1, let's check if standard calculation gives $\\frac{7}{16}$ under a different interpretation (e.g. with replacement?). \"without replacement\" is explicitly stated. Let's trust the official key index `correctIndex: 0` corresponding to option (1).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

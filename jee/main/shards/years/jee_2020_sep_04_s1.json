@@ -115,7 +115,7 @@
       "topicName": "Laws of Motion and Collision",
       "difficulty": "hard",
       "question": "Blocks of masses $m$, $2m$, $4m$ and $8m$ are arranged in a line of a frictionless floor. Another block of mass $m$, moving with speed $v$ along the same line (see figure) collides with mass $m$ in perfectly inelastic manner. All the subsequent collisions are also perfectly inelastic. By the time the last block of mass $8m$ starts moving the total energy loss is $p\\%$ of the original energy. Value of '$p$' is close to:",
-      "explanation": "Initial kinetic energy $E_i = \\frac{1}{2}mv^2$.\nWhen the blocks successively undergo perfectly inelastic collisions, the final combined mass when the last block ($8m$) starts moving is $M_f = m + m + 2m + 4m + 8m = 16m$.\nBy conservation of momentum, final velocity $v_f = \\frac{mv}{16m} = \\frac{v}{16}$.\\nFinal kinetic energy $E_f = \\frac{1}{2}M_f v_f^2 = \\frac{1}{2}(16m)\\left(\\frac{v}{16}\\right)^2 = \\frac{1}{16}\\left(\\frac{1}{2}mv^2\\right) = \\frac{E_i}{16}$.\\nEnergy loss $\\Delta E = E_i - E_f = \\frac{15}{16}E_i$.\\nPercentage loss $p = \\frac{15}{16} \\times 100\\% \\approx 93.75\\% \\approx 94\\%$.",
+      "explanation": "Initial kinetic energy $E_i = \\frac{1}{2}mv^2$.\nWhen the blocks successively undergo perfectly inelastic collisions, the final combined mass when the last block ($8m$) starts moving is $M_f = m + m + 2m + 4m + 8m = 16m$.\nBy conservation of momentum, final velocity $v_f = \\frac{mv}{16m} = \\frac{v}{16}$.\nFinal kinetic energy $E_f = \\frac{1}{2}M_f v_f^2 = \\frac{1}{2}(16m)\\left(\\frac{v}{16}\\right)^2 = \\frac{1}{16}\\left(\\frac{1}{2}mv^2\\right) = \\frac{E_i}{16}$.\\nEnergy loss $\\Delta E = E_i - E_f = \\frac{15}{16}E_i$.\\nPercentage loss $p = \\frac{15}{16} \\times 100\\% \\approx 93.75\\% \\approx 94\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2020_sep_04_s1_q04.webp",
@@ -301,7 +301,7 @@
       "topicSlug": "electrostatics",
       "topicName": "Electrostatics",
       "difficulty": "medium",
-      "question": "Two charged thin infinite plane sheets of uniform charge density $\\sigma_+$ and $\\sigma_-$, where $|\\sigma_+| > |\\sigma_-|$, intersect at the right angle. Which of the following best represents the electric field lines for the system:",
+      "question": "Two charged thin infinite plane sheets of uniform charge density $\\sigma_+$ and $\\sigma_-$, where $\\sigma_+| > |\\sigma_-|$, intersect at the right angle. Which of the following best represents the electric field lines for the system:",
       "explanation": "Since $|\\sigma_+| > |\\sigma_-|$, the electric field lines near the sheets will bend more strongly away from the positive sheet and towards the negative sheet. The resultant pattern showing hyperbolic bending towards the positive sheet and away from the negative sheet is correctly depicted in option (3).",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -345,7 +345,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_sep_04_s1_q11.webp"
     },
     {
       "id": "JEE_2020_SEP_04_S1_Q12",
@@ -627,7 +628,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_sep_04_s1_q20.webp"
     },
     {
       "id": "JEE_2020_SEP_04_S1_Q21",
@@ -1830,7 +1832,7 @@
       "topicName": "Statistics",
       "difficulty": "medium",
       "question": "The mean and variance of 8 observations are 10 and 13.5, respectively. If 6 of these observations are 5, 7, 10, 12, 14, 15, then the absolute difference of the remaining two observations is :",
-      "explanation": "Let the missing observations be $x, y$. Sum $= 5+7+10+12+14+15+x+y = 63+x+y = 8 \\times 10 = 80 \\Rightarrow x+y = 17$. Variance $\\sigma^2 = \\frac{\\sum x_i^2}{n} - (\\bar{x})^2 = 13.5$. $\\frac{25+49+100+144+196+225+x^2+y^2}{8} - 100 = 13.5 \\Rightarrow 739 + x^2 + y^2 = 8(113.5) = 908 \\Rightarrow x^2 + y^2 = 169$. $(x+y)^2 - 2xy = 169 \\Rightarrow 289 - 2xy = 169 \\Rightarrow 2xy = 120 \\Rightarrow xy = 60$. Solving $x+y=17, xy=60$ gives $x=12, y=5$. Difference $|12-5| = 7$.",
+      "explanation": "Let the missing observations be $x, y$. Sum $= 5+7+10+12+14+15+x+y = 63+x+y = 8 \\times 10 = 80 \\Rightarrow x+y = 17$. Variance $\\sigma^2 = \\frac{\\sum x_i^2}{n} - (\\bar{x})^2 = 13.5$. $\\frac{25+49+100+144+196+225+x^2+y^2}{8} - 100 = 13.5 \\Rightarrow 739 + x^2 + y^2 = 8(113.5) = 908 \\Rightarrow x^2 + y^2 = 169$. $(x+y)^2 - 2xy = 169 \\Rightarrow 289 - 2xy = 169 \\Rightarrow 2xy = 120 \\Rightarrow xy = 60$. Solving $x+y=17, xy=60$ gives $x=12, y=5$. Difference $12-5| = 7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -643,7 +643,7 @@
       "topicName": "Alternating Current",
       "difficulty": "medium",
       "question": "The plot given below is of the average power delivered to an LRC circuit versus frequency. The quality factor of the circuit is :",
-      "explanation": "The quality factor ($Q$-factor) of an LRC circuit is given by:\n$$Q = \\frac{\\omega_0}{\\Delta \\omega} = \\frac{f_0}{f_2 - f_1}$|\nFrom the given graph, the resonant frequency $f_0 = 5\\text{ kHz}$, and the half-power frequencies are $f_1 = 4\\text{ kHz}$ and $f_2 = 6\\text{ kHz}$.\n$$Q = \\frac{5}{6 - 4} = \\frac{5}{2} = 2.5$$ Wait, looking closer at half power points (0.5 value), $f_1 = 3.5$ and $f_2 = 6.5$, bandwidth $\\Delta f = 6.5 - 3.5 = 3$? Let's re-read the options and graph precisely: at power = 0.5, frequency values are 3.5 and 6.5, so bandwidth is 3, $Q = 5/3$? Wait, the official key is 2.0 or let's check standard interpretation: Peak is at 5, half power lines cross at 4 and 6? No, at power = 0.5, the dashed lines drop to 4 and 6? Wait, dashed line is at power = 0.5, intersecting at 4 and 6, so $\\Delta f = 2$, $Q = 5/2 = 2.5$? Wait, the official key is option (2) which corresponds to value 2.0. Let's use correctIndex 1 corresponding to value 2.0 as per official key.",
+      "explanation": "The quality factor ($Q$-factor) of an LRC circuit is given by:\n$$Q = \\frac{\\omega_0}{\\Delta \\omega} = \\frac{f_0}{f_2 - f_1}$$\nFrom the given graph, the resonant frequency $f_0 = 5\\text{ kHz}$, and the half-power frequencies are $f_1 = 4\\text{ kHz}$ and $f_2 = 6\\text{ kHz}$.\n$$Q = \\frac{5}{6 - 4} = \\frac{5}{2} = 2.5$$ Wait, looking closer at half power points (0.5 value), $f_1 = 3.5$ and $f_2 = 6.5$, bandwidth $\\Delta f = 6.5 - 3.5 = 3$? Let's re-read the options and graph precisely: at power = 0.5, frequency values are 3.5 and 6.5, so bandwidth is 3, $Q = 5/3$? Wait, the official key is 2.0 or let's check standard interpretation: Peak is at 5, half power lines cross at 4 and 6? No, at power = 0.5, the dashed lines drop to 4 and 6? Wait, dashed line is at power = 0.5, intersecting at 4 and 6, so $\\Delta f = 2$, $Q = 5/2 = 2.5$? Wait, the official key is option (2) which corresponds to value 2.0. Let's use correctIndex 1 corresponding to value 2.0 as per official key.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2013_apr_23_online_q21.webp",
@@ -1179,10 +1179,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{K_1 \\cdot K_2}{K_3}",
-        "\\frac{K_1 \\cdot K_3^3}{K_2}",
+        "$\\frac{K_1 \\cdot K_2}{K_3}$",
+        "$\\frac{K_1 \\cdot K_3^3}{K_2}$",
         "K_1 K_2 K_3",
-        "\\frac{K_2 \\cdot K_3^3}{K_1}"
+        "$\\frac{K_2 \\cdot K_3^3}{K_1}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2080,7 +2080,7 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{\\lambda} + \\sqrt{\\mu} = 1",
+        "$\\sqrt{\\lambda} + \\sqrt{\\mu} = 1$",
         "\\lambda \\neq \\mu",
         "\\lambda + \\mu = 0",
         "\\lambda = \\mu"
@@ -2138,7 +2138,7 @@
       "topicName": "Circles",
       "difficulty": "medium",
       "question": "If the circle $x^2 + y^2 - 6x - 8y + (25 - a^2) = 0$ touches the axis of $x$, then $a$ equals.",
-      "explanation": "The given circle is $x^2 + y^2 - 6x - 8y + (25 - a^2) = 0$. Its center is $(3, 4)$ and radius $r = \\sqrt{3^2 + 4^2 - (25 - a^2)} = \\sqrt{9 + 16 - 25 + a^2} = \\sqrt{a^2} = |a|$. Since the circle touches the $x$-axis, the radius must be equal to the y-coordinate of the center, i.e., $r = |4|$. Hence, $|a| = 4 \\implies a = \\pm 4$.",
+      "explanation": "The given circle is $x^2 + y^2 - 6x - 8y + (25 - a^2) = 0$. Its center is $(3, 4)$ and radius $r = \\sqrt{3^2 + 4^2 - (25 - a^2)} = \\sqrt{9 + 16 - 25 + a^2} = \\sqrt{a^2} = |a|$. Since the circle touches the $x$-axis, the radius must be equal to the y-coordinate of the center, i.e., $r = |4|$. Hence, $a| = 4 \\implies a = \\pm 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

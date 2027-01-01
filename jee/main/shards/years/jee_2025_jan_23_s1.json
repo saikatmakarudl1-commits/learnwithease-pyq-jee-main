@@ -523,8 +523,8 @@
       "options": [
         "\\(50\\)",
         "\\(100\\)",
-        "\\(\\frac{81}{25}\\)",
-        "\\(\\frac{121}{25}\\)"
+        "$\\(\\frac{81}{25}\\)$",
+        "$\\(\\frac{121}{25}\\)$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -792,7 +792,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_23_s1_q26.webp"
     },
     {
       "id": "JEE_2025_JAN_23_S1_Q27",
@@ -873,7 +874,7 @@
       "topicSlug": "optics",
       "topicName": "Optics",
       "difficulty": "hard",
-      "question": "Given a thin convex lens (refractive index $\\mu_2$), kept in a liquid (refractive index $\\mu_1, \\mu_1 < \\mu_2$) having radii of curvatures $|R_1|$ and $|R_2|$. Its second surface is silver polished. Where should an object be placed on the optic axis so that a real and inverted image is formed at the same place?",
+      "question": "Given a thin convex lens (refractive index $\\mu_2$), kept in a liquid (refractive index $\\mu_1, \\mu_1 < \\mu_2$) having radii of curvatures $R_1|$ and $R_2|$. Its second surface is silver polished. Where should an object be placed on the optic axis so that a real and inverted image is formed at the same place?",
       "explanation": "For a silvered lens, the effective power is $P = 2P_L + P_M$, where $P_L$ is the power of the lens and $P_M$ is the power of the mirror. $P_L = (\\frac{\\mu_2}{\\mu_1} - 1)(\\frac{1}{R_1} - \\frac{1}{R_2})$ and $P_M = -\\frac{2}{R_2}$. The system acts as a mirror with focal length $f = -1/P$. For the image to form at the object position, the object must be at the center of curvature of the equivalent mirror, i.e., $u = 2f$. Solving the lens maker's formula and power combination leads to option 1.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2196,7 +2197,7 @@
       "topicName": "Chemical Kinetics",
       "difficulty": "hard",
       "question": "For the thermal decomposition of $\\text{N}_2\\text{O}_5(\\text{g})$ at constant volume, the following table can be formed, for the reaction mentioned below.\n$2\\text{N}_2\\text{O}_5(\\text{g}) \\rightarrow 2\\text{N}_2\\text{O}_4(\\text{g}) + \\text{O}_2(\\text{g})$\nGiven: Rate constant for the reaction is $k = 4.606 \\times 10^{-2} \\text{ s}^{-1}$.\\nTable:\\nSr. No. | Time / s | Total pressure / (atm)\n1 | 0 | $0.6$\n2 | 100 | '$x$'\\nFind $x = \\dots \\times 10^{-3} \\text{ atm}$ (nearest integer).",
-      "explanation": "For first order reaction $2\\text{N}_2\\text{O}_5(\\text{g}) \\rightarrow 2\\text{N}_2\\text{O}_4(\\text{g}) + \\text{O}_2(\\text{g})$:\nAt $t = 0$, $P_{\\text{N}_2\\text{O}_5} = 0.6$, others = $0$.\nAt $t = 100\\text{ s}$, $P_{\\text{N}_2\\text{O}_5} = 0.6 - 2x$, $P_{\\text{N}_2\\text{O}_4} = 2x$, $P_{\\text{O}_2} = x$.\\nTotal pressure $P_t = (0.6 - 2x) + 2x + x = 0.6 + x$.\\nAlso, using first-order integrated rate law:\n$P_{\\text{N}_2\\text{O}_5} = P_0 e^{-kt} \\Rightarrow P_0 - 2x = 0.6 e^{-kt}$\n$0.6 - 2x = 0.6 e^{-4.606 \\times 10^{-2} \\times 100} = 0.6 e^{-4.606} = 0.6 \\times 0.01 = 0.006$\n$2x = 0.6 - 0.006 = 0.594 \\Rightarrow x = 0.297 \\text{ atm}$.\\nTotal pressure at $t = 100$ is $P_t = 0.6 + 0.297 = 0.897 \\text{ atm} = 897 \\times 10^{-3} \\text{ atm}$.",
+      "explanation": "For first order reaction $2\\text{N}_2\\text{O}_5(\\text{g}) \\rightarrow 2\\text{N}_2\\text{O}_4(\\text{g}) + \\text{O}_2(\\text{g})$:\nAt $t = 0$, $P_{\\text{N}_2\\text{O}_5} = 0.6$, others = $0$.\nAt $t = 100\\text{ s}$, $P_{\\text{N}_2\\text{O}_5} = 0.6 - 2x$, $P_{\\text{N}_2\\text{O}_4} = 2x$, $P_{\\text{O}_2} = x$.\nTotal pressure $P_t = (0.6 - 2x) + 2x + x = 0.6 + x$.\\nAlso, using first-order integrated rate law:\n$P_{\\text{N}_2\\text{O}_5} = P_0 e^{-kt} \\Rightarrow P_0 - 2x = 0.6 e^{-kt}$\n$0.6 - 2x = 0.6 e^{-4.606 \\times 10^{-2} \\times 100} = 0.6 e^{-4.606} = 0.6 \\times 0.01 = 0.006$\n$2x = 0.6 - 0.006 = 0.594 \\Rightarrow x = 0.297 \\text{ atm}$.\nTotal pressure at $t = 100$ is $P_t = 0.6 + 0.297 = 0.897 \\text{ atm} = 897 \\times 10^{-3} \\text{ atm}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2224,7 +2225,7 @@
       "topicName": "Practical Chemistry",
       "difficulty": "medium",
       "question": "During \"S\" estimation, $160\\text{ mg}$ of an organic compound gives $466\\text{ mg}$ of barium sulphate. The percentage of Sulphur in the given compound is $\\underline{\\quad\\quad\\quad\\quad}$ %. (Given molar mass in $\\text{gmol}^{-1}$ of $\\text{Ba} : 137, \\text{S} : 32, \\text{O} : 16$)",
-      "explanation": "Mass of organic compound $= 160\\text{ mg} = 0.16\\text{ g}$.\\nMass of $\\text{BaSO}_4$ formed $= 466\\text{ mg} = 0.466\\text{ g}$.\\nMolar mass of $\\text{BaSO}_4 = 137 + 32 + 4 \\times 16 = 233\\text{ g mol}^{-1}$.\\nPercentage of Sulphur $(\\text{S}) = \\frac{32}{\\text{Molar mass of BaSO}_4} \\times \\frac{\\text{Mass of BaSO}_4}{\\text{Mass of organic compound}} \\times 100$\n$\\text{Percentage of S} = \\frac{32}{233} \\times \\frac{0.466}{0.16} \\times 100 = \\frac{32 \\times 2 \\times 100}{233} \\times \\dots \\approx 40\\%$.",
+      "explanation": "Mass of organic compound $= 160\\text{ mg} = 0.16\\text{ g}$.\nMass of $\\text{BaSO}_4$ formed $= 466\\text{ mg} = 0.466\\text{ g}$.\\nMolar mass of $\\text{BaSO}_4 = 137 + 32 + 4 \\times 16 = 233\\text{ g mol}^{-1}$.\\nPercentage of Sulphur $(\\text{S}) = \\frac{32}{\\text{Molar mass of BaSO}_4} \\times \\frac{\\text{Mass of BaSO}_4}{\\text{Mass of organic compound}} \\times 100$\n$\\text{Percentage of S} = \\frac{32}{233} \\times \\frac{0.466}{0.16} \\times 100 = \\frac{32 \\times 2 \\times 100}{233} \\times \\dots \\approx 40\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2252,7 +2253,7 @@
       "topicName": "Ionic Equilibrium",
       "difficulty": "medium",
       "question": "If $1\\text{ mM}$ solution of ethylamine produces $\\text{pH} = 9$, then the ionization constant $(K_b)$ of ethylamine is $10^{-x}$. The value of $x$ is \\underline{\\quad\\quad\\quad\\quad} (nearest integer). [The degree of ionization of ethylamine can be neglected with respect to unity.]",
-      "explanation": "Concentration of ethylamine $C = 1\\text{ mM} = 10^{-3}\\text{ M}$.\nGiven $\\text{pH} = 9 \\implies \\text{pOH} = 14 - 9 = 5$.\nTherefore, $[\\text{OH}^-] = 10^{-5}\\text{ M}$.\nFor a weak base, $[\\text{OH}^-] = \\sqrt{K_b \\times C}$\n$10^{-5} = \\sqrt{K_b \\times 10^{-3}}$\n$(10^{-5})^2 = K_b \\times 10^{-3}$\n$10^{-10} = K_b \\times 10^{-3} \\implies K_b = 10^{-7}$.\\nComparing with $10^{-x}$, we get $x = 7$.",
+      "explanation": "Concentration of ethylamine $C = 1\\text{ mM} = 10^{-3}\\text{ M}$.\nGiven $\\text{pH} = 9 \\implies \\text{pOH} = 14 - 9 = 5$.\nTherefore, $[\\text{OH}^-] = 10^{-5}\\text{ M}$.\nFor a weak base, $[\\text{OH}^-] = \\sqrt{K_b \\times C}$\n$10^{-5} = \\sqrt{K_b \\times 10^{-3}}$\n$(10^{-5})^2 = K_b \\times 10^{-3}$\n$10^{-10} = K_b \\times 10^{-3} \\implies K_b = 10^{-7}$.\nComparing with $10^{-x}$, we get $x = 7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

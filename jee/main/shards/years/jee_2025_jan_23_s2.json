@@ -52,7 +52,7 @@
       "topicName": "Sets and Relations",
       "difficulty": "medium",
       "question": "Let $A = \\{(x,y) \\in \\mathbb{R} \\times \\mathbb{R} : |x + y| \\ge 3\\}$ and $B = \\{(x,y) \\in \\mathbb{R} \\times \\mathbb{R} : |x| + |y| \\le 3\\}$. If $C = \\{(x,y) \\in A \\cap B : x = 0 \\text{ or } y = 0\\}$, then $\\sum_{(x,y)\\in C} |x + y|$ is :",
-      "explanation": "Analyze the intersection of the regions defined by $A$ and $B$. For $x=0$, $|y| \\ge 3$ and $|y| \\le 3 \\implies |y|=3$, so $(0, 3), (0, -3)$. For $y=0$, $|x| \\ge 3$ and $|x| \\le 3 \\implies |x|=3$, so $(3, 0), (-3, 0)$. Summing $|x+y|$ for these points gives $3+3+3+3 = 12$.",
+      "explanation": "Analyze the intersection of the regions defined by $A$ and $B$. For $x=0$, $y| \\ge 3$ and $y| \\le 3 \\implies |y|=3$, so $(0, 3), (0, -3)$. For $y=0$, $x| \\ge 3$ and $x| \\le 3 \\implies |x|=3$, so $(3, 0), (-3, 0)$. Summing $x+y|$ for these points gives $3+3+3+3 = 12$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -331,7 +331,7 @@
       "topicName": "Trigonometry",
       "difficulty": "hard",
       "question": "Let the range of the function $f(x) = 6 + 16 \\cos x \\cdot \\cos(\\frac{\\pi}{3} - x) \\cdot \\cos(\\frac{\\pi}{3} + x) \\cdot \\sin 3x \\cdot \\cos 6x, x \\in R$ be $[\\alpha, \\beta]$. Then the distance of the point $(\\alpha, \\beta)$ from the line $3x + 4y + 12 = 0$ is :",
-      "explanation": "Using $\\cos x \\cos(\\frac{\\pi}{3}-x) \\cos(\\frac{\\pi}{3}+x) = \\frac{1}{4} \\cos 3x$, the function simplifies to $f(x) = 6 + 4 \\cos 3x \\sin 3x \\cos 6x = 6 + 2 \\sin 6x \\cos 6x = 6 + \\sin 12x$. The range is $[5, 7]$, so $(\\alpha, \\beta) = (5, 7)$. Distance to $3x+4y+12=0$ is $|3(5)+4(7)+12|/5 = 55/5 = 11$.",
+      "explanation": "Using $\\cos x \\cos(\\frac{\\pi}{3}-x) \\cos(\\frac{\\pi}{3}+x) = \\frac{1}{4} \\cos 3x$, the function simplifies to $f(x) = 6 + 4 \\cos 3x \\sin 3x \\cos 6x = 6 + 2 \\sin 6x \\cos 6x = 6 + \\sin 12x$. The range is $[5, 7]$, so $(\\alpha, \\beta) = (5, 7)$. Distance to $3x+4y+12=0$ is $3(5)+4(7)+12|/5 = 55/5 = 11$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -423,8 +423,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "The number of complex numbers $z$, satisfying $|z| = 1$ and $|\\frac{z}{\\bar{z}} + \\frac{\\bar{z}}{z}| = 1$, is :",
-      "explanation": "Let $z = e^{i\\theta}$. Then $z/\\bar{z} = e^{i2\\theta}$ and $\\bar{z}/z = e^{-i2\\theta}$. The equation is $|e^{i2\\theta} + e^{-i2\\theta}| = 1 \\Rightarrow |2\\cos(2\\theta)| = 1 \\Rightarrow \\cos(2\\theta) = \\pm 1/2$. For $2\\theta \\in [0, 4\\pi)$, $2\\theta = \\pi/3, 2\\pi/3, 4\\pi/3, 5\\pi/3, 7\\pi/3, 8\\pi/3, 10\\pi/3, 11\\pi/3$. Total 8 solutions.",
+      "question": "The number of complex numbers $z$, satisfying $z| = 1$ and $\\frac{z}{\\bar{z}} + \\frac{\\bar{z}}{z}| = 1$, is :",
+      "explanation": "Let $z = e^{i\\theta}$. Then $z/\\bar{z} = e^{i2\\theta}$ and $\\bar{z}/z = e^{-i2\\theta}$. The equation is $e^{i2\\theta} + e^{-i2\\theta}| = 1 \\Rightarrow |2\\cos(2\\theta)| = 1 \\Rightarrow \\cos(2\\theta) = \\pm 1/2$. For $2\\theta \\in [0, 4\\pi)$, $2\\theta = \\pi/3, 2\\pi/3, 4\\pi/3, 5\\pi/3, 7\\pi/3, 8\\pi/3, 10\\pi/3, 11\\pi/3$. Total 8 solutions.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -528,7 +528,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_23_s2_q17.webp"
     },
     {
       "id": "JEE_2025_JAN_23_S2_Q18",
@@ -610,7 +611,7 @@
       "topicName": "Definite Integration",
       "difficulty": "medium",
       "question": "If the area of the region $\\{(x, y) : -1 \\le x \\le 1, 0 \\le y \\le a + e^{|x|} - e^{-x}, a > 0\\}$ is $\\frac{e^2 + 8e + 1}{e}$, then the value of $a$ is :",
-      "explanation": "The given region is bounded by $-1 \\le x \\le 1$ and $0 \\le y \\le a + e^{|x|} - e^{-x}$ for $a > 0$.\nSince the function involves $|x|$, we can split the integral into two parts: from $-1$ to $0$ and from $0$ to $1$.\nFor $-1 \\le x \\le 0$, $|x| = -x$, so $y = a + e^{-x} - e^{-x} = a$.\nFor $0 \\le x \\le 1$, $|x| = x$, so $y = a + e^x - e^{-x}$.\n\nThe total area is given by:\n$$\\text{Area} = \\int_{-1}^{0} a \\, dx + \\int_{0}^{1} (a + e^x - e^{-x}) \\, dx$$\n\nEvaluating the first integral:\n$$\\int_{-1}^{0} a \\, dx = a(0 - (-1)) = a$$ \n\nEvaluating the second integral:\n$$\\int_{0}^{1} (a + e^x - e^{-x}) \\, dx = \\left[ ax + e^x + e^{-x} \\right]_{0}^{1} = (a + e + e^{-1}) - (0 + 1 + 1) = a + e + \\frac{1}{e} - 2$$\n\nAdding both parts:\n$$\\text{Total Area} = a + \\left( a + e + \\frac{1}{e} - 2 \\right) = 2a + e + \\frac{1}{e} - 2$$\n\nWe are given that the area is $\\frac{e^2 + 8e + 1}{e} = e + 8 + \\frac{1}{e}$.\nSetting our expression equal to the given area:\n$$2a + e + \\frac{1}{e} - 2 = e + 8 + \\frac{1}{e}$$\n$$2a - 2 = 8 \\implies 2a = 10 \\implies a = 5$$",
+      "explanation": "The given region is bounded by $-1 \\le x \\le 1$ and $0 \\le y \\le a + e^{|x|} - e^{-x}$ for $a > 0$.\nSince the function involves $|x|$, we can split the integral into two parts: from $-1$ to $0$ and from $0$ to $1$.\nFor $-1 \\le x \\le 0$, $x| = -x$, so $y = a + e^{-x} - e^{-x} = a$.\nFor $0 \\le x \\le 1$, $x| = x$, so $y = a + e^x - e^{-x}$.\n\nThe total area is given by:\n$$\\text{Area} = \\int_{-1}^{0} a \\, dx + \\int_{0}^{1} (a + e^x - e^{-x}) \\, dx$$\n\nEvaluating the first integral:\n$$\\int_{-1}^{0} a \\, dx = a(0 - (-1)) = a$$ \n\nEvaluating the second integral:\n$$\\int_{0}^{1} (a + e^x - e^{-x}) \\, dx = \\left[ ax + e^x + e^{-x} \\right]_{0}^{1} = (a + e + e^{-1}) - (0 + 1 + 1) = a + e + \\frac{1}{e} - 2$$\n\nAdding both parts:\n$$\\text{Total Area} = a + \\left( a + e + \\frac{1}{e} - 2 \\right) = 2a + e + \\frac{1}{e} - 2$$\n\nWe are given that the area is $\\frac{e^2 + 8e + 1}{e} = e + 8 + \\frac{1}{e}$.\nSetting our expression equal to the given area:\n$$2a + e + \\frac{1}{e} - 2 = e + 8 + \\frac{1}{e}$$\n$$2a - 2 = 8 \\implies 2a = 10 \\implies a = 5$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -752,8 +753,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $\\alpha, \\beta$ be the roots of the equation $x^2 - ax - b = 0$ with $\\text{Im}(\\alpha) < \\text{Im}(\\beta)$. Let $P_n = \\alpha^n - \\beta^n$. If $P_3 = -5\\sqrt{7}i, P_4 = -3\\sqrt{7}i, P_5 = 11\\sqrt{7}i$ and $P_6 = 45\\sqrt{7}i$, then $|\\alpha^4 + \\beta^4|$ is equal to .",
-      "explanation": "Using standard recurrence relations for roots of quadratic equations and given values of $P_n$, we find the values of $\\alpha$ and $\\beta$, and then calculate $|\\alpha^4 + \\beta^4| = 31$.",
+      "question": "Let $\\alpha, \\beta$ be the roots of the equation $x^2 - ax - b = 0$ with $\\text{Im}(\\alpha) < \\text{Im}(\\beta)$. Let $P_n = \\alpha^n - \\beta^n$. If $P_3 = -5\\sqrt{7}i, P_4 = -3\\sqrt{7}i, P_5 = 11\\sqrt{7}i$ and $P_6 = 45\\sqrt{7}i$, then $\\alpha^4 + \\beta^4|$ is equal to .",
+      "explanation": "Using standard recurrence relations for roots of quadratic equations and given values of $P_n$, we find the values of $\\alpha$ and $\\beta$, and then calculate $\\alpha^4 + \\beta^4| = 31$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

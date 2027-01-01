@@ -560,7 +560,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_25_s2_q18.webp"
     },
     {
       "id": "JEE_2022_JUN_25_S2_Q19",
@@ -707,7 +708,8 @@
         "max": 12.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_25_s2_q23.webp"
     },
     {
       "id": "JEE_2022_JUN_25_S2_Q24",
@@ -1174,7 +1176,7 @@
       "topicName": "Solutions",
       "difficulty": "hard",
       "question": "Solute $A$ associates in water. When $0.7\\text{ g}$ of solute $A$ is dissolved in $42.0\\text{ g}$ of water, it depresses the freezing point by $0.2\\text{ }^\\circ\\text{C}$. The percentage association of solute $A$ in water, is\n[Given: Molar mass of $A = 93\\text{ g mol}^{-1}$. Molal depression constant of water is $1.86\\text{ K kg mol}^{-1}$]",
-      "explanation": "Given:\\nMass of solute $W_B = 0.7\\text{ g}$\\nMass of solvent $W_A = 42.0\\text{ g} = 0.042\\text{ kg}$\\nMolar mass of solute $M_B = 93\\text{ g mol}^{-1}$\\nDepression in freezing point $\\Delta T_f = 0.2\\text{ K}$\n$K_f = 1.86\\text{ K kg mol}^{-1}$\n\\nCalculated molality ($m$):\n$$m = \\frac{W_B / M_B}{W_A \\text{ (in kg)}} = \\frac{0.7 / 93}{0.042} = \\frac{0.7}{93 \\times 0.042} = 0.1791\\text{ mol kg}^{-1}$$\n\\nObserved depression in freezing point:\n$$\\Delta T_f = i \\cdot K_f \\cdot m$$\n$$0.2 = i \\times 1.86 \\times 0.1791$$\n$$i = \\frac{0.2}{1.86 \\times 0.1791} \\approx 0.6$$\n\\nAssuming association into dimers ($n = 2$):\n$$i = 1 + \\left(\\frac{1}{n} - 1\\right)\\alpha$$\n$$0.6 = 1 + \\left(\\frac{1}{2} - 1\\right)\\alpha$$\n$$0.6 = 1 - 0.5\\alpha$$\n$$0.5\\alpha = 0.4 \\implies \\alpha = 0.8 \\text{ or } 80\\%$$",
+      "explanation": "Given:\nMass of solute $W_B = 0.7\\text{ g}$\nMass of solvent $W_A = 42.0\\text{ g} = 0.042\\text{ kg}$\\nMolar mass of solute $M_B = 93\\text{ g mol}^{-1}$\\nDepression in freezing point $\\Delta T_f = 0.2\\text{ K}$\n$K_f = 1.86\\text{ K kg mol}^{-1}$\n\\nCalculated molality ($m$):\n$$m = \\frac{W_B / M_B}{W_A \\text{ (in kg)}} = \\frac{0.7 / 93}{0.042} = \\frac{0.7}{93 \\times 0.042} = 0.1791\\text{ mol kg}^{-1}$$\n\\nObserved depression in freezing point:\n$$\\Delta T_f = i \\cdot K_f \\cdot m$$\n$$0.2 = i \\times 1.86 \\times 0.1791$$\n$$i = \\frac{0.2}{1.86 \\times 0.1791} \\approx 0.6$$\n\\nAssuming association into dimers ($n = 2$):\n$$i = 1 + \\left(\\frac{1}{n} - 1\\right)\\alpha$$\n$$0.6 = 1 + \\left(\\frac{1}{2} - 1\\right)\\alpha$$\n$$0.6 = 1 - 0.5\\alpha$$\n$$0.5\\alpha = 0.4 \\implies \\alpha = 0.8 \\text{ or } 80\\%$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

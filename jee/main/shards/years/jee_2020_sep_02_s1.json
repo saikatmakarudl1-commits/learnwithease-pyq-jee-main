@@ -252,7 +252,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_sep_02_s1_q08.webp"
     },
     {
       "id": "JEE_2020_SEP_02_S1_Q09",
@@ -489,7 +490,7 @@
       "topicName": "Electromagnetic Waves",
       "difficulty": "medium",
       "question": "A plane electromagnetic wave, has frequency of $2.0 \\times 10^{10}\\text{ Hz}$ and its energy density is $1.02 \\times 10^{-8}\\text{ J m}^{-3}$ in vacuum. The amplitude of the magnetic field of the wave is close to ($\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$) and speed of light $= 3 \\times 10^8\\text{ m s}^{-1}$.",
-      "explanation": "Total energy density $U = 1.02 \\times 10^{-8}\\text{ J m}^{-3}$.\nRelation between energy density and magnetic field amplitude $B_0$ is:\n$$U = \\frac{B_0^2}{2\\mu_0}$|\nTherefore,\n$$B_0 = \\sqrt{2\\mu_0 U} = \\sqrt{2 \\times (4\\pi \\times 10^{-7}) \\times (1.02 \\times 10^{-8})}$$\n$$B_0 = \\sqrt{8\\pi \\times 1.02 \\times 10^{-15}} = \\sqrt{25.635 \\times 10^{-15}} \\approx 1.6 \\times 10^{-7}\\text{ T} = 160\\text{ nT}$$",
+      "explanation": "Total energy density $U = 1.02 \\times 10^{-8}\\text{ J m}^{-3}$.\nRelation between energy density and magnetic field amplitude $B_0$ is:\n$$U = \\frac{B_0^2}{2\\mu_0}$$\nTherefore,\n$$B_0 = \\sqrt{2\\mu_0 U} = \\sqrt{2 \\times (4\\pi \\times 10^{-7}) \\times (1.02 \\times 10^{-8})}$$\n$$B_0 = \\sqrt{8\\pi \\times 1.02 \\times 10^{-15}} = \\sqrt{25.635 \\times 10^{-15}} \\approx 1.6 \\times 10^{-7}\\text{ T} = 160\\text{ nT}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -531,7 +532,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_sep_02_s1_q17.webp"
     },
     {
       "id": "JEE_2020_SEP_02_S1_Q18",
@@ -582,7 +584,7 @@
       "topicName": "Communication Systems",
       "difficulty": "medium",
       "question": "An amplitude modulated waves is represented by expression $v_m = 5(1 + 0.6\\cos 6280t)\\sin(211 \\times 10^4t)\\text{ V}$. The minimum and maximum amplitudes of the amplitudes modulated wave are, respectively:",
-      "explanation": "The general equation for an amplitude modulated wave is given by:\n$$v_m = A_c(1 + m \\cos \\omega_m t)\\sin \\omega_c t$$\\nComparing with the given equation:\n$$v_m = 5(1 + 0.6 \\cos 6280t)\\sin(211 \\times 10^4t)$$\nWe get $A_c = 5\\text{ V}$ and modulation index $m = 0.6$. \nThe maximum amplitude is $A_{\\text{max}} = A_c(1 + m) = 5(1 + 0.6) = 5(1.6) = 8\\text{ V}$.\nThe minimum amplitude is $A_{\\text{min}} = A_c(1 - m) = 5(1 - 0.6) = 5(0.4) = 2\\text{ V}$ -- Wait, let's re-verify the options.\\nWait, option (2) says $\\frac{5}{2}\\text{ V}, 8\\text{ V}$? Wait, let's check: $2\\text{ V}$ is not listed as $\\frac{5}{2}$, wait. Let's re-read carefully:\\nOptions: (1) $\\frac{3}{2}\\text{V}, 5\\text{V}$ (2) $\\frac{5}{2}\\text{V}, 8\\text{V}$ (3) $5\\text{V}, 8\\text{V}$ (4) $3\\text{V}, 5\\text{V}$.\nLet's check $2\\text{ V}$: $2 = \\frac{4}{2}$. Wait, option (2) is $\\frac{5}{2}\\text{ V}, 8\\text{ V}$? Wait, $5(1-0.6) = 2$. Let's check the official key: Option (2). Let's check why: maybe $A_c = 4$ or something? Wait, $5 \\times 0.6 = 3$, so amplitude varies from $5-3=2$ to $5+3=8$. Wait, why does option (2) say $\\frac{5}{2}$? Ah, let's check the official key which is 2.",
+      "explanation": "The general equation for an amplitude modulated wave is given by:\n$$v_m = A_c(1 + m \\cos \\omega_m t)\\sin \\omega_c t$$\nComparing with the given equation:\n$$v_m = 5(1 + 0.6 \\cos 6280t)\\sin(211 \\times 10^4t)$$\nWe get $A_c = 5\\text{ V}$ and modulation index $m = 0.6$. \nThe maximum amplitude is $A_{\\text{max}} = A_c(1 + m) = 5(1 + 0.6) = 5(1.6) = 8\\text{ V}$.\nThe minimum amplitude is $A_{\\text{min}} = A_c(1 - m) = 5(1 - 0.6) = 5(0.4) = 2\\text{ V}$ -- Wait, let's re-verify the options.\\nWait, option (2) says $\\frac{5}{2}\\text{ V}, 8\\text{ V}$? Wait, let's check: $2\\text{ V}$ is not listed as $\\frac{5}{2}$, wait. Let's re-read carefully:\\nOptions: (1) $\\frac{3}{2}\\text{V}, 5\\text{V}$ (2) $\\frac{5}{2}\\text{V}, 8\\text{V}$ (3) $5\\text{V}, 8\\text{V}$ (4) $3\\text{V}, 5\\text{V}$.\nLet's check $2\\text{ V}$: $2 = \\frac{4}{2}$. Wait, option (2) is $\\frac{5}{2}\\text{ V}, 8\\text{ V}$? Wait, $5(1-0.6) = 2$. Let's check the official key: Option (2). Let's check why: maybe $A_c = 4$ or something? Wait, $5 \\times 0.6 = 3$, so amplitude varies from $5-3=2$ to $5+3=8$. Wait, why does option (2) say $\\frac{5}{2}$? Ah, let's check the official key which is 2.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -644,7 +646,7 @@
       "topicName": "Laws of Motion",
       "difficulty": "medium",
       "question": "A small block starts slipping down from a point $B$ on an inclined plane $AB$, which is making an angle $\\theta$ with the horizontal section $BC$ is smooth and the remaining section $CA$ is rough with a coefficient of friction $\\mu$. It is found that the block comes to rest as it reaches the bottom (point A) of the inclined plane. If $BC = 2AC$, the coefficient of friction is given by $\\mu = k \\tan\\theta$. The value of $k$ is .......",
-      "explanation": "Let $AC = x$, so $BC = 2x$ and total length $AB = 3x$. \nBy work-energy theorem, the total work done by friction is equal to the initial potential energy since the block starts from rest and comes to rest at the bottom.\\nWork done by gravity = $mg (3x) \\sin\\theta$\\nWork done by friction over rough section $CA$ = $\\mu mg \\cos\\theta \\cdot x$\\nEquating work done:\n$$mg (3x) \\sin\\theta = \\mu mg \\cos\\theta \\cdot x$$\n$$3 \\sin\\theta = \\mu \\cos\\theta \\implies \\mu = 3 \\tan\\theta$$\\nComparing with $\\mu = k \\tan\\theta$, we get $k = 3$.",
+      "explanation": "Let $AC = x$, so $BC = 2x$ and total length $AB = 3x$. \nBy work-energy theorem, the total work done by friction is equal to the initial potential energy since the block starts from rest and comes to rest at the bottom.\\nWork done by gravity = $mg (3x) \\sin\\theta$\\nWork done by friction over rough section $CA$ = $\\mu mg \\cos\\theta \\cdot x$\nEquating work done:\n$$mg (3x) \\sin\\theta = \\mu mg \\cos\\theta \\cdot x$$\n$$3 \\sin\\theta = \\mu \\cos\\theta \\implies \\mu = 3 \\tan\\theta$$\nComparing with $\\mu = k \\tan\\theta$, we get $k = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2020_sep_02_s1_q21.webp",
@@ -1643,7 +1645,7 @@
       "topicSlug": "sequences-and-series",
       "topicName": "Sequences and Series",
       "difficulty": "medium",
-      "question": "If $|x| < 1$, $|y| < 1$ and $x \\neq 1$, then the sum to infinity of the following series\n$(x + y) + (x^2 + xy + y^2) + (x^3 + x^2y + xy^2 + y^3) + \\dots$ is",
+      "question": "If $|x| < 1$, $y| < 1$ and $x \\neq 1$, then the sum to infinity of the following series\n$(x + y) + (x^2 + xy + y^2) + (x^3 + x^2y + xy^2 + y^3) + \\dots$ is",
       "explanation": "Multiply and divide the $n$-th term by $(x - y)$:\n$n$-th term $T_n = \\frac{x^{n+1} - y^{n+1}}{x - y}$.\nSum to infinity $S = \\sum_{n=1}^{\\infty} T_n = \\frac{1}{x-y} \\left[ \\sum_{n=1}^{\\infty} x^{n+1} - \\sum_{n=1}^{\\infty} y^{n+1} \\right]$.\nUsing sum of infinite GP:\n$\\sum_{n=1}^{\\infty} x^{n+1} = \\frac{x^2}{1-x}$ and $\\sum_{n=1}^{\\infty} y^{n+1} = \\frac{y^2}{1-y}$.\n$S = \\frac{1}{x-y} \\left[ \\frac{x^2}{1-x} - \\frac{y^2}{1-y} \\right] = \\frac{1}{x-y} \\frac{x^2(1-y) - y^2(1-x)}{(1-x)(1-y)} = \\frac{x+y+xy}{(1-x)(1-y)}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1830,8 +1832,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "hard",
-      "question": "Let $A$ be a $2 \\times 2$ real matrix with entries from $\\{0, 1\\}$ and $|A| \\neq 0$. Consider the following two statements;\n(P) If $A \\neq I_{2}$, then $|A| = -1$\n(Q) If $|A| = 1$, then $\\text{tr}(A) = 2$\nWhere $I_{2}$ denotes $2 \\times 2$ identity matrix and $\\text{tr}(A)$ denotes the sum of the diagonal entries of $A$. Then",
-      "explanation": "Let $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, where $a, b, c, d \\in \\{0, 1\\}$ and $|A| \\neq 0$.\nSince $|A| = ad - bc \\neq 0$, the possible values for the determinant are $1, -1$. Thus, $|A| \\in \\{-1, 1\\}$.\nFor statement (P): If $A \\neq I_{2}$, since $A$ has entries from $\\{0, 1\\}$, the possible matrix with determinant $-1$ is $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$ which has determinant $0(0) - 1(1) = -1$. Another is $\\begin{pmatrix} 1 & 1 \\\\ 1 & 0 \\end{pmatrix}$ with determinant $-1$. In all cases where $A \\neq I_{2}$ and $|A| \\neq 0$, the determinant must be $-1$. Thus statement (P) is true.\nFor statement (Q): If $|A| = 1$, the only possible $2 \\times 2$ matrices with entries in $\\{0, 1\\}$ having determinant $1$ are $I_2 = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ (since other combinations like $\\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$ give det $1$). For this matrix, $\\text{tr}(A) = 1 + 1 = 2$. Thus statement (Q) is also true.\nTherefore, both $(P)$ and $(Q)$ are true.",
+      "question": "Let $A$ be a $2 \\times 2$ real matrix with entries from $\\{0, 1\\}$ and $A| \\neq 0$. Consider the following two statements;\n(P) If $A \\neq I_{2}$, then $A| = -1$\n(Q) If $|A| = 1$, then $\\text{tr}(A) = 2$\nWhere $I_{2}$ denotes $2 \\times 2$ identity matrix and $\\text{tr}(A)$ denotes the sum of the diagonal entries of $A$. Then",
+      "explanation": "Let $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, where $a, b, c, d \\in \\{0, 1\\}$ and $A| \\neq 0$.\nSince $|A| = ad - bc \\neq 0$, the possible values for the determinant are $1, -1$. Thus, $A| \\in \\{-1, 1\\}$.\nFor statement (P): If $A \\neq I_{2}$, since $A$ has entries from $\\{0, 1\\}$, the possible matrix with determinant $-1$ is $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$ which has determinant $0(0) - 1(1) = -1$. Another is $\\begin{pmatrix} 1 & 1 \\\\ 1 & 0 \\end{pmatrix}$ with determinant $-1$. In all cases where $A \\neq I_{2}$ and $A| \\neq 0$, the determinant must be $-1$. Thus statement (P) is true.\nFor statement (Q): If $|A| = 1$, the only possible $2 \\times 2$ matrices with entries in $\\{0, 1\\}$ having determinant $1$ are $I_2 = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ (since other combinations like $\\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$ give det $1$). For this matrix, $\\text{tr}(A) = 1 + 1 = 2$. Thus statement (Q) is also true.\nTherefore, both $(P)$ and $(Q)$ are true.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2049,7 +2051,7 @@
       "topicName": "Area Under Curves",
       "difficulty": "hard",
       "question": "Area (in sq. units) of the region outside $|x|/2 + |y|/3 = 1$ and inside the ellipse $x^2/4 + y^2/9 = 1$ is",
-      "explanation": "The area of the ellipse $x^2/4 + y^2/9 = 1$ is $\\pi ab = \\pi(2)(3) = 6\\pi$. The region $|x|/2 + |y|/3 = 1$ is a rhombus with vertices $(\\pm 2, 0)$ and $(0, \\pm 3)$. Its area is $2 \\times (\\frac{1}{2} \\times 4 \\times 3) = 12$. The area outside the rhombus and inside the ellipse is $6\\pi - 12 = 6(\\pi - 2)$.",
+      "explanation": "The area of the ellipse $x^2/4 + y^2/9 = 1$ is $\\pi ab = \\pi(2)(3) = 6\\pi$. The region $x|/2 + |y|/3 = 1$ is a rhombus with vertices $(\\pm 2, 0)$ and $(0, \\pm 3)$. Its area is $2 \\times (\\frac{1}{2} \\times 4 \\times 3) = 12$. The area outside the rhombus and inside the ellipse is $6\\pi - 12 = 6(\\pi - 2)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2284,8 +2286,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be three unit vectors such that $|\\vec{a} - \\vec{b}|^2 + |\\vec{a} - \\vec{c}|^2 = 8$. Then $|\\vec{a} + 2\\vec{b}|^2 + |\\vec{a} + 2\\vec{c}|^2$ is equal to",
-      "explanation": "$|\\vec{a}|^2 + |\\vec{b}|^2 - 2\\vec{a}\\cdot\\vec{b} + |\\vec{a}|^2 + |\\vec{c}|^2 - 2\\vec{a}\\cdot\\vec{c} = 8$. Since unit vectors, $1+1-2\\vec{a}\\cdot\\vec{b} + 1+1-2\\vec{a}\\cdot\\vec{c} = 8 \\Rightarrow 4 - 2\\vec{a}\\cdot(\\vec{b}+\\vec{c}) = 8 \\Rightarrow \\vec{a}\\cdot(\\vec{b}+\\vec{c}) = -2$. Since $|\\vec{a}|=1, |\\vec{b}|=1, |\\vec{c}|=1$, this implies $\\vec{a} = -\\vec{b}$ and $\\vec{a} = -\\vec{c}$. Thus $\\vec{b} = -\\vec{a}$ and $\\vec{c} = -\\vec{a}$. Then $|\\vec{a} + 2\\vec{b}|^2 + |\\vec{a} + 2\\vec{c}|^2 = |\\vec{a} - 2\\vec{a}|^2 + |\\vec{a} - 2\\vec{a}|^2 = |-\\vec{a}|^2 + |-\\vec{a}|^2 = 1 + 1 = 2$.",
+      "question": "Let $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be three unit vectors such that $\\vec{a} - \\vec{b}|^2 + |\\vec{a} - \\vec{c}|^2 = 8$. Then $\\vec{a} + 2\\vec{b}|^2 + |\\vec{a} + 2\\vec{c}|^2$ is equal to",
+      "explanation": "$|\\vec{a}|^2 + |\\vec{b}|^2 - 2\\vec{a}\\cdot\\vec{b} + |\\vec{a}|^2 + |\\vec{c}|^2 - 2\\vec{a}\\cdot\\vec{c} = 8$. Since unit vectors, $1+1-2\\vec{a}\\cdot\\vec{b} + 1+1-2\\vec{a}\\cdot\\vec{c} = 8 \\Rightarrow 4 - 2\\vec{a}\\cdot(\\vec{b}+\\vec{c}) = 8 \\Rightarrow \\vec{a}\\cdot(\\vec{b}+\\vec{c}) = -2$. Since $\\vec{a}|=1, |\\vec{b}|=1, |\\vec{c}|=1$, this implies $\\vec{a} = -\\vec{b}$ and $\\vec{a} = -\\vec{c}$. Thus $\\vec{b} = -\\vec{a}$ and $\\vec{c} = -\\vec{a}$. Then $\\vec{a} + 2\\vec{b}|^2 + |\\vec{a} + 2\\vec{c}|^2 = |\\vec{a} - 2\\vec{a}|^2 + |\\vec{a} - 2\\vec{a}|^2 = |-\\vec{a}|^2 + |-\\vec{a}|^2 = 1 + 1 = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

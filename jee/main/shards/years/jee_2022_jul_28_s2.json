@@ -283,7 +283,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jul_28_s2_q09.webp"
     },
     {
       "id": "JEE_2022_JUL_28_S2_Q10",
@@ -459,7 +460,7 @@
       "topicName": "Electromagnetic Waves",
       "difficulty": "medium",
       "question": "Sun light falls normally on a surface of area $36\\text{ cm}^2$ and exerts an average force of $7.2 \\times 10^{-9}\\text{ N}$ within a time period of $20$ minutes. Considering a case of complete absorption, the energy flux of incident light is",
-      "explanation": "For complete absorption, the force exerted by radiation is related to the power $P$ or intensity (energy flux) $I$ as:\n$$F = \\frac{PA}{c} \\text{ (wait, } F = \\frac{U}{c} \\text{ per sec} = \\frac{P}{c}\\text{)}$$\nTherefore, the energy flux (Intensity $I$) is given by:\n$$I = \\frac{P}{A} = \\frac{F \\cdot c}{A}$|\nGiven:\n$F = 7.2 \\times 10^{-9}\\text{ N}$\n$c = 3 \\times 10^8\\text{ m/s}$\n$A = 36\\text{ cm}^2$\nSubstitute the values:\n$$I = \\frac{7.2 \\times 10^{-9} \\times 3 \\times 10^8}{36} = \\frac{2.16}{36} = 0.06\\text{ W/cm}^2$$",
+      "explanation": "For complete absorption, the force exerted by radiation is related to the power $P$ or intensity (energy flux) $I$ as:\n$$F = \\frac{PA}{c} \\text{ (wait, } F = \\frac{U}{c} \\text{ per sec} = \\frac{P}{c}\\text{)}$$\nTherefore, the energy flux (Intensity $I$) is given by:\n$$I = \\frac{P}{A} = \\frac{F \\cdot c}{A}$$\nGiven:\n$F = 7.2 \\times 10^{-9}\\text{ N}$\n$c = 3 \\times 10^8\\text{ m/s}$\n$A = 36\\text{ cm}^2$\nSubstitute the values:\n$$I = \\frac{7.2 \\times 10^{-9} \\times 3 \\times 10^8}{36} = \\frac{2.16}{36} = 0.06\\text{ W/cm}^2$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2083,7 +2084,7 @@
       "topicName": "Limits, Continuity and Differentiability",
       "difficulty": "medium",
       "question": "The function $f : R \\rightarrow R$ defined by $f(x) = \\lim_{n \\rightarrow \\infty} \\frac{\\cos(2\\pi x) - x^{2n} \\sin(x-1)}{1 + x^{2n+1} - x^{2n}}$ is continuous for all $x$ in",
-      "explanation": "Analyze the limit as $n \\rightarrow \\infty$ for different intervals of $x$. If $|x| < 1$, $x^{2n} \\rightarrow 0$, $f(x) = \\cos(2\\pi x)$. If $x > 1$, divide by $x^{2n}$, $f(x) = \\frac{-\\sin(x-1)}{x-1}$. If $x = 1$, $f(1) = \\frac{1 - \\sin(0)}{1 + 1 - 1} = 1$. If $x = -1$, the limit does not exist. Thus, the function is discontinuous at $x = 1$ and $x = -1$.",
+      "explanation": "Analyze the limit as $n \\rightarrow \\infty$ for different intervals of $x$. If $x| < 1$, $x^{2n} \\rightarrow 0$, $f(x) = \\cos(2\\pi x)$. If $x > 1$, divide by $x^{2n}$, $f(x) = \\frac{-\\sin(x-1)}{x-1}$. If $x = 1$, $f(1) = \\frac{1 - \\sin(0)}{1 + 1 - 1} = 1$. If $x = -1$, the limit does not exist. Thus, the function is discontinuous at $x = 1$ and $x = -1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2455,7 +2456,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "hard",
       "question": "Let $z = a + ib, b \\neq 0$ be complex numbers satisfying $z^2 = \\bar{z} \\cdot 2^{1-|z|}$. Then the least value of $n \\in N$, such that $z^n = (z + 1)^n$, is equal to _____ .",
-      "explanation": "Taking modulus, $|z|^2 = |z| \\cdot 2^{1-|z|}$. Since $z \\neq 0$, $|z| = 2^{1-|z|}$. By inspection, $|z| = 1$. Then $z^2 = \\bar{z} \\cdot 2^0 = \\bar{z}$. $z^3 = z\\bar{z} = |z|^2 = 1$. Also $z^n = (z+1)^n \\Rightarrow |z|^n = |z+1|^n$. Since $|z|=1$, $|z+1|=1$. $|z+1|^2 = (z+1)(\\bar{z}+1) = z\\bar{z} + z + \\bar{z} + 1 = 1 + 2Re(z) + 1 = 2 + 2Re(z) = 1 \\Rightarrow Re(z) = -1/2$. Since $|z|=1$, $z = -1/2 \\pm i\\sqrt{3}/2 = \\omega$ or $\\omega^2$. $z^n = (z+1)^n \\Rightarrow (z/(z+1))^n = 1$. For $z=\\omega$, $z/(z+1) = \\omega/-\\omega^2 = -1/\\omega = -\\omega^2 = e^{i\\pi} e^{-i2\\pi/3} = e^{i\\pi/3}$. $(e^{i\\pi/3})^n = 1 \\Rightarrow n=6$.",
+      "explanation": "Taking modulus, $|z|^2 = |z| \\cdot 2^{1-|z|}$. Since $z \\neq 0$, $z| = 2^{1-|z|}$. By inspection, $z| = 1$. Then $z^2 = \\bar{z} \\cdot 2^0 = \\bar{z}$. $z^3 = z\\bar{z} = |z|^2 = 1$. Also $z^n = (z+1)^n \\Rightarrow |z|^n = |z+1|^n$. Since $z|=1$, $z+1|=1$. $z+1|^2 = (z+1)(\\bar{z}+1) = z\\bar{z} + z + \\bar{z} + 1 = 1 + 2Re(z) + 1 = 2 + 2Re(z) = 1 \\Rightarrow Re(z) = -1/2$. Since $z|=1$, $z = -1/2 \\pm i\\sqrt{3}/2 = \\omega$ or $\\omega^2$. $z^n = (z+1)^n \\Rightarrow (z/(z+1))^n = 1$. For $z=\\omega$, $z/(z+1) = \\omega/-\\omega^2 = -1/\\omega = -\\omega^2 = e^{i\\pi} e^{-i2\\pi/3} = e^{i\\pi/3}$. $(e^{i\\pi/3})^n = 1 \\Rightarrow n=6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

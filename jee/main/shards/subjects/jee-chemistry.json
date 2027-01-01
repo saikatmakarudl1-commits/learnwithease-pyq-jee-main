@@ -1309,7 +1309,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_22_s2_q55.webp"
     },
     {
       "id": "JEE_2025_JAN_23_S1_Q55",
@@ -3043,7 +3044,7 @@
       "topicSlug": "purification-and-characterisation-of-organic-compounds",
       "topicName": "Purification and Characterisation of Organic Compounds",
       "difficulty": "easy",
-      "question": "The purification method based on the following physical transformation is :<br>$$\\text{Solid } (X) \\xrightarrow{\\text{Heat}} \\text{Vapour } (X) \\xrightarrow{\\text{Cool}} \\text{Solid } (X)$$",
+      "question": "The purification method based on the following physical transformation is :\n$$\\text{Solid } (X) \\xrightarrow{\\text{Heat}} \\text{Vapour } (X) \\xrightarrow{\\text{Cool}} \\text{Solid } (X)$$",
       "explanation": "The direct conversion of a solid into vapour on heating and back to solid on cooling without passing through the liquid state is known as sublimation.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6406,7 +6407,7 @@
       "topicName": "Practical Organic Chemistry",
       "difficulty": "medium",
       "question": "In Carius method of estimation of halogen, $0.25\\text{ g}$ of an organic compound gave $0.15\\text{ g}$ of silver bromide $(\\text{AgBr})$. The percentage of Bromine in the organic compound is $\\dots\\dots \\times 10^{-1}\\%$ (Nearest integer). (Given : Molar mass of $\\text{Ag}$ is $108$ and $\\text{Br}$ is $80\\text{ g mol}^{-1}$)",
-      "explanation": "Molar mass of $\\text{AgBr} = 108 + 80 = 188\\text{ g mol}^{-1}$.\\nMass of $\\text{Br} = 0.15 \\times \\frac{80}{188}\\text{ g}$.\\nPercentage of $\\text{Br} = \\frac{0.15 \\times 80}{188 \\times 0.25} \\times 100 = \\frac{12}{47} \\times 100 \\approx 25.53\\% = 255 \\times 10^{-1}\\%$.",
+      "explanation": "Molar mass of $\\text{AgBr} = 108 + 80 = 188\\text{ g mol}^{-1}$.\nMass of $\\text{Br} = 0.15 \\times \\frac{80}{188}\\text{ g}$.\\nPercentage of $\\text{Br} = \\frac{0.15 \\times 80}{188 \\times 0.25} \\times 100 = \\frac{12}{47} \\times 100 \\approx 25.53\\% = 255 \\times 10^{-1}\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -6602,7 +6603,7 @@
       "topicName": "Chemical Kinetics",
       "difficulty": "hard",
       "question": "For the thermal decomposition of $\\text{N}_2\\text{O}_5(\\text{g})$ at constant volume, the following table can be formed, for the reaction mentioned below.\n$2\\text{N}_2\\text{O}_5(\\text{g}) \\rightarrow 2\\text{N}_2\\text{O}_4(\\text{g}) + \\text{O}_2(\\text{g})$\nGiven: Rate constant for the reaction is $k = 4.606 \\times 10^{-2} \\text{ s}^{-1}$.\\nTable:\\nSr. No. | Time / s | Total pressure / (atm)\n1 | 0 | $0.6$\n2 | 100 | '$x$'\\nFind $x = \\dots \\times 10^{-3} \\text{ atm}$ (nearest integer).",
-      "explanation": "For first order reaction $2\\text{N}_2\\text{O}_5(\\text{g}) \\rightarrow 2\\text{N}_2\\text{O}_4(\\text{g}) + \\text{O}_2(\\text{g})$:\nAt $t = 0$, $P_{\\text{N}_2\\text{O}_5} = 0.6$, others = $0$.\nAt $t = 100\\text{ s}$, $P_{\\text{N}_2\\text{O}_5} = 0.6 - 2x$, $P_{\\text{N}_2\\text{O}_4} = 2x$, $P_{\\text{O}_2} = x$.\\nTotal pressure $P_t = (0.6 - 2x) + 2x + x = 0.6 + x$.\\nAlso, using first-order integrated rate law:\n$P_{\\text{N}_2\\text{O}_5} = P_0 e^{-kt} \\Rightarrow P_0 - 2x = 0.6 e^{-kt}$\n$0.6 - 2x = 0.6 e^{-4.606 \\times 10^{-2} \\times 100} = 0.6 e^{-4.606} = 0.6 \\times 0.01 = 0.006$\n$2x = 0.6 - 0.006 = 0.594 \\Rightarrow x = 0.297 \\text{ atm}$.\\nTotal pressure at $t = 100$ is $P_t = 0.6 + 0.297 = 0.897 \\text{ atm} = 897 \\times 10^{-3} \\text{ atm}$.",
+      "explanation": "For first order reaction $2\\text{N}_2\\text{O}_5(\\text{g}) \\rightarrow 2\\text{N}_2\\text{O}_4(\\text{g}) + \\text{O}_2(\\text{g})$:\nAt $t = 0$, $P_{\\text{N}_2\\text{O}_5} = 0.6$, others = $0$.\nAt $t = 100\\text{ s}$, $P_{\\text{N}_2\\text{O}_5} = 0.6 - 2x$, $P_{\\text{N}_2\\text{O}_4} = 2x$, $P_{\\text{O}_2} = x$.\nTotal pressure $P_t = (0.6 - 2x) + 2x + x = 0.6 + x$.\\nAlso, using first-order integrated rate law:\n$P_{\\text{N}_2\\text{O}_5} = P_0 e^{-kt} \\Rightarrow P_0 - 2x = 0.6 e^{-kt}$\n$0.6 - 2x = 0.6 e^{-4.606 \\times 10^{-2} \\times 100} = 0.6 e^{-4.606} = 0.6 \\times 0.01 = 0.006$\n$2x = 0.6 - 0.006 = 0.594 \\Rightarrow x = 0.297 \\text{ atm}$.\nTotal pressure at $t = 100$ is $P_t = 0.6 + 0.297 = 0.897 \\text{ atm} = 897 \\times 10^{-3} \\text{ atm}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -6884,7 +6885,7 @@
       "topicName": "Practical Chemistry",
       "difficulty": "medium",
       "question": "During \"S\" estimation, $160\\text{ mg}$ of an organic compound gives $466\\text{ mg}$ of barium sulphate. The percentage of Sulphur in the given compound is $\\underline{\\quad\\quad\\quad\\quad}$ %. (Given molar mass in $\\text{gmol}^{-1}$ of $\\text{Ba} : 137, \\text{S} : 32, \\text{O} : 16$)",
-      "explanation": "Mass of organic compound $= 160\\text{ mg} = 0.16\\text{ g}$.\\nMass of $\\text{BaSO}_4$ formed $= 466\\text{ mg} = 0.466\\text{ g}$.\\nMolar mass of $\\text{BaSO}_4 = 137 + 32 + 4 \\times 16 = 233\\text{ g mol}^{-1}$.\\nPercentage of Sulphur $(\\text{S}) = \\frac{32}{\\text{Molar mass of BaSO}_4} \\times \\frac{\\text{Mass of BaSO}_4}{\\text{Mass of organic compound}} \\times 100$\n$\\text{Percentage of S} = \\frac{32}{233} \\times \\frac{0.466}{0.16} \\times 100 = \\frac{32 \\times 2 \\times 100}{233} \\times \\dots \\approx 40\\%$.",
+      "explanation": "Mass of organic compound $= 160\\text{ mg} = 0.16\\text{ g}$.\nMass of $\\text{BaSO}_4$ formed $= 466\\text{ mg} = 0.466\\text{ g}$.\\nMolar mass of $\\text{BaSO}_4 = 137 + 32 + 4 \\times 16 = 233\\text{ g mol}^{-1}$.\\nPercentage of Sulphur $(\\text{S}) = \\frac{32}{\\text{Molar mass of BaSO}_4} \\times \\frac{\\text{Mass of BaSO}_4}{\\text{Mass of organic compound}} \\times 100$\n$\\text{Percentage of S} = \\frac{32}{233} \\times \\frac{0.466}{0.16} \\times 100 = \\frac{32 \\times 2 \\times 100}{233} \\times \\dots \\approx 40\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -7164,7 +7165,7 @@
       "topicName": "Ionic Equilibrium",
       "difficulty": "medium",
       "question": "If $1\\text{ mM}$ solution of ethylamine produces $\\text{pH} = 9$, then the ionization constant $(K_b)$ of ethylamine is $10^{-x}$. The value of $x$ is \\underline{\\quad\\quad\\quad\\quad} (nearest integer). [The degree of ionization of ethylamine can be neglected with respect to unity.]",
-      "explanation": "Concentration of ethylamine $C = 1\\text{ mM} = 10^{-3}\\text{ M}$.\nGiven $\\text{pH} = 9 \\implies \\text{pOH} = 14 - 9 = 5$.\nTherefore, $[\\text{OH}^-] = 10^{-5}\\text{ M}$.\nFor a weak base, $[\\text{OH}^-] = \\sqrt{K_b \\times C}$\n$10^{-5} = \\sqrt{K_b \\times 10^{-3}}$\n$(10^{-5})^2 = K_b \\times 10^{-3}$\n$10^{-10} = K_b \\times 10^{-3} \\implies K_b = 10^{-7}$.\\nComparing with $10^{-x}$, we get $x = 7$.",
+      "explanation": "Concentration of ethylamine $C = 1\\text{ mM} = 10^{-3}\\text{ M}$.\nGiven $\\text{pH} = 9 \\implies \\text{pOH} = 14 - 9 = 5$.\nTherefore, $[\\text{OH}^-] = 10^{-5}\\text{ M}$.\nFor a weak base, $[\\text{OH}^-] = \\sqrt{K_b \\times C}$\n$10^{-5} = \\sqrt{K_b \\times 10^{-3}}$\n$(10^{-5})^2 = K_b \\times 10^{-3}$\n$10^{-10} = K_b \\times 10^{-3} \\implies K_b = 10^{-7}$.\nComparing with $10^{-x}$, we get $x = 7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -7531,7 +7532,7 @@
       "topicName": "Hydrocarbons",
       "difficulty": "medium",
       "question": "The hydrocarbon $(X)$ with molar mass $80\\text{ g mol}^{-1}$ and $90\\%$ carbon has $\\dots\\dots$ degree of unsaturation.",
-      "explanation": "Total molar mass $= 80\\text{ g mol}^{-1}$.\\nMass of Carbon $= 90\\% \\text{ of } 80 = 72\\text{ g}$.\\nMoles of Carbon $= \\frac{72}{12} = 6$.\\nMass of Hydrogen $= 10\\% \\text{ of } 80 = 8\\text{ g}$.\\nMoles of Hydrogen $= \\frac{8}{1} = 8$.\\nMolecular formula of $(X)$ is $\\text{C}_6\\text{H}_8$.\\nDegree of unsaturation $= C + 1 - \\frac{H}{2} = 6 + 1 - \\frac{8}{2} = 7 - 4 = 3$.",
+      "explanation": "Total molar mass $= 80\\text{ g mol}^{-1}$.\nMass of Carbon $= 90\\% \\text{ of } 80 = 72\\text{ g}$.\\nMoles of Carbon $= \\frac{72}{12} = 6$.\nMass of Hydrogen $= 10\\% \\text{ of } 80 = 8\\text{ g}$.\\nMoles of Hydrogen $= \\frac{8}{1} = 8$.\\nMolecular formula of $(X)$ is $\\text{C}_6\\text{H}_8$.\\nDegree of unsaturation $= C + 1 - \\frac{H}{2} = 6 + 1 - \\frac{8}{2} = 7 - 4 = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -7765,7 +7766,7 @@
       "topicName": "Some Basic Concepts of Chemistry",
       "difficulty": "easy",
       "question": "The number of moles of methane required to produce $11 \\text{ g } \\text{CO}_2(g)$ after complete combustion is : (Given molar mass of methane in $\\text{gmol}^{-1} : 16$)",
-      "explanation": "The combustion reaction of methane is:\n$$\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$|\nMolar mass of $\\text{CO}_2 = 12 + 32 = 44 \\text{ g/mol}$.\nMoles of $\\text{CO}_2$ produced = $\\frac{11}{44} = 0.25 \\text{ mol}$.\nFrom the stoichiometry of the reaction, 1 mole of $\\text{CO}_2$ is produced by 1 mole of $\\text{CH}_4$.\nThus, moles of methane required = $0.25 \\text{ mol}$.",
+      "explanation": "The combustion reaction of methane is:\n$$\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$$\nMolar mass of $\\text{CO}_2 = 12 + 32 = 44 \\text{ g/mol}$.\nMoles of $\\text{CO}_2$ produced = $\\frac{11}{44} = 0.25 \\text{ mol}$.\nFrom the stoichiometry of the reaction, 1 mole of $\\text{CO}_2$ is produced by 1 mole of $\\text{CH}_4$.\nThus, moles of methane required = $0.25 \\text{ mol}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -7993,7 +7994,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_feb_01_s1_q31.webp"
     },
     {
       "id": "JEE_2024_FEB_01_S2_Q31",
@@ -9982,7 +9984,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_jan_29_s1_q34.webp"
     },
     {
       "id": "JEE_2024_JAN_29_S2_Q34",
@@ -20242,8 +20245,8 @@
       "topicSlug": "atomic-structure",
       "topicName": "Atomic Structure",
       "difficulty": "medium",
-      "question": "In an atom, total number of electrons having quantum numbers $n = 4$, $|m_l| = 1$ and $m_s = -\\frac{1}{2}$ is ______",
-      "explanation": "For $n = 4$, the orbitals are $4s, 4p, 4d, 4f$.\nGiven $|m_l| = 1$:\n- For $4p$, $m_l = -1, 0, +1$ (2 orbitals with $|m_l| = 1$)\n- For $4d$, $m_l = -2, -1, 0, +1, +2$ (2 orbitals with $|m_l| = 1$)\n- For $4f$, $m_l = -3, -2, -1, 0, +1, +2, +3$ (2 orbitals with $|m_l| = 1$)\nTotal orbitals having $|m_l| = 1$ in $n = 4$ shell = $2 + 2 + 2 = 6$.\nEach orbital can accommodate 1 electron with $m_s = -\\frac{1}{2}$.\nThus, total number of electrons = 6.",
+      "question": "In an atom, total number of electrons having quantum numbers $n = 4$, $m_l| = 1$ and $m_s = -\\frac{1}{2}$ is ______",
+      "explanation": "For $n = 4$, the orbitals are $4s, 4p, 4d, 4f$.\nGiven $|m_l| = 1$:\n- For $4p$, $m_l = -1, 0, +1$ (2 orbitals with $m_l| = 1$)\n- For $4d$, $m_l = -2, -1, 0, +1, +2$ (2 orbitals with $m_l| = 1$)\n- For $4f$, $m_l = -3, -2, -1, 0, +1, +2, +3$ (2 orbitals with $m_l| = 1$)\nTotal orbitals having $|m_l| = 1$ in $n = 4$ shell = $2 + 2 + 2 = 6$.\nEach orbital can accommodate 1 electron with $m_s = -\\frac{1}{2}$.\nThus, total number of electrons = 6.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -20298,7 +20301,7 @@
       "topicSlug": "d-block-elements",
       "topicName": "d-Block Elements",
       "difficulty": "hard",
-      "question": "Consider the following reactions:\n$\\text{NiS} + \\text{HNO}_3 + \\text{HCl} \\rightarrow \\text{A} + \\text{NO} + \\text{S} + \\text{H}_2\\text{O}$\n$\\text{A} + \\text{NH}_4\\text{OH} + \\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH}$ \\\\ $|$ \\\\ $\\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH} \\rightarrow \\text{B} + \\text{NH}_4\\text{Cl} + \\text{H}_2\\text{O}$\n\nThe number of protons that do not involve in hydrogen bonding in the product $B$ is ______.",
+      "question": "Consider the following reactions:\n$\\text{NiS} + \\text{HNO}_3 + \\text{HCl} \\rightarrow \\text{A} + \\text{NO} + \\text{S} + \\text{H}_2\\text{O}$\n$\\text{A} + \\text{NH}_4\\text{OH} + \\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH}$ \\\\ $$ \\\\ $\\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH} \\rightarrow \\text{B} + \\text{NH}_4\\text{Cl} + \\text{H}_2\\text{O}$\n\nThe number of protons that do not involve in hydrogen bonding in the product $B$ is ______.",
       "explanation": "Product B is nickel dimethylglyoximate [Ni(DMG)2]. In the complex, there are intramolecular hydrogen bonds between oxime oxygens and nitrogens. Counting the total protons not involved in hydrogen bonding yields 12.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -20411,7 +20414,7 @@
       "topicName": "Atomic Structure",
       "difficulty": "medium",
       "question": "Based on Heisenberg's uncertainty principle, the uncertainty in the velocity of the electron to be found within an atomic nucleus of diameter $10^{-15}\\text{ m}$ is ________. $10^9\\text{ ms}^{-1}$ (nearest integer) [Given : mass of electron $m = 9.1 \\times 10^{-31}\\text{ kg}$, Plank's constant $(h) = 6.626 \\times 10^{-34}\\text{Js}$] (Value of $\\pi = 3.14$)",
-      "explanation": "According to Heisenberg's uncertainty principle:\n$$\\Delta x \\cdot m \\Delta v \\geq \\frac{h}{4\\pi}$|\nHere, uncertainty in position $\\Delta x =$ diameter $= 10^{-15}\\text{ m}$.\n$$\\Delta v \\geq \\frac{h}{4 \\pi \\cdot m \\cdot \\Delta x}$|\n$$\\Delta v \\geq \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 9.1 \\times 10^{-31} \\times 10^{-15}}$|\n$$\\Delta v \\geq \\frac{6.626 \\times 10^{-34}}{114.344 \\times 10^{-46}} = 0.05795 \\times 10^{12} = 5.795 \\times 10^{10}\\text{ ms}^{-1} = 58 \\times 10^9\\text{ ms}^{-1}$|\nNearest integer value is 58.",
+      "explanation": "According to Heisenberg's uncertainty principle:\n$$\\Delta x \\cdot m \\Delta v \\geq \\frac{h}{4\\pi}$$\nHere, uncertainty in position $\\Delta x =$ diameter $= 10^{-15}\\text{ m}$.\n$$\\Delta v \\geq \\frac{h}{4 \\pi \\cdot m \\cdot \\Delta x}$$\n$$\\Delta v \\geq \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 9.1 \\times 10^{-31} \\times 10^{-15}}$$\n$$\\Delta v \\geq \\frac{6.626 \\times 10^{-34}}{114.344 \\times 10^{-46}} = 0.05795 \\times 10^{12} = 5.795 \\times 10^{10}\\text{ ms}^{-1} = 58 \\times 10^9\\text{ ms}^{-1}$$\nNearest integer value is 58.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -21532,7 +21535,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "easy",
       "question": "When $\\Delta H_{\\text{vap}} = 30\\text{ kJ/mol}$ and $\\Delta S_{\\text{vap}} = 75\\text{ J mol}^{-1}\\text{ K}^{-1}$, then the temperature of vapour, at one atmosphere is _______ $\\text{K}$.",
-      "explanation": "At boiling point, the vaporization process is in equilibrium, so $\\Delta G = 0$.\n$$\\Delta G = \\Delta H - T\\Delta S = 0 \\implies T = \\frac{\\Delta H_{\\text{vap}}}{\\Delta S_{\\text{vap}}}$|\n$$T = \\frac{30 \\times 10^3\\text{ J/mol}}{75\\text{ J mol}^{-1}\\text{ K}^{-1}} = 400\\text{ K}$$",
+      "explanation": "At boiling point, the vaporization process is in equilibrium, so $\\Delta G = 0$.\n$$\\Delta G = \\Delta H - T\\Delta S = 0 \\implies T = \\frac{\\Delta H_{\\text{vap}}}{\\Delta S_{\\text{vap}}}$$\n$$T = \\frac{30 \\times 10^3\\text{ J/mol}}{75\\text{ J mol}^{-1}\\text{ K}^{-1}} = 400\\text{ K}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -22375,7 +22378,7 @@
       "topicName": "Hydrocarbons",
       "difficulty": "easy",
       "question": "Number of isomeric products formed by monochlorination of 2-methylbutane in presence of sunlight is _______.",
-      "explanation": "Monochlorination of 2-methylbutane (including stereoisomers):\\nStructure: $\\text{CH}_3-\\text{CH}(\\text{CH}_3)-\\text{CH}_2-\\text{CH}_3$\\nPositions for substitution: C1, C2, C3, C4, and methyl carbons.\\nTotal constitutional isomers = 4, considering stereoisomers (chiral centers), total products = 6.",
+      "explanation": "Monochlorination of 2-methylbutane (including stereoisomers):\\nStructure: $\\text{CH}_3-\\text{CH}(\\text{CH}_3)-\\text{CH}_2-\\text{CH}_3$\\nPositions for substitution: C1, C2, C3, C4, and methyl carbons.\nTotal constitutional isomers = 4, considering stereoisomers (chiral centers), total products = 6.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -22938,7 +22941,7 @@
       "topicName": "Electrochemistry",
       "difficulty": "easy",
       "question": "The values of conductivity of some materials at 298.15 K in $\\text{Sm}^{-1}$ are $2.1 \\times 10^3$, $1.0 \\times 10^{-16}$, $1.2 \\times 10$, $3.91$, $1.5 \\times 10^{-2}$, $1 \\times 10^{-7}$, $1.0 \\times 10^3$. The number of conductors among the materials is _____.",
-      "explanation": "Materials with conductivity in the range of $10^4$ to $10^6 \\text{ S m}^{-1}$ are conductors.\nGiven values: $2.1 \\times 10^3$ (conductor), $1.0 \\times 10^{-16}$ (insulator), $1.2 \\times 10$ (conductor), $3.91$ (conductor), $1.5 \\times 10^{-2}$ (semiconductor/poor), $1 \\times 10^{-7}$ (insulator), $1.0 \\times 10^3$ (conductor).\\nTotal conductors = 4 ($2.1 \\times 10^3, 1.2 \\times 10, 3.91, 1.0 \\times 10^3$).",
+      "explanation": "Materials with conductivity in the range of $10^4$ to $10^6 \\text{ S m}^{-1}$ are conductors.\nGiven values: $2.1 \\times 10^3$ (conductor), $1.0 \\times 10^{-16}$ (insulator), $1.2 \\times 10$ (conductor), $3.91$ (conductor), $1.5 \\times 10^{-2}$ (semiconductor/poor), $1 \\times 10^{-7}$ (insulator), $1.0 \\times 10^3$ (conductor).\nTotal conductors = 4 ($2.1 \\times 10^3, 1.2 \\times 10, 3.91, 1.0 \\times 10^3$).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -23535,7 +23538,8 @@
         "max": 100.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_apr_04_s1_q57.webp"
     },
     {
       "id": "JEE_2024_APR_04_S2_Q57",
@@ -25215,7 +25219,7 @@
       "topicName": "Amines",
       "difficulty": "medium",
       "question": "$X$ g of ethylamine is subjected to reaction with $\\text{NaNO}_2/\\text{HCl}$ followed by water; evolved dinitrogen gas which occupied $2.24$ L volume at STP. $X$ is $\\times 10^{-1}$ g.",
-      "explanation": "Ethylamine ($\\text{C}_2\\text{H}_5\\text{NH}_2$) reacts with $\\text{NaNO}_2/\\text{HCl}$ to form diazonium salt which decomposes to give ethanol, $\\text{N}_2$ gas, and $\\text{HCl}$.\n$$\\text{C}_2\\text{H}_5\\text{NH}_2 + \\text{HNO}_2 \\rightarrow \\text{C}_2\\text{H}_5\\text{OH} + \\text{N}_2 \\uparrow + \\text{H}_2\\text{O}$$\n1 mole of ethylamine gives 1 mole of $\\text{N}_2$ gas.\\nVolume of $\\text{N}_2$ gas at STP = $2.24$ L $\\implies$ Moles of $\\text{N}_2 = \\frac{2.24}{22.4} = 0.1$ mol.\\nMoles of ethylamine reacted = $0.1$ mol.\\nMolar mass of ethylamine ($\\text{C}_2\\text{H}_5\\text{NH}_2$) = $2 \\times 12 + 5 + 14 = 45$ g/mol.\\nMass of ethylamine ($X$) = $0.1 \\times 45 = 4.5$ g = $45 \\times 10^{-1}$ g.\nTherefore, $X = 45$.",
+      "explanation": "Ethylamine ($\\text{C}_2\\text{H}_5\\text{NH}_2$) reacts with $\\text{NaNO}_2/\\text{HCl}$ to form diazonium salt which decomposes to give ethanol, $\\text{N}_2$ gas, and $\\text{HCl}$.\n$$\\text{C}_2\\text{H}_5\\text{NH}_2 + \\text{HNO}_2 \\rightarrow \\text{C}_2\\text{H}_5\\text{OH} + \\text{N}_2 \\uparrow + \\text{H}_2\\text{O}$$\n1 mole of ethylamine gives 1 mole of $\\text{N}_2$ gas.\\nVolume of $\\text{N}_2$ gas at STP = $2.24$ L $\\implies$ Moles of $\\text{N}_2 = \\frac{2.24}{22.4} = 0.1$ mol.\\nMoles of ethylamine reacted = $0.1$ mol.\\nMolar mass of ethylamine ($\\text{C}_2\\text{H}_5\\text{NH}_2$) = $2 \\times 12 + 5 + 14 = 45$ g/mol.\nMass of ethylamine ($X$) = $0.1 \\times 45 = 4.5$ g = $45 \\times 10^{-1}$ g.\nTherefore, $X = 45$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -25750,7 +25754,7 @@
       "topicName": "Biomolecules",
       "difficulty": "easy",
       "question": "From the vitamins $A$, $B_1$, $B_6$, $B_{12}$, $C$, $D$, $E$ and $K$, the number vitamins that can be stored in our body is ______.",
-      "explanation": "Fat-soluble vitamins ($A$, $D$, $E$, $K$) and vitamin $B_{12}$ can be stored in our body (liver and adipose tissues). Water-soluble vitamins like $B_1$, $B_6$, and $C$ are excreted in urine and cannot be stored.\\nTotal storable vitamins = 4 (fat-soluble) + 1 ($B_{12}$) = 5.",
+      "explanation": "Fat-soluble vitamins ($A$, $D$, $E$, $K$) and vitamin $B_{12}$ can be stored in our body (liver and adipose tissues). Water-soluble vitamins like $B_1$, $B_6$, and $C$ are excreted in urine and cannot be stored.\nTotal storable vitamins = 4 (fat-soluble) + 1 ($B_{12}$) = 5.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -26180,7 +26184,7 @@
       "topicSlug": "solutions",
       "topicName": "Solutions",
       "difficulty": "medium",
-      "question": "The molality of a $10\\% (v/v)$ solution of di-bromine solution in $\\text{CCl}_4$ (carbon tetrachloride) is $x'$. $x = \\text{______} \\times 10^{-2}\\text{M}$. (Nearest integer)\n[Given : molar mass of $\\text{Br}_2 = 160\\text{ g mol}^{-1}$, atomic mass of $\\text{C} = 12\\text{ g mol}^{-1}$, atomic mass of $\\text{Cl} = 35.5\\text{ g mol}^{-1}$, density of dibromine $= 3.2\\text{ g cm}^{-3}$, density of $\\text{CCl}_4 = 1.6\\text{ g cm}^{-3}$]",
+      "question": "The molality of a $10\\% (v/v)$ solution of di-bromine solution in $\\text{CCl}_4$ (carbon tetrachloride) is $x'$. $x = \\underline{\\hspace{2em}} \\times 10^{-2}\\text{M}$. (Nearest integer)\n[Given : molar mass of $\\text{Br}_2 = 160\\text{ g mol}^{-1}$, atomic mass of $\\text{C} = 12\\text{ g mol}^{-1}$, atomic mass of $\\text{Cl} = 35.5\\text{ g mol}^{-1}$, density of dibromine $= 3.2\\text{ g cm}^{-3}$, density of $\\text{CCl}_4 = 1.6\\text{ g cm}^{-3}$]",
       "explanation": "$10\\%\\text{ (v/v)}$ means $10\\text{ mL}$ of $\\text{Br}_2$ in $100\\text{ mL}$ solution.\nMass of $\\text{Br}_2 = \\text{Volume} \\times \\text{Density} = 10 \\times 3.2 = 32\\text{ g}$.\nVolume of $\\text{CCl}_4 = 100 - 10 = 90\\text{ mL}$.\nMass of $\\text{CCl}_4 = 90 \\times 1.6 = 144\\text{ g} = 0.144\\text{ kg}$.\nMoles of $\\text{Br}_2 = \\frac{32}{160} = 0.2\\text{ mol}$.\nMolality $m = \\frac{0.2}{0.144} = 1.388\\text{ mol/kg} \\approx 4 \\times 10^{-2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -26255,7 +26259,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_24_s2_q31.webp"
     },
     {
       "id": "JEE_2023_JAN_25_S1_Q31",
@@ -29141,7 +29146,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_feb_01_s1_q35.webp"
     },
     {
       "id": "JEE_2023_FEB_01_S2_Q35",
@@ -30531,7 +30537,7 @@
       "topicSlug": "states-of-matter",
       "topicName": "States of Matter",
       "difficulty": "medium",
-      "question": "A certain quantity of real gas occupies a volume of $0.15\\text{ dm}^3$ at $100\\text{ atm}$ and $500\\text{ K}$ when its compressibility factor is $1.07$. Its volume at $300\\text{ atm}$ and $300\\text{ K}$ (When its compressibility factor is $1.4$) is $\\text{______} \\times 10^{-4}\\text{ dm}^3$ (Nearest integer)",
+      "question": "A certain quantity of real gas occupies a volume of $0.15\\text{ dm}^3$ at $100\\text{ atm}$ and $500\\text{ K}$ when its compressibility factor is $1.07$. Its volume at $300\\text{ atm}$ and $300\\text{ K}$ (When its compressibility factor is $1.4$) is $\\underline{\\hspace{2em}} \\times 10^{-4}\\text{ dm}^3$ (Nearest integer)",
       "explanation": "Using the compressibility factor equation $Z = \\frac{PV}{nRT}$, we can write:\n$$\\frac{P_1 V_1}{Z_1 T_1} = \\frac{P_2 V_2}{Z_2 T_2}$$\nGiven:\n$P_1 = 100\\text{ atm}$, $V_1 = 0.15\\text{ dm}^3$, $T_1 = 500\\text{ K}$, $Z_1 = 1.07$\n$P_2 = 300\\text{ atm}$, $T_2 = 300\\text{ K}$, $Z_2 = 1.4$\nSubstituting the values:\n$$\\frac{100 \\times 0.15}{1.07 \\times 500} = \\frac{300 \\times V_2}{1.4 \\times 300}$$\nSolving for $V_2$, we get $V_2 \\approx 5.71 \\times 10^{-2}\\text{ dm}^3 = 571 \\times 10^{-4}\\text{ dm}^3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -31279,7 +31285,7 @@
       "topicSlug": "chemical-thermodynamics",
       "topicName": "Chemical Thermodynamics",
       "difficulty": "medium",
-      "question": "$\\text{A}_2 + \\text{B}_2 \\rightarrow 2\\text{AB}$, $\\Delta H_f = -200\\text{ kJ mol}^{-1}$. $\\text{AB}$, $\\text{A}_2$ and $\\text{B}_2$ are diatomic molecules. If the bond enthalpies of $\\text{A}_2$, $\\text{B}_2$ and $\\text{AB}$ are in the ratio $1 : 0.5 : 1$, then the bond enthalpy of $\\text{A}_2$ is $\\text{______}\\text{ kJ mol}^{-1}$ (Nearest integer)",
+      "question": "$\\text{A}_2 + \\text{B}_2 \\rightarrow 2\\text{AB}$, $\\Delta H_f = -200\\text{ kJ mol}^{-1}$. $\\text{AB}$, $\\text{A}_2$ and $\\text{B}_2$ are diatomic molecules. If the bond enthalpies of $\\text{A}_2$, $\\text{B}_2$ and $\\text{AB}$ are in the ratio $1 : 0.5 : 1$, then the bond enthalpy of $\\text{A}_2$ is $\\underline{\\hspace{2em}}\\text{ kJ mol}^{-1}$ (Nearest integer)",
       "explanation": "Let bond enthalpies of $\\text{A}_2$, $\\text{B}_2$, and $\\text{AB}$ be $x$, $0.5x$, and $x$ respectively.\n$$\\Delta H = \\sum \\text{B.E. (reactants)} - \\sum \\text{B.E. (products)}$$\n$$-200 = (x + 0.5x) - 2(x) = 1.5x - 2x = -0.5x$$\n$$0.5x = 200 \\implies x = 400$$\nWait, ratio is given as $1 : 0.5 : 1$ for $\\text{A}_2 : \\text{B}_2 : \\text{AB}$.\n$\\Delta H = \\text{B.E.}(\\text{A}_2) + \\text{B.E.}(\\text{B}_2) - 2 \\times \\text{B.E.}(\\text{AB})$\n$-200 = x + 0.5x - 2x = -0.5x \\implies x = 400$.\nBond enthalpy of $\\text{A}_2$ is $2x = 800\\text{ kJ mol}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -31810,7 +31816,7 @@
       "topicName": "Redox Reactions",
       "difficulty": "medium",
       "question": "What is the value of $x$ in the following balanced redox reaction?\n$$2\\text{IO}_3^{-} + x\\text{I}^{-} + 12\\text{H}^{+} \\rightarrow 6\\text{I}_2 + 6\\text{H}_2\\text{O}$$",
-      "explanation": "Given reaction: $2\\text{IO}_3^{-} + x\\text{I}^{-} + 12\\text{H}^{+} \\rightarrow 6\\text{I}_2 + 6\\text{H}_2\\text{O}$\nIn $\\text{IO}_3^{-}$, oxidation state of I is $+5$. In $\\text{I}^{-}$, it is $-1$. In $\\text{I}_2$, it is $0$.\\nChange in oxidation state for $\\text{I}$ from $\\text{IO}_3^{-}$ to $\\text{I}_2$: $2 \\times (0 - 5) = -10$ (reduction).\\nTotal decrease in oxidation number is $10$.\\nTo balance, total increase in oxidation number from $\\text{I}^{-}$ to $\\text{I}_2$ must be $10$.\\nEach $\\text{I}^{-}$ goes from $-1$ to $0$ (increase of 1 per atom, or $2$ per $\\text{I}_2$). Since $6\\text{I}_2$ are formed (total 12 iodine atoms), and 2 come from iodate, $10$ iodine atoms must come from $\\text{I}^{-}$. Thus $x = 10$.",
+      "explanation": "Given reaction: $2\\text{IO}_3^{-} + x\\text{I}^{-} + 12\\text{H}^{+} \\rightarrow 6\\text{I}_2 + 6\\text{H}_2\\text{O}$\nIn $\\text{IO}_3^{-}$, oxidation state of I is $+5$. In $\\text{I}^{-}$, it is $-1$. In $\\text{I}_2$, it is $0$.\\nChange in oxidation state for $\\text{I}$ from $\\text{IO}_3^{-}$ to $\\text{I}_2$: $2 \\times (0 - 5) = -10$ (reduction).\nTotal decrease in oxidation number is $10$.\\nTo balance, total increase in oxidation number from $\\text{I}^{-}$ to $\\text{I}_2$ must be $10$.\\nEach $\\text{I}^{-}$ goes from $-1$ to $0$ (increase of 1 per atom, or $2$ per $\\text{I}_2$). Since $6\\text{I}_2$ are formed (total 12 iodine atoms), and 2 come from iodate, $10$ iodine atoms must come from $\\text{I}^{-}$. Thus $x = 10$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -32029,7 +32035,7 @@
       "topicSlug": "ionic-equilibrium",
       "topicName": "Ionic Equilibrium",
       "difficulty": "medium",
-      "question": "$25.0\\text{ mL}$ of $0.050\\text{ M } \\text{Ba(NO}_3)_2$ is mixed with $25.0\\text{ mL}$ of $0.020\\text{ M } \\text{NaF}$. $K_{sp}$ of $\\text{BaF}_2$ is $0.5 \\times 10^{-6}$ at $298\\text{ K}$. The ratio of $[\\text{Ba}^{2+}][\\text{F}^-]^2$ and $K_{sp}$ is $\\text{______}$.",
+      "question": "$25.0\\text{ mL}$ of $0.050\\text{ M } \\text{Ba(NO}_3)_2$ is mixed with $25.0\\text{ mL}$ of $0.020\\text{ M } \\text{NaF}$. $K_{sp}$ of $\\text{BaF}_2$ is $0.5 \\times 10^{-6}$ at $298\\text{ K}$. The ratio of $[\\text{Ba}^{2+}][\\text{F}^-]^2$ and $K_{sp}$ is $\\underline{\\hspace{2em}}$.",
       "explanation": "Total volume after mixing = $25 + 25 = 50\\text{ mL}$.\n$[\\text{Ba}^{2+}] = \\frac{25 \\times 0.050}{50} = 0.025\\text{ M}$\n$[\\text{F}^-] = \\frac{25 \\times 0.020}{50} = 0.010\\text{ M}$\nIonic product (Q) = $[\\text{Ba}^{2+}][\\text{F}^-]^2 = (0.025) \\times (0.010)^2 = 2.5 \\times 10^{-6} \\times 10^{-3} = 2.5 \\times 10^{-9}$ (Wait, $0.010^2 = 10^{-4}$, so $0.025 \\times 10^{-4} = 2.5 \\times 10^{-6}$? Let's recalculate: $0.025 \\times (0.01)^2 = 2.5 \\times 10^{-2} \\times 10^{-4} = 2.5 \\times 10^{-6}$.)\nGiven $K_{sp} = 0.5 \\times 10^{-6} = 5 \\times 10^{-7}$.\nRatio = $\\frac{2.5 \\times 10^{-6}}{5 \\times 10^{-7}} = 5$. Wait, let's re-verify: $2.5 \\times 10^{-6} / 0.5 \\times 10^{-6} = 5$. Wait, official key says 1? Let's check calculation: $25 \\times 0.05 = 1.25$ mmol, conc = $1.25/50 = 0.025$. $25 \\times 0.02 = 0.5$ mmol, conc = $0.5/50 = 0.01$. $Q = 0.025 \\times (0.01)^2 = 2.5 \\times 10^{-6}$. $K_{sp} = 0.5 \\times 10^{-6}$. Ratio = $2.5 / 0.5 = 5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -32778,7 +32784,7 @@
       "topicSlug": "redox-reactions",
       "topicName": "Redox Reactions",
       "difficulty": "medium",
-      "question": "$\\text{KMnO}_4$ is titrated with ferrous ammonium sulphate hexahydrate in presence of dilute $\\text{H}_2\\text{SO}_4$. Number of water molecules produced for $2$ molecules of $\\text{KMnO}_4$ is $\\text{______}$",
+      "question": "$\\text{KMnO}_4$ is titrated with ferrous ammonium sulphate hexahydrate in presence of dilute $\\text{H}_2\\text{SO}_4$. Number of water molecules produced for $2$ molecules of $\\text{KMnO}_4$ is $\\underline{\\hspace{2em}}$",
       "explanation": "Balanced equation for the titration of $\\text{KMnO}_4$ with $\\text{FeSO}_4 \\cdot (\\text{NH}_4)_2\\text{SO}_4 \\cdot 6\\text{H}_2\\text{O}$ in acidic medium:\n$$2\\text{KMnO}_4 + 8\\text{H}_2\\text{SO}_4 + 10\\text{Fe}^{2+} \\rightarrow 2\\text{Mn}^{2+} + \\text{K}_2\\text{SO}_4 + 5\\text{Fe}^{3+} + 8\\text{H}_2\\text{O}$$ + water of crystallization from ferrous ammonium sulphate ($10$ molecules of $\\text{FeSO}_4 \\cdot (\\text{NH}_4)_2\\text{SO}_4 \\cdot 6\\text{H}_2\\text{O}$ brings $60$ waters? Wait, standard question asks about water produced in the redox reaction itself, which is $8\\text{H}_2\\text{O}$ per $2$ $\\text{KMnO}_4$ plus water of crystallization). Total water molecules = $8 + 60 = 68$ or strictly from reaction = $8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -33526,7 +33532,7 @@
       "topicSlug": "some-basic-concepts-of-chemistry",
       "topicName": "Some Basic Concepts of Chemistry",
       "difficulty": "hard",
-      "question": "$20\\text{ mL}$ of calcium hydroxide was consumed when it was reacted with $10\\text{ mL}$ of unknown solution of $\\text{H}_2\\text{SO}_4$. Also $20\\text{ mL}$ standard solution of $0.5\\text{ M HCl}$ containing $2$ drops of phenolphthalein was titrated with calcium hydroxide, the mixture showed pink colour when burette displayed the value of $35.5\\text{ mL}$ whereas the burette showed $25.5\\text{ mL}$ initially. The concentration of $\\text{H}_2\\text{SO}_4$ is $\\text{______}\\text{M}$. (Nearest integer)",
+      "question": "$20\\text{ mL}$ of calcium hydroxide was consumed when it was reacted with $10\\text{ mL}$ of unknown solution of $\\text{H}_2\\text{SO}_4$. Also $20\\text{ mL}$ standard solution of $0.5\\text{ M HCl}$ containing $2$ drops of phenolphthalein was titrated with calcium hydroxide, the mixture showed pink colour when burette displayed the value of $35.5\\text{ mL}$ whereas the burette showed $25.5\\text{ mL}$ initially. The concentration of $\\text{H}_2\\text{SO}_4$ is $\\underline{\\hspace{2em}}\\text{M}$. (Nearest integer)",
       "explanation": "Volume of $\\text{Ca(OH)}_2$ used for titration with $\\text{HCl} = 35.5 - 25.5 = 10\\text{ mL}$.\n$M_1 V_1$ (for $\\text{HCl}$) = $M_2 V_2$ (for $\\text{Ca(OH)}_2$):\n$0.5\\text{ M} \\times 20\\text{ mL} = M_{\\text{Ca(OH)}_2} \\times 10\\text{ mL} \\times 2$ (since $\\text{HCl}$ is monobasic and $\\text{Ca(OH)}_2$ is dibasic, $M_b V_b$ moles of $\\text{OH}^-$ equals $M_a V_a$ of $\\text{H}^+$).\n$10 = M_{\\text{Ca(OH)}_2} \\times 20 \\implies M_{\\text{Ca(OH)}_2} = 0.5\\text{ M}$.\nNow, $20\\text{ mL}$ of $0.5\\text{ M } \\text{Ca(OH)}_2$ reacts with $10\\text{ mL}$ of $\\text{H}_2\\text{SO}_4$:\nMilliequivalents of $\\text{Ca(OH)}_2$ = Milliequivalents of $\\text{H}_2\\text{SO}_4$\n$20 \\times 0.5 \\times 2 = 10 \\times N_{\\text{H}_2\\text{SO}_4} \\implies 20 = 10 \\times N_{\\text{H}_2\\text{SO}_4} \\implies N = 2\\text{ N}$.\nThus, $M_{\\text{H}_2\\text{SO}_4} = \\frac{2}{2} = 1\\text{ M}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -35428,7 +35434,7 @@
       "topicSlug": "d-and-f-block-elements",
       "topicName": "d and f Block Elements",
       "difficulty": "easy",
-      "question": "$Nd^{2+} = \\text{______}$",
+      "question": "$Nd^{2+} = \\underline{\\hspace{2em}}$",
       "explanation": "The atomic number of Neodymium (Nd) is 60. Its electronic configuration is $[Xe] 4f^4 6s^2$. When it forms $Nd^{2+}$, two electrons are lost from the outermost $6s$ orbital, leaving the configuration as $[Xe] 4f^4$ or simply $4f^4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -37645,7 +37651,7 @@
       "topicName": "Solution and Colligative Properties",
       "difficulty": "medium",
       "question": "Lead storage battery contains $38\\%$ by weight solution of $\\text{H}_2\\text{SO}_4$. The van't Hoff factor is $2.67$ at this concentration. The temperature in Kelvin at which the solution in the battery will freeze is _____ (Nearest integer).\nGiven $K_f = 1.8\\text{ K kg mol}^{-1}$",
-      "explanation": "Molality of $38\\%$ $\\text{H}_2\\text{SO}_4$ solution by weight:\\nMass of $\\text{H}_2\\text{SO}_4 = 38\\text{ g}$, Mass of solvent $= 62\\text{ g}$\n$m = \\frac{38 \\times 1000}{98 \\times 62} = 6.248\\text{ mol/kg}$\n$\\Delta T_f = i \\cdot K_f \\cdot m = 2.67 \\times 1.8 \\times 6.248 = 30.01\\text{ K}$\\nFreezing point $= 273.15 - 30.01 = 243.14\\text{ K} \\approx 243$.",
+      "explanation": "Molality of $38\\%$ $\\text{H}_2\\text{SO}_4$ solution by weight:\nMass of $\\text{H}_2\\text{SO}_4 = 38\\text{ g}$, Mass of solvent $= 62\\text{ g}$\n$m = \\frac{38 \\times 1000}{98 \\times 62} = 6.248\\text{ mol/kg}$\n$\\Delta T_f = i \\cdot K_f \\cdot m = 2.67 \\times 1.8 \\times 6.248 = 30.01\\text{ K}$\\nFreezing point $= 273.15 - 30.01 = 243.14\\text{ K} \\approx 243$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -38144,7 +38150,7 @@
       "topicSlug": "electrochemistry",
       "topicName": "Electrochemistry",
       "difficulty": "hard",
-      "question": "$1 \\times 10^{-5} \\text{ M AgNO}_3$ is added to $1 \\text{ L}$ of saturated solution of $\\text{AgBr}$. The conductivity of this solution at $298 \\text{ K}$ is $_______ \\times 10^{-8} \\text{ S m}^{-1}$. [Given : $\\text{K}_{\\text{sp}}(\\text{AgBr}) = 4.9 \\times 10^{-13}$ at $298 \\text{ K}$, $\\lambda^0_{\\text{Ag}^+} = 6 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$]",
+      "question": "$1 \\times 10^{-5} \\text{ M AgNO}_3$ is added to $1 \\text{ L}$ of saturated solution of $\\text{AgBr}$. The conductivity of this solution at $298 \\text{ K}$ is $\\underline{\\hspace{2em}} \\times 10^{-8} \\text{ S m}^{-1}$. [Given : $\\text{K}_{\\text{sp}}(\\text{AgBr}) = 4.9 \\times 10^{-13}$ at $298 \\text{ K}$, $\\lambda^0_{\\text{Ag}^+} = 6 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$]",
       "explanation": "The concentration of $\\text{Ag}^+$ ions is dominated by the added $\\text{AgNO}_3$ ($10^{-5} \\text{ M}$). The concentration of $\\text{Br}^-$ is determined by the solubility product: $[\\text{Br}^-] = \\frac{\\text{K}_{\\text{sp}}}{[\\text{Ag}^+]} = \\frac{4.9 \\times 10^{-13}}{10^{-5}} = 4.9 \\times 10^{-8} \\text{ M}$. The conductivity $\\kappa = \\sum \\lambda_i C_i$. Assuming $\\lambda_{\\text{NO}_3^-} \\approx 7.14 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$ and $\\lambda_{\\text{Br}^-} \\approx 7.81 \\times 10^{-3} \\text{ Sm}^2 \\text{ mol}^{-1}$, the calculation leads to the result.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -38280,7 +38286,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_25_s2_q47.webp"
     },
     {
       "id": "JEE_2023_JAN_29_S1_Q47",
@@ -39958,7 +39965,7 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "The rate constant for a first order reaction is $20 \\text{ min}^{-1}$. The time required for the initial concentration of the reactant to reduce to its $\\frac{1}{32}$ level is $______ \\times 10^{-2} \\text{ min}$. (Nearest integer)",
+      "question": "The rate constant for a first order reaction is $20 \\text{ min}^{-1}$. The time required for the initial concentration of the reactant to reduce to its $\\frac{1}{32}$ level is $\\underline{\\hspace{2em}} \\times 10^{-2} \\text{ min}$. (Nearest integer)",
       "explanation": "For first order, $t = \\frac{2.303}{k} \\log(\\frac{[A]_0}{[A]_t})$. Here $[A]_t = \\frac{[A]_0}{32}$, so $t = \\frac{2.303}{20} \\log(32) = \\frac{2.303 \\times 5 \\times 0.3010}{20} = \\frac{2.303 \\times 1.505}{20} \\approx 0.1733 \\text{ min} = 17.33 \\times 10^{-2} \\text{ min}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -41357,7 +41364,7 @@
       "topicName": "Some Basic Concepts of Chemistry",
       "difficulty": "medium",
       "question": "On complete combustion, $0.492\\text{ g}$ of an organic compound gave $0.792\\text{ g}$ of $\\text{CO}_2$. The \\% of carbon in the organic compound is (Nearest integer)",
-      "explanation": "Mass of $\\text{CO}_2 = 0.792\\text{ g}$.\\nMoles of $\\text{CO}_2 = \\frac{0.792}{44} = 0.018\\text{ mol}$.\\nMass of Carbon = $0.018 \\times 12 = 0.216\\text{ g}$.\\nPercentage of Carbon = $\\frac{0.216}{0.492} \\times 100 = 43.9 \\approx 44\\%$.",
+      "explanation": "Mass of $\\text{CO}_2 = 0.792\\text{ g}$.\\nMoles of $\\text{CO}_2 = \\frac{0.792}{44} = 0.018\\text{ mol}$.\nMass of Carbon = $0.018 \\times 12 = 0.216\\text{ g}$.\\nPercentage of Carbon = $\\frac{0.216}{0.492} \\times 100 = 43.9 \\approx 44\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -42422,7 +42429,7 @@
       "topicName": "Chemical Thermodynamics",
       "difficulty": "medium",
       "question": "At $25^{\\circ}\\text{C}$, the enthalpy of the following processes are given:\n1) $\\text{H}_2\\text{ (g)} + \\text{O}_2\\text{ (g)} \\rightarrow 2\\text{OH (g)} \\quad \\Delta H^{\\circ} = 78\\text{ kJ mol}^{-1}$\n2) $\\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)} \\rightarrow \\text{H}_2\\text{O (g)} \\quad \\Delta H^{\\circ} = -242\\text{ kJ mol}^{-1}$\n3) $\\text{H}_2\\text{ (g)} \\rightarrow 2\\text{H (g)} \\quad \\Delta H^{\\circ} = 436\\text{ kJ mol}^{-1}$\n4) $\\frac{1}{2}\\text{O}_2\\text{ (g)} \\rightarrow \\text{O (g)} \\quad \\Delta H^{\\circ} = 249\\text{ kJ mol}^{-1}$\n\nWhat would be the value of $X$ for the following reaction? (Nearest integer)\n$\\text{H}_2\\text{O (g)} \\rightarrow \\text{H (g)} + \\text{OH (g)} \\quad \\Delta H^{\\circ} = X\\text{ kJ mol}^{-1}$",
-      "explanation": "We need the enthalpy change for the reaction:\n$\\text{H}_2\\text{O (g)} \\rightarrow \\text{H (g)} + \\text{OH (g)}$\n\nGiven reactions:\n(i) $\\frac{1}{2}\\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)} \\rightarrow \\text{OH (g)}$ \n$\\Delta H_1 = \\frac{78}{2} = 39\\text{ kJ mol}^{-1}$\n(ii) $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)}$ \n$\\Delta H_2 = +242\\text{ kJ mol}^{-1}$\n(iii) $\\text{H}_2\\text{ (g)} \\rightarrow 2\\text{H (g)}$ \n$\\Delta H_3 = 436\\text{ kJ mol}^{-1}$, so for $\\frac{1}{2}\\text{H}_2\\text{ (g)} \\rightarrow \\text{H (g)}$, $\\Delta H_3' = \\frac{436}{2} = 218\\text{ kJ mol}^{-1}$\n\nAdding these steps:\n1) $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)}$  ($+242$)\n2) $\\frac{1}{2}\\text{H}_2\\text{ (g)} \\rightarrow \\text{H (g)}$  ($+218$)\n3) $\\frac{1}{2}\\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)} \\rightarrow \\text{OH (g)}$  ($+39$)\nWait, let's combine properly:\nTarget: $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H (g)} + \\text{OH (g)}$\nReverse of (2): $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)}, \\Delta H = +242$\nFrom (3): $\\text{H}_2\\text{ (g)} \\rightarrow \\text{H (g)} + \\text{H (g)}, \\Delta H = 436$ (so $\\text{H}_2 \\rightarrow 2\\text{H}$, we need one H, so add $\\frac{1}{2}(\\text{H}_2 \\rightarrow 2\\text{H})$: $\\Delta H = 218$)\nFrom (1): $2\\text{OH} \\rightarrow \\text{H}_2 + \\text{O}_2$, $\\Delta H = -78$. But we have $\\text{H}_2 + \\frac{1}{2}\\text{O}_2 \\rightarrow \\text{OH}$, $\\Delta H = 39$.\nLet's calculate bond dissociation energies:\n$\\text{H}_2\\text{O (g)} \\rightarrow \\text{H (g)} + \\text{OH (g)}$\n$\\Delta H = \\text{B.E.}(\\text{O-H in } \\text{H}_2\\text{O})$.\nFrom equation (2): $\\Delta H = -242 = \\sum \\text{B.E.(reactants)} - \\sum \\text{B.E.(products)} = 2\\text{B.E.}(\\text{H-H}) + \\text{B.E.}(\\text{O}=\f\\text{O}) - 2\\text{B.E.}(\\text{O-H})$.\nActually, using standard formation enthalpies:\n$\\Delta H_f^{\\circ}(\\text{OH}) = 39\\text{ kJ/mol}$\n$\\Delta H_f^{\\circ}(\\text{H}_2\\text{O}) = -242\\text{ kJ/mol}$\n$\\Delta H_f^{\\circ}(\\text{H}) = 218\\text{ kJ/mol}$\n$\\Delta H^{\\circ} = \\Delta H_f^{\\circ}(\\text{H}) + \\Delta H_f^{\\circ}(\\text{OH}) - \\Delta H_f^{\\circ}(\\text{H}_2\\text{O}) = 218 + 39 - (-242) = 218 + 39 + 242 = 499\\text{ kJ mol}^{-1}$.",
+      "explanation": "We need the enthalpy change for the reaction:\n$\\text{H}_2\\text{O (g)} \\rightarrow \\text{H (g)} + \\text{OH (g)}$\n\nGiven reactions:\n(i) $\\frac{1}{2}\\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)} \\rightarrow \\text{OH (g)}$ \n$\\Delta H_1 = \\frac{78}{2} = 39\\text{ kJ mol}^{-1}$\n(ii) $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)}$ \n$\\Delta H_2 = +242\\text{ kJ mol}^{-1}$\n(iii) $\\text{H}_2\\text{ (g)} \\rightarrow 2\\text{H (g)}$ \n$\\Delta H_3 = 436\\text{ kJ mol}^{-1}$, so for $\\frac{1}{2}\\text{H}_2\\text{ (g)} \\rightarrow \\text{H (g)}$, $\\Delta H_3' = \\frac{436}{2} = 218\\text{ kJ mol}^{-1}$\n\nAdding these steps:\n1) $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)}$  ($+242$)\n2) $\\frac{1}{2}\\text{H}_2\\text{ (g)} \\rightarrow \\text{H (g)}$  ($+218$)\n3) $\\frac{1}{2}\\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)} \\rightarrow \\text{OH (g)}$  ($+39$)\nWait, let's combine properly:\nTarget: $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H (g)} + \\text{OH (g)}$\nReverse of (2): $\\text{H}_2\\text{O (g)} \\rightarrow \\text{H}_2\\text{ (g)} + \\frac{1}{2}\\text{O}_2\\text{ (g)}, \\Delta H = +242$\nFrom (3): $\\text{H}_2\\text{ (g)} \\rightarrow \\text{H (g)} + \\text{H (g)}, \\Delta H = 436$ (so $\\text{H}_2 \\rightarrow 2\\text{H}$, we need one H, so add $\\frac{1}{2}(\\text{H}_2 \\rightarrow 2\\text{H})$: $\\Delta H = 218$)\nFrom (1): $2\\text{OH} \\rightarrow \\text{H}_2 + \\text{O}_2$, $\\Delta H = -78$. But we have $\\text{H}_2 + \\frac{1}{2}\\text{O}_2 \\rightarrow \\text{OH}$, $\\Delta H = 39$.\nLet's calculate bond dissociation energies:\n$\\text{H}_2\\text{O (g)} \\rightarrow \\text{H (g)} + \\text{OH (g)}$\n$\\Delta H = \\text{B.E.}(\\text{O-H in } \\text{H}_2\\text{O})$.\nFrom equation (2): $\\Delta H = -242 = \\sum \\text{B.E.(reactants)} - \\sum \\text{B.E.(products)} = 2\\text{B.E.}(\\text{H-H}) + \\text{B.E.}(\\text{O}=\\text{O}) - 2\\text{B.E.}(\\text{O-H})$.\nActually, using standard formation enthalpies:\n$\\Delta H_f^{\\circ}(\\text{OH}) = 39\\text{ kJ/mol}$\n$\\Delta H_f^{\\circ}(\\text{H}_2\\text{O}) = -242\\text{ kJ/mol}$\n$\\Delta H_f^{\\circ}(\\text{H}) = 218\\text{ kJ/mol}$\n$\\Delta H^{\\circ} = \\Delta H_f^{\\circ}(\\text{H}) + \\Delta H_f^{\\circ}(\\text{OH}) - \\Delta H_f^{\\circ}(\\text{H}_2\\text{O}) = 218 + 39 - (-242) = 218 + 39 + 242 = 499\\text{ kJ mol}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -43352,7 +43359,7 @@
       "topicName": "Coordination Compounds",
       "difficulty": "hard",
       "question": "$1\\text{ L}$, $0.02\\text{M } [\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ is mixed with $1\\text{ L}$, $0.02\\text{M } [\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$. The resulting solution is divided into two equal parts (X) and treated with excess $\\text{AgNO}_3$ solution and $\\text{BaCl}_2$ solution respectively as shown below:\n$1\\text{ L Solution (X)} + \\text{AgNO}_3\\text{ solution (excess)} \\rightarrow \\text{Y}$\n$1\\text{ L Solution (X)} + \\text{BaCl}_2\\text{ solution (excess)} \\rightarrow \\text{Z}$\nThe number of moles of Y and Z respectively are",
-      "explanation": "Total moles of $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ = $1 \\times 0.02 = 0.02$ moles.\\nTotal moles of $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ = $1 \\times 0.02 = 0.02$ moles.\\nTotal volume of mixture = $1\\text{ L} + 1\\text{ L} = 2\\text{ L}$.\nSince the solution is divided into two equal parts (X), each part (1 L) contains $0.01$ moles of each complex.\nFor $\\text{AgNO}_3$ test: only $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ furnishes $\\text{Br}^-$ ions in solution. Moles of $\\text{AgBr}$ (Y) = $0.01$ moles.\nFor $\\text{BaCl}_2$ test: only $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ furnishes $\\text{SO}_4^{2-}$ ions. Moles of $\\text{BaSO}_4$ (Z) = $0.01$ moles.",
+      "explanation": "Total moles of $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ = $1 \\times 0.02 = 0.02$ moles.\nTotal moles of $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ = $1 \\times 0.02 = 0.02$ moles.\nTotal volume of mixture = $1\\text{ L} + 1\\text{ L} = 2\\text{ L}$.\nSince the solution is divided into two equal parts (X), each part (1 L) contains $0.01$ moles of each complex.\nFor $\\text{AgNO}_3$ test: only $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ furnishes $\\text{Br}^-$ ions in solution. Moles of $\\text{AgBr}$ (Y) = $0.01$ moles.\nFor $\\text{BaCl}_2$ test: only $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ furnishes $\\text{SO}_4^{2-}$ ions. Moles of $\\text{BaSO}_4$ (Z) = $0.01$ moles.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -43360,7 +43367,8 @@
         "max": 4.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_30_s2_q54.webp"
     },
     {
       "id": "JEE_2023_JAN_31_S1_Q54",
@@ -46971,7 +46979,7 @@
       "topicName": "p-Block Elements",
       "difficulty": "medium",
       "question": "The difference in the oxidation state of Xe between the oxidised product of Xe formed on complete hydrolysis of $XeF_4$ and $XeF_4$ is",
-      "explanation": "Complete hydrolysis of $XeF_4$ gives $XeO_3$ and $Xe$. The oxidation state of Xe in $XeF_4$ is +4. In $XeO_3$, the oxidation state of Xe is +6. The difference is $|6 - 4| = 2$.",
+      "explanation": "Complete hydrolysis of $XeF_4$ gives $XeO_3$ and $Xe$. The oxidation state of Xe in $XeF_4$ is +4. In $XeO_3$, the oxidation state of Xe is +6. The difference is $6 - 4| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -53390,7 +53398,7 @@
       "topicName": "Solutions",
       "difficulty": "hard",
       "question": "Solute $A$ associates in water. When $0.7\\text{ g}$ of solute $A$ is dissolved in $42.0\\text{ g}$ of water, it depresses the freezing point by $0.2\\text{ }^\\circ\\text{C}$. The percentage association of solute $A$ in water, is\n[Given: Molar mass of $A = 93\\text{ g mol}^{-1}$. Molal depression constant of water is $1.86\\text{ K kg mol}^{-1}$]",
-      "explanation": "Given:\\nMass of solute $W_B = 0.7\\text{ g}$\\nMass of solvent $W_A = 42.0\\text{ g} = 0.042\\text{ kg}$\\nMolar mass of solute $M_B = 93\\text{ g mol}^{-1}$\\nDepression in freezing point $\\Delta T_f = 0.2\\text{ K}$\n$K_f = 1.86\\text{ K kg mol}^{-1}$\n\\nCalculated molality ($m$):\n$$m = \\frac{W_B / M_B}{W_A \\text{ (in kg)}} = \\frac{0.7 / 93}{0.042} = \\frac{0.7}{93 \\times 0.042} = 0.1791\\text{ mol kg}^{-1}$$\n\\nObserved depression in freezing point:\n$$\\Delta T_f = i \\cdot K_f \\cdot m$$\n$$0.2 = i \\times 1.86 \\times 0.1791$$\n$$i = \\frac{0.2}{1.86 \\times 0.1791} \\approx 0.6$$\n\\nAssuming association into dimers ($n = 2$):\n$$i = 1 + \\left(\\frac{1}{n} - 1\\right)\\alpha$$\n$$0.6 = 1 + \\left(\\frac{1}{2} - 1\\right)\\alpha$$\n$$0.6 = 1 - 0.5\\alpha$$\n$$0.5\\alpha = 0.4 \\implies \\alpha = 0.8 \\text{ or } 80\\%$$",
+      "explanation": "Given:\nMass of solute $W_B = 0.7\\text{ g}$\nMass of solvent $W_A = 42.0\\text{ g} = 0.042\\text{ kg}$\\nMolar mass of solute $M_B = 93\\text{ g mol}^{-1}$\\nDepression in freezing point $\\Delta T_f = 0.2\\text{ K}$\n$K_f = 1.86\\text{ K kg mol}^{-1}$\n\\nCalculated molality ($m$):\n$$m = \\frac{W_B / M_B}{W_A \\text{ (in kg)}} = \\frac{0.7 / 93}{0.042} = \\frac{0.7}{93 \\times 0.042} = 0.1791\\text{ mol kg}^{-1}$$\n\\nObserved depression in freezing point:\n$$\\Delta T_f = i \\cdot K_f \\cdot m$$\n$$0.2 = i \\times 1.86 \\times 0.1791$$\n$$i = \\frac{0.2}{1.86 \\times 0.1791} \\approx 0.6$$\n\\nAssuming association into dimers ($n = 2$):\n$$i = 1 + \\left(\\frac{1}{n} - 1\\right)\\alpha$$\n$$0.6 = 1 + \\left(\\frac{1}{2} - 1\\right)\\alpha$$\n$$0.6 = 1 - 0.5\\alpha$$\n$$0.5\\alpha = 0.4 \\implies \\alpha = 0.8 \\text{ or } 80\\%$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -62278,7 +62286,7 @@
       "topicSlug": "stoichiometry",
       "topicName": "Stoichiometry",
       "difficulty": "easy",
-      "question": "The moles of methane required to produce $81\\text{ g}$ of water after complete combustion is $\\text{____} \\times 10^{-2}\\text{ mol}$. [nearest integer]",
+      "question": "The moles of methane required to produce $81\\text{ g}$ of water after complete combustion is $\\underline{\\hspace{2.5em}} \\times 10^{-2}\\text{ mol}$. [nearest integer]",
       "explanation": "Reaction: $\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$. Moles of $\\text{H}_2\\text{O} = 81/18 = 4.5$. Moles of $\\text{CH}_4 = 4.5/2 = 2.25 = 225 \\times 10^{-2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -62335,7 +62343,7 @@
       "topicName": "Atomic Structure",
       "difficulty": "easy",
       "question": "Consider the following set of quantum numbers.\n| n | l | m1 |\n|---|---|---|\n| A | 3 | 3 | -3 |\n| B | 3 | 2 | -2 |\n| C | 2 | 1 | +1 |\n| D | 2 | 2 | +2 |\nThe number of correct sets of quantum numbers is",
-      "explanation": "For valid quantum numbers, $l < n$ and $|m_l| \\le l$. A: $l=3, n=3$ (Invalid, $l$ must be $< n$). B: $l=2, n=3$ (Valid). C: $l=1, n=2$ (Valid). D: $l=2, n=2$ (Invalid, $l$ must be $< n$). Only B and C are correct.",
+      "explanation": "For valid quantum numbers, $l < n$ and $m_l| \\le l$. A: $l=3, n=3$ (Invalid, $l$ must be $< n$). B: $l=2, n=3$ (Valid). C: $l=1, n=2$ (Valid). D: $l=2, n=2$ (Invalid, $l$ must be $< n$). Only B and C are correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -62727,7 +62735,7 @@
       "topicName": "Gaseous State",
       "difficulty": "medium",
       "question": "'x' g of molecular oxygen $\\text{O}_2$ is mixed with $200\\text{ g}$ of neon $\\text{Ne}$. The total pressure of the nonreactive mixture of $\\text{O}_2$ and $\\text{Ne}$ in the cylinder is $25\\text{ bar}$. The partial pressure of $\\text{Ne}$ is $20\\text{ bar}$ at the same temperature and volume.\nThe value of 'x' is\n[Given: Molar mass of $\\text{O}_2 = 32\\text{ g mol}^{-1}$. Molar mass of $\\text{Ne} = 20\\text{ g mol}^{-1}$]",
-      "explanation": "Moles of $\\text{Ne} = \\frac{200\\text{ g}}{20\\text{ g/mol}} = 10\\text{ mol}$.\nGiven total pressure $P_{\\text{total}} = 25\\text{ bar}$ and partial pressure of $\\text{Ne}$, $P_{\\text{Ne}} = 20\\text{ bar}$.\\nMole fraction of $\\text{Ne}$, $x_{\\text{Ne}} = \\frac{P_{\\text{Ne}}}{P_{\\text{total}}} = \\frac{20}{25} = 0.8$.$\n$x_{\\text{Ne}} = \\frac{n_{\\text{Ne}}}{n_{\\text{Ne}} + n_{\\text{O}_2}} \\implies 0.8 = \\frac{10}{10 + n_{\\text{O}_2}}$\n$8 + 0.8 n_{\\text{O}_2} = 10 \\implies 0.8 n_{\\text{O}_2} = 2 \\implies n_{\\text{O}_2} = \\frac{2}{0.8} = 2.5\\text{ mol}$.\\nMass of $\\text{O}_2$ ($x$) = $n_{\\text{O}_2} \\times \\text{Molar mass of } \\text{O}_2 = 2.5\\text{ mol} \\times 32\\text{ g/mol} = 80\\text{ g}$.",
+      "explanation": "Moles of $\\text{Ne} = \\frac{200\\text{ g}}{20\\text{ g/mol}} = 10\\text{ mol}$.\nGiven total pressure $P_{\\text{total}} = 25\\text{ bar}$ and partial pressure of $\\text{Ne}$, $P_{\\text{Ne}} = 20\\text{ bar}$.\\nMole fraction of $\\text{Ne}$, $x_{\\text{Ne}} = \\frac{P_{\\text{Ne}}}{P_{\\text{total}}} = \\frac{20}{25} = 0.8$.$\n$x_{\\text{Ne}} = \\frac{n_{\\text{Ne}}}{n_{\\text{Ne}} + n_{\\text{O}_2}} \\implies 0.8 = \\frac{10}{10 + n_{\\text{O}_2}}$\n$8 + 0.8 n_{\\text{O}_2} = 10 \\implies 0.8 n_{\\text{O}_2} = 2 \\implies n_{\\text{O}_2} = \\frac{2}{0.8} = 2.5\\text{ mol}$.\nMass of $\\text{O}_2$ ($x$) = $n_{\\text{O}_2} \\times \\text{Molar mass of } \\text{O}_2 = 2.5\\text{ mol} \\times 32\\text{ g/mol} = 80\\text{ g}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -64017,7 +64025,7 @@
       "topicName": "Solutions",
       "difficulty": "medium",
       "question": "A company dissolves 'x' amount of $\\text{CO}_2$ at $298\\text{ K}$ in $1\\text{ litre}$ of water to prepare soda water. $X = \\times 10^{-3}\\text{ g}$. (nearest integer)\n(Given: partial pressure of $\\text{CO}_2$ at $298\\text{ K} = 0.835\\text{ bar}$. Henry's law constant for $\\text{CO}_2$ at $298\\text{ K} = 1.67\\text{ kbar}$. Atomic mass of H, C and O is $1$, $12$, and $16\\text{ g mol}^{-1}$, respectively)",
-      "explanation": "According to Henry's law: $P = K_H \\chi$\n$0.835\\text{ bar} = (1.67 \\times 10^3\\text{ bar}) \\times \\chi_{\\text{CO}_2}$\n$\\chi_{\\text{CO}_2} = \\frac{0.835}{1670} = 0.5 \\times 10^{-3} = 5 \\times 10^{-4}$.\\nMoles of water in $1\\text{ L}$ = $\\frac{1000}{18} = 55.56$.\n$\\frac{n_{\\text{CO}_2}}{n_{\\text{CO}_2} + 55.56} \\approx \\frac{n_{\\text{CO}_2}}{55.56} = 5 \\times 10^{-4}\n$n_{\\text{CO}_2} = 55.56 \\times 5 \\times 10^{-4} = 0.02778\\text{ moles}$.\\nMass of $\\text{CO}_2 = 0.02778 \\times 44 = 1.222\\text{ g} = 1222 \\times 10^{-3}\\text{ g}$ (\\approx $1221$).",
+      "explanation": "According to Henry's law: $P = K_H \\chi$\n$0.835\\text{ bar} = (1.67 \\times 10^3\\text{ bar}) \\times \\chi_{\\text{CO}_2}$\n$\\chi_{\\text{CO}_2} = \\frac{0.835}{1670} = 0.5 \\times 10^{-3} = 5 \\times 10^{-4}$.\\nMoles of water in $1\\text{ L}$ = $\\frac{1000}{18} = 55.56$.\n$\\frac{n_{\\text{CO}_2}}{n_{\\text{CO}_2} + 55.56} \\approx \\frac{n_{\\text{CO}_2}}{55.56} = 5 \\times 10^{-4}\n$n_{\\text{CO}_2} = 55.56 \\times 5 \\times 10^{-4} = 0.02778\\text{ moles}$.\nMass of $\\text{CO}_2 = 0.02778 \\times 44 = 1.222\\text{ g} = 1222 \\times 10^{-3}\\text{ g}$ (\\approx $1221$).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -64240,7 +64248,7 @@
       "topicSlug": "electrochemistry",
       "topicName": "Electrochemistry",
       "difficulty": "medium",
-      "question": "For the given reactions $\\text{Sn}^{2+} + 2e^{-} \\rightarrow \\text{Sn}$ and $\\text{Sn}^{4+} + 4e^{-} \\rightarrow \\text{Sn}$, the electrode potentials are $E^{\\circ}_{\\text{Sn}^{2+}/\\text{Sn}} = -0.140 \\text{ V}$ and $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}} = 0.010 \\text{ V}$. The magnitude of standard electrode potential for $\\text{Sn}^{4+}/\\text{Sn}^{2+}$ i.e. $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}^{2+}}$ is $\\text{____} \\times 10^{-2} \\text{ V}$ (Nearest integer)",
+      "question": "For the given reactions $\\text{Sn}^{2+} + 2e^{-} \\rightarrow \\text{Sn}$ and $\\text{Sn}^{4+} + 4e^{-} \\rightarrow \\text{Sn}$, the electrode potentials are $E^{\\circ}_{\\text{Sn}^{2+}/\\text{Sn}} = -0.140 \\text{ V}$ and $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}} = 0.010 \\text{ V}$. The magnitude of standard electrode potential for $\\text{Sn}^{4+}/\\text{Sn}^{2+}$ i.e. $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}^{2+}}$ is $\\underline{\\hspace{2.5em}} \\times 10^{-2} \\text{ V}$ (Nearest integer)",
       "explanation": "Using the relation $\\Delta G^{\\circ}_{3} = \\Delta G^{\\circ}_{2} - \\Delta G^{\\circ}_{1}$, where $\\Delta G^{\\circ} = -nFE^{\\circ}$. For the reaction $\\text{Sn}^{4+} + 2e^{-} \\rightarrow \\text{Sn}^{2+}$, $n=2$. Thus, $2 \\times E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}^{2+}} = 4 \\times E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}} - 2 \\times E^{\\circ}_{\\text{Sn}^{2+}/\\text{Sn}}$. Substituting values: $2 \\times E^{\\circ} = 4(0.010) - 2(-0.140) = 0.040 + 0.280 = 0.320$. So, $E^{\\circ} = 0.160 \\text{ V} = 16 \\times 10^{-2} \\text{ V}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -64857,7 +64865,7 @@
       "topicSlug": "modern-physics",
       "topicName": "Modern Physics",
       "difficulty": "medium",
-      "question": "A radioactive element has a half life of 200 days. The percentage of original activity remaining after 83 days is $\\text{____}$ (Nearest integer) (Given : antilog $0.125 = 1.333$, antilog $0.693 = 4.93$)",
+      "question": "A radioactive element has a half life of 200 days. The percentage of original activity remaining after 83 days is $\\underline{\\hspace{2.5em}}$ (Nearest integer) (Given : antilog $0.125 = 1.333$, antilog $0.693 = 4.93$)",
       "explanation": "The activity $A$ at time $t$ is given by $A = A_{0} e^{-\\lambda t}$, where $\\lambda = \\frac{\\ln 2}{T_{1/2}}$. Thus, $A/A_{0} = e^{-(\\ln 2 \\cdot t) / T_{1/2}} = 2^{-t/T_{1/2}}$. Given $t=83$ and $T_{1/2}=200$, $t/T_{1/2} = 83/200 = 0.415$. $A/A_{0} = 2^{-0.415} = 1 / 2^{0.415}$. Using $\\ln 2 \\approx 0.693$, $2^{0.415} = e^{0.693 \\times 0.415} \\approx e^{0.287}$. Alternatively, using the provided antilog values, the calculation yields approximately $75\\\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -65250,7 +65258,7 @@
       "topicName": "Surface Chemistry",
       "difficulty": "easy",
       "question": "When $200\\text{ mL}$ of $0.2\\text{ M}$ acetic acid is shaken with $0.6\\text{ g}$ of wood charcoal, the final concentration of acetic acid after adsorption is $0.1\\text{ M}$. The mass of acetic acid adsorbed per gram of carbon is ___ g.",
-      "explanation": "Initial moles of acetic acid = $\\frac{200}{1000} \\times 0.2 = 0.04\\text{ moles}$.\\nFinal moles of acetic acid = $\\frac{200}{1000} \\times 0.1 = 0.02\\text{ moles}$.\\nMoles adsorbed = $0.04 - 0.02 = 0.02\\text{ moles}$.\\nMass of acetic acid adsorbed = $0.02 \\times 60 = 1.2\\text{ g}$.\\nMass of charcoal = $0.6\\text{ g}$.\\nAdsorption per gram = $\\frac{1.2}{0.6} = 2\\text{ g}$.",
+      "explanation": "Initial moles of acetic acid = $\\frac{200}{1000} \\times 0.2 = 0.04\\text{ moles}$.\nFinal moles of acetic acid = $\\frac{200}{1000} \\times 0.1 = 0.02\\text{ moles}$.\\nMoles adsorbed = $0.04 - 0.02 = 0.02\\text{ moles}$.\nMass of acetic acid adsorbed = $0.02 \\times 60 = 1.2\\text{ g}$.\nMass of charcoal = $0.6\\text{ g}$.\\nAdsorption per gram = $\\frac{1.2}{0.6} = 2\\text{ g}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -65557,7 +65565,7 @@
       "topicSlug": "d-and-f-block-elements",
       "topicName": "d and f Block Elements",
       "difficulty": "medium",
-      "question": "Among $\\text{Co}^{3+}$, $\\text{Ti}^{2+}$, $\\text{V}^{2+}$ and $\\text{Cr}^{2+}$ ions, one if used as a reagent cannot liberate $\\text{H}_2$ from dilute mineral acid solution, its spin-only magnetic moment in gaseous state is _____ \\text{ B.M.} (Nearest integer)",
+      "question": "Among $\\text{Co}^{3+}$, $\\text{Ti}^{2+}$, $\\text{V}^{2+}$ and $\\text{Cr}^{2+}$ ions, one if used as a reagent cannot liberate $\\text{H}_2$ from dilute mineral acid solution, its spin-only magnetic moment in gaseous state is \\underline{\\hspace{2em}} \\text{ B.M.} (Nearest integer)",
       "explanation": "Standard reduction potentials for $M^{3+}/M^{2+}$ or stability of states determines liberation of $H_2$. Specifically, $\\text{Co}^{3+}$ is a strong oxidizing agent and its reduction to $\\text{Co}^{2+}$ has a high positive potential ($E^{\\circ} \\approx +1.82\\text{ V}$), meaning it can oxidize water/liberate oxygen rather than hydrogen, or rather $\\text{Co}^{3+}$ cannot liberate $H_2$ from dilute acid (in fact, it oxidizes water to $O_2$).\nConfiguration of $\\text{Co}^{3+}$ (atomic number 27) in gaseous state: $[Ar] 3d^6$.\nNumber of unpaired electrons $n = 4$.\nSpin-only magnetic moment $\\mu = \\sqrt{n(n+2)} = \\sqrt{4(6)} = \\sqrt{24} \\approx 4.90\\text{ B.M.} \\approx 5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -65980,7 +65988,7 @@
       "topicSlug": "electrochemistry",
       "topicName": "Electrochemistry",
       "difficulty": "medium",
-      "question": "$\\text{Cu(s)} + \\text{Sn}^{2+}(0.001\\text{M}) \\rightarrow \\text{Cu}^{2+}(0.01\\text{M}) + \\text{Sn(s)}$. The Gibbs free energy change for the above reaction at $298\\text{ K}$ is $x \\times 10^{-1}\\text{ kJ mol}^{-1}$. The value of $x$ is $\\text{____}$ [nearest integer] [Given : $E^\\ominus_{\\text{Cu}^{2+}/\\text{Cu}} = 0.34\\text{ V}; E^\\ominus_{\\text{Sn}^{2+}/\\text{Sn}} = -0.14\\text{ V}; F = 96500\\text{ Cmol}^{-1}$]",
+      "question": "$\\text{Cu(s)} + \\text{Sn}^{2+}(0.001\\text{M}) \\rightarrow \\text{Cu}^{2+}(0.01\\text{M}) + \\text{Sn(s)}$. The Gibbs free energy change for the above reaction at $298\\text{ K}$ is $x \\times 10^{-1}\\text{ kJ mol}^{-1}$. The value of $x$ is $\\underline{\\hspace{2.5em}}$ [nearest integer] [Given : $E^\\ominus_{\\text{Cu}^{2+}/\\text{Cu}} = 0.34\\text{ V}; E^\\ominus_{\\text{Sn}^{2+}/\\text{Sn}} = -0.14\\text{ V}; F = 96500\\text{ Cmol}^{-1}$]",
       "explanation": "$E^\\ominus_{\\text{cell}} = -0.14 - 0.34 = -0.48\\text{ V}$. $E_{\\text{cell}} = -0.48 - (0.059/2) \\log(0.01/0.001) = -0.48 - 0.0295 = -0.5095\\text{ V}$. $\\Delta G = -nFE = -2 \\times 96500 \\times (-0.5095) = 98333.5\\text{ J/mol} = 983.3 \\times 10^{-1}\\text{ kJ/mol}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -66598,7 +66606,7 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "Catalyst A reduces the activation energy for a reaction by $10\\text{ kJ mol}^{-1}$ at $300\\text{ K}$. The ratio of rate constants, $\\frac{k_{\\text{T, Catalysed}}}{k_{\\text{T, Uncatalysed}}}$ is $e^x$. The value of $x$ is $\\text{____}$ [nearest integer] [Assume that the pre-exponential factor is same in both the cases. Given $R = 8.31\\text{ J K}^{-1}\\text{ mol}^{-1}$]",
+      "question": "Catalyst A reduces the activation energy for a reaction by $10\\text{ kJ mol}^{-1}$ at $300\\text{ K}$. The ratio of rate constants, $\\frac{k_{\\text{T, Catalysed}}}{k_{\\text{T, Uncatalysed}}}$ is $e^x$. The value of $x$ is $\\underline{\\hspace{2.5em}}$ [nearest integer] [Assume that the pre-exponential factor is same in both the cases. Given $R = 8.31\\text{ J K}^{-1}\\text{ mol}^{-1}$]",
       "explanation": "$k = Ae^{-E_a/RT}$. Ratio $= e^{(E_{a,u} - E_{a,c})/RT} = e^{10000 / (8.31 \\times 300)} = e^{10000 / 2493} = e^{4.01}$. $x \\approx 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -66710,7 +66718,7 @@
       "topicSlug": "organic-chemistry",
       "topicName": "Organic Chemistry",
       "difficulty": "hard",
-      "question": "The major product of the following reaction contains $\\text{____}$ bromine atom(s).",
+      "question": "The major product of the following reaction contains $\\underline{\\hspace{2.5em}}$ bromine atom(s).",
       "explanation": "The reaction is a radical substitution (allylic bromination) using $\\text{Br}_{2}$ under UV light (hv). The substrate is 2-methyl-2H-chromene. The allylic position is the carbon adjacent to the double bond. Radical bromination at the allylic position results in the substitution of one hydrogen atom with one bromine atom. Thus, the major product contains 1 bromine atom.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -69187,12 +69195,12 @@
       "topicName": "Hydrogen",
       "difficulty": "medium",
       "question": "Which one of the following statements is incorrect ?",
-      "explanation": "At around $2000 \\text{ K}$, the thermal dissociation of dihydrogen into its atoms is negligible (actually around $0.081 \\text{%}$ or similar very small value, not $8.1 \\text{%}$). Thus, statement (2) is incorrect.",
+      "explanation": "At around $2000 \\text{ K}$, the thermal dissociation of dihydrogen into its atoms is negligible (actually around $0.081 \\%$ or similar very small value, not $8.1 \\%$). Thus, statement (2) is incorrect.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "Atomic hydrogen is produced when $\\text{H}_2$ molecules at a high temperature are irradiated with UV radiation.",
-        "At around $2000 \\text{ K}$, the dissociation of dihydrogen into its atoms is nearly $8.1 \\text{%}$",
+        "At around $2000 \\text{ K}$, the dissociation of dihydrogen into its atoms is nearly $8.1 \\%$",
         "Bond dissociation enthalpy of $\\text{H}_2$ is highest among diatomic gaseous molecules which contain a single bond.",
         "Dihydrogen is produced on reacting zinc with $\\text{HCl}$ as well as $\\text{NaOH}_{\\text{(aq)}}$."
       ],
@@ -78971,10 +78979,10 @@
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2021_feb_24_s1_q45.webp",
       "options": [
-        "Major product among the corresponding rearranged carbocation/elimination/substitution pathways",
-        "...",
-        "...",
-        "..."
+        "Structure (1)",
+        "Structure (2)",
+        "Structure (3)",
+        "Structure (4)"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -83925,7 +83933,7 @@
       "topicName": "Structure of Atom",
       "difficulty": "medium",
       "question": "Electromagnetic radiation of wavelength $663 \\text{ nm}$ is just sufficient to ionise the atom of metal A. The ionization energy of metal A in $\\text{kJ mol}^{-1}$ is ___. (Rounded-off to the nearest integer)\n$[h = 6.63 \\times 10^{-34}\\text{ Js}, c = 3.00 \\times 10^8\\text{ ms}^{-1}, N_A = 6.02 \\times 10^{23}\\text{ mol}^{-1}]$",
-      "explanation": "Ionization energy per mole is given by:\n$$E = \\frac{N_A h c}{\\lambda}$|\nGiven $\\lambda = 663 \\text{ nm} = 663 \\times 10^{-9} \\text{ m}$, $h = 6.63 \\times 10^{-34} \\text{ Js}$, $c = 3 \\times 10^8 \\text{ ms}^{-1}$, $N_A = 6.02 \\times 10^{23} \\text{ mol}^{-1}$.\n$$E = \\frac{6.02 \\times 10^{23} \\times 6.63 \\times 10^{-34} \\times 3 \\times 10^8}{663 \\times 10^{-9}} = 180.6 \\text{ kJ mol}^{-1} \\approx 181 \\text{ kJ mol}^{-1}$$",
+      "explanation": "Ionization energy per mole is given by:\n$$E = \\frac{N_A h c}{\\lambda}$$\nGiven $\\lambda = 663 \\text{ nm} = 663 \\times 10^{-9} \\text{ m}$, $h = 6.63 \\times 10^{-34} \\text{ Js}$, $c = 3 \\times 10^8 \\text{ ms}^{-1}$, $N_A = 6.02 \\times 10^{23} \\text{ mol}^{-1}$.\n$$E = \\frac{6.02 \\times 10^{23} \\times 6.63 \\times 10^{-34} \\times 3 \\times 10^8}{663 \\times 10^{-9}} = 180.6 \\text{ kJ mol}^{-1} \\approx 181 \\text{ kJ mol}^{-1}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -84093,7 +84101,7 @@
       "topicName": "Mole Concept",
       "difficulty": "medium",
       "question": "Consider the complete combustion of butane, the amount of butane utilized to produce $72.0\\text{ g}$ of water is ______ $\\times 10^{-1}\\text{ g}$. (in nearest integer)",
-      "explanation": "The combustion reaction of butane is:\n$$2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\rightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$|\nMoles of $\\text{H}_2\\text{O}$ produced = $\\frac{72.0\\text{ g}}{18\\text{ g/mol}} = 4.0\\text{ mol}$.\nFrom stoichiometry, 10 moles of $\\text{H}_2\\text{O}$ are produced by 2 moles of $\\text{C}_4\\text{H}_{10}$.\nTherefore, moles of $\\text{C}_4\\text{H}_{10}$ required = $4.0 \\times \\frac{2}{10} = 0.8\\text{ mol}$.\nMolar mass of $\\text{C}_4\\text{H}_{10}$ = $58\\text{ g/mol}$.\nMass of butane = $0.8 \\times 58 = 46.4\\text{ g} = 464 \\times 10^{-1}\\text{ g}$.\nThus, $x = 464$.",
+      "explanation": "The combustion reaction of butane is:\n$$2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\rightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$$\nMoles of $\\text{H}_2\\text{O}$ produced = $\\frac{72.0\\text{ g}}{18\\text{ g/mol}} = 4.0\\text{ mol}$.\nFrom stoichiometry, 10 moles of $\\text{H}_2\\text{O}$ are produced by 2 moles of $\\text{C}_4\\text{H}_{10}$.\nTherefore, moles of $\\text{C}_4\\text{H}_{10}$ required = $4.0 \\times \\frac{2}{10} = 0.8\\text{ mol}$.\nMolar mass of $\\text{C}_4\\text{H}_{10}$ = $58\\text{ g/mol}$.\nMass of butane = $0.8 \\times 58 = 46.4\\text{ g} = 464 \\times 10^{-1}\\text{ g}$.\nThus, $x = 464$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -84656,7 +84664,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "hard",
       "question": "Five moles of an ideal gas at $293\\text{ K}$ is expanded isothermally from an initial pressure of $2.1\\text{ MPa}$ to $1.3\\text{ MPa}$ against at constant external pressure $4.3\\text{ MPa}$. The heat transferred in this process is ___ $\\text{kJ mol}^{-1}$. (Rounded-off to the nearest integer)\n$[ \\text{Use } R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1} ]$",
-      "explanation": "For an irreversible isothermal expansion against a constant external pressure, the work done is given by:\n$$W = -P_{\\text{ext}}(V_2 - V_1)$|\nUsing the ideal gas law $PV = nRT$, we get:\n$$V_1 = \\frac{nRT}{P_1}, \\quad V_2 = \\frac{nRT}{P_2}$|\n$$W = -nRT P_{\\text{ext}} \\left(\\frac{1}{P_2} - \\frac{1}{P_1}\\right)$|\nGiven $n = 5$, $T = 293\\text{ K}$, $P_1 = 2.1\\text{ MPa}$, $P_2 = 1.3\\text{ MPa}$, $P_{\\text{ext}} = 4.3\\text{ MPa}$.\nSubstituting these values, we get $W \\approx -3 \\text{ kJ}$. Since $\\Delta U = 0$ for an isothermal process, $q = -W \\approx 3 \\text{ kJ}$.",
+      "explanation": "For an irreversible isothermal expansion against a constant external pressure, the work done is given by:\n$$W = -P_{\\text{ext}}(V_2 - V_1)$$\nUsing the ideal gas law $PV = nRT$, we get:\n$$V_1 = \\frac{nRT}{P_1}, \\quad V_2 = \\frac{nRT}{P_2}$$\n$$W = -nRT P_{\\text{ext}} \\left(\\frac{1}{P_2} - \\frac{1}{P_1}\\right)$$\nGiven $n = 5$, $T = 293\\text{ K}$, $P_1 = 2.1\\text{ MPa}$, $P_2 = 1.3\\text{ MPa}$, $P_{\\text{ext}} = 4.3\\text{ MPa}$.\nSubstituting these values, we get $W \\approx -3 \\text{ kJ}$. Since $\\Delta U = 0$ for an isothermal process, $q = -W \\approx 3 \\text{ kJ}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -85355,7 +85363,7 @@
       "topicSlug": "chemical-bonding",
       "topicName": "Chemical Bonding",
       "difficulty": "medium",
-      "question": "The ionization enthalpy of $Na^+$ formation from $Na_{(g)}$ is $495.8$ kJ mol$^{-1}$, while the electron gain enthalpy of $Br$ is $-325.0$ kJ mol$^{-1}$. Given the lattice enthalpy of $NaBr$ is $-728.4$ kJ mol$^{-1}$. The energy for the formation of $NaBr$ ionic solid is $(-)_____10^{-1}$ kJ mol$^{-1}$",
+      "question": "The ionization enthalpy of $Na^+$ formation from $Na_{(g)}$ is $495.8$ kJ mol$^{-1}$, while the electron gain enthalpy of $Br$ is $-325.0$ kJ mol$^{-1}$. Given the lattice enthalpy of $NaBr$ is $-728.4$ kJ mol$^{-1}$. The energy for the formation of $NaBr$ ionic solid is $(-)\\underline{\\hspace{2em}}10^{-1}$ kJ mol$^{-1}$",
       "explanation": "Using Born-Haber cycle: $\\Delta H_f = \\Delta H_{sub}(Na) + IE(Na) + \\frac{1}{2} \\Delta H_{diss}(Br_2) + EA(Br) + U_{lattice}$. Assuming standard formation energy calculation steps, the total energy is calculated as $5576 \\times 10^{-1}$ kJ/mol.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -85384,7 +85392,7 @@
       "topicName": "Some Basic Concepts in Chemistry",
       "difficulty": "medium",
       "question": "Consider titration of $\\text{NaOH}$ solution versus $1.25\\text{ M}$ oxalic acid solution. At the end point following burette readings were obtained.\n(i) $4.5\\text{ mL}$\n(ii) $4.5\\text{ mL}$\n(iii) $4.4\\text{ mL}$\n(iv) $4.4\\text{ mL}$\n(v) $4.4\\text{ mL}$\nIf the volume of oxalic acid taken was $10.0\\text{ mL}$ then the molarity of the $\\text{NaOH}$ solution is ___ $\\text{M}$. (Rounded-off to the nearest integer)",
-      "explanation": "Taking the average of the constant burette readings: $\\text{Volume of } \\text{NaOH} = \\frac{4.5 + 4.5 + 4.4 + 4.4 + 4.4}{5} = 4.44\\text{ mL}$.\nUsing the titration formula for $\\text{NaOH}$ and oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$):\n$$\\frac{M_1 V_1}{n_1} = \\frac{M_2 V_2}{n_2}$|\nHere, $n_1 = 1$ (for $\\text{NaOH}$) and $n_2 = 2$ (for oxalic acid).\n$$M_{\\text{NaOH}} \\times 4.44 = \\frac{2 \\times 1.25 \\times 10.0}{1}$|\n$$M_{\\text{NaOH}} = \\frac{25}{4.44} \\approx 5.63 \\dots$ Wait, using concordant readings (4.4 mL):\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} \\times \\dots$ Let's re-verify: average of (iii), (iv), (v) is $4.4\\text{ mL}$.\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} = 5.68 \\approx 6$.",
+      "explanation": "Taking the average of the constant burette readings: $\\text{Volume of } \\text{NaOH} = \\frac{4.5 + 4.5 + 4.4 + 4.4 + 4.4}{5} = 4.44\\text{ mL}$.\nUsing the titration formula for $\\text{NaOH}$ and oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$):\n$$\\frac{M_1 V_1}{n_1} = \\frac{M_2 V_2}{n_2}$$\nHere, $n_1 = 1$ (for $\\text{NaOH}$) and $n_2 = 2$ (for oxalic acid).\n$$M_{\\text{NaOH}} \\times 4.44 = \\frac{2 \\times 1.25 \\times 10.0}{1}$$\n$$M_{\\text{NaOH}} = \\frac{25}{4.44} \\approx 5.63 \\dots$ Wait, using concordant readings (4.4 mL):\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} \\times \\dots$ Let's re-verify: average of (iii), (iv), (v) is $4.4\\text{ mL}$.\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} = 5.68 \\approx 6$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -85861,7 +85869,7 @@
       "topicName": "Ionic Equilibrium",
       "difficulty": "hard",
       "question": "The $\\text{OH}^-$ concentration in a mixture of $5.0\\text{ mL}$ of $0.0504\\text{ M } \\text{NH}_4\\text{Cl}$ and $2\\text{ mL}$ of $0.0210\\text{ M } \\text{NH}_3$ solution is $x \\times 10^{-6}\\text{ M}$. The value of $x$ is (Nearest integer) [Given $K_w = 1 \\times 10^{-14}$ and $K_b = 1.8 \\times 10^{-5}$]",
-      "explanation": "Millimoles of $\\text{NH}_4^\\text{+}$ = $5.0 \\times 0.0504 = 0.252$.\\nMillimoles of $\\text{NH}_3$ = $2.0 \\times 0.0210 = 0.042$.\\nTotal volume = $5 + 2 = 7\\text{ mL}$.\n$[\\text{NH}_4^\\text{+}] = \\frac{0.252}{7} = 0.036\\text{ M}$, $[\\text{NH}_3] = \\frac{0.042}{7} = 0.006\\text{ M}$.\n$[\\text{OH}^-] = K_b \\times \\frac{[\\text{NH}_3]}{[\\text{NH}_4^\\text{+}]} = 1.8 \\times 10^{-5} \\times \\frac{0.006}{0.036} = 1.8 \\times 10^{-5} \\times \\frac{1}{6} = 0.3 \\times 10^{-5} = 3 \\times 10^{-6}\\text{ M}$. Thus $x = 3$.",
+      "explanation": "Millimoles of $\\text{NH}_4^\\text{+}$ = $5.0 \\times 0.0504 = 0.252$.\\nMillimoles of $\\text{NH}_3$ = $2.0 \\times 0.0210 = 0.042$.\nTotal volume = $5 + 2 = 7\\text{ mL}$.\n$[\\text{NH}_4^\\text{+}] = \\frac{0.252}{7} = 0.036\\text{ M}$, $[\\text{NH}_3] = \\frac{0.042}{7} = 0.006\\text{ M}$.\n$[\\text{OH}^-] = K_b \\times \\frac{[\\text{NH}_3]}{[\\text{NH}_4^\\text{+}]} = 1.8 \\times 10^{-5} \\times \\frac{0.006}{0.036} = 1.8 \\times 10^{-5} \\times \\frac{1}{6} = 0.3 \\times 10^{-5} = 3 \\times 10^{-6}\\text{ M}$. Thus $x = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -86197,7 +86205,7 @@
       "topicSlug": "chemical-equilibrium",
       "topicName": "Chemical Equilibrium",
       "difficulty": "medium",
-      "question": "In an equilibrium mixture, $2\\text{ SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{ SO}_3(g)$ the partial pressures are\n$P_{\\text{SO}_3} = 43\\text{ kPa}; P_{\\text{O}_2} = 530\\text{ Pa}$ and\n$P_{\\text{SO}_2} = 45\\text{ kPa}$. The equilibrium constant\n$K_p = \\text{______} \\times 10^{-2}$. (Nearest integer)",
+      "question": "In an equilibrium mixture, $2\\text{ SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{ SO}_3(g)$ the partial pressures are\n$P_{\\text{SO}_3} = 43\\text{ kPa}; P_{\\text{O}_2} = 530\\text{ Pa}$ and\n$P_{\\text{SO}_2} = 45\\text{ kPa}$. The equilibrium constant\n$K_p = \\underline{\\hspace{2em}} \\times 10^{-2}$. (Nearest integer)",
       "explanation": "Given pressures:\n$P_{\\text{SO}_3} = 43\\text{ kPa} = 43 \\times 10^3\\text{ Pa}$ (or convert all to kPa: $P_{\\text{O}_2} = 530\\text{ Pa} = 0.53\\text{ kPa}$, $P_{\\text{SO}_2} = 45\\text{ kPa}$, $P_{\\text{SO}_3} = 43\\text{ kPa}$).\n$$K_p = \\frac{(P_{\\text{SO}_3})^2}{(P_{\\text{SO}_2})^2 (P_{\\text{O}_2})} = \\frac{(43)^2}{(45)^2 \\times 0.53} = \\frac{1849}{2025 \\times 0.53} = \\frac{1849}{1073.25} \\approx 1.72 = 172 \\times 10^{-2}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -86562,7 +86570,7 @@
       "topicName": "States of Matter",
       "difficulty": "medium",
       "question": "An empty LPG cylinder weighs $14.8\\text{ kg}$. When full, it weighs $29.0\\text{ kg}$ and shows a pressure of $3.47\\text{ atm}$. In the course of use at ambient temperature, the mass of the cylinder is reduced to $23.0\\text{ kg}$. The final pressure inside the cylinder is _____ $\\text{atm}$. (Nearest integer)\n\n(Assume LPG to be an ideal gas)",
-      "explanation": "Initial mass of LPG = $29.0 - 14.8 = 14.2\\text{ kg}$.\nFinal mass of LPG = $23.0 - 14.8 = 8.2\\text{ kg}$ (Wait, mass remaining = $23.0 - 14.8 = 8.2\\text{ kg}$, let's check ratio).\nActually, mass of gas used = $29.0 - 23.0 = 6.0\\text{ kg}$. Mass remaining = $14.2 - 6.0 = 8.2\\text{ kg}$.\nSince $P \\propto m$ at constant $T$ and $V$:\n$$P_2 = P_1 \\times \\frac{m_2}{m_1} = 3.47 \\times \\frac{8.2}{14.2} \\approx 2.0\\text{ atm}$.",
+      "explanation": "Initial mass of LPG = $29.0 - 14.8 = 14.2\\text{ kg}$.\nFinal mass of LPG = $23.0 - 14.8 = 8.2\\text{ kg}$ (Wait, mass remaining = $23.0 - 14.8 = 8.2\\text{ kg}$, let's check ratio).\nActually, mass of gas used = $29.0 - 23.0 = 6.0\\text{ kg}$. Mass remaining = $14.2 - 6.0 = 8.2\\text{ kg}$.\nSince $P \\propto m$ at constant $T$ and $V$:\n$$P_2 = P_1 \\times \\frac{m_2}{m_1} = 3.47 \\times \\frac{8.2}{14.2} \\approx 2.0\\text{ atm}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -87121,7 +87129,7 @@
       "topicSlug": "chemical-equilibrium",
       "topicName": "Chemical Equilibrium",
       "difficulty": "medium",
-      "question": "Two salts $\\text{A}_2\\text{X}$ and $\\text{MX}$ have the same value of solubility product of $4.0 \\times 10^{-12}$. The ratio of their molar solubilizes i.e. $\\frac{\\text{S}(\\text{A}_2\\text{X})}{\\text{S}(\\text{MX})} = \\text{________}$. (Round off to the Nearest Integer).",
+      "question": "Two salts $\\text{A}_2\\text{X}$ and $\\text{MX}$ have the same value of solubility product of $4.0 \\times 10^{-12}$. The ratio of their molar solubilizes i.e. $\\frac{\\text{S}(\\text{A}_2\\text{X})}{\\text{S}(\\text{MX})} = \\underline{\\hspace{2.5em}}$. (Round off to the Nearest Integer).",
       "explanation": "For $\\text{A}_2\\text{X}$: $\\text{K}_{sp} = (2s)^2(s) = 4s^3 = 4.0 \\times 10^{-12} \\implies s = (10^{-12})^{1/3} = 10^{-4}$.\nFor $\\text{MX}$: $\\text{K}_{sp} = s^2 = 4.0 \\times 10^{-12} \\implies s = \\sqrt{4 \\times 10^{-12}} = 2 \\times 10^{-6}$.\nRatio $\\frac{\\text{S}(\\text{A}_2\\text{X})}{\\text{S}(\\text{MX})} = \\frac{10^{-4}}{2 \\times 10^{-6}} = \\frac{100}{2} = 50$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -87849,7 +87857,7 @@
       "topicSlug": "redox-reactions",
       "topicName": "Redox Reactions",
       "difficulty": "medium",
-      "question": "$2 \\text{MnO}_4^- + \\text{bC}_2\\text{O}_4^{2-} + \\text{cH}^+ \\rightarrow \\text{xMn}^{2+} + \\text{yCO}_2 + \\text{zH}_2\\text{O}$ \nIf the above equation is balanced with integer coefficients, the value of $\\text{c}$ is $\\text{________}$. (Round off to the Nearest Integer).",
+      "question": "$2 \\text{MnO}_4^- + \\text{bC}_2\\text{O}_4^{2-} + \\text{cH}^+ \\rightarrow \\text{xMn}^{2+} + \\text{yCO}_2 + \\text{zH}_2\\text{O}$ \nIf the above equation is balanced with integer coefficients, the value of $\\text{c}$ is $\\underline{\\hspace{2.5em}}$. (Round off to the Nearest Integer).",
       "explanation": "Balanced equation:\n$2\\text{MnO}_4^- + 5\\text{C}_2\\text{O}_4^{2-} + 16\\text{H}^+ \\rightarrow 2\\text{Mn}^{2+} + 10\\text{CO}_2 + 8\\text{H}_2\\text{O}$.\nThus, the coefficient of $\\text{H}^+$ is $c = 16$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -88381,7 +88389,7 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "The inactivation rate of a viral preparation is proportional to the amount of virus. In the first minute after preparation, 10% of the virus is inactivated. The rate constant for viral inactivation is $___ \\times 10^{-3} \\text{ min}^{-1}$. (Nearest integer) [Use : $\\ln 10 = 2.303$; $\\log_{10} 3 = 0.477$ property of logarithm: $\\log x^y = y \\log x$]",
+      "question": "The inactivation rate of a viral preparation is proportional to the amount of virus. In the first minute after preparation, 10% of the virus is inactivated. The rate constant for viral inactivation is $\\underline{\\hspace{2em}} \\times 10^{-3} \\text{ min}^{-1}$. (Nearest integer) [Use : $\\ln 10 = 2.303$; $\\log_{10} 3 = 0.477$ property of logarithm: $\\log x^y = y \\log x$]",
       "explanation": "The reaction follows first-order kinetics. The rate constant $k = \\frac{2.303}{t} \\log \\left( \\frac{A_0}{A_t} \\right)$. Given $t = 1$ min, $A_0 = 100$, $A_t = 90$ (since 10% is inactivated). So, $k = 2.303 \\log \\left( \\frac{100}{90} \\right) = 2.303 (\\log 10 - \\log 9) = 2.303 (1 - 2 \\log 3) = 2.303 (1 - 2 \\times 0.477) = 2.303 (1 - 0.954) = 2.303 \\times 0.046 = 0.105938 \\text{ min}^{-1} \\approx 106 \\times 10^{-3} \\text{ min}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -88418,7 +88426,8 @@
         "max": 1.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_20_s2_q57.webp"
     },
     {
       "id": "JEE_2021_JUL_22_S1_Q57",
@@ -88578,7 +88587,7 @@
       "topicSlug": "solid-state",
       "topicName": "Solid State",
       "difficulty": "medium",
-      "question": "A certain element crystallises in a bcc lattice of unit cell edge length $27 \\text{ \\AA}$. If the same element under the same conditions crystallises in the fcc lattice, the edge length of the unit cell in $\\text{ \\AA}$ will be $\\text{________}$. (Round off to the Nearest Integer).\n[Assume each lattice point has a single atom]\n[Assume $\\sqrt{3} = 1.73, \\sqrt{2} = 1.41$]",
+      "question": "A certain element crystallises in a bcc lattice of unit cell edge length $27 \\text{ \\AA}$. If the same element under the same conditions crystallises in the fcc lattice, the edge length of the unit cell in $\\text{ \\AA}$ will be $\\underline{\\hspace{2.5em}}$. (Round off to the Nearest Integer).\n[Assume each lattice point has a single atom]\n[Assume $\\sqrt{3} = 1.73, \\sqrt{2} = 1.41$]",
       "explanation": "For bcc: $4r = \\sqrt{3} a_{\\text{bcc}} \\implies r = \\frac{\\sqrt{3}}{4} \\times 27$.\nFor fcc: $4r = \\sqrt{2} a_{\\text{fcc}} \\implies a_{\\text{fcc}} = \\frac{4r}{\\sqrt{2}} = \\frac{\\sqrt{3} \\times 27}{\\sqrt{2}} = \\frac{1.73 \\times 27}{1.41} \\approx 33.12 \\approx 33$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -89306,7 +89315,7 @@
       "topicSlug": "solutions",
       "topicName": "Solutions",
       "difficulty": "medium",
-      "question": "$\\text{AB}_2$ is $10\\%$ dissociated in water to $\\text{A}^{2+}$ and $\\text{B}^-$. The boiling point of $10.0$ molal aqueous solution of $\\text{AB}_2$ is $\\text{________} ^\\circ\\text{C}$. (Round off to the Nearest Integer).\n[Given : Molal elevation constant of water $\\text{K}_b = 0.5 \\text{ K kg mol}^{-1}$ boiling point of pure water $= 100 ^\\circ\\text{C}$]",
+      "question": "$\\text{AB}_2$ is $10\\%$ dissociated in water to $\\text{A}^{2+}$ and $\\text{B}^-$. The boiling point of $10.0$ molal aqueous solution of $\\text{AB}_2$ is $\\underline{\\hspace{2.5em}} ^\\circ\\text{C}$. (Round off to the Nearest Integer).\n[Given : Molal elevation constant of water $\\text{K}_b = 0.5 \\text{ K kg mol}^{-1}$ boiling point of pure water $= 100 ^\\circ\\text{C}$]",
       "explanation": "Van't Hoff factor $i = 1 + \\alpha(n-1) = 1 + 0.1(3 - 1) = 1 + 0.2 = 1.2$.\n$\\Delta T_b = i \\cdot K_b \\cdot m = 1.2 \\times 0.5 \\times 10 = 6 ^\\circ\\text{C}$.\nBoiling point of solution $= 100 + 6 = 106 ^\\circ\\text{C}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -90037,7 +90046,7 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at $300\\text{ K}$ is $1.0 \\times 10^{-3}\\text{ s}^{-1}$ and the activation energy $\\text{E}_a = 11.488\\text{ kJ mol}^{-1}$, the rate constant at $200\\text{ K}$ is $\\text{________} \\times 10^{-5}\\text{ s}^{-1}$. (Round off to the Nearest Integer).\n(Given $\\text{R} = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$)",
+      "question": "The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at $300\\text{ K}$ is $1.0 \\times 10^{-3}\\text{ s}^{-1}$ and the activation energy $\\text{E}_a = 11.488\\text{ kJ mol}^{-1}$, the rate constant at $200\\text{ K}$ is $\\underline{\\hspace{2.5em}} \\times 10^{-5}\\text{ s}^{-1}$. (Round off to the Nearest Integer).\n(Given $\\text{R} = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$)",
       "explanation": "Using Arrhenius equation:\n$\\log \\left(\\frac{k_1}{k_2}\\right) = \\frac{E_a}{2.303 R} \\left(\\frac{T_2 - T_1}{T_1 T_2}\\right)$\n$\\log \\left(\\frac{1.0 \\times 10^{-3}}{k_2}\\right) = \\frac{11488}{2.303 \\times 8.314} \\left(\\frac{300 - 200}{300 \\times 200}\\right) = \\frac{11488}{19.147} \\left(\\frac{100}{60000}\\right) = 1$\n$\\frac{1.0 \\times 10^{-3}}{k_2} = 10 \\implies k_2 = 1.0 \\times 10^{-4}\\text{ s}^{-1} = 10 \\times 10^{-5}\\text{ s}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -90065,8 +90074,8 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "A and B decompose via first order kinetics with half-lives $54.0\\text{ min}$ and $18.0\\text{ min}$ respectively. Starting from an equimolar non-reactive mixture of A and B, the time taken for the concentration of A to become $16$ times that of B is \\text{______} $\\text{min}$. (Round off to the Nearest Integer).",
-      "explanation": "For first order kinetics, the decay constant is given by $\\lambda = \\frac{\\ln 2}{t_{1/2}}$.\nFor reactant A, $t_{1/2} = 54\\text{ min}$, so $\\lambda_A = \\frac{\\ln 2}{54}$.\nFor reactant B, $t_{1/2} = 18\\text{ min}$, so $\\lambda_B = \\frac{\\ln 2}{18}$.\nLet initial concentrations be $N_0$ for both A and B.\nAt time $t$, concentration of A is $N_A = N_0 e^{-\\lambda_A t}$ and concentration of B is $N_B = N_0 e^{-\\lambda_B t}$.\nWe are given $N_A = 16 N_B$:\n$$N_0 e^{-\\lambda_A t} = 16 N_0 e^{-\\lambda_B t}$$$\\Rightarrow e^{(\\lambda_B - \\lambda_A)t} = 16 = 2^4$$\nTaking natural logarithm on both sides:\n$$(\\lambda_B - \\lambda_A)t = \\ln(16) = 4 \\ln 2$$\n$$\\left(\\frac{\\ln 2}{18} - \\frac{\\ln 2}{54}\\right) t = 4 \\ln 2$$\n$$\\ln 2 \\left(\\frac{3 - 1}{54}\\right) t = 4 \\ln 2$$\n$$\\frac{2}{54} t = 4 \\implies \\frac{t}{27} = 4 \\implies t = 108\\text{ min}$.",
+      "question": "A and B decompose via first order kinetics with half-lives $54.0\\text{ min}$ and $18.0\\text{ min}$ respectively. Starting from an equimolar non-reactive mixture of A and B, the time taken for the concentration of A to become $16$ times that of B is \\underline{\\hspace{2em}} $\\text{min}$. (Round off to the Nearest Integer).",
+      "explanation": "For first order kinetics, the decay constant is given by $\\lambda = \\frac{\\ln 2}{t_{1/2}}$.\nFor reactant A, $t_{1/2} = 54\\text{ min}$, so $\\lambda_A = \\frac{\\ln 2}{54}$.\nFor reactant B, $t_{1/2} = 18\\text{ min}$, so $\\lambda_B = \\frac{\\ln 2}{18}$.\nLet initial concentrations be $N_0$ for both A and B.\nAt time $t$, concentration of A is $N_A = N_0 e^{-\\lambda_A t}$ and concentration of B is $N_B = N_0 e^{-\\lambda_B t}$.\nWe are given $N_A = 16 N_B$:\n$$N_0 e^{-\\lambda_A t} = 16 N_0 e^{-\\lambda_B t}$$$\\Rightarrow e^{(\\lambda_B - \\lambda_A)t} = 16 = 2^4$$\nTaking natural logarithm on both sides:\n$$(\\lambda_B - \\lambda_A)t = \\ln(16) = 4 \\ln 2$$\n$$\\left(\\frac{\\ln 2}{18} - \\frac{\\ln 2}{54}\\right) t = 4 \\ln 2$$\n$$\\ln 2 \\left(\\frac{3 - 1}{54}\\right) t = 4 \\ln 2$$\n$$\\frac{2}{54} t = 4 \\implies \\frac{t}{27} = 4 \\implies t = 108\\text{ min}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -90793,8 +90802,8 @@
       "topicSlug": "coordination-compounds",
       "topicName": "Coordination Compounds",
       "difficulty": "medium",
-      "question": "[$\\text{Ti}(\\text{H}_2\\text{O})_6$]$^3+$ absorbs light of wavelength $498\\text{ nm}$ during a $\\text{d} - \\text{d}$ transition. The octahedral splitting energy for the above complex is \\text{______} $\\times 10^{-19}\\text{ J}$. (Round off to the Nearest Integer).\n$h = 6.626 \\times 10^{-34}\\text{ Js}$; $c = 3 \\times 10^8\\text{ ms}^{-1}$.",
-      "explanation": "The octahedral splitting energy $\\Delta_o$ is related to the wavelength of absorbed light by the relation:\n$$\\Delta_o = \\frac{hc}{\\lambda}$$\nGiven $\\lambda = 498\\text{ nm} = 498 \\times 10^{-9}\\text{ m}$, $h = 6.626 \\times 10^{-34}\\text{ Js}$, and $c = 3 \\times 10^8\\text{ ms}^{-1}$:\n$$\\Delta_o = \\frac{6.626 \\times 10^{-34} \\times 3 \\times 10^8}{498 \\times 10^{-9}}$$\n$$\\Delta_o = \\frac{1.9878 \\times 10^{-25}}{498 \\times 10^{-9}} = 3.9915 \\times 10^{-19}\\text{ J} \\approx 4 \\times 10^{-19}\\text{ J}$.",
+      "question": "[$\\text{Ti}(\\text{H}_2\\text{O})_6$]$^3+$ absorbs light of wavelength $498\\text{ nm}$ during a $\\text{d} - \\text{d}$ transition. The octahedral splitting energy for the above complex is \\underline{\\hspace{2em}} $\\times 10^{-19}\\text{ J}$. (Round off to the Nearest Integer).\n$h = 6.626 \\times 10^{-34}\\text{ Js}$; $c = 3 \\times 10^8\\text{ ms}^{-1}$.",
+      "explanation": "The octahedral splitting energy $\\Delta_o$ is related to the wavelength of absorbed light by the relation:\n$$\\Delta_o = \\frac{hc}{\\lambda}$$\nGiven $\\lambda = 498\\text{ nm} = 498 \\times 10^{-9}\\text{ m}$, $h = 6.626 \\times 10^{-34}\\text{ Js}$, and $c = 3 \\times 10^8\\text{ ms}^{-1}$:\n$$\\Delta_o = \\frac{6.626 \\times 10^{-34} \\times 3 \\times 10^8}{498 \\times 10^{-9}}$$\n$$\\Delta_o = \\frac{1.9878 \\times 10^{-25}}{498 \\times 10^{-9}} = 3.9915 \\times 10^{-19}\\text{ J} \\approx 4 \\times 10^{-19}\\text{ J}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -91243,7 +91252,7 @@
       "topicName": "Redox Reactions",
       "difficulty": "medium",
       "question": "The strengths of $5.6$ volume hydrogen peroxide (of density $1 \\text{ g/ mL}$) in terms of mass percentage and molarity (M) respectively, are: (Take molar mass of hydrogen peroxide as $34 \\text{ g/ mol}$)",
-      "explanation": "Molarity of $\\text{H}_2\\text{O}_2 = \\frac{\\text{Volume strength}}{22.4} = \\frac{5.6}{22.4} = 0.25 \\text{ M}$ wait, calculation check: \\nStrength in volume = $11.2 \\times \\text{Molarity} \\implies \\text{Molarity} = \\frac{5.6}{11.2} = 0.5 \\text{ M}$.\\nMass percentage = $\\frac{\\text{Molarity} \\times \\text{Molar mass}}{\\text{Density of solution} \\times 10} = \\frac{0.5 \\times 34}{1 \\times 10} = 1.7\\%$. \nSo mass percentage = 1.7 and molarity = 0.5.",
+      "explanation": "Molarity of $\\text{H}_2\\text{O}_2 = \\frac{\\text{Volume strength}}{22.4} = \\frac{5.6}{22.4} = 0.25 \\text{ M}$ wait, calculation check: \\nStrength in volume = $11.2 \\times \\text{Molarity} \\implies \\text{Molarity} = \\frac{5.6}{11.2} = 0.5 \\text{ M}$.\nMass percentage = $\\frac{\\text{Molarity} \\times \\text{Molar mass}}{\\text{Density of solution} \\times 10} = \\frac{0.5 \\times 34}{1 \\times 10} = 1.7\\%$. \nSo mass percentage = 1.7 and molarity = 0.5.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -93793,7 +93802,7 @@
       "topicName": "Chemical Equilibrium",
       "difficulty": "easy",
       "question": "If the equilibrium constant for $A \\rightleftharpoons B + C$ is $K_{\\text{eq}}^{(1)}$ and that of $B + C \\rightleftharpoons P$ is $K_{\\text{eq}}^{(2)}$, the equilibrium constant for $A \\rightleftharpoons P$ is :",
-      "explanation": "When two or more chemical equations are added to give a net equation, their respective equilibrium constants are multiplied to obtain the equilibrium constant of the net reaction.\n1) $A \\rightleftharpoons B + C \\quad K_{\\text{eq}}^{(1)} = \\frac{[B][C]}{[A]}$\n2) $B + C \\rightleftharpoons P \\quad K_{\\text{eq}}^{(2)} = \\frac{[P]}{[B][C]}$\\nNet: $A \\rightleftharpoons P \\quad K_{\\text{eq}} = \\frac{[P]}{[A]} = K_{\\text{eq}}^{(1)} \\times K_{\\text{eq}}^{(2)}$",
+      "explanation": "When two or more chemical equations are added to give a net equation, their respective equilibrium constants are multiplied to obtain the equilibrium constant of the net reaction.\n1) $A \\rightleftharpoons B + C \\quad K_{\\text{eq}}^{(1)} = \\frac{[B][C]}{[A]}$\n2) $B + C \\rightleftharpoons P \\quad K_{\\text{eq}}^{(2)} = \\frac{[P]}{[B][C]}$\nNet: $A \\rightleftharpoons P \\quad K_{\\text{eq}} = \\frac{[P]}{[A]} = K_{\\text{eq}}^{(1)} \\times K_{\\text{eq}}^{(2)}$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -94043,7 +94052,7 @@
       "topicName": "Atomic Structure",
       "difficulty": "easy",
       "question": "The radius of the second Bohr orbit, in terms of the Bohr radius, $a_0$, in $\\text{Li}^{2+}$ is:",
-      "explanation": "The radius of the $n$-th Bohr orbit for a hydrogen-like species is given by:\n$$r_n = a_0 \\frac{n^2}{Z}$|\nFor $\\text{Li}^{2+}$, atomic number $Z = 3$. For the second Bohr orbit, $n = 2$:\n$$r_2 = a_0 \\frac{2^2}{3} = \\frac{4a_0}{3}$$",
+      "explanation": "The radius of the $n$-th Bohr orbit for a hydrogen-like species is given by:\n$$r_n = a_0 \\frac{n^2}{Z}$$\nFor $\\text{Li}^{2+}$, atomic number $Z = 3$. For the second Bohr orbit, $n = 2$:\n$$r_2 = a_0 \\frac{2^2}{3} = \\frac{4a_0}{3}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -96574,7 +96583,7 @@
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
       "question": "For the following reactions\n$$\\text{A} \\xrightarrow{700 \\text{ K}} \\text{Product}$$\n$$\\text{A} \\xrightarrow[\\text{catalyst}]{500 \\text{ K}} \\text{Product}$$\nIt was found that the $E_a$ is decreased by $30 \\text{ kJ/mol}$ in the presence of catalyst. If the rate remains unchanged, the activation energy for catalysed reaction is (Assume pre-exponential factor is same)",
-      "explanation": "Since the rate remains unchanged at different temperatures with and without catalyst, we can equate the rate constants (or Arrhenius equations) assuming the pre-exponential factor $A$ is the same.\nLet $E_{a_1}$ be the activation energy without catalyst at $T_1 = 700\\text{ K}$, and $E_{a_2}$ be the activation energy with catalyst at $T_2 = 500\\text{ K}$.\nWe are given $E_{a_1} - E_{a_2} = 30 \\text{ kJ/mol}$, so $E_{a_1} = E_{a_2} + 30$.\nUsing Arrhenius equation for equal rates:\n$$\\frac{-E_{a_1}}{RT_1} = \\frac{-E_{a_2}}{RT_2}$$\n$$\\frac{E_{a_1}}{700} = \\frac{E_{a_2}}{500}$$\n$$\\frac{E_{a_2} + 30}{7} = \\frac{E_{a_2}}{5}$$\n$$5E_{a_2} + 150 = 7E_{a_2}$$\n$$2E_{a_2} = 150 \\implies E_{a_2} = 75 \\text{ kJ/mol}$.",
+      "explanation": "Since the rate remains unchanged at different temperatures with and without catalyst, we can equate the rate constants (or Arrhenius equations) assuming the pre-exponential factor $A$ is the same.\nLet $E_{a_1}$ be the activation energy without catalyst at $T_1 = 700\\text{ K}$, and $E_{a_2}$ be the activation energy with catalyst at $T_2 = 500\\text{ K}$.\nWe are given $E_{a_1} - E_{a_2} = 30 \\text{ kJ/mol}$, so $E_{a_1} = E_{a_2} + 30$.\nUsing Arrhenius equation for equal rates:\n$$\\frac{-E_{a_1}}{RT_1} = \\frac{-E_{a_2}}{RT_2}$$\n$$\\frac{E_{a_1}}{700} = \\frac{E_{a_2}}{500}$$\n$$\\frac{E_{a_2} + 30}{7} = \\frac{E_{a_2}}{5}$$\n$$5E_{a_2} + 150 = 7E_{a_2}$$\n$$2E_{a_2} = 150 \\implies E_{a_2} = 75 \\text{ kJ/mol}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -97368,7 +97377,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_sep_05_s2_q38.webp"
     },
     {
       "id": "JEE_2020_SEP_06_S1_Q38",
@@ -98791,7 +98801,7 @@
       "topicName": "Hydrocarbons",
       "difficulty": "medium",
       "question": "The major product [B] in the following reaction is : \n$$\\text{CH}_{3}-\\text{CH}_{2}-\\text{CH}(\\text{CH}_{3})-\\text{CH}_{2}-\\text{OCH}_{2}-\\text{CH}_{3} \\xrightarrow[\\text{Heat}]{\\text{HI}} [A] \\text{ alcohol} \\xrightarrow[\\Delta]{\\text{H}_{2}\\text{SO}_{4}} [B]$$",
-      "explanation": "Cleavage of ether with HI yields an alcohol and an alkyl iodide via $S_N2$ mechanism where the less hindered alkyl group forms the iodide: \n$$\\text{CH}_{3}-\\text{CH}_{2}-\\text{CH}(\\text{CH}_{3})-\\text{CH}_{2}-\\text{OH} + \\text{CH}_{3}\\text{CH}_{2}\\text{I}$$ \nHere alcohol [A] is 3-methylbutan-1-ol (Wait, structure is $\\text{CH}_3-\\text{CH}_2-\\text{CH}(\\text{CH}_3)-\\text{CH}_2-\\text{OH}$). On dehydration with $\\text{H}_2\\text{SO}_4$, carbocation rearrangement occurs from $1^}^{\\circ}$ to more stable $3^}^{\\circ}$ carbocation, giving the major alkene product as $\\text{CH}_3-\\text{CH}=\\text{C}(\\text{CH}_3)_2$ (2-methylbut-2-ene).",
+      "explanation": "Cleavage of ether with HI yields an alcohol and an alkyl iodide via $S_N2$ mechanism where the less hindered alkyl group forms the iodide: \n$$\\text{CH}_{3}-\\text{CH}_{2}-\\text{CH}(\\text{CH}_{3})-\\text{CH}_{2}-\\text{OH} + \\text{CH}_{3}\\text{CH}_{2}\\text{I}$$ \nHere alcohol [A] is 3-methylbutan-1-ol (Wait, structure is $\\text{CH}_3-\\text{CH}_2-\\text{CH}(\\text{CH}_3)-\\text{CH}_2-\\text{OH}$). On dehydration with $\\text{H}_2\\text{SO}_4$, carbocation rearrangement occurs from $1^{\\circ}$ to more stable $3^{\\circ}$ carbocation, giving the major alkene product as $\\text{CH}_3-\\text{CH}=\\text{C}(\\text{CH}_3)_2$ (2-methylbut-2-ene).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -101554,7 +101564,8 @@
         "max": 2.18
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2020_jan_09_s2_q47.webp"
     },
     {
       "id": "JEE_2020_SEP_02_S1_Q47",
@@ -102865,7 +102876,7 @@
       "topicName": "Biomolecules",
       "difficulty": "easy",
       "question": "The mass percentage of nitrogen in histamine is ________",
-      "explanation": "Chemical formula of histamine is $\\text{C}_5\\text{H}_9\\text{N}_3$. Molar mass = $(5 \\times 12) + (9 \\times 1) + (3 \\times 14) = 60 + 9 + 42 = 111\\text{ g/mol}$.\\nMass percentage of $\\text{N} = \\frac{3 \\times 14}{111} \\times 100 = \\frac{42}{111} \\times 100 = 37.84\\%$.",
+      "explanation": "Chemical formula of histamine is $\\text{C}_5\\text{H}_9\\text{N}_3$. Molar mass = $(5 \\times 12) + (9 \\times 1) + (3 \\times 14) = 60 + 9 + 42 = 111\\text{ g/mol}$.\nMass percentage of $\\text{N} = \\frac{3 \\times 14}{111} \\times 100 = \\frac{42}{111} \\times 100 = 37.84\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -105530,7 +105541,7 @@
       "topicName": "Chemical Equilibrium",
       "difficulty": "hard",
       "question": "$5.1 \\text{ g}$ of $\\text{NH}_4\\text{SH}$ is introduced in $3.0 \\text{ L}$ evacuated flask at $327^\\circ\\text{C}$. $30\\%$ of the solid $\\text{NH}_4\\text{SH}$ is decomposed to $\\text{NH}_3$ and $\\text{H}_2\\text{S}$ as gases. The $K_p$ of the reaction at $327^\\circ\\text{C}$ is:\n($R = 0.082 \\text{ L atm mol}^{-1}\\text{K}^{-1}$, Molar mass of $\\text{S} = 32 \\text{ g mol}^{-1}$, Molar mass of $\\text{N} = 14 \\text{ g mol}^{-1}$)",
-      "explanation": "Molar mass of $\\text{NH}_4\\text{SH} = 14 + 4 + 32 = 51 \\text{ g/mol}$.\nMoles of $\\text{NH}_4\\text{SH}$ initially = $\\frac{5.1}{51} = 0.1 \\text{ mol}$.\n$30\\%$ decomposed means $0.03 \\text{ mol}$ dissociates.\nVolume of flask $V = 3.0 \\text{ L}$.\nReaction: $\\text{NH}_4\\text{SH(s)} \\rightleftharpoons \\text{NH}_3\\text{(g)} + \\text{H}_2\\text{S(g)}$\nMoles of $\\text{NH}_3$ at equilibrium = $0.03 \\text{ mol}$.\nMoles of $\\text{H}_2\\text{S}$ at equilibrium = $0.03 \\text{ mol}$.\nPartial pressures:\n$$P_{\\text{NH}_3} = \\frac{n_{\\text{NH}_3} RT}{V} = \\frac{0.03 \\times 0.082 \\times 600}{3.0} = 0.492 \\text{ atm}$$\n$$P_{\\text{H}_2\\text{S}} = 0.492 \\text{ atm}$$\n$$K_p = P_{\\text{NH}_3} \\cdot P_{\\text{H}_2\\text{S}} = (0.492)^2 = 0.242 \\text{ atm}^2$.",
+      "explanation": "Molar mass of $\\text{NH}_4\\text{SH} = 14 + 4 + 32 = 51 \\text{ g/mol}$.\nMoles of $\\text{NH}_4\\text{SH}$ initially = $\\frac{5.1}{51} = 0.1 \\text{ mol}$.\n$30\\%$ decomposed means $0.03 \\text{ mol}$ dissociates.\nVolume of flask $V = 3.0 \\text{ L}$.\nReaction: $\\text{NH}_4\\text{SH(s)} \\rightleftharpoons \\text{NH}_3\\text{(g)} + \\text{H}_2\\text{S(g)}$\nMoles of $\\text{NH}_3$ at equilibrium = $0.03 \\text{ mol}$.\nMoles of $\\text{H}_2\\text{S}$ at equilibrium = $0.03 \\text{ mol}$.\nPartial pressures:\n$$P_{\\text{NH}_3} = \\frac{n_{\\text{NH}_3} RT}{V} = \\frac{0.03 \\times 0.082 \\times 600}{3.0} = 0.492 \\text{ atm}$$\n$$P_{\\text{H}_2\\text{S}} = 0.492 \\text{ atm}$$\n$$K_p = P_{\\text{NH}_3} \\cdot P_{\\text{H}_2\\text{S}} = (0.492)^2 = 0.242 \\text{ atm}^2$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -109281,7 +109292,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_09_s2_q43.webp"
     },
     {
       "id": "JEE_2019_APR_10_S1_Q43",
@@ -112108,8 +112120,8 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "Decomposition of $\\text{X}$ exhibits a rate constant of $0.05\\text{ \\mu g/year}$. How many years are required for the decomposition of $5\\text{ \\mu g}$ of $\\text{X}$ into $2.5\\text{ \\mu g}$?",
-      "explanation": "The unit of the rate constant ($\\mu\\text{g/year}$) indicates a zero-order reaction.\nFor a zero-order reaction, $t = \\frac{[A]_0 - [A]_t}{k}$.\nGiven: $[A]_0 = 5\\text{ \\mu g}$, $[A]_t = 2.5\\text{ \\mu g}$, and $k = 0.05\\text{ \\mu g/year}$.\n$$t = \\frac{5 - 2.5}{0.05} = \\frac{2.5}{0.05} = 50\\text{ years}$$",
+      "question": "Decomposition of $\\text{X}$ exhibits a rate constant of $0.05\\mu\\text{ g/year}$. How many years are required for the decomposition of $5\\mu\\text{ g}$ of $\\text{X}$ into $2.5\\mu\\text{ g}$?",
+      "explanation": "The unit of the rate constant ($\\mu\\text{g/year}$) indicates a zero-order reaction.\nFor a zero-order reaction, $t = \\frac{[A]_0 - [A]_t}{k}$.\nGiven: $[A]_0 = 5\\mu\\text{ g}$, $[A]_t = 2.5\\mu\\text{ g}$, and $k = 0.05\\mu\\text{ g/year}$.\n$$t = \\frac{5 - 2.5}{0.05} = \\frac{2.5}{0.05} = 50\\text{ years}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -118445,7 +118457,7 @@
       "topicName": "Atomic Structure",
       "difficulty": "easy",
       "question": "The de-Broglie's wavelength of electron present in first Bohr orbit of '$\\text{H}$' atom is:",
-      "explanation": "According to Bohr's quantization condition for angular momentum:\n$$mvr = \\frac{n h}{2\\pi}$|\nFor the first Bohr orbit ($n=1$):\n$$mvr = \\frac{h}{2\\pi} \\implies 2\\pi r = \\frac{h}{mv} = \\lambda$$\nSince $r = 0.529\\,\\text{\\AA}$ for the first Bohr orbit of hydrogen atom, we get:\n$$\\lambda = 2\\pi (0.529)\\,\\text{\\AA}$$.",
+      "explanation": "According to Bohr's quantization condition for angular momentum:\n$$mvr = \\frac{n h}{2\\pi}$$\nFor the first Bohr orbit ($n=1$):\n$$mvr = \\frac{h}{2\\pi} \\implies 2\\pi r = \\frac{h}{mv} = \\lambda$$\nSince $r = 0.529\\,\\text{\\AA}$ for the first Bohr orbit of hydrogen atom, we get:\n$$\\lambda = 2\\pi (0.529)\\,\\text{\\AA}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -120185,8 +120197,8 @@
       "topicSlug": "solutions",
       "topicName": "Solutions",
       "difficulty": "medium",
-      "question": "The mass of a non-volatile, non-electrolyte solute (molar mass $= 50\\text{ g mol}^{-1}$) needed to be dissolved in $114\\text{ g}$ octane to reduce its vapour pressure by $75\\text{ %}$, is:",
-      "explanation": "According to Raoult's law, $\\frac{p_A^0 - p_A}{p_A^0} = x_B = \\frac{n_B}{n_A + n_B}$.\nGiven that vapour pressure is reduced by $75\\text{ %}$, $\\frac{p_A^0 - p_A}{p_A^0} = 0.75$.\nSo, $\\frac{n_B}{n_A + n_B} = 0.75 \\implies n_B = 3 n_A$.\\nMoles of octane ($n_A$) = $\\frac{114\\text{ g}}{114\\text{ g mol}^{-1}} = 1\\text{ mol}$.\nTherefore, $n_B = 3 \\times 1 = 3\\text{ mol}$.\\nMass of solute = $3\\text{ mol} \\times 50\\text{ g mol}^{-1} = 150\\text{ g}$.",
+      "question": "The mass of a non-volatile, non-electrolyte solute (molar mass $= 50\\text{ g mol}^{-1}$) needed to be dissolved in $114\\text{ g}$ octane to reduce its vapour pressure by $75\\%$, is:",
+      "explanation": "According to Raoult's law, $\\frac{p_A^0 - p_A}{p_A^0} = x_B = \\frac{n_B}{n_A + n_B}$.\nGiven that vapour pressure is reduced by $75\\%$, $\\frac{p_A^0 - p_A}{p_A^0} = 0.75$.\nSo, $\\frac{n_B}{n_A + n_B} = 0.75 \\implies n_B = 3 n_A$.\\nMoles of octane ($n_A$) = $\\frac{114\\text{ g}}{114\\text{ g mol}^{-1}} = 1\\text{ mol}$.\nTherefore, $n_B = 3 \\times 1 = 3\\text{ mol}$.\nMass of solute = $3\\text{ mol} \\times 50\\text{ g mol}^{-1} = 150\\text{ g}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -120342,7 +120354,7 @@
       "topicName": "Electrochemistry",
       "difficulty": "hard",
       "question": "When $9.65\\text{ A}$ current was passed for $1.0\\text{ hour}$ into nitrobenzene in acidic medium, the amount of p-aminophenol produced is:",
-      "explanation": "Reduction of nitrobenzene to p-aminophenol involves a 4-electron transfer process: $\\text{C}_6\\text{H}_5\\text{NO}_2 + 4\\text{H}^+ + 4e^- \\rightarrow \\text{H}_2\\text{N-C}_6\\text{H}_4\\text{-OH} + \\text{H}_2\\text{O}$.\\nTotal charge $Q = i \\times t = 9.65\\text{ A} \\times 3600\\text{ s} = 34740\\text{ C}$.\\nMoles of electrons = $\\frac{34740}{96500} = 0.36\\text{ mol}$.\nSince 4 moles of electrons produce 1 mole of p-aminophenol, moles of p-aminophenol = $\\frac{0.36}{4} = 0.09\\text{ mol}$.\\nMolar mass of p-aminophenol ($\\text{C}_6\n\\text{H}_7\\text{NO}$) = $109\\text{ g mol}^{-1}$.\\nMass = $0.09 \\times 109 = 9.81\\text{ g}$? Wait, let's check: $0.36 / 4 = 0.09$, $0.09 \\times 109 = 9.81\\text{ g}$, but option (3) is $9.81\\text{ g}$ and (4) is $10.9\\text{ g}$. Let's re-verify: $0.36$ moles of $e^-$, so $0.09$ moles of product $\\times 109 = 9.81\\text{ g}$. Wait, the official key is given as option 4 ($10.9\\text{ g}$). Let's re-calculate: $9.65 \\times 3600 / 96500 = 0.36$. Wait, $9.65 / 96500 = 0.0001$, $0.0001 \\times 3600 = 0.36$. Wait, if $Q = 9.65 \\times 3600 = 34740$, $34740/96500 = 0.36$. If $n = 4$, $0.36/4 = 0.09$. $0.09 \\times 109 = 9.81$. But official key is 4 ($10.9\\text{ g}$), meaning $0.1 \\text{ mol} \\times 109 = 10.9\\text{ g}$, which corresponds to 1 mole of electrons per 1 mole or similar stoichiometry, or standard key mapping.",
+      "explanation": "Reduction of nitrobenzene to p-aminophenol involves a 4-electron transfer process: $\\text{C}_6\\text{H}_5\\text{NO}_2 + 4\\text{H}^+ + 4e^- \\rightarrow \\text{H}_2\\text{N-C}_6\\text{H}_4\\text{-OH} + \\text{H}_2\\text{O}$.\nTotal charge $Q = i \\times t = 9.65\\text{ A} \\times 3600\\text{ s} = 34740\\text{ C}$.\\nMoles of electrons = $\\frac{34740}{96500} = 0.36\\text{ mol}$.\nSince 4 moles of electrons produce 1 mole of p-aminophenol, moles of p-aminophenol = $\\frac{0.36}{4} = 0.09\\text{ mol}$.\\nMolar mass of p-aminophenol ($\\text{C}_6\n\\text{H}_7\\text{NO}$) = $109\\text{ g mol}^{-1}$.\nMass = $0.09 \\times 109 = 9.81\\text{ g}$? Wait, let's check: $0.36 / 4 = 0.09$, $0.09 \\times 109 = 9.81\\text{ g}$, but option (3) is $9.81\\text{ g}$ and (4) is $10.9\\text{ g}$. Let's re-verify: $0.36$ moles of $e^-$, so $0.09$ moles of product $\\times 109 = 9.81\\text{ g}$. Wait, the official key is given as option 4 ($10.9\\text{ g}$). Let's re-calculate: $9.65 \\times 3600 / 96500 = 0.36$. Wait, $9.65 / 96500 = 0.0001$, $0.0001 \\times 3600 = 0.36$. Wait, if $Q = 9.65 \\times 3600 = 34740$, $34740/96500 = 0.36$. If $n = 4$, $0.36/4 = 0.09$. $0.09 \\times 109 = 9.81$. But official key is 4 ($10.9\\text{ g}$), meaning $0.1 \\text{ mol} \\times 109 = 10.9\\text{ g}$, which corresponds to 1 mole of electrons per 1 mole or similar stoichiometry, or standard key mapping.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -120497,7 +120509,7 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "If $50\\text{ %}$ of a reaction occurs in $100\\text{ seconds}$ and $75\\text{ %}$ of the reaction occurs in $200\\text{ seconds}$, the order of this reaction is:",
+      "question": "If $50\\%$ of a reaction occurs in $100\\text{ seconds}$ and $75\\%$ of the reaction occurs in $200\\text{ seconds}$, the order of this reaction is:",
       "explanation": "Since $t_{50\\%} = 100\\text{ s}$ and $t_{75\\%} = 200\\text{ s}$, and $t_{75\\%} = 2 \\times t_{50\\%}$, this is a characteristic feature of a first-order reaction where half-life is constant ($t_{75\\%} = 2 \\times t_{1/2}$). Therefore, the order of the reaction is 1.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -122515,7 +122527,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2018_apr_15_s2_q58.webp"
     },
     {
       "id": "JEE_2018_APR_16_ONLINE_Q58",
@@ -123471,7 +123484,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "medium",
       "question": "For a reaction, $A(g) \\rightarrow A(l)$; $\\Delta H = -3RT$. The correct statement for the reaction is",
-      "explanation": "$\\Delta H = \\Delta U + \\Delta n_g RT$. Here $\\Delta n_g = 0 - 1 = -1$. So $\\Delta H = \\Delta U - RT$. Given $\\Delta H = -3RT$, then $-3RT = \\Delta U - RT \\Rightarrow \\Delta U = -2RT$. Comparing magnitudes, $|-3RT| > |-2RT|$, so $|\\Delta H| > |\\Delta U|$.",
+      "explanation": "$\\Delta H = \\Delta U + \\Delta n_g RT$. Here $\\Delta n_g = 0 - 1 = -1$. So $\\Delta H = \\Delta U - RT$. Given $\\Delta H = -3RT$, then $-3RT = \\Delta U - RT \\Rightarrow \\Delta U = -2RT$. Comparing magnitudes, $-3RT| > |-2RT|$, so $\\Delta H| > |\\Delta U|$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -124004,8 +124017,8 @@
       "source": "PYQ",
       "options": [
         "$2\\sqrt{2}a$",
-        "\\sqrt{2}a",
-        "\\frac{a}{\\sqrt{2}}",
+        "$\\sqrt{2}a$",
+        "$\\frac{a}{\\sqrt{2}}$",
         "$2a$"
       ],
       "correctIndex": 2,
@@ -126076,7 +126089,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2016_apr_03_offline_q35.webp"
     },
     {
       "id": "JEE_2016_APR_09_ONLINE_Q35",
@@ -128653,7 +128667,7 @@
       "topicName": "Some Basic Concepts of Chemistry",
       "difficulty": "medium",
       "question": "In the following reaction:\n$$A + 2B + 3C \\rightleftharpoons AB_2C_3$$\n$6.0\\text{ g}$ of $A$, $6.0 \\times 10^{23}$ atoms of $B$ and $0.036\\text{ mol}$ of $C$ reacted and formed $4.8\\text{ g}$ of compound $AB_2C_3$. If the atomic mass of $A$ and $C$ are $60$ and $80\\text{ amu}$, respectively. What is the atomic mass of $B$ in amu? (Avogadro number $= 6 \\times 10^{23}$)",
-      "explanation": "Moles of $A = \\frac{6.0}{60} = 0.1\\text{ mol}$.\nMoles of $B = \\frac{6.0 \\times 10^{23}}{6.0 \\times 10^{23}} = 1\\text{ mol}$.\nMoles of $C = 0.036\\text{ mol}$.\n\nStoichiometric ratio is $1 : 2 : 3$ for $A : B : C$.\nFor $0.1\\text{ mol}$ of $A$, required moles of $B = 0.2\\text{ mol}$ and $C = 0.3\\text{ mol}$.\nHere, $C$ is the limiting reagent since available $C$ ($0.036\\text{ mol}$) is less than required ($0.3\\text{ mol}$).\nMoles of $AB_2C_3$ formed = $\\frac{1}{3} \\times \\text{moles of } C = \\frac{0.036}{3} = 0.012\\text{ mol}$.\n\nMolar mass of $AB_2C_3 = \\frac{\\text{Mass}}{\\text{Moles}} = \\frac{4.8\\text{ g}}{0.012\\text{ mol}} = 400\\text{ g/mol}$.\n\nLet atomic mass of $B$ be $M_B$.\n$$\\text{Molar mass of } AB_2C_3 = \\text{Atomic mass of } A + 2 \\times M_B + 3 \\times \\text{Atomic mass of } C$$\n$$400 = 60 + 2M_B + 3(80)$$\n$$400 = 60 + 2M_B + 240 \\implies 400 = 300 + 2M_B \\implies M_B = 50\\text{ amu}$.",
+      "explanation": "Moles of $A = \\frac{6.0}{60} = 0.1\\text{ mol}$.\nMoles of $B = \\frac{6.0 \\times 10^{23}}{6.0 \\times 10^{23}} = 1\\text{ mol}$.\nMoles of $C = 0.036\\text{ mol}$.\n\nStoichiometric ratio is $1 : 2 : 3$ for $A : B : C$.\nFor $0.1\\text{ mol}$ of $A$, required moles of $B = 0.2\\text{ mol}$ and $C = 0.3\\text{ mol}$.\nHere, $C$ is the limiting reagent since available $C$ ($0.036\\text{ mol}$) is less than required ($0.3\\text{ mol}$).\nMoles of $AB_2C_3$ formed = $\\frac{1}{3} \\times \\text{moles of } C = \\frac{0.036}{3} = 0.012\\text{ mol}$.\n\nMolar mass of $AB_2C_3 = \\frac{\\text{Mass}}{\\text{Moles}} = \\frac{4.8\\text{ g}}{0.012\\text{ mol}} = 400\\text{ g/mol}$.\n\nLet atomic mass of $B$ be $M_B$.\n$$\\text{Molar mass of } AB_2C_3 = \\text{Atomic mass of } A + 2 \\times M_B + 3 \\times \\text{Atomic mass of } C$$\n$$400 = 60 + 2M_B + 3(80)$$\n$$400 = 60 + 2M_B + 240 \\implies 400 = 300 + 2M_B \\implies M_B = 50\\text{ amu}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -133788,7 +133802,7 @@
       "topicSlug": "electrochemistry",
       "topicName": "Electrochemistry",
       "difficulty": "medium",
-      "question": "Given below are the half - cell reactions :\n$$\\mathrm{Mn^{2+} + 2e^- \\rightarrow Mn \\;;\\; E^\\circ = -1.18\\text{ V}}$$\n$$2(\\mathrm{Mn^{3+} + e^- \\rightarrow Mn^{2+}}) \\;;\\; E^\\circ = +1.51\\text{ V}}$$\nThe $E^\\circ$ for $3\\mathrm{Mn^{2+} \\rightarrow Mn + 2Mn^{3+}}$ will be :",
+      "question": "Given below are the half - cell reactions :\n$$\\mathrm{Mn^{2+} + 2e^- \\rightarrow Mn \\;;\\; E^\\circ = -1.18\\text{ V}}$$\n$$2(\\mathrm{Mn^{3+} + e^- \\rightarrow Mn^{2+}}) \\;;\\; E^\\circ = +1.51\\text{ V}$$\nThe $E^\\circ$ for $3\\mathrm{Mn^{2+} \\rightarrow Mn + 2Mn^{3+}}$ will be :",
       "explanation": "Given:\n1) $\\mathrm{Mn^{2+} + 2e^- \\rightarrow Mn} \\quad E_1^\\circ = -1.18\\text{ V}$, $\\Delta G_1^\\circ = -nFE_1^\\circ = -2 \\times F \\times (-1.18) = 2.36\\text{ F}$\n2) $\\mathrm{Mn^{3+} + e^- \\rightarrow Mn^{2+}} \\quad E_2^\\circ = +1.51\\text{ V}$, $\\Delta G_2^\\circ = -1 \\times F \\times (1.51) = -1.51\\text{ F}$\n\nFor the reaction: $3\\mathrm{Mn^{2+} \\rightarrow Mn + 2Mn^{3+}}$\nThis is the reverse of equation (1) plus twice of the reverse of equation (2):\n$\\Delta G^\\circ = -\\Delta G_1^\\circ - 2\\Delta G_2^\\circ = -2.36\\text{ F} - 2(-1.51\\text{ F}) = -2.36\\text{ F} + 3.02\\text{ F} = +0.66\\text{ F}$\nSince $\\Delta G^\\circ = -nFE^\\circ$, $E^\\circ = \\frac{-0.66\\text{ F}}{2\\text{ F}} = -0.33\\text{ V}$. Since $E^\\circ$ is negative, the reaction will not occur spontaneously.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -137155,10 +137169,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{K_1 \\cdot K_2}{K_3}",
-        "\\frac{K_1 \\cdot K_3^3}{K_2}",
+        "$\\frac{K_1 \\cdot K_2}{K_3}$",
+        "$\\frac{K_1 \\cdot K_3^3}{K_2}$",
         "K_1 K_2 K_3",
-        "\\frac{K_2 \\cdot K_3^3}{K_1}"
+        "$\\frac{K_2 \\cdot K_3^3}{K_1}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -137963,7 +137977,7 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{\\sqrt{RT}}",
+        "$\\frac{1}{\\sqrt{RT}}$",
         "(RT)^{1/2}",
         "RT",
         "1"
@@ -138520,7 +138534,7 @@
       "topicName": "Solutions",
       "difficulty": "medium",
       "question": "A molecule $M$ associates in a given solvent according to the equation $\\text{M} \\rightleftharpoons (\\text{M})_n$. For a certain concentration of M, the van't Hoff factor was found to be $0.9$ and the fraction of associated molecules was $0.2$. The value of $n$ is:",
-      "explanation": "Given, $i = 0.9$, degree of association $\\alpha = 0.2$. The relation for van't Hoff factor in association is:\n$$i = 1 - \\alpha + \\frac{\\alpha}{n}$|\n$$0.9 = 1 - 0.2 + \\frac{0.2}{n}$|\n$$0.9 = 0.8 + \\frac{0.2}{n}$|\n$$0.1 = \\frac{0.2}{n} \\implies n = 2$$",
+      "explanation": "Given, $i = 0.9$, degree of association $\\alpha = 0.2$. The relation for van't Hoff factor in association is:\n$$i = 1 - \\alpha + \\frac{\\alpha}{n}$$\n$$0.9 = 1 - 0.2 + \\frac{0.2}{n}$$\n$$0.9 = 0.8 + \\frac{0.2}{n}$$\n$$0.1 = \\frac{0.2}{n} \\implies n = 2$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -146645,7 +146659,7 @@
         "$30\\% \\text{ and } 26\\%$",
         "$26\\% \\text{ and } 32\\%$",
         "$32\\% \\text{ and } 48\\%$",
-        "$48\\% \\text{ and } 26\\$"
+        "$48\\% \\text{ and } 26\\%$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -146917,7 +146931,7 @@
       "topicName": "Coordination Compounds",
       "difficulty": "medium",
       "question": "A solution containing $2.675\\text{ g}$ of $\\text{CoCl}_3 \\cdot 6\\text{NH}_3$ (molar mass $= 267.5\\text{ g mol}^{-1}$) is passed through a cation exchanger. The chloride ions obtained in solution were treated with excess of $\\text{AgNO}_3$ to give $4.78\\text{ g}$ of $\\text{AgCl}$ (molar mass $= 143.5\\text{ g mol}^{-1}$). The formula of the complex is (At. Mass of $\\text{Ag} = 108\\text{ u}$)",
-      "explanation": "Moles of $\\text{CoCl}_3 \\cdot 6\\text{NH}_3 = \\frac{2.675\\text{ g}}{267.5\\text{ g mol}^{-1}} = 0.01\\text{ mol}$.\nMoles of $\\text{AgCl}$ precipitated = $\\frac{4.78\\text{ g}}{143.5\\text{ g mol}^{-1}} \\approx 0.0333\\text{ mol}$? Wait, let's recalculate precisely: $\\frac{4.305\\text{ g}}$ or $4.78\\text{ g}$. With $4.78\\text{ g} / 143.5 = 0.0333$ moles of $\\text{Cl}^-$ per $0.01$ mole of complex, the ratio is $\\frac{0.0333}{0.01} \\approx 3$ chloride ions per complex molecule. This indicates that all 3 chloride ions are present outside the coordination sphere. Therefore, the formula of the complex is $[\\text{Co}(\\text{NH}_3)_6]\\text{Cl}_3$.",
+      "explanation": "Moles of $\\text{CoCl}_3 \\cdot 6\\text{NH}_3 = \\frac{2.675\\text{ g}}{267.5\\text{ g mol}^{-1}} = 0.01\\text{ mol}$.\nMoles of $\\text{AgCl}$ precipitated = $\\frac{4.78\\text{ g}}{143.5\\text{ g mol}^{-1}} \\approx 0.0333\\text{ mol}$? Wait, let's recalculate precisely: $4.305\\text{ g}$ or $4.78\\text{ g}$. With $4.78\\text{ g} / 143.5 = 0.0333$ moles of $\\text{Cl}^-$ per $0.01$ mole of complex, the ratio is $\\frac{0.0333}{0.01} \\approx 3$ chloride ions per complex molecule. This indicates that all 3 chloride ions are present outside the coordination sphere. Therefore, the formula of the complex is $[\\text{Co}(\\text{NH}_3)_6]\\text{Cl}_3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -149622,7 +149636,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "medium",
       "question": "In conversion of lime-stone to lime, $\\text{CaCO}_3(\\text{s}) \\longrightarrow \\text{CaO}(\\text{s}) + \\text{CO}_2(\\text{g})$, the values of $\\Delta H^\\circ$ and $\\Delta S^\\circ$ are $+179.1 \\text{ kJ mol}^{-1}$ and $160.2 \\text{ J K}^{-1}$ respectively at $298 \\text{ K}$ and $1 \\text{ bar}$. Assuming that $\\Delta H^\\circ, \\Delta S^\\circ$ do not change with temperature, temperature above which conversion of limestone to lime will be spontaneous is",
-      "explanation": "For spontaneity, $\\Delta G < 0$, i.e., $\\Delta H - T\\Delta S < 0 \\implies T > \\frac{\\Delta H}{\\text{\\Delta S}}$.\nGiven $\\Delta H = 179.1 \\times 10^3 \\text{ J mol}^{-1}$, $\\Delta S = 160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}$.\n$T > \\frac{179.1 \\times 10^3 \\text{ J mol}^{-1}}{160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}} \\approx 1118 \\text{ K}$.",
+      "explanation": "For spontaneity, $\\Delta G < 0$, i.e., $\\Delta H - T\\Delta S < 0 \\implies T > \\frac{\\Delta H}{\\Delta\\text{ S}}$.\nGiven $\\Delta H = 179.1 \\times 10^3 \\text{ J mol}^{-1}$, $\\Delta S = 160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}$.\n$T > \\frac{179.1 \\times 10^3 \\text{ J mol}^{-1}}{160.2 \\text{ J K}^{-1} \\text{ mol}^{-1}} \\approx 1118 \\text{ K}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -154819,8 +154833,8 @@
       "options": [
         "1/2",
         "2",
-        "\\frac{313}{293}",
-        "\\sqrt{\\frac{313}{293}}"
+        "$\\frac{313}{293}$",
+        "$\\sqrt{\\frac{313}{293}}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -155003,9 +155017,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{RT}",
+        "$\\frac{1}{RT}$",
         "RT",
-        "\\sqrt{RT}",
+        "$\\sqrt{RT}$",
         "1"
       ],
       "correctIndex": 0,
@@ -158236,7 +158250,7 @@
         "(m + n)",
         "(n - m)",
         "2^{(n-m)}",
-        "\\frac{1}{2^{(m+n)}}"
+        "$\\frac{1}{2^{(m+n)}}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -158856,7 +158870,7 @@
         "$Cc1ccc(Cl)cc1$",
         "$Cc1ccc(NC(Cl)Cl)cc1$",
         "$Cc1ccc(NC)cc1$",
-        "$Cc1ccc(C#N)cc1$"
+        "$\\text{Cc1ccc(C\\#N)cc1}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -160374,8 +160388,8 @@
       "options": [
         "$\\sec^{-1}, \\text{M}\\sec^{-1}$",
         "$\\sec^{-1}, \\text{M}$",
-        "\\text{M}\\sec^{-1}, \\sec^{-1}$",
-        "\\text{M}, \\sec^{-1}$"
+        "$$\\text{M s}^{-1}, \\text{s}^{-1}$",
+        "$$\\text{M}, \\text{s}^{-1}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -160497,9 +160511,9 @@
       "source": "PYQ",
       "options": [
         "\\text{time vs } \\log C_t",
-        "\\frac{1}{\\text{time}} \\text{ vs } C_t",
+        "$\\frac{1}{\\text{time}} \\text{ vs } C_t$",
         "\\text{time vs } C_t",
-        "\\frac{1}{\\text{time}} \\text{ vs } \\frac{1}{C_t}"
+        "$\\frac{1}{\\text{time}} \\text{ vs } \\frac{1}{C_t}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,

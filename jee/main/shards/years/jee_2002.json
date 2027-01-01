@@ -238,7 +238,7 @@
       "topicName": "Mechanics",
       "difficulty": "medium",
       "question": "When forces $F_1, F_2, F_3$ are acting on a particle of mass $m$ such that $F_2$ and $F_3$ are mutually perpendicular, then the particle remains stationary. If the force $F_1$ is now removed then the acceleration of the particle is",
-      "explanation": "Since the particle is stationary, $F_1 + F_2 + F_3 = 0$, so $F_2 + F_3 = -F_1$. If $F_1$ is removed, the net force is $F_2 + F_3 = -F_1$. The magnitude of the net force is $|F_1|$. Acceleration $a = F_{net}/m = F_1/m$.",
+      "explanation": "Since the particle is stationary, $F_1 + F_2 + F_3 = 0$, so $F_2 + F_3 = -F_1$. If $F_1$ is removed, the net force is $F_2 + F_3 = -F_1$. The magnitude of the net force is $F_1|$. Acceleration $a = F_{net}/m = F_1/m$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1576,7 +1576,7 @@
       "topicName": "Current Electricity",
       "difficulty": "medium",
       "question": "If in the circuit, power dissipation is $150\\text{ W}$, then $R$ is",
-      "explanation": "The circuit shows $R$ and $2\\Omega$ in series connected to $15\\V$. Power $P = V^2/R_{total} = 150\\text{ W}$. $15^2 / (R+2) = 150 \\Rightarrow 225 / (R+2) = 150 \\Rightarrow R+2 = 225/150 = 1.5$. This suggests a parallel configuration or different interpretation. Re-evaluating: If $R$ and $2\\Omega$ are in parallel, $P = V^2/R + V^2/2 = 150$. $225/R + 225/2 = 150 \\Rightarrow 225/R = 150 - 112.5 = 37.5 \\Rightarrow R = 225/37.5 = 6\\Omega$.",
+      "explanation": "The circuit shows $R$ and $2\\Omega$ in series connected to $15\\text{ V}$. Power $P = V^2/R_{total} = 150\\text{ W}$. $15^2 / (R+2) = 150 \\Rightarrow 225 / (R+2) = 150 \\Rightarrow R+2 = 225/150 = 1.5$. This suggests a parallel configuration or different interpretation. Re-evaluating: If $R$ and $2\\Omega$ are in parallel, $P = V^2/R + V^2/2 = 150$. $225/R + 225/2 = 150 \\Rightarrow 225/R = 150 - 112.5 = 37.5 \\Rightarrow R = 225/37.5 = 6\\Omega$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2002_q51.webp",
@@ -3756,8 +3756,8 @@
       "options": [
         "$\\sec^{-1}, \\text{M}\\sec^{-1}$",
         "$\\sec^{-1}, \\text{M}$",
-        "\\text{M}\\sec^{-1}, \\sec^{-1}$",
-        "\\text{M}, \\sec^{-1}$"
+        "$$\\text{M s}^{-1}, \\text{s}^{-1}$",
+        "$$\\text{M}, \\text{s}^{-1}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -3879,9 +3879,9 @@
       "source": "PYQ",
       "options": [
         "\\text{time vs } \\log C_t",
-        "\\frac{1}{\\text{time}} \\text{ vs } C_t",
+        "$\\frac{1}{\\text{time}} \\text{ vs } C_t$",
         "\\text{time vs } C_t",
-        "\\frac{1}{\\text{time}} \\text{ vs } \\frac{1}{C_t}"
+        "$\\frac{1}{\\text{time}} \\text{ vs } \\frac{1}{C_t}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -4807,7 +4807,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
       "question": "Product of real roots of the equation $t^2x^2 + |x| + 9 = 0$",
-      "explanation": "The equation is $t^2x^2 + |x| + 9 = 0$. Since $t^2x^2 \\ge 0$, $|x| \\ge 0$, and $9 > 0$, the sum of these terms is always $\\ge 9$. Thus, the expression can never be zero for any real $x$. Therefore, there are no real roots, and the product of real roots does not exist.",
+      "explanation": "The equation is $t^2x^2 + |x| + 9 = 0$. Since $t^2x^2 \\ge 0$, $x| \\ge 0$, and $9 > 0$, the sum of these terms is always $\\ge 9$. Thus, the expression can never be zero for any real $x$. Therefore, there are no real roots, and the product of real roots does not exist.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -4899,8 +4899,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "$z$ and $w$ are two non zero complex no.s such that $|z| = |w|$ and $\\text{Arg } z + \\text{Arg } w = \\pi$ then $z$ equals",
-      "explanation": "Let $z = re^{i\\theta}$ and $w = re^{i\\phi}$. Given $|z|=|w|=r$. $\\text{Arg } z + \\text{Arg } w = \\theta + \\phi = \\pi$, so $\\phi = \\pi - \\theta$. Then $w = re^{i(\\pi - \\theta)} = r(e^{i\\pi}e^{-i\\theta}) = -re^{-i\\theta} = -\\overline{z}$. Thus $z = -\\overline{w}$.",
+      "question": "$z$ and $w$ are two non zero complex no.s such that $z| = |w|$ and $\\text{Arg } z + \\text{Arg } w = \\pi$ then $z$ equals",
+      "explanation": "Let $z = re^{i\\theta}$ and $w = re^{i\\phi}$. Given $z|=|w|=r$. $\\text{Arg } z + \\text{Arg } w = \\theta + \\phi = \\pi$, so $\\phi = \\pi - \\theta$. Then $w = re^{i(\\pi - \\theta)} = r(e^{i\\pi}e^{-i\\theta}) = -re^{-i\\theta} = -\\overline{z}$. Thus $z = -\\overline{w}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -4931,7 +4931,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "If $|z - 4| < |z - 2|$, its solution is given by",
-      "explanation": "Let $z = x + iy$. Then $|x + iy - 4|^2 < |x + iy - 2|^2 \\implies (x - 4)^2 + y^2 < (x - 2)^2 + y^2$. Expanding gives $x^2 - 8x + 16 < x^2 - 4x + 4$. Simplifying, $-4x < -12$, which means $x > 3$. Thus $\\text{Re}(z) > 3$.",
+      "explanation": "Let $z = x + iy$. Then $x + iy - 4|^2 < |x + iy - 2|^2 \\implies (x - 4)^2 + y^2 < (x - 2)^2 + y^2$. Expanding gives $x^2 - 8x + 16 < x^2 - 4x + 4$. Simplifying, $-4x < -12$, which means $x > 3$. Thus $\\text{Re}(z) > 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -4961,8 +4961,8 @@
       "topicSlug": "coordinate-geometry",
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
-      "question": "The locus of the centre of a circle which touches the circle $|z - z_1| = a$ and $|z - z_2| = b$ externally ($z, z_1$ and $z_2$ are complex numbers) will be",
-      "explanation": "Let $z$ be the centre of the circle. The distance from $z$ to $z_1$ is $r_1 + a$ and to $z_2$ is $r_2 + b$, where $r_1, r_2$ are the radii. Therefore, the difference of distances from $z$ to the fixed points $z_1$ and $z_2$ is constant ($|(|z - z_1| - |z - z_2|)| = |a - b|$), which represents a hyperbola.",
+      "question": "The locus of the centre of a circle which touches the circle $|z - z_1| = a$ and $z - z_2| = b$ externally ($z, z_1$ and $z_2$ are complex numbers) will be",
+      "explanation": "Let $z$ be the centre of the circle. The distance from $z$ to $z_1$ is $r_1 + a$ and to $z_2$ is $r_2 + b$, where $r_1, r_2$ are the radii. Therefore, the difference of distances from $z$ to the fixed points $z_1$ and $z_2$ is constant ($(|z - z_1| - |z - z_2|)| = |a - b|$), which represents a hyperbola.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -6636,7 +6636,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are vectors such that $|\\vec{a}\\vec{b}\\vec{c}| = 4$ then $|(\\vec{a} \\times \\vec{b}) \\cdot (\\vec{b} \\times \\vec{c}) \\times (\\vec{c} \\times \\vec{a})| = $",
+      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are vectors such that $\\vec{a}\\vec{b}\\vec{c}| = 4$ then $(\\vec{a} \\times \\vec{b}) \\cdot (\\vec{b} \\times \\vec{c}) \\times (\\vec{c} \\times \\vec{a})| = $",
       "explanation": "The scalar triple product of $(\\vec{a} \\times \\vec{b}), (\\vec{b} \\times \\vec{c}), (\\vec{c} \\times \\vec{a})$ is equal to $([\\vec{a}\\vec{b}\\vec{c}])^2$. Given $[\\vec{a}\\vec{b}\\vec{c}] = 4$, the value is $4^2 = 16$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6667,8 +6667,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = 0$ and $|\\vec{a}| = 7, |\\vec{b}| = 5, |\\vec{c}| = 3$ then angle between vector $\\vec{b}$ and $\\vec{c}$ is",
-      "explanation": "Given $\\vec{a} + \\vec{b} + \\vec{c} = 0$, so $\\vec{b} + \\vec{c} = -\\vec{a}$. Squaring both sides: $|\\vec{b}|^2 + |\\vec{c}|^2 + 2|\\vec{b}||\\vec{c}|\\cos\\theta = |\\vec{a}|^2$. Substituting values: $25 + 9 + 2(5)(3)\\cos\\theta = 49 \\Rightarrow 34 + 30\\cos\\theta = 49 \\Rightarrow 30\\cos\\theta = 15 \\Rightarrow \\cos\\theta = 1/2$. Thus $\\theta = 60^\\circ$.",
+      "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = 0$ and $\\vec{a}| = 7, |\\vec{b}| = 5, |\\vec{c}| = 3$ then angle between vector $\\vec{b}$ and $\\vec{c}$ is",
+      "explanation": "Given $\\vec{a} + \\vec{b} + \\vec{c} = 0$, so $\\vec{b} + \\vec{c} = -\\vec{a}$. Squaring both sides: $\\vec{b}|^2 + |\\vec{c}|^2 + 2|\\vec{b}||\\vec{c}|\\cos\\theta = |\\vec{a}|^2$. Substituting values: $25 + 9 + 2(5)(3)\\cos\\theta = 49 \\Rightarrow 34 + 30\\cos\\theta = 49 \\Rightarrow 30\\cos\\theta = 15 \\Rightarrow \\cos\\theta = 1/2$. Thus $\\theta = 60^\\circ$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -6698,8 +6698,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "If $|\\vec{a}| = 5, |\\vec{b}| = 4, |\\vec{c}| = 3$ thus what will be the value of $|\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}|$, given that $\\vec{a} + \\vec{b} + \\vec{c} = 0$",
-      "explanation": "Since $\\vec{a} + \\vec{b} + \\vec{c} = 0$, squaring gives $|\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{c}|^2 + 2(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) = 0$. Substituting values: $25 + 16 + 9 + 2(\\sum \\vec{a} \\cdot \\vec{b}) = 0 \\Rightarrow 50 + 2(\\sum \\vec{a} \\cdot \\vec{b}) = 0 \\Rightarrow \\sum \\vec{a} \\cdot \\vec{b} = -25$. The magnitude is $|-25| = 25$.",
+      "question": "If $|\\vec{a}| = 5, |\\vec{b}| = 4, |\\vec{c}| = 3$ thus what will be the value of $\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}|$, given that $\\vec{a} + \\vec{b} + \\vec{c} = 0$",
+      "explanation": "Since $\\vec{a} + \\vec{b} + \\vec{c} = 0$, squaring gives $\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{c}|^2 + 2(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) = 0$. Substituting values: $25 + 16 + 9 + 2(\\sum \\vec{a} \\cdot \\vec{b}) = 0 \\Rightarrow 50 + 2(\\sum \\vec{a} \\cdot \\vec{b}) = 0 \\Rightarrow \\sum \\vec{a} \\cdot \\vec{b} = -25$. The magnitude is $-25| = 25$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -6760,8 +6760,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "$\\vec{a} = 3\\hat{i} - 5\\hat{j}$ and $\\vec{b} = 6\\hat{i} + 3\\hat{j}$ are two vectors and $\\vec{c}$ is a vector such that $\\vec{c} = \\vec{a} \\times \\vec{b}$ then $|\\vec{a}| : |\\vec{b}| : |\\vec{c}|$",
-      "explanation": "$|\\vec{a}| = \\sqrt{3^2 + (-5)^2} = \\sqrt{34}$. $|\\vec{b}| = \\sqrt{6^2 + 3^2} = \\sqrt{45}$. $\\vec{c} = (3\\hat{i} - 5\\hat{j}) \\times (6\\hat{i} + 3\\hat{j}) = (9 - (-30))\\hat{k} = 39\\hat{k}$. $|\\vec{c}| = 39$. Ratio is $\\sqrt{34} : \\sqrt{45} : 39$.",
+      "question": "$\\vec{a} = 3\\hat{i} - 5\\hat{j}$ and $\\vec{b} = 6\\hat{i} + 3\\hat{j}$ are two vectors and $\\vec{c}$ is a vector such that $\\vec{c} = \\vec{a} \\times \\vec{b}$ then $\\vec{a}| : |\\vec{b}| : |\\vec{c}|$",
+      "explanation": "$|\\vec{a}| = \\sqrt{3^2 + (-5)^2} = \\sqrt{34}$. $\\vec{b}| = \\sqrt{6^2 + 3^2} = \\sqrt{45}$. $\\vec{c} = (3\\hat{i} - 5\\hat{j}) \\times (6\\hat{i} + 3\\hat{j}) = (9 - (-30))\\hat{k} = 39\\hat{k}$. $\\vec{c}| = 39$. Ratio is $\\sqrt{34} : \\sqrt{45} : 39$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -6889,10 +6889,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "1, \\sqrt{2}, 1",
-        "1, 1, \\sqrt{2}",
+        "$1, \\sqrt{2}, 1$",
+        "$1, 1, \\sqrt{2}$",
         "1, 1, 2",
-        "\\sqrt{2}, 1, 1"
+        "$\\sqrt{2}, 1, 1$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,

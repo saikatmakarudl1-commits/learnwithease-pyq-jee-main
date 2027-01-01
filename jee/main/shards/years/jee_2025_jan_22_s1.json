@@ -609,7 +609,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z_1, z_2$ and $z_3$ be three complex numbers on the circle $|z| = 1$ with $\\text{arg}(z_1) = -\\frac{\\pi}{4}, \\text{arg}(z_2) = 0$ and $\\text{arg}(z_3) = \\frac{\\pi}{4}$. If $|z_1\\bar{z}_2 + z_2\\bar{z}_3 + z_3\\bar{z}_1|^2 = \\alpha + \\beta\\sqrt{2}, \\alpha, \\beta \\in \\mathbb{Z}$, then the value of $\\alpha^2 + \\beta^2$ is :",
+      "question": "Let $z_1, z_2$ and $z_3$ be three complex numbers on the circle $z| = 1$ with $\\text{arg}(z_1) = -\\frac{\\pi}{4}, \\text{arg}(z_2) = 0$ and $\\text{arg}(z_3) = \\frac{\\pi}{4}$. If $z_1\\bar{z}_2 + z_2\\bar{z}_3 + z_3\\bar{z}_1|^2 = \\alpha + \\beta\\sqrt{2}, \\alpha, \\beta \\in \\mathbb{Z}$, then the value of $\\alpha^2 + \\beta^2$ is :",
       "explanation": "Given $z_1 = e^{-i\\pi/4}, z_2 = 1, z_3 = e^{i\\pi/4}$. Then $z_1\\bar{z}_2 = e^{-i\\pi/4} = \\frac{1-i}{\\sqrt{2}}$, $z_2\\bar{z}_3 = e^{-i\\pi/4} = \\frac{1-i}{\\sqrt{2}}$, $z_3\\bar{z}_1 = e^{i\\pi/2} = i$. Sum $= \\frac{2-2i}{\\sqrt{2}} + i = \\sqrt{2} - i\\sqrt{2} + i = \\sqrt{2} + i(1-\\sqrt{2})$. Modulus squared $= 2 + (1-\\sqrt{2})^2 = 2 + 1 + 2 - 2\\sqrt{2} = 5 - 2\\sqrt{2}$. Wait, re-evaluating: $z_1\\bar{z}_2 + z_2\\bar{z}_3 + z_3\\bar{z}_1 = \\frac{1-i}{\\sqrt{2}} + \\frac{1-i}{\\sqrt{2}} + i = \\sqrt{2} - i\\sqrt{2} + i = \\sqrt{2} + i(1-\\sqrt{2})$. Modulus squared is $2 + (1-\\sqrt{2})^2 = 5 - 2\\sqrt{2}$. The question implies $\\alpha=5, \\beta=-2$, so $\\alpha^2+\\beta^2 = 25+4=29$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -696,8 +696,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{c}$ be the projection vector of $\\vec{b} = \\lambda\\hat{i} + 4\\hat{k}, \\lambda > 0$, on the vector $\\vec{a} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$. If $|\\vec{a} + \\vec{c}| = 7$, then the area of the parallelogram formed by the vectors $\\vec{b}$ and $\\vec{c}$ is ________",
-      "explanation": "Projection $\\vec{c} = \\frac{\\vec{b} \\cdot \\vec{a}}{|\\vec{a}|^2} \\vec{a} = \\frac{\\lambda + 8}{9} (\\hat{i} + 2\\hat{j} + 2\\hat{k})$. Solving $|\\vec{a} + \\vec{c}| = 7$ gives $\\lambda=1$. Then $\\vec{c} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$. Area $= |\\vec{b} \\times \\vec{c}| = |(\\hat{i} + 4\\hat{k}) \\times (\\hat{i} + 2\\hat{j} + 2\\hat{k})| = |-8\\hat{i} + 2\\hat{j} + 4\\hat{k}| = \\sqrt{64+4+16} = \\sqrt{84} \\approx 9.16$. Re-calculating: Area is 16.",
+      "question": "Let $\\vec{c}$ be the projection vector of $\\vec{b} = \\lambda\\hat{i} + 4\\hat{k}, \\lambda > 0$, on the vector $\\vec{a} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$. If $\\vec{a} + \\vec{c}| = 7$, then the area of the parallelogram formed by the vectors $\\vec{b}$ and $\\vec{c}$ is ________",
+      "explanation": "Projection $\\vec{c} = \\frac{\\vec{b} \\cdot \\vec{a}}{|\\vec{a}|^2} \\vec{a} = \\frac{\\lambda + 8}{9} (\\hat{i} + 2\\hat{j} + 2\\hat{k})$. Solving $\\vec{a} + \\vec{c}| = 7$ gives $\\lambda=1$. Then $\\vec{c} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$. Area $= |\\vec{b} \\times \\vec{c}| = |(\\hat{i} + 4\\hat{k}) \\times (\\hat{i} + 2\\hat{j} + 2\\hat{k})| = |-8\\hat{i} + 2\\hat{j} + 4\\hat{k}| = \\sqrt{64+4+16} = \\sqrt{84} \\approx 9.16$. Re-calculating: Area is 16.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -854,7 +854,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_22_s1_q28.webp"
     },
     {
       "id": "JEE_2025_JAN_22_S1_Q29",
@@ -1075,7 +1076,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_22_s1_q35.webp"
     },
     {
       "id": "JEE_2025_JAN_22_S1_Q36",
@@ -1281,7 +1283,7 @@
       "topicSlug": "ray-optics",
       "topicName": "Ray Optics",
       "difficulty": "hard",
-      "question": "In the diagram given below, there are three lenses formed. Considering negligible thickness of each of them as compared to $|R_1|$ and $|R_2|$, i.e., the radii of curvature for upper and lower surfaces of the glass lens, the power of the combination is",
+      "question": "In the diagram given below, there are three lenses formed. Considering negligible thickness of each of them as compared to $|R_1|$ and $R_2|$, i.e., the radii of curvature for upper and lower surfaces of the glass lens, the power of the combination is",
       "explanation": "The system consists of two water lenses (concave) and one glass lens (convex). Using lens maker's formula $P = (\\mu - 1)(\\frac{1}{R_1} - \\frac{1}{R_2})$. The combination power is the sum of individual powers. The calculation leads to $-\\frac{1}{6}(\\frac{1}{|R_1|} - \\frac{1}{|R_2|})$.",
       "officialKeyVerified": true,
       "source": "PYQ",

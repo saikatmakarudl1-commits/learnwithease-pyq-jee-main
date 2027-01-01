@@ -269,7 +269,7 @@
       "topicName": "Calculus",
       "difficulty": "medium",
       "question": "Let $[x]$ denote the greatest integer function, and let m and n respectively be the numbers of the points, where the function $f(x) = [x] + |x - 2|, -2 < x < 3$, is not continuous and not differentiable. Then $m + n$ is equal to :",
-      "explanation": "$f(x) = [x] + |x-2|$. Discontinuities occur at integers $x = -1, 0, 1, 2$. At $x=2$, $|x-2|$ is continuous, but $[x]$ is not. So $m=4$. Non-differentiable points: integers $x = -1, 0, 1, 2$ (due to $[x]$) and $x=2$ (due to $|x-2|$). Total points $x = -1, 0, 1, 2$. So $n=4$. $m+n = 4+4 = 8$.",
+      "explanation": "$f(x) = [x] + |x-2|$. Discontinuities occur at integers $x = -1, 0, 1, 2$. At $x=2$, $x-2|$ is continuous, but $[x]$ is not. So $m=4$. Non-differentiable points: integers $x = -1, 0, 1, 2$ (due to $[x]$) and $x=2$ (due to $x-2|$). Total points $x = -1, 0, 1, 2$. So $n=4$. $m+n = 4+4 = 8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -813,7 +813,7 @@
       "topicName": "Kinematics",
       "difficulty": "medium",
       "question": "The position vector of a moving body at any instant of time is given as $\\vec{r} = (5t^2\\hat{i} - 5t\\hat{j})\\text{ m}$. The magnitude and direction of velocity at $t = 2\\text{ s}$ is,",
-      "explanation": "Velocity $\\vec{v} = \\frac{d\\vec{r}}{dt} = 10t\\hat{i} - 5\\hat{j}$. At $t=2\\text{ s}$, $\\vec{v} = 20\\hat{i} - 5\\hat{j}$. Magnitude $|v| = \\sqrt{20^2 + (-5)^2} = \\sqrt{400 + 25} = \\sqrt{425} = 5\\sqrt{17}\\text{ m/s}$. The angle $\\theta$ with the positive $X$-axis is $\\tan\\theta = \\frac{-5}{20} = -1/4$. The angle with the negative $Y$-axis is $\\tan\\alpha = \\frac{v_x}{|v_y|} = \\frac{20}{5} = 4$, so $\\alpha = \\tan^{-1} 4$.",
+      "explanation": "Velocity $\\vec{v} = \\frac{d\\vec{r}}{dt} = 10t\\hat{i} - 5\\hat{j}$. At $t=2\\text{ s}$, $\\vec{v} = 20\\hat{i} - 5\\hat{j}$. Magnitude $v| = \\sqrt{20^2 + (-5)^2} = \\sqrt{400 + 25} = \\sqrt{425} = 5\\sqrt{17}\\text{ m/s}$. The angle $\\theta$ with the positive $X$-axis is $\\tan\\theta = \\frac{-5}{20} = -1/4$. The angle with the negative $Y$-axis is $\\tan\\alpha = \\frac{v_x}{|v_y|} = \\frac{20}{5} = 4$, so $\\alpha = \\tan^{-1} 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1324,7 +1324,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2025_jan_24_s2_q43.webp"
     },
     {
       "id": "JEE_2025_JAN_24_S2_Q44",
@@ -1490,7 +1491,7 @@
       "topicSlug": "magnetic-effects-of-current",
       "topicName": "Magnetic Effects of Current",
       "difficulty": "medium",
-      "question": "A tightly wound long solenoid carries a current of $1.5\\text{ A}$. An electron is executing uniform circular motion inside the solenoid with a time period of $75\\text{ ns}$. The number of turns per metre in the solenoid is $\\dots\\dots\\dots\\dots$. [Take mass of electron $m_e = 9 \\times 10^{-31}\\text{ kg}$, charge of electron $|q_e| = 1.6 \\times 10^{-19}\\text{ C}$, $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ N A}^{-2}$, $1\\text{ ns} = 10^{-9}\\text{ s}$]",
+      "question": "A tightly wound long solenoid carries a current of $1.5\\text{ A}$. An electron is executing uniform circular motion inside the solenoid with a time period of $75\\text{ ns}$. The number of turns per metre in the solenoid is $\\dots\\dots\\dots\\dots$. [Take mass of electron $m_e = 9 \\times 10^{-31}\\text{ kg}$, charge of electron $q_e| = 1.6 \\times 10^{-19}\\text{ C}$, $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ N A}^{-2}$, $1\\text{ ns} = 10^{-9}\\text{ s}$]",
       "explanation": "The time period of a charged particle in a magnetic field is given by $T = \\frac{2\\pi m}{q B}$. Inside a solenoid, the magnetic field is $B = \\mu_0 n i$. Thus, $T = \\frac{2\\pi m}{q \\mu_0 n i}$. Rearranging for the number of turns per metre $n$: $n = \\frac{2\\pi m}{q \\mu_0 i T} = \\frac{2 \\times \\pi \\times (9 \\times 10^{-31})}{(1.6 \\times 10^{-19}) \\times (4\\pi \\times 10^{-7}) \\times 1.5 \\times (75 \\times 10^{-9})} = 250$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2172,7 +2173,7 @@
       "topicName": "Practical Organic Chemistry",
       "difficulty": "medium",
       "question": "In Carius method of estimation of halogen, $0.25\\text{ g}$ of an organic compound gave $0.15\\text{ g}$ of silver bromide $(\\text{AgBr})$. The percentage of Bromine in the organic compound is $\\dots\\dots \\times 10^{-1}\\%$ (Nearest integer). (Given : Molar mass of $\\text{Ag}$ is $108$ and $\\text{Br}$ is $80\\text{ g mol}^{-1}$)",
-      "explanation": "Molar mass of $\\text{AgBr} = 108 + 80 = 188\\text{ g mol}^{-1}$.\\nMass of $\\text{Br} = 0.15 \\times \\frac{80}{188}\\text{ g}$.\\nPercentage of $\\text{Br} = \\frac{0.15 \\times 80}{188 \\times 0.25} \\times 100 = \\frac{12}{47} \\times 100 \\approx 25.53\\% = 255 \\times 10^{-1}\\%$.",
+      "explanation": "Molar mass of $\\text{AgBr} = 108 + 80 = 188\\text{ g mol}^{-1}$.\nMass of $\\text{Br} = 0.15 \\times \\frac{80}{188}\\text{ g}$.\\nPercentage of $\\text{Br} = \\frac{0.15 \\times 80}{188 \\times 0.25} \\times 100 = \\frac{12}{47} \\times 100 \\approx 25.53\\% = 255 \\times 10^{-1}\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2284,7 +2285,7 @@
       "topicName": "Hydrocarbons",
       "difficulty": "medium",
       "question": "The hydrocarbon $(X)$ with molar mass $80\\text{ g mol}^{-1}$ and $90\\%$ carbon has $\\dots\\dots$ degree of unsaturation.",
-      "explanation": "Total molar mass $= 80\\text{ g mol}^{-1}$.\\nMass of Carbon $= 90\\% \\text{ of } 80 = 72\\text{ g}$.\\nMoles of Carbon $= \\frac{72}{12} = 6$.\\nMass of Hydrogen $= 10\\% \\text{ of } 80 = 8\\text{ g}$.\\nMoles of Hydrogen $= \\frac{8}{1} = 8$.\\nMolecular formula of $(X)$ is $\\text{C}_6\\text{H}_8$.\\nDegree of unsaturation $= C + 1 - \\frac{H}{2} = 6 + 1 - \\frac{8}{2} = 7 - 4 = 3$.",
+      "explanation": "Total molar mass $= 80\\text{ g mol}^{-1}$.\nMass of Carbon $= 90\\% \\text{ of } 80 = 72\\text{ g}$.\\nMoles of Carbon $= \\frac{72}{12} = 6$.\nMass of Hydrogen $= 10\\% \\text{ of } 80 = 8\\text{ g}$.\\nMoles of Hydrogen $= \\frac{8}{1} = 8$.\\nMolecular formula of $(X)$ is $\\text{C}_6\\text{H}_8$.\\nDegree of unsaturation $= C + 1 - \\frac{H}{2} = 6 + 1 - \\frac{8}{2} = 7 - 4 = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

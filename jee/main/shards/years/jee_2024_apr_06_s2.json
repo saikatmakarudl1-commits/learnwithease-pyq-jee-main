@@ -1546,7 +1546,7 @@
       "topicSlug": "d-block-elements",
       "topicName": "d-Block Elements",
       "difficulty": "hard",
-      "question": "Consider the following reactions:\n$\\text{NiS} + \\text{HNO}_3 + \\text{HCl} \\rightarrow \\text{A} + \\text{NO} + \\text{S} + \\text{H}_2\\text{O}$\n$\\text{A} + \\text{NH}_4\\text{OH} + \\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH}$ \\\\ $|$ \\\\ $\\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH} \\rightarrow \\text{B} + \\text{NH}_4\\text{Cl} + \\text{H}_2\\text{O}$\n\nThe number of protons that do not involve in hydrogen bonding in the product $B$ is ______.",
+      "question": "Consider the following reactions:\n$\\text{NiS} + \\text{HNO}_3 + \\text{HCl} \\rightarrow \\text{A} + \\text{NO} + \\text{S} + \\text{H}_2\\text{O}$\n$\\text{A} + \\text{NH}_4\\text{OH} + \\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH}$ \\\\ $$ \\\\ $\\text{H}_3\\text{C} - \\text{C} = \\text{N} - \\text{OH} \\rightarrow \\text{B} + \\text{NH}_4\\text{Cl} + \\text{H}_2\\text{O}$\n\nThe number of protons that do not involve in hydrogen bonding in the product $B$ is ______.",
       "explanation": "Product B is nickel dimethylglyoximate [Ni(DMG)2]. In the complex, there are intramolecular hydrogen bonds between oxime oxygens and nitrogens. Counting the total protons not involved in hydrogen bonding yields 12.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1830,7 +1830,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "hard",
       "question": "If $z_1, z_2$ are two distinct complex numbers such that $\\left|\\frac{z_1 - 2z_2}{\\frac{1}{2} - \\bar{z}_1 z_2}\\right| = 2$, then",
-      "explanation": "Given $\\left|\\frac{z_1 - 2z_2}{\\frac{1}{2} - \\bar{z}_1 z_2}\\right| = 2 \\implies |z_1 - 2z_2| = 2\\left|\\frac{1}{2} - \\bar{z}_1 z_2\\right| = |1 - 2\\bar{z}_1 z_2|$.\nSquaring both sides:\n$(z_1 - 2z_2)(\\bar{z}_1 - 2\\bar{z}_2) = (1 - 2\\bar{z}_1 z_2)(1 - 2z_1\\bar{z}_2)$\n$|z_1|^2 - 2z_1\\bar{z}_2 - 2\\bar{z}_1 z_2 + 4|z_2|^2 = 1 - 2z_1\\bar{z}_2 - 2\\bar{z}_1 z_2 + 4|z_1|^2 |z_2|^2$\n$|z_1|^2 + 4|z_2|^2 = 1 + 4|z_1|^2 |z_2|^2$\n$(1 - 4|z_2|^2)|z_1|^2 + (1 - 4|z_2|^2) = 0$\n$(1 - 4|z_2|^2)(1 - |z_1|^2) = 0$\nThus, either $|z_2| = \\frac{1}{2}$ or $|z_1| = 1$.",
+      "explanation": "Given $\\left|\\frac{z_1 - 2z_2}{\\frac{1}{2} - \\bar{z}_1 z_2}\\right| = 2 \\implies |z_1 - 2z_2| = 2\\left|\\frac{1}{2} - \\bar{z}_1 z_2\\right| = |1 - 2\\bar{z}_1 z_2|$.\nSquaring both sides:\n$(z_1 - 2z_2)(\\bar{z}_1 - 2\\bar{z}_2) = (1 - 2\\bar{z}_1 z_2)(1 - 2z_1\\bar{z}_2)$\n$|z_1|^2 - 2z_1\\bar{z}_2 - 2\\bar{z}_1 z_2 + 4|z_2|^2 = 1 - 2z_1\\bar{z}_2 - 2\\bar{z}_1 z_2 + 4|z_1|^2 |z_2|^2$\n$|z_1|^2 + 4|z_2|^2 = 1 + 4|z_1|^2 |z_2|^2$\n$(1 - 4|z_2|^2)|z_1|^2 + (1 - 4|z_2|^2) = 0$\n$(1 - 4|z_2|^2)(1 - |z_1|^2) = 0$\nThus, either $|z_2| = \\frac{1}{2}$ or $z_1| = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2300,9 +2300,9 @@
       "source": "PYQ",
       "options": [
         "2",
-        "\\sqrt{17}",
-        "\\frac{1}{2}",
-        "\\frac{\\sqrt{17}}{2}"
+        "$\\sqrt{17}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{\\sqrt{17}}{2}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2330,10 +2330,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{1}{3}",
-        "\\frac{2}{3}",
+        "$\\frac{1}{3}$",
+        "$\\frac{2}{3}$",
         "2",
-        "\\frac{1}{5}"
+        "$\\frac{1}{5}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2356,8 +2356,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "hard",
-      "question": "Let $\\vec{a} = 6\\hat{i} + \\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j}$. If $\\vec{c}$ is a vector such that $|\\vec{c}| \\geq 6$, $\\vec{a} \\cdot \\vec{c} = 6|\\vec{c}|$, $|\\vec{c} - \\vec{a}| = 2\\sqrt{2}$ and the angle between $\\vec{a} \\times \\vec{b}$ and $\\vec{c}$ is $60^{\\circ}$, then $|(\\vec{a} \\times \\vec{b}) \\times \\vec{c}|$ is equal to:",
-      "explanation": "Given $\\vec{a} \\cdot \\vec{c} = |\\vec{a}| |\\vec{c}| \\cos \\theta = 6|\\vec{c}|$. Since $|\\vec{a}| = \\sqrt{36+1+1} = \\sqrt{38}$, this implies $\\vec{c}$ is in the direction of $\\vec{a}$. Let $\\vec{c} = k\\vec{a}$. Using $|\\vec{c} - \\vec{a}| = 2\\sqrt{2}$, we find $|(k-1)\\vec{a}| = 2\\sqrt{2} \\implies |k-1|\\sqrt{38} = 2\\sqrt{2}$. Solving for $k$ and using the angle condition with $\\vec{a} \\times \\vec{b}$, we calculate the magnitude of the cross product.",
+      "question": "Let $\\vec{a} = 6\\hat{i} + \\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{j}$. If $\\vec{c}$ is a vector such that $\\vec{c}| \\geq 6$, $\\vec{a} \\cdot \\vec{c} = 6|\\vec{c}|$, $\\vec{c} - \\vec{a}| = 2\\sqrt{2}$ and the angle between $\\vec{a} \\times \\vec{b}$ and $\\vec{c}$ is $60^{\\circ}$, then $(\\vec{a} \\times \\vec{b}) \\times \\vec{c}|$ is equal to:",
+      "explanation": "Given $\\vec{a} \\cdot \\vec{c} = |\\vec{a}| |\\vec{c}| \\cos \\theta = 6|\\vec{c}|$. Since $\\vec{a}| = \\sqrt{36+1+1} = \\sqrt{38}$, this implies $\\vec{c}$ is in the direction of $\\vec{a}$. Let $\\vec{c} = k\\vec{a}$. Using $\\vec{c} - \\vec{a}| = 2\\sqrt{2}$, we find $(k-1)\\vec{a}| = 2\\sqrt{2} \\implies |k-1|\\sqrt{38} = 2\\sqrt{2}$. Solving for $k$ and using the angle condition with $\\vec{a} \\times \\vec{b}$, we calculate the magnitude of the cross product.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2673,7 +2673,7 @@
       "topicSlug": "3d-geometry",
       "topicName": "3D Geometry",
       "difficulty": "medium",
-      "question": "If the shortest distance between the lines $\\frac{x-\\lambda}{3} = \\frac{y-2}{-1} = \\frac{z-1}{1}$ and $\\frac{x+2}{-3} = \\frac{y+5}{2} = \\frac{z-4}{4}$ is $\\frac{44}{\\sqrt{30}}$, then the largest possible value of $|\\lambda|$ is equal to _________",
+      "question": "If the shortest distance between the lines $\\frac{x-\\lambda}{3} = \\frac{y-2}{-1} = \\frac{z-1}{1}$ and $\\frac{x+2}{-3} = \\frac{y+5}{2} = \\frac{z-4}{4}$ is $\\frac{44}{\\sqrt{30}}$, then the largest possible value of $\\lambda|$ is equal to _________",
       "explanation": "Use the formula for shortest distance between two skew lines: $d = |(\\vec{a_2} - \\vec{a_1}) \\cdot (\\vec{v_1} \\times \\vec{v_2})| / |\\vec{v_1} \\times \\vec{v_2}|$. Substitute the given vectors and equate to $44/\\sqrt{30}$ to solve for $\\lambda$.",
       "officialKeyVerified": true,
       "source": "PYQ",

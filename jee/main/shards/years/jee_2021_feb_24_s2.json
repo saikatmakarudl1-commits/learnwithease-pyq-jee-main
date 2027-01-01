@@ -786,7 +786,7 @@
       "topicSlug": "electrostatics",
       "topicName": "Electrostatics",
       "difficulty": "medium",
-      "question": "A point charge of $+12\\text{ \\mu C}$ is at a distance $6\\text{ cm}$ vertically above the centre of a square of side $12\\text{ cm}$ as shown in figure. The magnitude of the electric flux through the square will be _______ $\\times 10^3\\text{ N m}^2\\text{ C}^{-1}$.",
+      "question": "A point charge of $+12\\mu\\text{ C}$ is at a distance $6\\text{ cm}$ vertically above the centre of a square of side $12\\text{ cm}$ as shown in figure. The magnitude of the electric flux through the square will be _______ $\\times 10^3\\text{ N m}^2\\text{ C}^{-1}$.",
       "explanation": "By Gauss's Law, the total electric flux through a closed surface enclosing a charge $q$ is $\\Phi_{\\text{total}} = \\frac{q}{\\epsilon_0}$.\nImagine the square as one face of a hypothetical cube of side $12\\text{ cm}$ with the charge placed at its centre (since the charge is at height $6\\text{ cm}$, which is half of the side length $12\\text{ cm}$). Thus, the charge is at the centre of the cube of 6 identical faces.\nThe flux through one face (the square) is:\n$$\\Phi = \\frac{1}{6} \\left( \\frac{q}{\\epsilon_0} \\right) = \\frac{1}{6} \\times \\frac{12 \\times 10^{-6}}{8.854 \\times 10^{-12}} = \\frac{2 \\times 10^{-6}}{8.854 \\times 10^{-12}} = 0.22588 \\times 10^6 = 225.88 \\times 10^3 \\approx 226 \\times 10^3\\text{ N m}^2\\text{ C}^{-1}$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -795,7 +795,8 @@
         "max": 226.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_feb_24_s2_q26.webp"
     },
     {
       "id": "JEE_2021_FEB_24_S2_Q27",
@@ -1835,10 +1836,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "-\\frac{71}{256}",
-        "\\frac{69}{256}",
-        "\\frac{71}{256}",
-        "-\\frac{69}{256}"
+        "$-\\frac{71}{256}$",
+        "$\\frac{69}{256}$",
+        "$\\frac{71}{256}$",
+        "$-\\frac{69}{256}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -1866,10 +1867,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{n(n-1)(2n+1)}{6}",
-        "\\frac{n(n+1)(2n+1)}{6}",
-        "\\frac{n(n+1)^2(n+2)}{12}",
-        "\\frac{n(2n+1)(3n+1)}{6}"
+        "$\\frac{n(n-1)(2n+1)}{6}$",
+        "$\\frac{n(n+1)(2n+1)}{6}$",
+        "$\\frac{n(n+1)^2(n+2)}{12}$",
+        "$\\frac{n(2n+1)(3n+1)}{6}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -1991,10 +1992,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "1200\\sqrt{3}\\text{ m}",
-        "2400\\sqrt{3}\\text{ m}",
-        "1800\\sqrt{3}\\text{ m}",
-        "3600\\sqrt{3}\\text{ m}"
+        "$1200\\sqrt{3}\\text{ m}$",
+        "$2400\\sqrt{3}\\text{ m}$",
+        "$1800\\sqrt{3}\\text{ m}$",
+        "$3600\\sqrt{3}\\text{ m}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": false,
@@ -2302,10 +2303,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{31}{5}",
+        "$\\frac{31}{5}$",
         "10",
         "5",
-        "\\frac{62}{5}"
+        "$\\frac{62}{5}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2365,8 +2366,8 @@
       "source": "PYQ",
       "options": [
         "\\vec{r} \\cdot (\\hat{i} + 7\\hat{j} + 3\\hat{k}) = 7",
-        "\\vec{r} \\cdot (\\hat{i} - 7\\hat{j} + 3\\hat{k}) = \\frac{7}{3}",
-        "\\vec{r} \\cdot (\\hat{i} + 7\\hat{j} + 3\\hat{k}) = \\frac{7}{3}",
+        "$\\vec{r} \\cdot (\\hat{i} - 7\\hat{j} + 3\\hat{k}) = \\frac{7}{3}$",
+        "$\\vec{r} \\cdot (\\hat{i} + 7\\hat{j} + 3\\hat{k}) = \\frac{7}{3}$",
         "\\vec{r} \\cdot (3\\hat{i} + 7\\hat{j} + 3\\hat{k}) = 7"
       ],
       "correctIndex": 0,
@@ -2391,8 +2392,8 @@
       "topicSlug": "three-dimensional-geometry",
       "topicName": "Three Dimensional Geometry",
       "difficulty": "hard",
-      "question": "Let $a, b \\in R$. If the mirror image of the point $P(a, 6, 9)$ with respect to the line $\\frac{x-3}{7} = \\frac{y-2}{5} = \\frac{z-1}{-9}$ is $(20, b, -a-9)$, then $|a + b|$ is equal to:",
-      "explanation": "Using the properties of mirror image with respect to a line, the midpoint of $P$ and its image lies on the line, and the line joining $P$ and its image is perpendicular to the given line. Solving these yields $a$ and $b$, and $|a+b| = 88$.",
+      "question": "Let $a, b \\in R$. If the mirror image of the point $P(a, 6, 9)$ with respect to the line $\\frac{x-3}{7} = \\frac{y-2}{5} = \\frac{z-1}{-9}$ is $(20, b, -a-9)$, then $a + b|$ is equal to:",
+      "explanation": "Using the properties of mirror image with respect to a line, the midpoint of $P$ and its image lies on the line, and the line joining $P$ and its image is perpendicular to the given line. Solving these yields $a$ and $b$, and $a+b| = 88$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2427,10 +2428,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{65}{28}",
-        "\\frac{65}{27}",
-        "\\frac{35}{27}",
-        "\\frac{135}{2^9}"
+        "$\\frac{65}{28}$",
+        "$\\frac{65}{27}$",
+        "$\\frac{35}{27}$",
+        "$\\frac{135}{2^9}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2481,7 +2482,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $i = \\sqrt{-1}$. If $\\frac{(-1 + i\\sqrt{3})^{21}}{(1-i)^{24}} + \\frac{(1 + i\\sqrt{3})^{21}}{(1+i)^{24}} = k$, and $n = [|k|]$ be the greatest integral part of $|k|$. Then $\\sum_{j=0}^{n+5} (j+5)^2 - \\sum_{j=0}^{n+5} (j+5)$ is equal to ________.",
+      "question": "Let $i = \\sqrt{-1}$. If $\\frac{(-1 + i\\sqrt{3})^{21}}{(1-i)^{24}} + \\frac{(1 + i\\sqrt{3})^{21}}{(1+i)^{24}} = k$, and $n = [|k|]$ be the greatest integral part of $k|$. Then $\\sum_{j=0}^{n+5} (j+5)^2 - \\sum_{j=0}^{n+5} (j+5)$ is equal to ________.",
       "explanation": "Simplify the complex number expression using polar form/De Moivre's theorem to find $k = 30$, so $n = 30$. Then compute the required summation value which equals 310.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2705,8 +2706,8 @@
       "topicSlug": "3d-geometry",
       "topicName": "3D Geometry",
       "difficulty": "hard",
-      "question": "Let $\\lambda$ be an integer. If the shortest distance between the lines $x - \\lambda = 2y - 1 = -2z$ and $x = y + 2\\lambda = z - \\lambda$ is $\\frac{\\sqrt{7}}{2\\sqrt{2}}$, then the value of $|\\lambda|$ is ___________.",
-      "explanation": "Line 1: $\\frac{x-\\lambda}{1} = \\frac{y-1/2}{1/2} = \\frac{z}{-1/2} \\Rightarrow \\frac{x-\\lambda}{2} = \\frac{y-1/2}{1} = \\frac{z}{-1}$. Point $A(\\lambda, 1/2, 0)$, vector $\\vec{u}(2, 1, -1)$. Line 2: $\\frac{x}{1} = \\frac{y+2\\lambda}{1} = \\frac{z-\\lambda}{1}$. Point $B(0, -2\\lambda, \\lambda)$, vector $\\vec{v}(1, 1, 1)$. Shortest distance $d = \\frac{|(\\vec{B}-\\vec{A}) \\cdot (\\vec{u} \\times \\vec{v})|}{ |\\vec{u} \\times \\vec{v}| }$. $\\vec{u} \\times \\vec{v} = (2, -3, 1)$. $|\\vec{u} \\times \\vec{v}| = \\sqrt{4+9+1} = \\sqrt{14}$. $\\vec{B}-\\vec{A} = (-\\lambda, -2\\lambda-1/2, \\lambda)$. Dot product: $|-2\\lambda + 6\\lambda + 1.5 + \\lambda| = |5\\lambda + 1.5|$. $d = \\frac{|5\\lambda + 1.5|}{\\sqrt{14}} = \\frac{\\sqrt{7}}{2\\sqrt{2}} = \\frac{\\sqrt{7}}{2\\sqrt{2}} \\cdot \\frac{\\sqrt{7}}{\\sqrt{7}} = \\frac{7}{2\\sqrt{14}}$. $|5\\lambda + 1.5| = 3.5$. $5\\lambda + 1.5 = 3.5 \\Rightarrow 5\\lambda = 2$ (no) or $5\\lambda + 1.5 = -3.5 \\Rightarrow 5\\lambda = -5 \\Rightarrow \\lambda = -1$. $|\\lambda| = 1$.",
+      "question": "Let $\\lambda$ be an integer. If the shortest distance between the lines $x - \\lambda = 2y - 1 = -2z$ and $x = y + 2\\lambda = z - \\lambda$ is $\\frac{\\sqrt{7}}{2\\sqrt{2}}$, then the value of $\\lambda|$ is ___________.",
+      "explanation": "Line 1: $\\frac{x-\\lambda}{1} = \\frac{y-1/2}{1/2} = \\frac{z}{-1/2} \\Rightarrow \\frac{x-\\lambda}{2} = \\frac{y-1/2}{1} = \\frac{z}{-1}$. Point $A(\\lambda, 1/2, 0)$, vector $\\vec{u}(2, 1, -1)$. Line 2: $\\frac{x}{1} = \\frac{y+2\\lambda}{1} = \\frac{z-\\lambda}{1}$. Point $B(0, -2\\lambda, \\lambda)$, vector $\\vec{v}(1, 1, 1)$. Shortest distance $d = \\frac{|(\\vec{B}-\\vec{A}) \\cdot (\\vec{u} \\times \\vec{v})|}{ |\\vec{u} \\times \\vec{v}| }$. $\\vec{u} \\times \\vec{v} = (2, -3, 1)$. $\\vec{u} \\times \\vec{v}| = \\sqrt{4+9+1} = \\sqrt{14}$. $\\vec{B}-\\vec{A} = (-\\lambda, -2\\lambda-1/2, \\lambda)$. Dot product: $-2\\lambda + 6\\lambda + 1.5 + \\lambda| = |5\\lambda + 1.5|$. $d = \\frac{|5\\lambda + 1.5|}{\\sqrt{14}} = \\frac{\\sqrt{7}}{2\\sqrt{2}} = \\frac{\\sqrt{7}}{2\\sqrt{2}} \\cdot \\frac{\\sqrt{7}}{\\sqrt{7}} = \\frac{7}{2\\sqrt{14}}$. $5\\lambda + 1.5| = 3.5$. $5\\lambda + 1.5 = 3.5 \\Rightarrow 5\\lambda = 2$ (no) or $5\\lambda + 1.5 = -3.5 \\Rightarrow 5\\lambda = -5 \\Rightarrow \\lambda = -1$. $\\lambda| = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

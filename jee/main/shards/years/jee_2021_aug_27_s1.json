@@ -738,7 +738,8 @@
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_aug_27_s1_q24.webp"
     },
     {
       "id": "JEE_2021_AUG_27_S1_Q25",
@@ -878,7 +879,8 @@
         "max": 5.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_aug_27_s1_q29.webp"
     },
     {
       "id": "JEE_2021_AUG_27_S1_Q30",
@@ -2144,7 +2146,7 @@
       "topicName": "Matrices",
       "difficulty": "medium",
       "question": "If the matrix $A = \\begin{bmatrix} 0 & 2 \\\\ K & -1 \\end{bmatrix}$ satisfies $A(A^3 + 3I) = 2I$, then the value of $K$ is",
-      "explanation": "Given $A^4 + 3A = 2I$. The characteristic equation of $A$ is $|A - \\lambda I| = 0$, which is $\\lambda^2 + \\lambda - 2K = 0$. By Cayley-Hamilton theorem, $A^2 + A - 2KI = 0$, so $A^2 = 2KI - A$. Then $A^4 = (2KI - A)^2 = 4K^2I - 4KA + A^2 = 4K^2I - 4KA + 2KI - A = (4K^2 + 2K)I - (4K + 1)A$. Substituting into $A^4 + 3A = 2I$: $(4K^2 + 2K)I - (4K + 1)A + 3A = 2I$. For this to hold, the coefficient of $A$ must be zero: $-4K - 1 + 3 = 0 \\Rightarrow 4K = 2 \\Rightarrow K = 1/2$.",
+      "explanation": "Given $A^4 + 3A = 2I$. The characteristic equation of $A$ is $A - \\lambda I| = 0$, which is $\\lambda^2 + \\lambda - 2K = 0$. By Cayley-Hamilton theorem, $A^2 + A - 2KI = 0$, so $A^2 = 2KI - A$. Then $A^4 = (2KI - A)^2 = 4K^2I - 4KA + A^2 = 4K^2I - 4KA + 2KI - A = (4K^2 + 2K)I - (4K + 1)A$. Substituting into $A^4 + 3A = 2I$: $(4K^2 + 2K)I - (4K + 1)A + 3A = 2I$. For this to hold, the coefficient of $A$ must be zero: $-4K - 1 + 3 = 0 \\Rightarrow 4K = 2 \\Rightarrow K = 1/2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2621,7 +2623,7 @@
       "topicSlug": "differential-equations",
       "topicName": "Differential Equations",
       "difficulty": "hard",
-      "question": "If $y^{1/4} + y^{-1/4} = 2x$, and $(x^2 - 1) \\frac{d^2y}{dx^2} + \\alpha x \\frac{dy}{dx} + \\beta y = 0$, then $|\\alpha - \\beta|$ is equal to _______.",
+      "question": "If $y^{1/4} + y^{-1/4} = 2x$, and $(x^2 - 1) \\frac{d^2y}{dx^2} + \\alpha x \\frac{dy}{dx} + \\beta y = 0$, then $\\alpha - \\beta|$ is equal to _______.",
       "explanation": "Let y^1/4 = t. t + 1/t = 2x. Differentiating and substituting into the ODE form leads to alpha=1, beta=-16. |1 - (-16)| = 17.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2705,7 +2707,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "hard",
-      "question": "Let $\\vec{a} = \\hat{i} + 5\\hat{j} + \\alpha\\hat{k}$, $\\vec{b} = \\hat{i} + 3\\hat{j} + \\beta\\hat{k}$ and $\\vec{c} = -\\hat{i} + 2\\hat{j} - 3\\hat{k}$ be three vectors such that, $|\\vec{b} \\times \\vec{c}| = 5\\sqrt{3}$ and $\\vec{a}$ is perpendicular to $\\vec{b}$. Then the greatest amongst the values of $|\\vec{a}|^2$ is ________.",
+      "question": "Let $\\vec{a} = \\hat{i} + 5\\hat{j} + \\alpha\\hat{k}$, $\\vec{b} = \\hat{i} + 3\\hat{j} + \\beta\\hat{k}$ and $\\vec{c} = -\\hat{i} + 2\\hat{j} - 3\\hat{k}$ be three vectors such that, $\\vec{b} \\times \\vec{c}| = 5\\sqrt{3}$ and $\\vec{a}$ is perpendicular to $\\vec{b}$. Then the greatest amongst the values of $\\vec{a}|^2$ is ________.",
       "explanation": "Cross product b x c gives vector components. Magnitude squared = 5*3 = 75. Solving for beta gives two values. Using a dot b = 0, find alpha. Calculate |a|^2 = 1 + 25 + alpha^2. Max value is 90.",
       "officialKeyVerified": true,
       "source": "PYQ",

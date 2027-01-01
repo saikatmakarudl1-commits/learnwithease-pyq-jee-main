@@ -1555,7 +1555,7 @@
       "topicName": "Structure of Atom",
       "difficulty": "medium",
       "question": "Electromagnetic radiation of wavelength $663 \\text{ nm}$ is just sufficient to ionise the atom of metal A. The ionization energy of metal A in $\\text{kJ mol}^{-1}$ is ___. (Rounded-off to the nearest integer)\n$[h = 6.63 \\times 10^{-34}\\text{ Js}, c = 3.00 \\times 10^8\\text{ ms}^{-1}, N_A = 6.02 \\times 10^{23}\\text{ mol}^{-1}]$",
-      "explanation": "Ionization energy per mole is given by:\n$$E = \\frac{N_A h c}{\\lambda}$|\nGiven $\\lambda = 663 \\text{ nm} = 663 \\times 10^{-9} \\text{ m}$, $h = 6.63 \\times 10^{-34} \\text{ Js}$, $c = 3 \\times 10^8 \\text{ ms}^{-1}$, $N_A = 6.02 \\times 10^{23} \\text{ mol}^{-1}$.\n$$E = \\frac{6.02 \\times 10^{23} \\times 6.63 \\times 10^{-34} \\times 3 \\times 10^8}{663 \\times 10^{-9}} = 180.6 \\text{ kJ mol}^{-1} \\approx 181 \\text{ kJ mol}^{-1}$$",
+      "explanation": "Ionization energy per mole is given by:\n$$E = \\frac{N_A h c}{\\lambda}$$\nGiven $\\lambda = 663 \\text{ nm} = 663 \\times 10^{-9} \\text{ m}$, $h = 6.63 \\times 10^{-34} \\text{ Js}$, $c = 3 \\times 10^8 \\text{ ms}^{-1}$, $N_A = 6.02 \\times 10^{23} \\text{ mol}^{-1}$.\n$$E = \\frac{6.02 \\times 10^{23} \\times 6.63 \\times 10^{-34} \\times 3 \\times 10^8}{663 \\times 10^{-9}} = 180.6 \\text{ kJ mol}^{-1} \\approx 181 \\text{ kJ mol}^{-1}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1583,7 +1583,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "hard",
       "question": "Five moles of an ideal gas at $293\\text{ K}$ is expanded isothermally from an initial pressure of $2.1\\text{ MPa}$ to $1.3\\text{ MPa}$ against at constant external pressure $4.3\\text{ MPa}$. The heat transferred in this process is ___ $\\text{kJ mol}^{-1}$. (Rounded-off to the nearest integer)\n$[ \\text{Use } R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1} ]$",
-      "explanation": "For an irreversible isothermal expansion against a constant external pressure, the work done is given by:\n$$W = -P_{\\text{ext}}(V_2 - V_1)$|\nUsing the ideal gas law $PV = nRT$, we get:\n$$V_1 = \\frac{nRT}{P_1}, \\quad V_2 = \\frac{nRT}{P_2}$|\n$$W = -nRT P_{\\text{ext}} \\left(\\frac{1}{P_2} - \\frac{1}{P_1}\\right)$|\nGiven $n = 5$, $T = 293\\text{ K}$, $P_1 = 2.1\\text{ MPa}$, $P_2 = 1.3\\text{ MPa}$, $P_{\\text{ext}} = 4.3\\text{ MPa}$.\nSubstituting these values, we get $W \\approx -3 \\text{ kJ}$. Since $\\Delta U = 0$ for an isothermal process, $q = -W \\approx 3 \\text{ kJ}$.",
+      "explanation": "For an irreversible isothermal expansion against a constant external pressure, the work done is given by:\n$$W = -P_{\\text{ext}}(V_2 - V_1)$$\nUsing the ideal gas law $PV = nRT$, we get:\n$$V_1 = \\frac{nRT}{P_1}, \\quad V_2 = \\frac{nRT}{P_2}$$\n$$W = -nRT P_{\\text{ext}} \\left(\\frac{1}{P_2} - \\frac{1}{P_1}\\right)$$\nGiven $n = 5$, $T = 293\\text{ K}$, $P_1 = 2.1\\text{ MPa}$, $P_2 = 1.3\\text{ MPa}$, $P_{\\text{ext}} = 4.3\\text{ MPa}$.\nSubstituting these values, we get $W \\approx -3 \\text{ kJ}$. Since $\\Delta U = 0$ for an isothermal process, $q = -W \\approx 3 \\text{ kJ}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1611,7 +1611,7 @@
       "topicName": "Some Basic Concepts in Chemistry",
       "difficulty": "medium",
       "question": "Consider titration of $\\text{NaOH}$ solution versus $1.25\\text{ M}$ oxalic acid solution. At the end point following burette readings were obtained.\n(i) $4.5\\text{ mL}$\n(ii) $4.5\\text{ mL}$\n(iii) $4.4\\text{ mL}$\n(iv) $4.4\\text{ mL}$\n(v) $4.4\\text{ mL}$\nIf the volume of oxalic acid taken was $10.0\\text{ mL}$ then the molarity of the $\\text{NaOH}$ solution is ___ $\\text{M}$. (Rounded-off to the nearest integer)",
-      "explanation": "Taking the average of the constant burette readings: $\\text{Volume of } \\text{NaOH} = \\frac{4.5 + 4.5 + 4.4 + 4.4 + 4.4}{5} = 4.44\\text{ mL}$.\nUsing the titration formula for $\\text{NaOH}$ and oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$):\n$$\\frac{M_1 V_1}{n_1} = \\frac{M_2 V_2}{n_2}$|\nHere, $n_1 = 1$ (for $\\text{NaOH}$) and $n_2 = 2$ (for oxalic acid).\n$$M_{\\text{NaOH}} \\times 4.44 = \\frac{2 \\times 1.25 \\times 10.0}{1}$|\n$$M_{\\text{NaOH}} = \\frac{25}{4.44} \\approx 5.63 \\dots$ Wait, using concordant readings (4.4 mL):\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} \\times \\dots$ Let's re-verify: average of (iii), (iv), (v) is $4.4\\text{ mL}$.\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} = 5.68 \\approx 6$.",
+      "explanation": "Taking the average of the constant burette readings: $\\text{Volume of } \\text{NaOH} = \\frac{4.5 + 4.5 + 4.4 + 4.4 + 4.4}{5} = 4.44\\text{ mL}$.\nUsing the titration formula for $\\text{NaOH}$ and oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$):\n$$\\frac{M_1 V_1}{n_1} = \\frac{M_2 V_2}{n_2}$$\nHere, $n_1 = 1$ (for $\\text{NaOH}$) and $n_2 = 2$ (for oxalic acid).\n$$M_{\\text{NaOH}} \\times 4.44 = \\frac{2 \\times 1.25 \\times 10.0}{1}$$\n$$M_{\\text{NaOH}} = \\frac{25}{4.44} \\approx 5.63 \\dots$ Wait, using concordant readings (4.4 mL):\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} \\times \\dots$ Let's re-verify: average of (iii), (iv), (v) is $4.4\\text{ mL}$.\n$$M_{\\text{NaOH}} \\times 4.4 = 2 \\times 1.25 \\times 10 \\implies M_{\\text{NaOH}} = \\frac{25}{4.4} = 5.68 \\approx 6$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2363,7 +2363,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "A plane passes through the points $A(1, 2, 3)$, $B(2, 3, 1)$ and $C(2, 4, 2)$. If $O$ is the origin and $P$ is $(2, -1, 1)$, then the projection of $\\vec{OP}$ on this plane is of length:",
-      "explanation": "The equation of the plane passing through $A(1,2,3)$, $B(2,3,1)$, $C(2,4,2)$ is found using the normal vector $\\vec{AB} \\times \\vec{AC} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 1 & 1 & -2 \\\\ 1 & 2 & -1 \\end{vmatrix} = \\hat{i}( -1 + 4 ) - \\hat{j}( -1 + 2 ) + \\hat{k}( 2 - 1 ) = 3\\hat{i} - \\hat{j} + \\hat{k}$. The plane equation is $3(x-1) - (y-2) + (z-3) = 0 \\implies 3x - y + z = 4$. Vector $\\vec{OP} = 2\\hat{i} - \\hat{j} + \\hat{k}$. The normal vector to the plane is $\\vec{n} = 3\\hat{i} - \\hat{j} + \\hat{k}$, with magnitude $|\\vec{n}| = \\sqrt{9+1+1} = \\sqrt{11}$. The component of $\\vec{OP}$ along the normal is $\\frac{\\vec{OP} \\cdot \\vec{n}}{|\\vec{n}|} = \\frac{6 + 1 + 1}{\\sqrt{11}} = \\frac{8}{\\sqrt{11}}$. The length of $\\vec{OP}$ is $\\sqrt{4+1+1} = \\sqrt{6}$. The length of projection of $\\vec{OP}$ on the plane is $\\sqrt{|\\vec{OP}|^2 - \\left(\\frac{\\vec{OP} \\cdot \\vec{n}}{|\\vec{n}|}\\right)^2} = \\sqrt{6 - \\frac{64}{11}} = \\sqrt{\\frac{66-64}{11}} = \\sqrt{\\frac{2}{11}}$.",
+      "explanation": "The equation of the plane passing through $A(1,2,3)$, $B(2,3,1)$, $C(2,4,2)$ is found using the normal vector $\\vec{AB} \\times \\vec{AC} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 1 & 1 & -2 \\\\ 1 & 2 & -1 \\end{vmatrix} = \\hat{i}( -1 + 4 ) - \\hat{j}( -1 + 2 ) + \\hat{k}( 2 - 1 ) = 3\\hat{i} - \\hat{j} + \\hat{k}$. The plane equation is $3(x-1) - (y-2) + (z-3) = 0 \\implies 3x - y + z = 4$. Vector $\\vec{OP} = 2\\hat{i} - \\hat{j} + \\hat{k}$. The normal vector to the plane is $\\vec{n} = 3\\hat{i} - \\hat{j} + \\hat{k}$, with magnitude $\\vec{n}| = \\sqrt{9+1+1} = \\sqrt{11}$. The component of $\\vec{OP}$ along the normal is $\\frac{\\vec{OP} \\cdot \\vec{n}}{|\\vec{n}|} = \\frac{6 + 1 + 1}{\\sqrt{11}} = \\frac{8}{\\sqrt{11}}$. The length of $\\vec{OP}$ is $\\sqrt{4+1+1} = \\sqrt{6}$. The length of projection of $\\vec{OP}$ on the plane is $\\sqrt{|\\vec{OP}|^2 - \\left(\\frac{\\vec{OP} \\cdot \\vec{n}}{|\\vec{n}|}\\right)^2} = \\sqrt{6 - \\frac{64}{11}} = \\sqrt{\\frac{66-64}{11}} = \\sqrt{\\frac{2}{11}}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2569,7 +2569,7 @@
       "topicName": "Continuity and Differentiability",
       "difficulty": "hard",
       "question": "A function $f$ is defined on $[-3, 3]$ as $f(x) = \\begin{cases} \\min\\{|x|, 2 - x^2\\}, -2 \\le x \\le 2 \\\\ [|x|], 2 < |x| \\le 3 \\end{cases}$ where $[x]$ denotes the greatest integer $\\le x$. The number of points, where $f$ is not differentiable in $(-3, 3)$ is ___ .",
-      "explanation": "Analyze the function in pieces. The non-differentiable points occur at $x = \\pm 1$ (from $|x|$), $x = \\pm 1$ (from intersection of $|x|$ and $2-x^2$), $x = \\pm 2$ (transition points), and $x = \\pm 3$ (boundary). Checking the points $\\{-2, -1, 0, 1, 2\\}$, we find 5 points of non-differentiability.",
+      "explanation": "Analyze the function in pieces. The non-differentiable points occur at $x = \\pm 1$ (from $x|$), $x = \\pm 1$ (from intersection of $x|$ and $2-x^2$), $x = \\pm 2$ (transition points), and $x = \\pm 3$ (boundary). Checking the points $\\{-2, -1, 0, 1, 2\\}$, we find 5 points of non-differentiability.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2652,8 +2652,8 @@
       "topicSlug": "differential-equations",
       "topicName": "Differential Equations",
       "difficulty": "hard",
-      "question": "If the curve, $y = y(x)$ represented by the solution of the differential equation $(2xy^2 - y)dx + x dy = 0$, passes through the intersection of the lines, $2x - 3y = 1$ and $3x + 2y = 8$, then $|y(1)|$ is equal to ___ .",
-      "explanation": "Rearrange to $x dy - y dx + 2xy^2 dx = 0$. Divide by $xy$: $(x dy - y dx)/x^2 + 2y^2 dx/x = 0$. This is $d(y/x) + 2(y/x)^2 dx = 0$. Let $v = y/x$, then $dv/v^2 = -2 dx/x$. Integrating gives $-1/v = -2 \\ln|x| + C$. Intersection of lines: $x=2, y=1$. So $v = 1/2$. $-2 = -2 \\ln(2) + C \\Rightarrow C = 2\\ln 2 - 2$. At $x=1$, $-1/v = -2 \\ln(1) + C \\Rightarrow -x/y = C \\Rightarrow -1/y = 2\\ln 2 - 2$. Solving for $y$ gives $|y(1)| = 1$.",
+      "question": "If the curve, $y = y(x)$ represented by the solution of the differential equation $(2xy^2 - y)dx + x dy = 0$, passes through the intersection of the lines, $2x - 3y = 1$ and $3x + 2y = 8$, then $y(1)|$ is equal to ___ .",
+      "explanation": "Rearrange to $x dy - y dx + 2xy^2 dx = 0$. Divide by $xy$: $(x dy - y dx)/x^2 + 2y^2 dx/x = 0$. This is $d(y/x) + 2(y/x)^2 dx = 0$. Let $v = y/x$, then $dv/v^2 = -2 dx/x$. Integrating gives $-1/v = -2 \\ln|x| + C$. Intersection of lines: $x=2, y=1$. So $v = 1/2$. $-2 = -2 \\ln(2) + C \\Rightarrow C = 2\\ln 2 - 2$. At $x=1$, $-1/v = -2 \\ln(1) + C \\Rightarrow -x/y = C \\Rightarrow -1/y = 2\\ln 2 - 2$. Solving for $y$ gives $y(1)| = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

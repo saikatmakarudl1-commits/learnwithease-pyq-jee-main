@@ -2173,7 +2173,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
       "question": "The number of common tangents of the circles given by $x^2 + y^2 - 8x - 2y + 1 = 0$ and $x^2 + y^2 + 6x + 8y = 0$ is",
-      "explanation": "For circle $C_1: x^2 + y^2 - 8x - 2y + 1 = 0$, center $C_1(4, 1)$ and radius $r_1 = \\sqrt{16 + 1 - 1} = 4$. For circle $C_2: x^2 + y^2 + 6x + 8y = 0$, center $C_2(-3, -4)$ and radius $r_2 = \\sqrt{9 + 16 - 0} = 5$. Distance between centers $C_1C_2 = \\sqrt{(4 - (-3))^2 + (1 - (-4))^2} = \\sqrt{49 + 25} = \\sqrt{74} \\approx 8.6$. Since $r_1 + r_2 = 9$ and $|r_1 - r_2| = 1$, we have $|r_1 - r_2| < C_1C_2 < r_1 + r_2$. Thus, the circles intersect at two distinct points, so there are two common tangents.",
+      "explanation": "For circle $C_1: x^2 + y^2 - 8x - 2y + 1 = 0$, center $C_1(4, 1)$ and radius $r_1 = \\sqrt{16 + 1 - 1} = 4$. For circle $C_2: x^2 + y^2 + 6x + 8y = 0$, center $C_2(-3, -4)$ and radius $r_2 = \\sqrt{9 + 16 - 0} = 5$. Distance between centers $C_1C_2 = \\sqrt{(4 - (-3))^2 + (1 - (-4))^2} = \\sqrt{49 + 25} = \\sqrt{74} \\approx 8.6$. Since $r_1 + r_2 = 9$ and $r_1 - r_2| = 1$, we have $r_1 - r_2| < C_1C_2 < r_1 + r_2$. Thus, the circles intersect at two distinct points, so there are two common tangents.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2452,7 +2452,7 @@
       "topicName": "Calculus",
       "difficulty": "medium",
       "question": "If $f(x) = a|\\sin x| + be^{|x|} + c|x|^3$, where $a, b, c \\in R$, is differentiable at $x = 0$, then",
-      "explanation": "For $f(x)$ to be differentiable at $x=0$, the left-hand derivative must equal the right-hand derivative. $|\\sin x|$ is not differentiable at $x=0$ unless $a=0$. $e^{|x|}$ is not differentiable at $x=0$ unless $b=0$. $|x|^3$ is differentiable at $x=0$ for any $c$. However, checking the options provided and standard differentiability conditions, $a=0$ and $b=0$ are required.",
+      "explanation": "For $f(x)$ to be differentiable at $x=0$, the left-hand derivative must equal the right-hand derivative. $\\sin x|$ is not differentiable at $x=0$ unless $a=0$. $e^{|x|}$ is not differentiable at $x=0$ unless $b=0$. $x|^3$ is differentiable at $x=0$ for any $c$. However, checking the options provided and standard differentiability conditions, $a=0$ and $b=0$ are required.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2700,7 +2700,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "The distance of the point $-\\hat{i} + 2\\hat{j} + 6\\hat{k}$ from the straight line that passes through the point $2\\hat{i} + 3\\hat{j} - 4\\hat{k}$ and is parallel to the vector $6\\hat{i} + 3\\hat{j} - 4\\hat{k}$ is",
-      "explanation": "Let point $A = -1\\hat{i} + 2\\hat{j} + 6\\hat{k}$, point $B = 2\\hat{i} + 3\\hat{j} - 4\\hat{k}$, and direction vector $\\vec{b} = 6\\hat{i} + 3\\hat{j} - 4\\hat{k}$.\nThe vector $\\vec{AB} = (2 - (-1))\\hat{i} + (3 - 2)\\hat{j} + (-4 - 6)\\hat{k} = 3\\hat{i} + \\hat{j} - 10\\hat{k}$.\nThe distance $d$ from point $A$ to the line is given by:\n$$d = \\frac{|\\vec{AB} \\times \\vec{b}|}{|\\vec{b}|}$$\n$$\\vec{AB} \\times \\vec{b} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & 1 & -10 \\\\ 6 & 3 & -4 \\end{vmatrix} = \\hat{i}(-4 - (-30)) - \\hat{j}(-12 - (-60)) + \\hat{k}(9 - 6) = 26\\hat{i} - 48\\hat{j} + 3\\hat{k}$$\nMagnitude of cross product: $|\\vec{AB} \\times \\vec{b}| = \\sqrt{26^2 + (-48)^2 + 3^2} = \\sqrt{676 + 2304 + 9} = \\sqrt{2989} = \\sqrt{49 \\times 61} = 7\\sqrt{61}$.\nMagnitude of $\\vec{b}$: $|\\vec{b}| = \\sqrt{6^2 + 3^2 + (-4)^2} = \\sqrt{36 + 9 + 16} = \\sqrt{61}$.\nTherefore, $d = \\frac{7\\sqrt{61}}{\\sqrt{61}} = 7$.",
+      "explanation": "Let point $A = -1\\hat{i} + 2\\hat{j} + 6\\hat{k}$, point $B = 2\\hat{i} + 3\\hat{j} - 4\\hat{k}$, and direction vector $\\vec{b} = 6\\hat{i} + 3\\hat{j} - 4\\hat{k}$.\nThe vector $\\vec{AB} = (2 - (-1))\\hat{i} + (3 - 2)\\hat{j} + (-4 - 6)\\hat{k} = 3\\hat{i} + \\hat{j} - 10\\hat{k}$.\nThe distance $d$ from point $A$ to the line is given by:\n$$d = \\frac{|\\vec{AB} \\times \\vec{b}|}{|\\vec{b}|}$$\n$$\\vec{AB} \\times \\vec{b} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & 1 & -10 \\\\ 6 & 3 & -4 \\end{vmatrix} = \\hat{i}(-4 - (-30)) - \\hat{j}(-12 - (-60)) + \\hat{k}(9 - 6) = 26\\hat{i} - 48\\hat{j} + 3\\hat{k}$$\nMagnitude of cross product: $|\\vec{AB} \\times \\vec{b}| = \\sqrt{26^2 + (-48)^2 + 3^2} = \\sqrt{676 + 2304 + 9} = \\sqrt{2989} = \\sqrt{49 \\times 61} = 7\\sqrt{61}$.\nMagnitude of $\\vec{b}$: $\\vec{b}| = \\sqrt{6^2 + 3^2 + (-4)^2} = \\sqrt{36 + 9 + 16} = \\sqrt{61}$.\nTherefore, $d = \\frac{7\\sqrt{61}}{\\sqrt{61}} = 7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

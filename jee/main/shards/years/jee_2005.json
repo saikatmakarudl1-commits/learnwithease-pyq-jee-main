@@ -643,7 +643,7 @@
       "topicName": "Collisions",
       "difficulty": "medium",
       "question": "A mass ' $m$ ' moves with a velocity $v$ and collides inelastically with another identical mass. After collision the 1st mass moves with velocity $v/\\sqrt{3}$ in a direction perpendicular to the initial direction of motion. Find the speed of the 2nd mass after collision",
-      "explanation": "Conservation of momentum: $mv \\hat{i} = m(v/\\sqrt{3}) \\hat{j} + m \\vec{v_2}$. Thus $\\vec{v_2} = v \\hat{i} - (v/\\sqrt{3}) \\hat{j}$. Speed $|v_2| = \\sqrt{v^2 + v^2/3} = \\sqrt{4v^2/3} = 2v/\\sqrt{3}$.",
+      "explanation": "Conservation of momentum: $mv \\hat{i} = m(v/\\sqrt{3}) \\hat{j} + m \\vec{v_2}$. Thus $\\vec{v_2} = v \\hat{i} - (v/\\sqrt{3}) \\hat{j}$. Speed $v_2| = \\sqrt{v^2 + v^2/3} = \\sqrt{4v^2/3} = 2v/\\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2005_q21.webp",
@@ -2177,8 +2177,8 @@
       "options": [
         "1/2",
         "2",
-        "1/\\sqrt{2}",
-        "\\sqrt{2}"
+        "$1/\\sqrt{2}$",
+        "$\\sqrt{2}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -4906,7 +4906,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z_1$ and $z_2$ are two non-zero complex numbers such that $|z_1 + z_2| = |z_1| + |z_2|$ then $\\text{arg } z_1 - \\text{arg } z_2$ is equal to",
+      "question": "If $z_1$ and $z_2$ are two non-zero complex numbers such that $z_1 + z_2| = |z_1| + |z_2|$ then $\\text{arg } z_1 - \\text{arg } z_2$ is equal to",
       "explanation": "The given relation $|z_1 + z_2| = |z_1| + |z_2|$ holds if and only if $z_1$ and $z_2$ lie on the same ray from the origin. Therefore, their arguments must be equal, so $\\text{arg } z_1 - \\text{arg } z_2 = 0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -4937,7 +4937,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $\\omega = \\frac{z}{z - \\frac{1}{3}i}$ and $|\\omega| = 1$, then $z$ lies on",
+      "question": "If $\\omega = \\frac{z}{z - \\frac{1}{3}i}$ and $\\omega| = 1$, then $z$ lies on",
       "explanation": "Given $|\\omega| = 1 \\implies \\left|\\frac{z}{z - \\frac{1}{3}i}\\right| = 1 \\implies |z| = \\left|z - \\frac{1}{3}i\\right|$.\nSquaring both sides: $|z|^2 = |z|^2 + \\frac{1}{9} + 2\\text{Im}(z)\\cdot\\frac{1}{3}$ (using standard distance property from points $(0,0)$ and $(0, 1/3)$).\nThis represents the perpendicular bisector of the segment joining $(0,0)$ and $(0, 1/3)$, which is a straight line.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -4999,7 +4999,7 @@
       "topicSlug": "sequence-and-series",
       "topicName": "Sequence and Series",
       "difficulty": "medium",
-      "question": "If $x = \\sum_{n=0}^{\\infty} a^n, y = \\sum_{n=0}^{\\infty} b^n, z = \\sum_{n=0}^{\\infty} c^n$ where $a, b, c$ are in A.P. and $|a| < 1, |b| < 1, |c| < 1$, then $x, y, z$ are in",
+      "question": "If $x = \\sum_{n=0}^{\\infty} a^n, y = \\sum_{n=0}^{\\infty} b^n, z = \\sum_{n=0}^{\\infty} c^n$ where $a, b, c$ are in A.P. and $a| < 1, |b| < 1, |c| < 1$, then $x, y, z$ are in",
       "explanation": "Given $x = \\sum_{n=0}^{\\infty} a^n = \\frac{1}{1-a}$, $y = \\frac{1}{1-b}$, $z = \\frac{1}{1-c}$. Therefore, $\\frac{1}{x} = 1 - a$, $\\frac{1}{y} = 1 - b$, $\\frac{1}{z} = 1 - c$. Since $a, b, c$ are in A.P., $1-a, 1-b, 1-c$ are also in A.P. Thus, $\\frac{1}{x}, \\frac{1}{y}, \\frac{1}{z}$ are in A.P., which means $x, y, z$ are in H.P.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6147,7 +6147,7 @@
       "topicSlug": "calculus",
       "topicName": "Calculus",
       "difficulty": "medium",
-      "question": "If $f$ is a real-valued differentiable function satisfying $|f(x) - f(y)| \\leq (x-y)^2, x, y \\in R$ and $f(0) = 0$, then $f(1)$ equals",
+      "question": "If $f$ is a real-valued differentiable function satisfying $f(x) - f(y)| \\leq (x-y)^2, x, y \\in R$ and $f(0) = 0$, then $f(1)$ equals",
       "explanation": "$|f'(x)| = \\lim_{h \\to 0} |\\frac{f(x+h)-f(x)}{h}| \\leq \\lim_{h \\to 0} |h| = 0$. Thus $f'(x) = 0$, so $f(x)$ is constant. Since $f(0)=0$, $f(x)=0$ for all $x$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6680,9 +6680,9 @@
       "source": "PYQ",
       "options": [
         "2 : 1",
-        "3 : \\sqrt{2}",
+        "$3 : \\sqrt{2}$",
         "3 : 2",
-        "3 : 2\\sqrt{2}"
+        "$3 : 2\\sqrt{2}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,

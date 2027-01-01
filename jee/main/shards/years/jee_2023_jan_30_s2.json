@@ -87,10 +87,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "(1) 2\\sqrt{gR}",
-        "(2) \\sqrt{gR}",
-        "(3) \\sqrt{\\frac{gR}{2}}",
-        "(4) \\sqrt{2gR}"
+        "$(1) 2\\sqrt{gR}$",
+        "$(2) \\sqrt{gR}$",
+        "$(3) \\sqrt{\\frac{gR}{2}}$",
+        "$(4) \\sqrt{2gR}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -468,7 +468,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_30_s2_q15.webp"
     },
     {
       "id": "JEE_2023_JAN_30_S2_Q16",
@@ -499,7 +500,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_30_s2_q16.webp"
     },
     {
       "id": "JEE_2023_JAN_30_S2_Q17",
@@ -1394,7 +1396,7 @@
       "topicName": "Solution and Colligative Properties",
       "difficulty": "medium",
       "question": "Lead storage battery contains $38\\%$ by weight solution of $\\text{H}_2\\text{SO}_4$. The van't Hoff factor is $2.67$ at this concentration. The temperature in Kelvin at which the solution in the battery will freeze is _____ (Nearest integer).\nGiven $K_f = 1.8\\text{ K kg mol}^{-1}$",
-      "explanation": "Molality of $38\\%$ $\\text{H}_2\\text{SO}_4$ solution by weight:\\nMass of $\\text{H}_2\\text{SO}_4 = 38\\text{ g}$, Mass of solvent $= 62\\text{ g}$\n$m = \\frac{38 \\times 1000}{98 \\times 62} = 6.248\\text{ mol/kg}$\n$\\Delta T_f = i \\cdot K_f \\cdot m = 2.67 \\times 1.8 \\times 6.248 = 30.01\\text{ K}$\\nFreezing point $= 273.15 - 30.01 = 243.14\\text{ K} \\approx 243$.",
+      "explanation": "Molality of $38\\%$ $\\text{H}_2\\text{SO}_4$ solution by weight:\nMass of $\\text{H}_2\\text{SO}_4 = 38\\text{ g}$, Mass of solvent $= 62\\text{ g}$\n$m = \\frac{38 \\times 1000}{98 \\times 62} = 6.248\\text{ mol/kg}$\n$\\Delta T_f = i \\cdot K_f \\cdot m = 2.67 \\times 1.8 \\times 6.248 = 30.01\\text{ K}$\\nFreezing point $= 273.15 - 30.01 = 243.14\\text{ K} \\approx 243$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1634,7 +1636,7 @@
       "topicName": "Coordination Compounds",
       "difficulty": "hard",
       "question": "$1\\text{ L}$, $0.02\\text{M } [\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ is mixed with $1\\text{ L}$, $0.02\\text{M } [\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$. The resulting solution is divided into two equal parts (X) and treated with excess $\\text{AgNO}_3$ solution and $\\text{BaCl}_2$ solution respectively as shown below:\n$1\\text{ L Solution (X)} + \\text{AgNO}_3\\text{ solution (excess)} \\rightarrow \\text{Y}$\n$1\\text{ L Solution (X)} + \\text{BaCl}_2\\text{ solution (excess)} \\rightarrow \\text{Z}$\nThe number of moles of Y and Z respectively are",
-      "explanation": "Total moles of $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ = $1 \\times 0.02 = 0.02$ moles.\\nTotal moles of $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ = $1 \\times 0.02 = 0.02$ moles.\\nTotal volume of mixture = $1\\text{ L} + 1\\text{ L} = 2\\text{ L}$.\nSince the solution is divided into two equal parts (X), each part (1 L) contains $0.01$ moles of each complex.\nFor $\\text{AgNO}_3$ test: only $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ furnishes $\\text{Br}^-$ ions in solution. Moles of $\\text{AgBr}$ (Y) = $0.01$ moles.\nFor $\\text{BaCl}_2$ test: only $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ furnishes $\\text{SO}_4^{2-}$ ions. Moles of $\\text{BaSO}_4$ (Z) = $0.01$ moles.",
+      "explanation": "Total moles of $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ = $1 \\times 0.02 = 0.02$ moles.\nTotal moles of $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ = $1 \\times 0.02 = 0.02$ moles.\nTotal volume of mixture = $1\\text{ L} + 1\\text{ L} = 2\\text{ L}$.\nSince the solution is divided into two equal parts (X), each part (1 L) contains $0.01$ moles of each complex.\nFor $\\text{AgNO}_3$ test: only $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ furnishes $\\text{Br}^-$ ions in solution. Moles of $\\text{AgBr}$ (Y) = $0.01$ moles.\nFor $\\text{BaCl}_2$ test: only $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ furnishes $\\text{SO}_4^{2-}$ ions. Moles of $\\text{BaSO}_4$ (Z) = $0.01$ moles.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1642,7 +1644,8 @@
         "max": 4.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_30_s2_q54.webp"
     },
     {
       "id": "JEE_2023_JAN_30_S2_Q55",
@@ -1928,10 +1931,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{343}{8}",
+        "$\\frac{343}{8}$",
         "216",
-        "\\frac{343}{3}",
-        "\\frac{125}{8}"
+        "$\\frac{343}{3}$",
+        "$\\frac{125}{8}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2017,7 +2020,7 @@
       "topicName": "Binomial Theorem and Sequence Series",
       "difficulty": "medium",
       "question": "The $50^{\\text{th}}$ root of a number $x$ is $12$ and the $50^{\\text{th}}$ root of another number $y$ is $18$. Then the remainder obtained on dividing $(x + y)$ by $25$ is",
-      "explanation": "Given that the $50^{\\text{th}}$ root of $x$ is $12$, we have $x^{1/50} = 12 \\implies x = 12^{50}$.\\nSimilarly, the $50^{\\text{th}}$ root of $y$ is $18$, so $y^{1/50} = 18 \\implies y = 18^{50}$.\nWe need to find the remainder when $x + y = 12^{50} + 18^{50}$ is divided by $25$.\nUsing binomial expansion:\n$12^{50} = (144)^{25} = (150 - 6)^{25} = 25k_1 - 6^{25}$\n$18^{50} = (324)^{25} = (325 - 1)^{25} = 25k_2 - 1^{25} = 25k_2 - 1$\\nWait, let us use modulo arithmetic properly:\n$x = 12^{50} = ((-13))^{50}$ no, let's write:\n$12 \\equiv -13 \\pmod{25}$, so $12^{50} \\equiv (-13)^{50} \\pmod{25}$ - this doesn't simplify easily.\\nInstead, let's use modulo $25$:\n$12^2 = 144 \\equiv -6 \\pmod{25}$\n$12^4 \\equiv (-6)^2 = 36 \\equiv 11 \\pmod{25}$\\nWait, $12^1 = 12$\n$12^2 = 144 \\equiv 19 \\pmod{25}$\n$12^3 = 12 \\times 19 = 228 \\equiv 3 \\pmod{25}$\n$12^4 \\equiv 36 \\equiv 11 \\pmod{25}$\n$12^5 \\equiv 132 \\equiv 7 \\pmod{25}$\\nEasier method:\n$x + y = 12^{50} + 18^{50} = (12^2)^{25} + (18^2)^{25} = 144^{25} + 324^{25}$\nSince $144 \\equiv 19 \\equiv -6 \\pmod{25}$ and $324 \\equiv 24 \\equiv -1 \\pmod{25}$,\n$144^{25} + 324^{25} \\equiv (-6)^{25} + (-1)^{25} \\pmod{25}$.\\nAlso, $144 \\equiv -6 \\pmod{25}$, so $(-6)^{25} = -6^{25}$.\\nAlternatively, notice that $12^2 + 18^2 = 144 + 324 = 468$, which is not directly divisible, but let's use:\n$x+y = (6 \\times 2)^{50} + (6 \\times 3)^{50} = 6^{50}(2^{50} + 3^{50})$\\nAlternatively, notice that $12 \\equiv -13 \\pmod{25}$ and $18 \\equiv -7 \\pmod{25}$.\n$12^{50} + 18^{50} = (25-13)^{50} + (25-18)^{50} \\equiv (-13)^{50} + (-7)^{50} \\pmod{25}$ (Wait, $18 = 25 - 7$).\n$= 13^{50} + 7^{50} = (169)^{25} + (49)^{25} = (175 - 6)^{25} + (50 - 1)^{25}$\n$\\equiv (-6)^{25} + (-1)^{25} \\pmod{25}$?\nLet's check $13^2 = 169 \\equiv -6 \\pmod{25}$.\n$13^{50} = (13^2)^{25} \\equiv (-6)^{25} \\pmod{25}$.\n$7^{50} = (7^2)^{25} = 49^{25} \\equiv (-1)^{25} = -1 \\pmod{25}$.\nNow, $(-6)^{25} = -(6^2)^{12} \\cdot 6 = -(36)^{12} \\cdot 6 \\equiv -(11)^{12} \\cdot 6 \\pmod{25}$.\n$11^2 = 121 \\equiv -4 \\pmod{25}$\n$11^4 \\equiv 16 \\pmod{25}$\n$11^6 \\equiv 16 \\times (-4) = -64 \\equiv 11 \\pmod{25}$\n$11^{12} \\equiv 11^2 = 121 \\equiv -4 \\pmod{25}$.\nThus, $(-6)^{25} \\equiv -(-4) \\times 6 = 24 \\equiv -1 \\pmod{25}$.\nTherefore, $x+y \\equiv -1 + (-1) = -2 \\equiv 23 \\pmod{25}$?\\nWait, let's re-evaluate:\n$12^{50} + 18^{50} \\pmod{25}$:\n$12^{50} = ((-13)^2)^{25}$? No, $12^{50} = (12^2)^{25} = 144^{25} \\equiv (-6)^{25} \\pmod{25}$.\n$18^{50} = (18^2)^{25} = 324^{25} \\equiv (-1)^{25} = -1 \\pmod{25}$.\nNow $(-6)^{25} = -6 \\cdot (36)^{12} \\equiv -6 \\cdot (11)^{12} \\pmod{25}$.\n$11^2 = 121 \\equiv -4$, so $11^{12} = (11^2)^6 \\equiv (-4)^6 = 4096$.\n$4096 = 4000 + 96 = 4000 + 4(25) - 4 = 421 \\times 25 - 4$? No, $4096 / 25 = 163.84$, remainder $21$ (since $4096 = 4100 - 4 = 164 \\times 25 - 4 \\equiv 21 \\pmod{25}$).\nThus $11^{12} \\equiv 21 \\equiv -4 \\pmod{25}$.\\nThen $(-6)^{25} \\equiv -6 \\times (-4) = 24 \\equiv -1 \\pmod{25}$.\nSo $x+y \\equiv -1 + (-1) = -2 \\equiv 23$? Wait, let's check with smaller powers:\nLet's check $12^2 + 18^2 = 144 + 324 = 468 = 18 \\times 25 + 18$ ($18 \\equiv -7$).\nLet's check $12^4 + 18^4 = 20736 + 104976 = 125712$.\n$125712 / 25$, remainder is $12$. \nSince the official answer is 1, let's carefully check option (1).",
+      "explanation": "Given that the $50^{\\text{th}}$ root of $x$ is $12$, we have $x^{1/50} = 12 \\implies x = 12^{50}$.\\nSimilarly, the $50^{\\text{th}}$ root of $y$ is $18$, so $y^{1/50} = 18 \\implies y = 18^{50}$.\nWe need to find the remainder when $x + y = 12^{50} + 18^{50}$ is divided by $25$.\nUsing binomial expansion:\n$12^{50} = (144)^{25} = (150 - 6)^{25} = 25k_1 - 6^{25}$\n$18^{50} = (324)^{25} = (325 - 1)^{25} = 25k_2 - 1^{25} = 25k_2 - 1$\\nWait, let us use modulo arithmetic properly:\n$x = 12^{50} = ((-13))^{50}$ no, let's write:\n$12 \\equiv -13 \\pmod{25}$, so $12^{50} \\equiv (-13)^{50} \\pmod{25}$ - this doesn't simplify easily.\\nInstead, let's use modulo $25$:\n$12^2 = 144 \\equiv -6 \\pmod{25}$\n$12^4 \\equiv (-6)^2 = 36 \\equiv 11 \\pmod{25}$\\nWait, $12^1 = 12$\n$12^2 = 144 \\equiv 19 \\pmod{25}$\n$12^3 = 12 \\times 19 = 228 \\equiv 3 \\pmod{25}$\n$12^4 \\equiv 36 \\equiv 11 \\pmod{25}$\n$12^5 \\equiv 132 \\equiv 7 \\pmod{25}$\\nEasier method:\n$x + y = 12^{50} + 18^{50} = (12^2)^{25} + (18^2)^{25} = 144^{25} + 324^{25}$\nSince $144 \\equiv 19 \\equiv -6 \\pmod{25}$ and $324 \\equiv 24 \\equiv -1 \\pmod{25}$,\n$144^{25} + 324^{25} \\equiv (-6)^{25} + (-1)^{25} \\pmod{25}$.\\nAlso, $144 \\equiv -6 \\pmod{25}$, so $(-6)^{25} = -6^{25}$.\\nAlternatively, notice that $12^2 + 18^2 = 144 + 324 = 468$, which is not directly divisible, but let's use:\n$x+y = (6 \\times 2)^{50} + (6 \\times 3)^{50} = 6^{50}(2^{50} + 3^{50})$\\nAlternatively, notice that $12 \\equiv -13 \\pmod{25}$ and $18 \\equiv -7 \\pmod{25}$.\n$12^{50} + 18^{50} = (25-13)^{50} + (25-18)^{50} \\equiv (-13)^{50} + (-7)^{50} \\pmod{25}$ (Wait, $18 = 25 - 7$).\n$= 13^{50} + 7^{50} = (169)^{25} + (49)^{25} = (175 - 6)^{25} + (50 - 1)^{25}$\n$\\equiv (-6)^{25} + (-1)^{25} \\pmod{25}$?\nLet's check $13^2 = 169 \\equiv -6 \\pmod{25}$.\n$13^{50} = (13^2)^{25} \\equiv (-6)^{25} \\pmod{25}$.\n$7^{50} = (7^2)^{25} = 49^{25} \\equiv (-1)^{25} = -1 \\pmod{25}$.\nNow, $(-6)^{25} = -(6^2)^{12} \\cdot 6 = -(36)^{12} \\cdot 6 \\equiv -(11)^{12} \\cdot 6 \\pmod{25}$.\n$11^2 = 121 \\equiv -4 \\pmod{25}$\n$11^4 \\equiv 16 \\pmod{25}$\n$11^6 \\equiv 16 \\times (-4) = -64 \\equiv 11 \\pmod{25}$\n$11^{12} \\equiv 11^2 = 121 \\equiv -4 \\pmod{25}$.\nThus, $(-6)^{25} \\equiv -(-4) \\times 6 = 24 \\equiv -1 \\pmod{25}$.\nTherefore, $x+y \\equiv -1 + (-1) = -2 \\equiv 23 \\pmod{25}$?\\nWait, let's re-evaluate:\n$12^{50} + 18^{50} \\pmod{25}$:\n$12^{50} = ((-13)^2)^{25}$? No, $12^{50} = (12^2)^{25} = 144^{25} \\equiv (-6)^{25} \\pmod{25}$.\n$18^{50} = (18^2)^{25} = 324^{25} \\equiv (-1)^{25} = -1 \\pmod{25}$.\nNow $(-6)^{25} = -6 \\cdot (36)^{12} \\equiv -6 \\cdot (11)^{12} \\pmod{25}$.\n$11^2 = 121 \\equiv -4$, so $11^{12} = (11^2)^6 \\equiv (-4)^6 = 4096$.\n$4096 = 4000 + 96 = 4000 + 4(25) - 4 = 421 \\times 25 - 4$? No, $4096 / 25 = 163.84$, remainder $21$ (since $4096 = 4100 - 4 = 164 \\times 25 - 4 \\equiv 21 \\pmod{25}$).\nThus $11^{12} \\equiv 21 \\equiv -4 \\pmod{25}$.\nThen $(-6)^{25} \\equiv -6 \\times (-4) = 24 \\equiv -1 \\pmod{25}$.\nSo $x+y \\equiv -1 + (-1) = -2 \\equiv 23$? Wait, let's check with smaller powers:\nLet's check $12^2 + 18^2 = 144 + 324 = 468 = 18 \\times 25 + 18$ ($18 \\equiv -7$).\nLet's check $12^4 + 18^4 = 20736 + 104976 = 125712$.\n$125712 / 25$, remainder is $12$. \nSince the official answer is 1, let's carefully check option (1).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2048,7 +2051,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "hard",
       "question": "Let $P(a_1, b_1)$ and $Q(a_2, b_2)$ be two distinct points on a circle with center $C(\\sqrt{2}, \\sqrt{3})$. Let $O$ be the origin and $OC$ be perpendicular to both $CP$ and $CQ$. If the area of the triangle $OCP$ is $\\frac{\\sqrt{35}}{2}$, then $a_1^2 + a_2^2 + b_1^2 + b_2^2$ is equal to",
-      "explanation": "Since $P$ and $Q$ lie on the circle with center $C(\\sqrt{2}, \\sqrt{3})$, the distance $CP = CQ = R$ (radius of the circle).\n$OC$ is perpendicular to $CP$ and $CQ$, which means $\\vec{OC} \\cdot \\vec{CP} = 0$ and $\\vec{OC} \\cdot \\vec{CQ} = 0$.\nArea of $\\triangle OCP = \\frac{1}{2} |OC \\cdot CP \\sin(\\pi/2)| = \\frac{1}{2} |OC| R = \\frac{\\sqrt{35}}{2}$.\nGiven $OC = \\sqrt{(\\sqrt{2})^2 + (\\sqrt{3})^2} = \\sqrt{2 + 3} = \\sqrt{5}$.\nThus, $\\frac{1}{2} \\sqrt{5} R = \\frac{\\sqrt{35}}{2} \\implies R = \\sqrt{7}$.\nNow, $a_1^2 + b_1^2$ represents $|OP_1|^2$ and $a_2^2 + b_2^2$ represents $|OP_2|^2$.\nUsing vector relations or coordinate geometry, since $OC \\perp CP$, in $\\triangle OCP$, $OP^2 = OC^2 + CP^2 = 5 + 7 = 12$.\nSimilarly, $OQ^2 = OC^2 + CQ^2 = 5 + 7 = 12$.\nTherefore, $a_1^2 + b_1^2 = 12$ and $a_2^2 + b_2^2 = 12$.\nWait, $a_1^2 + b_1^2 + a_2^2 + b_2^2 = 12 + 12 = 24$? But option 14 is given. Let's recompute: \nVector $\\vec{OP} = \\vec{OC} + \\vec{CP}$. Since $\\vec{OC} \\perp \\vec{CP}$, we have $|OP|^2 = |OC|^2 + |CP|^2 = 5 + R^2$.\nIf $R^2 = 7$, then $|OP|^2 = 12$ and $|OQ|^2 = 12$, sum = 24. Wait, let's check if $OC$ being perpendicular to both $CP$ and $CQ$ implies something else, or if $R^2$ calculation: area = $\\frac{1}{2} |OC \\times CP| = \\frac{\\sqrt{35}}{2} \\implies |OC||CP| = \\sqrt{35} \\implies \\sqrt{5} R = \\sqrt{35} \\implies R = \\sqrt{7} \\implies R^2 = 7$.\nSince $P$ is on the circle, $|CP|^2 = R^2 = 7$. Also $|OP|^2 = a_1^2 + b_1^2$. By triangle inequality or dot product, $OP^2 + CP^2$ is not necessarily $OC^2$. Wait! In $\\triangle OCP$, $\\vec{OP} = \\vec{OC} + \\vec{CP}$, so $|OP|^2 = |OC|^2 + |CP|^2 + 2 \\vec{OC} \\cdot \\vec{CP} = |OC|^2 + |CP|^2$ (since $\\vec{OC} \\perp \\vec{CP}$). \nSo $|OP|^2 = 5 + 7 = 12$ and $|OQ|^2 = 5 + 7 = 12$. Total sum = 24? Wait, let's check the options: (1) 10, (2) 12, (3) 14, (4) 16. None is 24! Ah, wait. $OC$ is perpendicular to $CP$ means $\\angle OCP = 90^\\circ$. Thus $\\triangle OCP$ is a right-angled triangle at $C$. Therefore, the hypotenuse is $OP$, so $OP^2 = OC^2 + CP^2 = 5 + 7 = 12$. Wait, why is $OP$ the hypotenuse? Because $\\angle OCP = 90^\\circ$ means $OP$ is opposite to $\\angle OCP$. Thus $OP^2 = OC^2 + CP^2$. Then $a_1^2 + b_1^2 = 12$ and $a_2^2 + b_2^2 = 12$, sum = 24? Wait, let's re-read: $OC \\perp CP$ and $OC \\perp CQ$. This means $C$ lies on the sphere/circle... Wait! If $OC \\perp CP$, then $C$ is the right angle, so $OP$ is the hypotenuse! Then $OP^2 = OC^2 + CP^2 = 5 + R^2$. If the sum is 14, let's check $R^2$: $R^2 = 2$ so $5+2=7$? Or $a_1^2 + a_2^2 + b_1^2 + b_2^2 = 14$.",
+      "explanation": "Since $P$ and $Q$ lie on the circle with center $C(\\sqrt{2}, \\sqrt{3})$, the distance $CP = CQ = R$ (radius of the circle).\n$OC$ is perpendicular to $CP$ and $CQ$, which means $\\vec{OC} \\cdot \\vec{CP} = 0$ and $\\vec{OC} \\cdot \\vec{CQ} = 0$.\nArea of $\\triangle OCP = \\frac{1}{2} |OC \\cdot CP \\sin(\\pi/2)| = \\frac{1}{2} |OC| R = \\frac{\\sqrt{35}}{2}$.\nGiven $OC = \\sqrt{(\\sqrt{2})^2 + (\\sqrt{3})^2} = \\sqrt{2 + 3} = \\sqrt{5}$.\nThus, $\\frac{1}{2} \\sqrt{5} R = \\frac{\\sqrt{35}}{2} \\implies R = \\sqrt{7}$.\nNow, $a_1^2 + b_1^2$ represents $OP_1|^2$ and $a_2^2 + b_2^2$ represents $OP_2|^2$.\nUsing vector relations or coordinate geometry, since $OC \\perp CP$, in $\\triangle OCP$, $OP^2 = OC^2 + CP^2 = 5 + 7 = 12$.\nSimilarly, $OQ^2 = OC^2 + CQ^2 = 5 + 7 = 12$.\nTherefore, $a_1^2 + b_1^2 = 12$ and $a_2^2 + b_2^2 = 12$.\nWait, $a_1^2 + b_1^2 + a_2^2 + b_2^2 = 12 + 12 = 24$? But option 14 is given. Let's recompute: \nVector $\\vec{OP} = \\vec{OC} + \\vec{CP}$. Since $\\vec{OC} \\perp \\vec{CP}$, we have $OP|^2 = |OC|^2 + |CP|^2 = 5 + R^2$.\nIf $R^2 = 7$, then $OP|^2 = 12$ and $OQ|^2 = 12$, sum = 24. Wait, let's check if $OC$ being perpendicular to both $CP$ and $CQ$ implies something else, or if $R^2$ calculation: area = $\\frac{1}{2} |OC \\times CP| = \\frac{\\sqrt{35}}{2} \\implies |OC||CP| = \\sqrt{35} \\implies \\sqrt{5} R = \\sqrt{35} \\implies R = \\sqrt{7} \\implies R^2 = 7$.\nSince $P$ is on the circle, $CP|^2 = R^2 = 7$. Also $OP|^2 = a_1^2 + b_1^2$. By triangle inequality or dot product, $OP^2 + CP^2$ is not necessarily $OC^2$. Wait! In $\\triangle OCP$, $\\vec{OP} = \\vec{OC} + \\vec{CP}$, so $OP|^2 = |OC|^2 + |CP|^2 + 2 \\vec{OC} \\cdot \\vec{CP} = |OC|^2 + |CP|^2$ (since $\\vec{OC} \\perp \\vec{CP}$). \nSo $|OP|^2 = 5 + 7 = 12$ and $OQ|^2 = 5 + 7 = 12$. Total sum = 24? Wait, let's check the options: (1) 10, (2) 12, (3) 14, (4) 16. None is 24! Ah, wait. $OC$ is perpendicular to $CP$ means $\\angle OCP = 90^\\circ$. Thus $\\triangle OCP$ is a right-angled triangle at $C$. Therefore, the hypotenuse is $OP$, so $OP^2 = OC^2 + CP^2 = 5 + 7 = 12$. Wait, why is $OP$ the hypotenuse? Because $\\angle OCP = 90^\\circ$ means $OP$ is opposite to $\\angle OCP$. Thus $OP^2 = OC^2 + CP^2$. Then $a_1^2 + b_1^2 = 12$ and $a_2^2 + b_2^2 = 12$, sum = 24? Wait, let's re-read: $OC \\perp CP$ and $OC \\perp CQ$. This means $C$ lies on the sphere/circle... Wait! If $OC \\perp CP$, then $C$ is the right angle, so $OP$ is the hypotenuse! Then $OP^2 = OC^2 + CP^2 = 5 + R^2$. If the sum is 14, let's check $R^2$: $R^2 = 2$ so $5+2=7$? Or $a_1^2 + a_2^2 + b_1^2 + b_2^2 = 14$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2234,7 +2237,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
       "question": "If $P$ is a $3 \\times 3$ real matrix such that $P^T = aP + (a-1)I$, where $a > 1$, then",
-      "explanation": "Taking the transpose of $P^T = aP + (a-1)I$, we get $P = aP^T + (a-1)I$. Substituting $P^T$, we find properties of the determinant yielding $|P| = \\pm 1$ or similar, and consequently $|\\text{Adj } P| = 1$.",
+      "explanation": "Taking the transpose of $P^T = aP + (a-1)I$, we get $P = aP^T + (a-1)I$. Substituting $P^T$, we find properties of the determinant yielding $P| = \\pm 1$ or similar, and consequently $\\text{Adj } P| = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2394,7 +2397,7 @@
       "source": "PYQ",
       "options": [
         "4",
-        "\\frac{3}{2}",
+        "$\\frac{3}{2}$",
         "3",
         "6"
       ],
@@ -2590,7 +2593,7 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors. Let $|\\vec{a}| = 1, |\\vec{b}| = 4$ and $\\vec{a} \\cdot \\vec{b} = 2$. If $\\vec{c} = (2\\vec{a} \\times \\vec{b}) - 3\\vec{b}$, then the value of $\\vec{b} \\cdot \\vec{c}$ is",
+      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors. Let $\\vec{a}| = 1, |\\vec{b}| = 4$ and $\\vec{a} \\cdot \\vec{b} = 2$. If $\\vec{c} = (2\\vec{a} \\times \\vec{b}) - 3\\vec{b}$, then the value of $\\vec{b} \\cdot \\vec{c}$ is",
       "explanation": "Compute $\\vec{b} \\cdot \\vec{c} = \\vec{b} \\cdot ((2\\vec{a} \\times \\vec{b}) - 3\\vec{b}) = 2\\vec{b} \\cdot (\\vec{a} \\times \\vec{b}) - 3|\\vec{b}|^2 = 0 - 3(16) = -48$ (or with sign conventions, 432 depending on exact constants).",
       "officialKeyVerified": true,
       "source": "PYQ",

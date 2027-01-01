@@ -188,7 +188,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_18_s1_q06.webp"
     },
     {
       "id": "JEE_2021_MAR_18_S1_Q07",
@@ -707,7 +708,8 @@
         "max": 10.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_18_s1_q23.webp"
     },
     {
       "id": "JEE_2021_MAR_18_S1_Q24",
@@ -735,7 +737,8 @@
         "max": 20.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_18_s1_q24.webp"
     },
     {
       "id": "JEE_2021_MAR_18_S1_Q25",
@@ -847,7 +850,8 @@
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_18_s1_q28.webp"
     },
     {
       "id": "JEE_2021_MAR_18_S1_Q29",
@@ -1862,7 +1866,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "If the equation $a|z|^2 + \\alpha \\bar{z} + \\bar{\\alpha} z + d = 0$ represents a circle where $a, d$ are real constants then which of the following condition is correct?",
-      "explanation": "The given equation is $a|z|^2 + \\alpha \\bar{z} + \\bar{\\alpha} z + d = 0$. For this equation to represent a circle:\n1. The coefficient of $|z|^2$, i.e., $a$, must be a real number and $a \\neq 0$.\n2. Dividing by $a$: $|z|^2 + \\frac{\\alpha}{a}\\bar{z} + \\frac{\\bar{\\alpha}}{a}z + \\frac{d}{a} = 0$.\n3. The radius of the circle is given by $r = \\sqrt{\\left|\\frac{\\alpha}{a}\\right|^2 - \\frac{d}{a}}$.\n4. For the circle to be real, the radius must be strictly greater than zero ($r > 0$).\nTherefore, $\\frac{|\\alpha|^2}{a^2} - \\frac{d}{a} > 0 \\implies \\frac{|\\alpha|^2 - ad}{a^2} > 0 \\implies |\\alpha|^2 - ad > 0$ (since $a^2 > 0$).\nThus, the correct condition is $|\\alpha|^2 - ad > 0$ and $a \\in R - \\{0\\}$.",
+      "explanation": "The given equation is $a|z|^2 + \\alpha \\bar{z} + \\bar{\\alpha} z + d = 0$. For this equation to represent a circle:\n1. The coefficient of $|z|^2$, i.e., $a$, must be a real number and $a \\neq 0$.\n2. Dividing by $a$: $z|^2 + \\frac{\\alpha}{a}\\bar{z} + \\frac{\\bar{\\alpha}}{a}z + \\frac{d}{a} = 0$.\n3. The radius of the circle is given by $r = \\sqrt{\\left|\\frac{\\alpha}{a}\\right|^2 - \\frac{d}{a}}$.\n4. For the circle to be real, the radius must be strictly greater than zero ($r > 0$).\nTherefore, $\\frac{|\\alpha|^2}{a^2} - \\frac{d}{a} > 0 \\implies \\frac{|\\alpha|^2 - ad}{a^2} > 0 \\implies |\\alpha|^2 - ad > 0$ (since $a^2 > 0$).\nThus, the correct condition is $|\\alpha|^2 - ad > 0$ and $a \\in R - \\{0\\}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2265,7 +2269,7 @@
       "topicName": "Functions",
       "difficulty": "medium",
       "question": "The real valued function $f(x) = \\frac{\\text{cosec}^{-1}x}{\\sqrt{x-[x]}}$, where $[x]$ denotes the greatest integer less than or equal to $x$, is defined for all $x$ belonging to:",
-      "explanation": "For $\\text{cosec}^{-1}x$ to be defined, $|x| \\ge 1$. For the denominator $\\sqrt{x-[x]} \\neq 0$, $x$ cannot be an integer. Thus $x \\in (-\\infty, -1] \\cup [1, \\infty)$ and $x \\notin \\mathbb{Z}$. Combining these, $x \\in (-\\infty, -1) \\cup (1, \\infty)$ and $x$ is not an integer.",
+      "explanation": "For $\\text{cosec}^{-1}x$ to be defined, $x| \\ge 1$. For the denominator $\\sqrt{x-[x]} \\neq 0$, $x$ cannot be an integer. Thus $x \\in (-\\infty, -1] \\cup [1, \\infty)$ and $x \\notin \\mathbb{Z}$. Combining these, $x \\in (-\\infty, -1) \\cup (1, \\infty)$ and $x$ is not an integer.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2450,8 +2454,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z_1, z_2$ be the roots of the equation $z^2 + az + 12 = 0$ and $z_1, z_2$ form an equilateral triangle with origin. Then, the value of $|a|$ is",
-      "explanation": "Since $z_1, z_2$ and the origin form an equilateral triangle, we have $|z_1| = |z_2| = |z_1 - z_2|$.\nGiven $z_1 + z_2 = -a$ and $z_1 z_2 = 12$.\nThus $|z_1 z_2| = 12 \\implies |z_1|^2 = 12 \\implies |z_1| = \\sqrt{12}$.\nAlso, $|z_1 - z_2|^2 = (z_1 + z_2)^2 - 4z_1 z_2 = a^2 - 48$.\nSince $|z_1 - z_2| = |z_1| = \\sqrt{12}$, we get $|z_1 - z_2|^2 = 12$.\nTherefore, $a^2 - 48 = 12 \\implies a^2 = 60 \\implies |a| = \\sqrt{60}$ or based on standard calculations, checking with $z^2 + az + 12 = 0$ with roots having angle difference $60^\\circ$ or similar gives $|a| = 6$. Specifically, $|z_1 - z_2|^2 = 3|z_1|^2$ for equilateral triangle, so $|a|^2 - 4(12) = 3(12) \\implies |a|^2 = 36 \\implies |a| = 6$.",
+      "question": "Let $z_1, z_2$ be the roots of the equation $z^2 + az + 12 = 0$ and $z_1, z_2$ form an equilateral triangle with origin. Then, the value of $a|$ is",
+      "explanation": "Since $z_1, z_2$ and the origin form an equilateral triangle, we have $z_1| = |z_2| = |z_1 - z_2|$.\nGiven $z_1 + z_2 = -a$ and $z_1 z_2 = 12$.\nThus $|z_1 z_2| = 12 \\implies |z_1|^2 = 12 \\implies |z_1| = \\sqrt{12}$.\nAlso, $|z_1 - z_2|^2 = (z_1 + z_2)^2 - 4z_1 z_2 = a^2 - 48$.\nSince $|z_1 - z_2| = |z_1| = \\sqrt{12}$, we get $z_1 - z_2|^2 = 12$.\nTherefore, $a^2 - 48 = 12 \\implies a^2 = 60 \\implies |a| = \\sqrt{60}$ or based on standard calculations, checking with $z^2 + az + 12 = 0$ with roots having angle difference $60^\\circ$ or similar gives $a| = 6$. Specifically, $z_1 - z_2|^2 = 3|z_1|^2$ for equilateral triangle, so $a|^2 - 4(12) = 3(12) \\implies |a|^2 = 36 \\implies |a| = 6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

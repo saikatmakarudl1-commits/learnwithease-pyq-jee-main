@@ -497,7 +497,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_apr_10_s2_q16.webp"
     },
     {
       "id": "JEE_2023_APR_10_S2_Q17",
@@ -821,7 +822,8 @@
         "max": 2.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_apr_10_s2_q27.webp"
     },
     {
       "id": "JEE_2023_APR_10_S2_Q28",
@@ -1805,7 +1807,7 @@
       "topicName": "p-Block Elements",
       "difficulty": "medium",
       "question": "The difference in the oxidation state of Xe between the oxidised product of Xe formed on complete hydrolysis of $XeF_4$ and $XeF_4$ is",
-      "explanation": "Complete hydrolysis of $XeF_4$ gives $XeO_3$ and $Xe$. The oxidation state of Xe in $XeF_4$ is +4. In $XeO_3$, the oxidation state of Xe is +6. The difference is $|6 - 4| = 2$.",
+      "explanation": "Complete hydrolysis of $XeF_4$ gives $XeO_3$ and $Xe$. The oxidation state of Xe in $XeF_4$ is +4. In $XeO_3$, the oxidation state of Xe is +6. The difference is $6 - 4| = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2174,7 +2176,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "hard",
       "question": "If $A = \\begin{pmatrix} \\frac{1}{5!6!7!} & \\frac{5!}{6!7!} & \\frac{6!}{7!8!} \\\\ \\frac{1}{6!7!8!} & \\frac{6!}{7!8!} & \\frac{7!}{8!9!} \\\\ \\frac{1}{7!8!9!} & \\frac{7!}{8!9!} & \\frac{8!}{9!10!} \\end{pmatrix}$, then $\\text{adj }(\\text{adj } 2A)$ is equal to",
-      "explanation": "Let matrix $A$ be given of order $3 \\times 3$. By simplifying elements or using properties of determinants, we find $|A|$.\nThen, $\\text{adj}(\\text{adj } 2A) = (2A)^{(3-1)^2} = (2A)^4 = 2^4 \\cdot |A|^4$.\nEvaluating carefully, we get $2^{16}$.",
+      "explanation": "Let matrix $A$ be given of order $3 \\times 3$. By simplifying elements or using properties of determinants, we find $A|$.\nThen, $\\text{adj}(\\text{adj } 2A) = (2A)^{(3-1)^2} = (2A)^4 = 2^4 \\cdot |A|^4$.\nEvaluating carefully, we get $2^{16}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2364,10 +2366,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "...",
-        "...",
-        "...",
-        "..."
+        "65",
+        "62",
+        "76",
+        "70"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2565,7 +2567,7 @@
       "topicName": "Functions",
       "difficulty": "medium",
       "question": "If the domain of the function $f(x) = \\sec^{-1} \\frac{2x}{5x+3}$ is $[\\alpha, \\beta) \\cup (\\gamma, \\delta]$, then $3\\alpha + 10\\beta + \\gamma + 21\\delta$ is equal to __________",
-      "explanation": "For $\\sec^{-1}(u)$, $|u| \\ge 1$. So $\\frac{2x}{5x+3} \\ge 1$ or $\\frac{2x}{5x+3} \\le -1$. Solve these inequalities to find the domain intervals.",
+      "explanation": "For $\\sec^{-1}(u)$, $u| \\ge 1$. So $\\frac{2x}{5x+3} \\ge 1$ or $\\frac{2x}{5x+3} \\le -1$. Solve these inequalities to find the domain intervals.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

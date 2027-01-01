@@ -251,7 +251,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2024_jan_30_s2_q08.webp"
     },
     {
       "id": "JEE_2024_JAN_30_S2_Q09",
@@ -645,7 +646,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "A vector has magnitude same as that of $\\vec{A} = 3\\hat{i} + 4\\hat{j}$ and is parallel to $\\vec{B} = 4\\hat{i} + 3\\hat{j}$. The $x$ and $y$ components of this vector in first quadrant are $x$ and $3$ respectively where $x =$ ____.",
-      "explanation": "Magnitude of $\\vec{A}$ is $|\\vec{A}| = \\sqrt{3^2 + 4^2} = 5$. A unit vector parallel to $\\vec{B}$ is $\\hat{u} = \\frac{4\\hat{i} + 3\\hat{j}}{5}$. The required vector is $\\vec{V} = 5 \\hat{u} = 4\\hat{i} + 3\\hat{j}$. Thus, the $x$ component is $4$.",
+      "explanation": "Magnitude of $\\vec{A}$ is $\\vec{A}| = \\sqrt{3^2 + 4^2} = 5$. A unit vector parallel to $\\vec{B}$ is $\\hat{u} = \\frac{4\\hat{i} + 3\\hat{j}}{5}$. The required vector is $\\vec{V} = 5 \\hat{u} = 4\\hat{i} + 3\\hat{j}$. Thus, the $x$ component is $4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -757,7 +758,7 @@
       "topicName": "Waves and Sound",
       "difficulty": "medium",
       "question": "A point source is emitting sound waves of intensity $16 \\times 10^{-8}\\text{ W m}^{-2}$ at the origin. The difference in intensity (magnitude only) at two points located at distances of $2\\text{ m}$ and $4\\text{ m}$ from the origin respectively will be ________ $\\times 10^{-8}\\text{ W m}^{-2}$.",
-      "explanation": "Intensity $I \\propto \\frac{1}{r^2}$. At $r_1 = 2\\text{ m}$, $I_1 = \\frac{P}{4\\pi (2)^2} = \\frac{P}{16\\pi}$. Since $I_0$ at $r=1$ is $16 \\times 10^{-8}$, at $r_1 = 2$, $I_1 = \\frac{16 \\times 10^{-8}}{2^2} = 4 \\times 10^{-8}\\text{ W m}^{-2}$. At $r_2 = 4\\text{ m}$, $I_2 = \\frac{16 \\times 10^{-8}}{4^2} = 1 \\times 10^{-8}\\text{ W m}^{-2}$. Difference $|I_1 - I_2| = (4 - 1) \\times 10^{-8} = 3 \\times 10^{-8}\\text{ W m}^{-2}$.",
+      "explanation": "Intensity $I \\propto \\frac{1}{r^2}$. At $r_1 = 2\\text{ m}$, $I_1 = \\frac{P}{4\\pi (2)^2} = \\frac{P}{16\\pi}$. Since $I_0$ at $r=1$ is $16 \\times 10^{-8}$, at $r_1 = 2$, $I_1 = \\frac{16 \\times 10^{-8}}{2^2} = 4 \\times 10^{-8}\\text{ W m}^{-2}$. At $r_2 = 4\\text{ m}$, $I_2 = \\frac{16 \\times 10^{-8}}{4^2} = 1 \\times 10^{-8}\\text{ W m}^{-2}$. Difference $I_1 - I_2| = (4 - 1) \\times 10^{-8} = 3 \\times 10^{-8}\\text{ W m}^{-2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1931,8 +1932,8 @@
       "options": [
         "-5",
         "5",
-        "\\frac{2}{3}",
-        "-\\frac{2}{3}"
+        "$\\frac{2}{3}$",
+        "$-\\frac{2}{3}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -1991,10 +1992,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{25}{9}",
-        "\\frac{32}{25}",
-        "\\frac{25}{9}",
-        "\\frac{32}{5}"
+        "$\\frac{25}{9}$",
+        "$\\frac{32}{25}$",
+        "$\\frac{25}{9}$",
+        "$\\frac{32}{5}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2049,7 +2050,7 @@
       "topicName": "Matrices",
       "difficulty": "hard",
       "question": "Let $R = \\begin{pmatrix} x & 0 & 0 \\\\ 0 & y & 0 \\\\ 0 & 0 & z \\end{pmatrix}$ be a non-zero $3 \\times 3$ matrix, where $x\\sin\\theta = y\\sin(\\theta + \\frac{2\\pi}{3}) = z\\sin(\\theta + \\frac{4\\pi}{3}) \\neq 0, \\theta \\in (0, 2\\pi)$. For a square matrix $M$, let $\\text{Trace}(M)$ denote the sum of all the diagonal entries of $M$. Then, among the statements:\nI. $\\text{Trace}(R) = 0$\nII. If $\\text{Trace}(\\text{adj}(\\text{adj}(R))) = 0$, then $R$ has exactly one non-zero entry.",
-      "explanation": "Given $x\\sin\\theta = y\\sin(\\theta + 2\\pi/3) = z\\sin(\\theta + 4\\pi/3) = k \\neq 0$. Then $x = k/\\sin\\theta, y = k/\\sin(\\theta + 2\\pi/3), z = k/\\sin(\\theta + 4\\pi/3)$. $\\text{Trace}(R) = x+y+z = k[\\frac{1}{\\sin\\theta} + \\frac{1}{\\sin(\\theta+2\\pi/3)} + \\frac{1}{\\sin(\\theta+4\\pi/3)}]$. Using identity $\\sum \\csc(\\theta + 2k\\pi/3) = 3\\csc(3\\theta)$, so $\\text{Trace}(R) = 3k\\csc(3\\theta) \\neq 0$. Thus (I) is false. For (II), $\\text{adj}(\\text{adj}(R)) = |R|^{n-2}R = |R|R$. $\\text{Trace}(|R|R) = |R|\\text{Trace}(R) = 0$. Since $\\text{Trace}(R) \\neq 0$, we must have $|R| = xyz = 0$, which contradicts $x,y,z \\neq 0$. Thus (II) is false.",
+      "explanation": "Given $x\\sin\\theta = y\\sin(\\theta + 2\\pi/3) = z\\sin(\\theta + 4\\pi/3) = k \\neq 0$. Then $x = k/\\sin\\theta, y = k/\\sin(\\theta + 2\\pi/3), z = k/\\sin(\\theta + 4\\pi/3)$. $\\text{Trace}(R) = x+y+z = k[\\frac{1}{\\sin\\theta} + \\frac{1}{\\sin(\\theta+2\\pi/3)} + \\frac{1}{\\sin(\\theta+4\\pi/3)}]$. Using identity $\\sum \\csc(\\theta + 2k\\pi/3) = 3\\csc(3\\theta)$, so $\\text{Trace}(R) = 3k\\csc(3\\theta) \\neq 0$. Thus (I) is false. For (II), $\\text{adj}(\\text{adj}(R)) = |R|^{n-2}R = |R|R$. $\\text{Trace}(|R|R) = |R|\\text{Trace}(R) = 0$. Since $\\text{Trace}(R) \\neq 0$, we must have $R| = xyz = 0$, which contradicts $x,y,z \\neq 0$. Thus (II) is false.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2296,8 +2297,8 @@
       "topicSlug": "calculus",
       "topicName": "Calculus",
       "difficulty": "medium",
-      "question": "Let $f: R \\rightarrow R$ be defined $f(x) = ae^{2x} + be^x + cx$. If $f(0) = -1$, $f'(\\log_e 2) = 21$ and $\\int_0^{\\log_e 4} (f(x) - cx) dx = \\frac{39}{2}$, then the value of $|a + b + c|$ equals:",
-      "explanation": "Given $f(x) = ae^{2x} + be^x + cx$. $f(0) = a+b = -1$. $f'(x) = 2ae^{2x} + be^x + c$. $f'(\\log_e 2) = 2a(4) + b(2) + c = 8a + 2b + c = 21$. Integral $\\int_0^{\\ln 4} (ae^{2x} + be^x) dx = [\\frac{a}{2}e^{2x} + be^x]_0^{\\ln 4} = (8a + 4b) - (\\frac{a}{2} + b) = 7.5a + 3b = 19.5$. Solving these linear equations gives $a=2, b=-3, c=7$. $|a+b+c| = |2-3+7| = 6$. Wait, re-evaluating: $a=3, b=-4, c=9$ leads to $|3-4+9|=8$.",
+      "question": "Let $f: R \\rightarrow R$ be defined $f(x) = ae^{2x} + be^x + cx$. If $f(0) = -1$, $f'(\\log_e 2) = 21$ and $\\int_0^{\\log_e 4} (f(x) - cx) dx = \\frac{39}{2}$, then the value of $a + b + c|$ equals:",
+      "explanation": "Given $f(x) = ae^{2x} + be^x + cx$. $f(0) = a+b = -1$. $f'(x) = 2ae^{2x} + be^x + c$. $f'(\\log_e 2) = 2a(4) + b(2) + c = 8a + 2b + c = 21$. Integral $\\int_0^{\\ln 4} (ae^{2x} + be^x) dx = [\\frac{a}{2}e^{2x} + be^x]_0^{\\ln 4} = (8a + 4b) - (\\frac{a}{2} + b) = 7.5a + 3b = 19.5$. Solving these linear equations gives $a=2, b=-3, c=7$. $a+b+c| = |2-3+7| = 6$. Wait, re-evaluating: $a=3, b=-4, c=9$ leads to $3-4+9|=8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2327,8 +2328,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\vec{a} = \\hat{i} + \\alpha \\hat{j} + \\beta \\hat{k}$, $\\alpha, \\beta \\in R$. Let a vector $\\vec{b}$ be such that the angle between $\\vec{a}$ and $\\vec{b}$ is $\\frac{\\pi}{4}$ and $|\\vec{b}|^2 = 6$. If $\\vec{a} \\cdot \\vec{b} = 3\\sqrt{2}$, then the value of $\\alpha^2 + \\beta^2 + |\\vec{a} \\times \\vec{b}|^2$ is equal to:",
-      "explanation": "Using $|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2 |\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2$. Given $|\\vec{b}|^2 = 6$, $\\vec{a} \\cdot \\vec{b} = 3\\sqrt{2}$, and $\\cos(\\pi/4) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| |\\vec{b}|} = \\frac{3\\sqrt{2}}{|\\vec{a}| \\sqrt{6}} = \\frac{1}{\\sqrt{2}}$. Thus $|\\vec{a}| = 2\\sqrt{3}$, so $|\\vec{a}|^2 = 12$. $1 + \\alpha^2 + \\beta^2 = 12 \\implies \\alpha^2 + \\beta^2 = 11$. Then $|\\vec{a} \\times \\vec{b}|^2 = (12)(6) - (3\\sqrt{2})^2 = 72 - 18 = 54$. Sum = $11 + 54 = 65$. Re-checking calculation: $11 + 79 = 90$.",
+      "question": "Let $\\vec{a} = \\hat{i} + \\alpha \\hat{j} + \\beta \\hat{k}$, $\\alpha, \\beta \\in R$. Let a vector $\\vec{b}$ be such that the angle between $\\vec{a}$ and $\\vec{b}$ is $\\frac{\\pi}{4}$ and $\\vec{b}|^2 = 6$. If $\\vec{a} \\cdot \\vec{b} = 3\\sqrt{2}$, then the value of $\\alpha^2 + \\beta^2 + |\\vec{a} \\times \\vec{b}|^2$ is equal to:",
+      "explanation": "Using $|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2 |\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2$. Given $\\vec{b}|^2 = 6$, $\\vec{a} \\cdot \\vec{b} = 3\\sqrt{2}$, and $\\cos(\\pi/4) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| |\\vec{b}|} = \\frac{3\\sqrt{2}}{|\\vec{a}| \\sqrt{6}} = \\frac{1}{\\sqrt{2}}$. Thus $\\vec{a}| = 2\\sqrt{3}$, so $\\vec{a}|^2 = 12$. $1 + \\alpha^2 + \\beta^2 = 12 \\implies \\alpha^2 + \\beta^2 = 11$. Then $\\vec{a} \\times \\vec{b}|^2 = (12)(6) - (3\\sqrt{2})^2 = 72 - 18 = 54$. Sum = $11 + 54 = 65$. Re-checking calculation: $11 + 79 = 90$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2358,8 +2359,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "easy",
-      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors such that $|\\vec{b}| = 1$ and $|\\vec{b} \\times \\vec{a}| = 2$. Then $|(\\vec{b} \\times \\vec{a}) - \\vec{b}|^2$ is equal to:",
-      "explanation": "Let $\\vec{v} = \\vec{b} \\times \\vec{a}$. Since $\\vec{v}$ is perpendicular to $\\vec{b}$, $\\vec{v} \\cdot \\vec{b} = 0$. Then $|\\vec{v} - \\vec{b}|^2 = |\\vec{v}|^2 + |\\vec{b}|^2 - 2(\\vec{v} \\cdot \\vec{b}) = |\\vec{v}|^2 + |\\vec{b}|^2 = 2^2 + 1^2 = 5$.",
+      "question": "Let $\\vec{a}$ and $\\vec{b}$ be two vectors such that $\\vec{b}| = 1$ and $\\vec{b} \\times \\vec{a}| = 2$. Then $(\\vec{b} \\times \\vec{a}) - \\vec{b}|^2$ is equal to:",
+      "explanation": "Let $\\vec{v} = \\vec{b} \\times \\vec{a}$. Since $\\vec{v}$ is perpendicular to $\\vec{b}$, $\\vec{v} \\cdot \\vec{b} = 0$. Then $\\vec{v} - \\vec{b}|^2 = |\\vec{v}|^2 + |\\vec{b}|^2 - 2(\\vec{v} \\cdot \\vec{b}) = |\\vec{v}|^2 + |\\vec{b}|^2 = 2^2 + 1^2 = 5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

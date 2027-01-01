@@ -56,10 +56,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\sqrt{3/2}",
-        "2/\\sqrt{3}",
-        "\\sqrt{3}",
-        "5/\\sqrt{3}"
+        "$\\sqrt{3/2}$",
+        "$2/\\sqrt{3}$",
+        "$\\sqrt{3}$",
+        "$5/\\sqrt{3}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -214,7 +214,7 @@
       "source": "PYQ",
       "options": [
         "71 J",
-        "13\\sqrt{58} J",
+        "$13\\sqrt{58} J$",
         "2 J",
         "1 J"
       ],
@@ -2079,7 +2079,7 @@
       "topicName": "Straight Lines",
       "difficulty": "medium",
       "question": "If a line $L$ is perpendicular to the line $5x - y = 1$, and the area of the triangle formed by the line $L$ and the coordinate axes is 5 sq units, then the distance of the line $L$ from the line $x + 5y = 0$ is",
-      "explanation": "Slope of $5x-y=1$ is 5. Slope of $L$ is $-1/5$. Equation of $L$ is $x + 5y = k$. Intercepts are $k$ and $k/5$. Area $= 1/2 |k| |k/5| = 5 \\Rightarrow k^2 = 50 \\Rightarrow k = \\pm 5\\sqrt{2}$. Distance between $x+5y-k=0$ and $x+5y=0$ is $|k|/\\sqrt{1^2+5^2} = 5\\sqrt{2}/\\sqrt{26} = 5/\\sqrt{13}$.",
+      "explanation": "Slope of $5x-y=1$ is 5. Slope of $L$ is $-1/5$. Equation of $L$ is $x + 5y = k$. Intercepts are $k$ and $k/5$. Area $= 1/2 |k| |k/5| = 5 \\Rightarrow k^2 = 50 \\Rightarrow k = \\pm 5\\sqrt{2}$. Distance between $x+5y-k=0$ and $x+5y=0$ is $k|/\\sqrt{1^2+5^2} = 5\\sqrt{2}/\\sqrt{26} = 5/\\sqrt{13}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2390,7 +2390,7 @@
       "topicName": "Functions",
       "difficulty": "medium",
       "question": "The function $f(x) = |\\sin 4x| + |\\cos 2x|$, is a periodic function with a fundamental period",
-      "explanation": "$f(x) = |\\sin 4x| + |\\cos 2x|$. Period of $|\\sin 4x|$ is $\\frac{\\pi}{4}$. Period of $|\\cos 2x|$ is $\\frac{\\pi}{2}$. The LCM of $\\frac{\\pi}{4}$ and $\\frac{\\pi}{2}$ is $\\frac{\\pi}{2}$.",
+      "explanation": "$f(x) = |\\sin 4x| + |\\cos 2x|$. Period of $\\sin 4x|$ is $\\frac{\\pi}{4}$. Period of $\\cos 2x|$ is $\\frac{\\pi}{2}$. The LCM of $\\frac{\\pi}{4}$ and $\\frac{\\pi}{2}$ is $\\frac{\\pi}{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2482,8 +2482,8 @@
       "topicSlug": "continuity-and-differentiability",
       "topicName": "Continuity and Differentiability",
       "difficulty": "medium",
-      "question": "Let $f : R \\rightarrow R$ be a function such that $|f(x)| \\leq x^2$, for all $x \\in R$. Then, at $x = 0$, $f$ is",
-      "explanation": "Since $|f(x)| \\leq x^2$, at $x=0$, $|f(0)| \\leq 0$, so $f(0)=0$. Also, $\\lim_{h \\rightarrow 0} |f(h)| \\leq \\lim_{h \\rightarrow 0} h^2 = 0$, so $f$ is continuous at $x=0$. For differentiability, $f'(0) = \\lim_{h \\rightarrow 0} \\frac{f(h) - f(0)}{h} = \\lim_{h \\rightarrow 0} \\frac{f(h)}{h}$. Since $|\\frac{f(h)}{h}| \\leq |h|$, by sandwich theorem, $f'(0) = 0$. Thus, it is differentiable.",
+      "question": "Let $f : R \\rightarrow R$ be a function such that $f(x)| \\leq x^2$, for all $x \\in R$. Then, at $x = 0$, $f$ is",
+      "explanation": "Since $|f(x)| \\leq x^2$, at $x=0$, $f(0)| \\leq 0$, so $f(0)=0$. Also, $\\lim_{h \\rightarrow 0} |f(h)| \\leq \\lim_{h \\rightarrow 0} h^2 = 0$, so $f$ is continuous at $x=0$. For differentiability, $f'(0) = \\lim_{h \\rightarrow 0} \\frac{f(h) - f(0)}{h} = \\lim_{h \\rightarrow 0} \\frac{f(h)}{h}$. Since $\\frac{f(h)}{h}| \\leq |h|$, by sandwich theorem, $f'(0) = 0$. Thus, it is differentiable.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2544,7 +2544,7 @@
       "topicSlug": "quadratic-equations",
       "topicName": "Quadratic Equations",
       "difficulty": "hard",
-      "question": "If non-zero real numbers $b$ and $c$ are such that $\\min f(x) > \\max g(x)$, where $f(x) = x^2 + 2bx + 2c^2$ and $g(x) = -x^2 - 2cx + b^2$, $(x \\in R)$; then $|c/b|$ lies in the interval",
+      "question": "If non-zero real numbers $b$ and $c$ are such that $\\min f(x) > \\max g(x)$, where $f(x) = x^2 + 2bx + 2c^2$ and $g(x) = -x^2 - 2cx + b^2$, $(x \\in R)$; then $c/b|$ lies in the interval",
       "explanation": "Min of $f(x) = 2c^2 - b^2$. Max of $g(x) = b^2 + c^2$. Given $2c^2 - b^2 > b^2 + c^2 \\Rightarrow c^2 > 2b^2 \\Rightarrow (c/b)^2 > 2 \\Rightarrow |c/b| > \\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2700,7 +2700,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "If $\\vec{x} = 3\\hat{i} - 6\\hat{j} - \\hat{k}$, $\\vec{y} = \\hat{i} + 4\\hat{j} - 3\\hat{k}$ and $\\vec{z} = 3\\hat{i} - 4\\hat{j} - 12\\hat{k}$, then the magnitude of the projection of $\\vec{x} \\times \\vec{y}$ on $\\vec{z}$ is",
-      "explanation": "Projection of $\\vec{A}$ on $\\vec{B}$ is $|\\vec{A} \\cdot \\vec{B}| / |\\vec{B}|$. Here $\\vec{A} = \\vec{x} \\times \\vec{y}$. So we need $|(\\vec{x} \\times \\vec{y}) \\cdot \\vec{z}| / |\\vec{z}| = |[\\vec{x} \\vec{y} \\vec{z}]| / |\\vec{z}|$. Scalar triple product: det([3, -6, -1; 1, 4, -3; 3, -4, -12]) = 3(-48-12) + 6(-12+9) - 1(-4-12) = 3(-60) + 6(-3) - 1(-16) = -180 - 18 + 16 = -182$. Magnitude is 182. $|\\vec{z}| = \\sqrt{3^2 + (-4)^2 + (-12)^2} = \\sqrt{9+16+144} = \\sqrt{169} = 13$. $182/13 = 14$.",
+      "explanation": "Projection of $\\vec{A}$ on $\\vec{B}$ is $\\vec{A} \\cdot \\vec{B}| / |\\vec{B}|$. Here $\\vec{A} = \\vec{x} \\times \\vec{y}$. So we need $(\\vec{x} \\times \\vec{y}) \\cdot \\vec{z}| / |\\vec{z}| = |[\\vec{x} \\vec{y} \\vec{z}]| / |\\vec{z}|$. Scalar triple product: det([3, -6, -1; 1, 4, -3; 3, -4, -12]) = 3(-48-12) + 6(-12+9) - 1(-4-12) = 3(-60) + 6(-3) - 1(-16) = -180 - 18 + 16 = -182$. Magnitude is 182. $\\vec{z}| = \\sqrt{3^2 + (-4)^2 + (-12)^2} = \\sqrt{9+16+144} = \\sqrt{169} = 13$. $182/13 = 14$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

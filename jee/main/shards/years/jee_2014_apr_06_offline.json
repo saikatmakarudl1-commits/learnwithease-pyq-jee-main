@@ -1454,7 +1454,7 @@
       "topicSlug": "electrochemistry",
       "topicName": "Electrochemistry",
       "difficulty": "medium",
-      "question": "Given below are the half - cell reactions :\n$$\\mathrm{Mn^{2+} + 2e^- \\rightarrow Mn \\;;\\; E^\\circ = -1.18\\text{ V}}$$\n$$2(\\mathrm{Mn^{3+} + e^- \\rightarrow Mn^{2+}}) \\;;\\; E^\\circ = +1.51\\text{ V}}$$\nThe $E^\\circ$ for $3\\mathrm{Mn^{2+} \\rightarrow Mn + 2Mn^{3+}}$ will be :",
+      "question": "Given below are the half - cell reactions :\n$$\\mathrm{Mn^{2+} + 2e^- \\rightarrow Mn \\;;\\; E^\\circ = -1.18\\text{ V}}$$\n$$2(\\mathrm{Mn^{3+} + e^- \\rightarrow Mn^{2+}}) \\;;\\; E^\\circ = +1.51\\text{ V}$$\nThe $E^\\circ$ for $3\\mathrm{Mn^{2+} \\rightarrow Mn + 2Mn^{3+}}$ will be :",
       "explanation": "Given:\n1) $\\mathrm{Mn^{2+} + 2e^- \\rightarrow Mn} \\quad E_1^\\circ = -1.18\\text{ V}$, $\\Delta G_1^\\circ = -nFE_1^\\circ = -2 \\times F \\times (-1.18) = 2.36\\text{ F}$\n2) $\\mathrm{Mn^{3+} + e^- \\rightarrow Mn^{2+}} \\quad E_2^\\circ = +1.51\\text{ V}$, $\\Delta G_2^\\circ = -1 \\times F \\times (1.51) = -1.51\\text{ F}$\n\nFor the reaction: $3\\mathrm{Mn^{2+} \\rightarrow Mn + 2Mn^{3+}}$\nThis is the reverse of equation (1) plus twice of the reverse of equation (2):\n$\\Delta G^\\circ = -\\Delta G_1^\\circ - 2\\Delta G_2^\\circ = -2.36\\text{ F} - 2(-1.51\\text{ F}) = -2.36\\text{ F} + 3.02\\text{ F} = +0.66\\text{ F}$\nSince $\\Delta G^\\circ = -nFE^\\circ$, $E^\\circ = \\frac{-0.66\\text{ F}}{2\\text{ F}} = -0.33\\text{ V}$. Since $E^\\circ$ is negative, the reaction will not occur spontaneously.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1921,8 +1921,8 @@
       "topicSlug": "quadratic-equations",
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
-      "question": "Let $\\alpha$ and $\\beta$ be the roots of equation $px^2 + qx + r = 0, p \\neq 0$. If $p, q, r$ are in A.P. and $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = 4$, then the value of $|\\alpha - \\beta|$ is",
-      "explanation": "Given $2q = p+r$ and $\\frac{\\alpha+\\beta}{\\alpha\\beta} = -q/r = 4$, so $q = -4r$. Then $2(-4r) = p+r \\Rightarrow p = -9r$. Roots $\\alpha, \\beta = \\frac{-q \\pm \\sqrt{q^2-4pr}}{2p}$. $|\\alpha-\\beta| = \\frac{\\sqrt{q^2-4pr}}{|p|} = \\frac{\\sqrt{16r^2 - 4(-9r)(r)}}{|-9r|} = \\frac{\\sqrt{52r^2}}{9|r|} = \\frac{2\\sqrt{13}}{9}$.",
+      "question": "Let $\\alpha$ and $\\beta$ be the roots of equation $px^2 + qx + r = 0, p \\neq 0$. If $p, q, r$ are in A.P. and $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = 4$, then the value of $\\alpha - \\beta|$ is",
+      "explanation": "Given $2q = p+r$ and $\\frac{\\alpha+\\beta}{\\alpha\\beta} = -q/r = 4$, so $q = -4r$. Then $2(-4r) = p+r \\Rightarrow p = -9r$. Roots $\\alpha, \\beta = \\frac{-q \\pm \\sqrt{q^2-4pr}}{2p}$. $\\alpha-\\beta| = \\frac{\\sqrt{q^2-4pr}}{|p|} = \\frac{\\sqrt{16r^2 - 4(-9r)(r)}}{|-9r|} = \\frac{\\sqrt{52r^2}}{9|r|} = \\frac{2\\sqrt{13}}{9}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1952,8 +1952,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z$ is a complex number such that $|z| \\ge 2$, then the minimum value of $|z + \\frac{1}{2}|$ :",
-      "explanation": "By triangle inequality, $|z + 1/2| \\ge ||z| - |-1/2|| = |z| - 1/2$. Since $|z| \\ge 2$, $|z + 1/2| \\ge 2 - 0.5 = 1.5$. The value lies in the interval $(1, 2)$.",
+      "question": "If $z$ is a complex number such that $z| \\ge 2$, then the minimum value of $z + \\frac{1}{2}|$ :",
+      "explanation": "By triangle inequality, $|z + 1/2| \\ge ||z| - |-1/2|| = |z| - 1/2$. Since $z| \\ge 2$, $z + 1/2| \\ge 2 - 0.5 = 1.5$. The value lies in the interval $(1, 2)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2330,10 +2330,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "20\\sqrt{2}",
-        "20(\\sqrt{3} - 1)",
-        "40(\\sqrt{2} - 1)",
-        "40(\\sqrt{3} - \\sqrt{2})"
+        "$20\\sqrt{2}$",
+        "$20(\\sqrt{3} - 1)$",
+        "$40(\\sqrt{2} - 1)$",
+        "$40(\\sqrt{3} - \\sqrt{2})$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,

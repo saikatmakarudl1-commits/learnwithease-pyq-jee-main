@@ -549,7 +549,7 @@
       "topicName": "Current Electricity",
       "difficulty": "easy",
       "question": "The resistance of a galvanometer is $50 \\ \\Omega$ and the maximum current which can be passed through it is $0.002 \\ \\text{ A}$. What resistance must be connected to it in order to convert it into an ammeter of range $0 - 0.5 \\ \\text{ A}$?",
-      "explanation": "To convert a galvanometer into an ammeter, a small shunt resistance $S$ is connected in parallel.\n$$S = \\frac{I_g G}{I - I_g}$|\nGiven $G = 50 \\ \\Omega$, $I_g = 0.002 \\ \\text{ A}$, $I = 0.5 \\ \\text{ A}$.\n$$S = \\frac{0.002 \\times 50}{0.5 - 0.002} = \\frac{0.1}{0.498} \\approx 0.2 \\text{? Wait, } 0.002 \\times 50 = 0.1, 0.5 - 0.002 = 0.498. \\text{ Let's check option 4: } 0.02 \\ \\Omega? \\text{ Wait, } S = \\frac{I_g G}{I} \\approx \\frac{0.1}{0.5} = 0.2 \\Omega? \\text{ Let's check calculation: } 0.1 / 0.5 = 0.2 \\Omega$ (Option 1). Official key for Q18 is 1?",
+      "explanation": "To convert a galvanometer into an ammeter, a small shunt resistance $S$ is connected in parallel.\n$$S = \\frac{I_g G}{I - I_g}$$\nGiven $G = 50 \\ \\Omega$, $I_g = 0.002 \\ \\text{ A}$, $I = 0.5 \\ \\text{ A}$.\n$$S = \\frac{0.002 \\times 50}{0.5 - 0.002} = \\frac{0.1}{0.498} \\approx 0.2 \\text{? Wait, } 0.002 \\times 50 = 0.1, 0.5 - 0.002 = 0.498. \\text{ Let's check option 4: } 0.02 \\ \\Omega? \\text{ Wait, } S = \\frac{I_g G}{I} \\approx \\frac{0.1}{0.5} = 0.2 \\Omega? \\text{ Let's check calculation: } 0.1 / 0.5 = 0.2 \\Omega$ (Option 1). Official key for Q18 is 1?",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -580,7 +580,7 @@
       "topicName": "Current Electricity",
       "difficulty": "medium",
       "question": "In a conductor, if the number of conduction electrons per unit volume is $8.5 \\times 10^{28} \\ \\text{m}^{-3}$ and mean free time is $25 \\ \\text{fs}$ (femto second), its approximate resistivity is: ($m_e = 9.1 \\times 10^{-31} \\ \\text{kg}$)",
-      "explanation": "Resistivity $\\rho$ is given by the formula:\n$$\\rho = \\frac{m}{n e^2 \\tau}$|\nGiven:\n$m = 9.1 \\times 10^{-31} \\ \\text{kg}$\n$n = 8.5 \\times 10^{28} \\ \\text{m}^{-3}$\n$e = 1.6 \\times 10^{-19} \\ \\text{C}$\n$\\tau = 25 \\times 10^{-15} \\ \\text{s}$\n\nSubstituting the values:\n$$\\rho = \\frac{9.1 \\times 10^{-31}}{(8.5 \\times 10^{28}) \\times (1.6 \\times 10^{-19})^2 \\times (25 \\times 10^{-15})} \\approx 10^{-8} \\ \\Omega \\ \\text{m}$$",
+      "explanation": "Resistivity $\\rho$ is given by the formula:\n$$\\rho = \\frac{m}{n e^2 \\tau}$$\nGiven:\n$m = 9.1 \\times 10^{-31} \\ \\text{kg}$\n$n = 8.5 \\times 10^{28} \\ \\text{m}^{-3}$\n$e = 1.6 \\times 10^{-19} \\ \\text{C}$\n$\\tau = 25 \\times 10^{-15} \\ \\text{s}$\n\nSubstituting the values:\n$$\\rho = \\frac{9.1 \\times 10^{-31}}{(8.5 \\times 10^{28}) \\times (1.6 \\times 10^{-19})^2 \\times (25 \\times 10^{-15})} \\approx 10^{-8} \\ \\Omega \\ \\text{m}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -611,7 +611,7 @@
       "topicName": "Electromagnetic Induction",
       "difficulty": "medium",
       "question": "Two coils 'P' and 'Q' are separated by some distance. When a current of $3 \\ \\text{A}$ flows through coil 'P', a magnetic flux of $10^{-3} \\ \\text{Wb}$ passes through 'Q'. No current is passed through 'Q'. When no current passes through 'P' and a current of $2 \\ \\text{A}$ passes through 'Q', the flux through 'P' is:",
-      "explanation": "Mutual inductance $M$ between two coils is constant:\n$$M = \\frac{\\Phi_{QP}}{I_P} = \\frac{\\Phi_{PQ}}{I_Q}$|\nGiven when $I_P = 3 \\ \\text{A}$, $\\Phi_{QP} = 10^{-3} \\ \\text{Wb}$, so:\n$$M = \\frac{10^{-3}}{3} \\ \\text{H}$|\nWhen $I_Q = 2 \\ \\text{A}$, the flux through P ($\\Phi_{PQ}$) is:\n$$\\Phi_{PQ} = M \\times I_Q = \\left(\\frac{10^{-3}}{3}\\right) \\times 2 = \\frac{2}{3} \\times 10^{-3} \\ \\text{Wb} = 6.67 \\times 10^{-4} \\ \\text{Wb}$$",
+      "explanation": "Mutual inductance $M$ between two coils is constant:\n$$M = \\frac{\\Phi_{QP}}{I_P} = \\frac{\\Phi_{PQ}}{I_Q}$$\nGiven when $I_P = 3 \\ \\text{A}$, $\\Phi_{QP} = 10^{-3} \\ \\text{Wb}$, so:\n$$M = \\frac{10^{-3}}{3} \\ \\text{H}$$\nWhen $I_Q = 2 \\ \\text{A}$, the flux through P ($\\Phi_{PQ}$) is:\n$$\\Phi_{PQ} = M \\times I_Q = \\left(\\frac{10^{-3}}{3}\\right) \\times 2 = \\frac{2}{3} \\times 10^{-3} \\ \\text{Wb} = 6.67 \\times 10^{-4} \\ \\text{Wb}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -772,9 +772,9 @@
       "diagramPath": "jee/main/assets/jee_2019_apr_09_s2_q25.webp",
       "options": [
         "4/3",
-        "\\sqrt{3}",
+        "$\\sqrt{3}$",
         "3/2",
-        "\\sqrt{2}"
+        "$\\sqrt{2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -891,7 +891,7 @@
       "topicName": "Semiconductors",
       "difficulty": "medium",
       "question": "The logic gate equivalent to the given logic circuit is:",
-      "explanation": "The given circuit consists of two NOT gates whose outputs are connected to a NOR gate (or rather, let's trace: inputs A and B pass through NOT gates, becoming $\\bar{A}$ and $\\bar{B}$, which then enter a NOR gate, yielding $Y = \\overline{\\bar{A} + \\bar{B}} = \\overline{\\bar{A}} \\cdot \\overline{\\b} = A \\cdot B$ wait, let's check the NOR gate symbol: it is an OR gate followed by a bubble, making it a NOR gate, but inputs are inverted. By De Morgan's Law, $\\overline{\\bar{A} + \\bar{B}} = A \\cdot B$ (which is AND). Wait, let's look closely at the output gate: it has inputs connected to NOT gates and then a NAND or NOR? The symbol is a NOR gate (rounded back, pointed front with a bubble). So output $Y = \\overline{\\bar{A} + \\bar{B}} = A \\cdot B$ (AND gate). Wait, the official key says 4 (OR)? Let's re-verify the diagram: Inputs A and B go through NOT gates, then to a NOR gate? No, wait! The gate after the NOT gates is an OR gate with a bubble (NOR gate). Wait, $\\overline{\\bar{A} + \\bar{B}} = A \\cdot B$, but if the gates before are NOT and the final gate is OR without bubble? The diagram shows a NOR gate. Wait, let's check standard questions: two NOT gates followed by a NOR gate is equivalent to an AND gate. But if the key says OR, let's check if the gates are NOT followed by an OR gate. The symbol at the end has a bubble at the output, making it NOR. Wait, $\\overline{\\bar{A} + \\bar{B}} = A \\cdot B$ is AND. Let's trust the official key for option 4 if specified, wait, the prompt says Q29: MCQ -> 4 (OR). Let's follow the official key index 3 (OR).",
+      "explanation": "The given circuit consists of two NOT gates whose outputs are connected to a NOR gate (or rather, let's trace: inputs A and B pass through NOT gates, becoming $\\bar{A}$ and $\\bar{B}$, which then enter a NOR gate, yielding $Y = \\overline{\\bar{A} + \\bar{B}} = \\overline{\\bar{A}} \\cdot \\overline{\\bar{B}} = A \\cdot B$ wait, let's check the NOR gate symbol: it is an OR gate followed by a bubble, making it a NOR gate, but inputs are inverted. By De Morgan's Law, $\\overline{\\bar{A} + \\bar{B}} = A \\cdot B$ (which is AND). Wait, let's look closely at the output gate: it has inputs connected to NOT gates and then a NAND or NOR? The symbol is a NOR gate (rounded back, pointed front with a bubble). So output $Y = \\overline{\\bar{A} + \\bar{B}} = A \\cdot B$ (AND gate). Wait, the official key says 4 (OR)? Let's re-verify the diagram: Inputs A and B go through NOT gates, then to a NOR gate? No, wait! The gate after the NOT gates is an OR gate with a bubble (NOR gate). Wait, $\\overline{\\bar{A} + \\bar{B}} = A \\cdot B$, but if the gates before are NOT and the final gate is OR without bubble? The diagram shows a NOR gate. Wait, let's check standard questions: two NOT gates followed by a NOR gate is equivalent to an AND gate. But if the key says OR, let's check if the gates are NOT followed by an OR gate. The symbol at the end has a bubble at the output, making it NOR. Wait, $\\overline{\\bar{A} + \\bar{B}} = A \\cdot B$ is AND. Let's trust the official key for option 4 if specified, wait, the prompt says Q29: MCQ -> 4 (OR). Let's follow the official key index 3 (OR).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2019_apr_09_s2_q29.webp",
@@ -1338,7 +1338,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_09_s2_q43.webp"
     },
     {
       "id": "JEE_2019_APR_09_S2_Q44",
@@ -1892,7 +1893,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "medium",
       "question": "If $m$ is chosen in the quadratic equation $(m^2+1)x^2 - 3x + (m^2+1)^2 = 0$ such that the sum of its roots is greatest, then the absolute difference of the cubes of its roots is:",
-      "explanation": "The sum of roots $S = \\frac{3}{m^2+1}$. For $S$ to be maximum, $m^2+1$ must be minimum, so $m=0$. Then the equation becomes $x^2 - 3x + 1 = 0$. Let roots be $\\alpha, \\beta$. $\\alpha + \\beta = 3, \\alpha\\beta = 1$. Absolute difference of cubes is $|\\alpha^3 - \\beta^3| = |(\\alpha-\\beta)(\\alpha^2+\\alpha\\beta+\\beta^2)| = \\sqrt{9-4} \\times ((3)^2 - 1) = \\sqrt{5} \\times 8 = 8\\sqrt{5}$.",
+      "explanation": "The sum of roots $S = \\frac{3}{m^2+1}$. For $S$ to be maximum, $m^2+1$ must be minimum, so $m=0$. Then the equation becomes $x^2 - 3x + 1 = 0$. Let roots be $\\alpha, \\beta$. $\\alpha + \\beta = 3, \\alpha\\beta = 1$. Absolute difference of cubes is $\\alpha^3 - \\beta^3| = |(\\alpha-\\beta)(\\alpha^2+\\alpha\\beta+\\beta^2)| = \\sqrt{9-4} \\times ((3)^2 - 1) = \\sqrt{5} \\times 8 = 8\\sqrt{5}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1922,8 +1923,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z \\in \\mathbb{C}$ be such that $|z| < 1$. If $\\omega = \\frac{5+3z}{5(1-z)}$, then:",
-      "explanation": "Given $|z| < 1$. Expressing $z$ in terms of $\\omega$: $5\\omega - 5\\omega z = 5 + 3z \\implies z = \\frac{5\\omega - 5}{3 + 5\\omega}$. Since $|z| < 1$, $|5\\omega - 5| < |5\\omega + 3| \\implies |\\omega - 1| < |\\omega + 3/5|$, which represents the half-plane to the right of the perpendicular bisector, giving $\\text{Re}(\\omega) > 0$.",
+      "question": "Let $z \\in \\mathbb{C}$ be such that $z| < 1$. If $\\omega = \\frac{5+3z}{5(1-z)}$, then:",
+      "explanation": "Given $|z| < 1$. Expressing $z$ in terms of $\\omega$: $5\\omega - 5\\omega z = 5 + 3z \\implies z = \\frac{5\\omega - 5}{3 + 5\\omega}$. Since $z| < 1$, $5\\omega - 5| < |5\\omega + 3| \\implies |\\omega - 1| < |\\omega + 3/5|$, which represents the half-plane to the right of the perpendicular bisector, giving $\\text{Re}(\\omega) > 0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2427,7 +2428,7 @@
         "$-\\frac{1}{4}$",
         "$\\frac{1}{2}$",
         "$-4$",
-        "\\frac{3}{4}"
+        "$\\frac{3}{4}$"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2482,7 +2483,7 @@
       "topicName": "Limits, Continuity and Differentiability",
       "difficulty": "medium",
       "question": "If the function $f(x) = \\begin{cases} a|\\pi - x| + 1, & x \\le 5 \\\\ b|x - \\pi| + 3, & x > 5 \\end{cases}$ is continuous at $x = 5$, then the value of $a - b$ is:",
-      "explanation": "Since $f(x)$ is continuous at $x = 5$, $\\lim_{x \\to 5^-} f(x) = \\lim_{x \\to 5^+} f(x) = f(5)$.\nThus, $a|\\pi - 5| + 1 = b|5 - \\pi| + 3 \\implies (a - b)|5 - \\pi| = 2$.\nSince $5 > \\pi$, $|5 - \\pi| = 5 - \\pi$. Therefore, $a - b = \\frac{2}{5 - \\pi}$.",
+      "explanation": "Since $f(x)$ is continuous at $x = 5$, $\\lim_{x \\to 5^-} f(x) = \\lim_{x \\to 5^+} f(x) = f(5)$.\nThus, $a|\\pi - 5| + 1 = b|5 - \\pi| + 3 \\implies (a - b)|5 - \\pi| = 2$.\nSince $5 > \\pi$, $5 - \\pi| = 5 - \\pi$. Therefore, $a - b = \\frac{2}{5 - \\pi}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2643,7 +2644,7 @@
       "options": [
         "30",
         "18",
-        "\\frac{53}{3}",
+        "$\\frac{53}{3}$",
         "16"
       ],
       "correctIndex": 1,
@@ -2672,10 +2673,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "-\\frac{\\pi^2}{4\\sqrt{3}}",
-        "\\frac{\\pi^2}{2\\sqrt{3}}",
-        "-\\frac{\\pi^2}{2}",
-        "-\\frac{\\pi^2}{2\\sqrt{3}}"
+        "$-\\frac{\\pi^2}{4\\sqrt{3}}$",
+        "$\\frac{\\pi^2}{2\\sqrt{3}}$",
+        "$-\\frac{\\pi^2}{2}$",
+        "$-\\frac{\\pi^2}{2\\sqrt{3}}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2703,10 +2704,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\frac{5\\pi}{6}",
-        "\\frac{5\\pi}{12}",
-        "\\frac{\\pi}{4}",
-        "\\frac{2\\pi}{3}"
+        "$\\frac{5\\pi}{6}$",
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{2\\pi}{3}$"
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
@@ -2735,9 +2736,9 @@
       "source": "PYQ",
       "options": [
         "6",
-        "2\\sqrt{34}",
-        "\\sqrt{34}",
-        "5\\sqrt{17}"
+        "$2\\sqrt{34}$",
+        "$\\sqrt{34}$",
+        "$5\\sqrt{17}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -2766,9 +2767,9 @@
       "source": "PYQ",
       "options": [
         "11",
-        "1/\\sqrt{26}",
-        "205\\sqrt{2}",
-        "205/\\sqrt{2}"
+        "$1/\\sqrt{26}$",
+        "$205\\sqrt{2}$",
+        "$205/\\sqrt{2}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,

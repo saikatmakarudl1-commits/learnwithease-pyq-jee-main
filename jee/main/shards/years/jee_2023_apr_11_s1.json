@@ -489,7 +489,7 @@
       "topicName": "Ray Optics",
       "difficulty": "easy",
       "question": "The critical angle for a denser-rarer interface is $45^\\circ$. The speed of light in rarer medium is $3 \\times 10^8 \\text{ m s}^{-1}$. The speed of light in the denser medium is:",
-      "explanation": "The refractive index of the denser medium relative to the rarer medium is given by:\n$$\\mu = \\frac{1}{\\sin i_c} = \\frac{1}{\\sin 45^\\circ} = \\sqrt{2}$|\nAlso, $\\mu = \\frac{v_{\\text{rarer}}}{v_{\\text{denser}}}$\n$$v_{\\text{denser}} = \\frac{v_{\\text{rarer}}}{\\mu} = \\frac{3 \\times 10^8}{\\sqrt{2}} = \\frac{3}{\\sqrt{2}} \\times 10^8 \\approx 2.12 \\times 10^8 \\text{ m s}^{-1}$$",
+      "explanation": "The refractive index of the denser medium relative to the rarer medium is given by:\n$$\\mu = \\frac{1}{\\sin i_c} = \\frac{1}{\\sin 45^\\circ} = \\sqrt{2}$$\nAlso, $\\mu = \\frac{v_{\\text{rarer}}}{v_{\\text{denser}}}$\n$$v_{\\text{denser}} = \\frac{v_{\\text{rarer}}}{\\mu} = \\frac{3 \\times 10^8}{\\sqrt{2}} = \\frac{3}{\\sqrt{2}} \\times 10^8 \\approx 2.12 \\times 10^8 \\text{ m s}^{-1}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -520,7 +520,7 @@
       "topicName": "Dual Nature of Matter and Radiation",
       "difficulty": "medium",
       "question": "A metallic surface is illuminated with radiation of wavelength $\\lambda$, the stopping potential is $V_0$. If the same surface is illuminated with radiation of wavelength $2\\lambda$, the stopping potential becomes $\\frac{V_0}{4}$. The threshold wavelength for this metallic surface will be",
-      "explanation": "Einstein's photoelectric equation in terms of stopping potential and threshold wavelength $\\lambda_0$ is:\n$$e V_0 = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda_0}$|\nFor wavelength $\\lambda$:\n$$e V_0 = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda_0} \\quad \\text{--- (1)}$|\nFor wavelength $2\\lambda$:\n$$e \\left(\\frac{V_0}{4}\\right) = \\frac{hc}{2\\lambda} - \\frac{hc}{\\lambda_0} \\quad \\text{--- (2)}$|\nDividing (1) by (2):\n$$4 = \\frac{\\frac{1}{\\lambda} - \\frac{1}{\\lambda_0}}{\\frac{1}{2\\lambda} - \\frac{1}{\\lambda_0}} \\implies \\frac{2}{\\lambda} - \\frac{4}{\\lambda_0} = \\frac{1}{\\lambda} - \\frac{1}{\\lambda_0} \\implies \\frac{1}{\\lambda} = \\frac{3}{\\lambda_0} \\implies \\lambda_0 = 3\\lambda$$",
+      "explanation": "Einstein's photoelectric equation in terms of stopping potential and threshold wavelength $\\lambda_0$ is:\n$$e V_0 = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda_0}$$\nFor wavelength $\\lambda$:\n$$e V_0 = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda_0} \\quad \\text{--- (1)}$$\nFor wavelength $2\\lambda$:\n$$e \\left(\\frac{V_0}{4}\\right) = \\frac{hc}{2\\lambda} - \\frac{hc}{\\lambda_0} \\quad \\text{--- (2)}$$\nDividing (1) by (2):\n$$4 = \\frac{\\frac{1}{\\lambda} - \\frac{1}{\\lambda_0}}{\\frac{1}{2\\lambda} - \\frac{1}{\\lambda_0}} \\implies \\frac{2}{\\lambda} - \\frac{4}{\\lambda_0} = \\frac{1}{\\lambda} - \\frac{1}{\\lambda_0} \\implies \\frac{1}{\\lambda} = \\frac{3}{\\lambda_0} \\implies \\lambda_0 = 3\\lambda$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -593,7 +593,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_apr_11_s1_q19.webp"
     },
     {
       "id": "JEE_2023_APR_11_S1_Q20",
@@ -821,7 +822,8 @@
         "max": 1.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_apr_11_s1_q27.webp"
     },
     {
       "id": "JEE_2023_APR_11_S1_Q28",
@@ -841,7 +843,7 @@
       "topicName": "Electromagnetic Induction",
       "difficulty": "medium",
       "question": "The magnetic field B crossing normally a square metallic plate of area $4 \\text{ m}^2$ is changing with time as shown in figure. The magnitude of induced emf in the plate during $t = 2 \\text{ s}$ to $t = 4 \\text{ s}$, is _____ $\\text{mV}$.",
-      "explanation": "The induced emf is given by $\\epsilon = -\\frac{d\\phi}{dt} = -A \\frac{dB}{dt}$. From the graph, for $t=2$ to $t=4$, the slope $\\frac{dB}{dt} = \\frac{8-4}{4-2} = \\frac{4}{2} = 2 \\text{ mT/s} = 2 \\times 10^{-3} \\text{ T/s}$. Thus, $|\\epsilon| = 4 \\text{ m}^2 \\times 2 \\times 10^{-3} \\text{ T/s} = 8 \\times 10^{-3} \\text{ V} = 8 \\text{ mV}$.",
+      "explanation": "The induced emf is given by $\\epsilon = -\\frac{d\\phi}{dt} = -A \\frac{dB}{dt}$. From the graph, for $t=2$ to $t=4$, the slope $\\frac{dB}{dt} = \\frac{8-4}{4-2} = \\frac{4}{2} = 2 \\text{ mT/s} = 2 \\times 10^{-3} \\text{ T/s}$. Thus, $\\epsilon| = 4 \\text{ m}^2 \\times 2 \\times 10^{-3} \\text{ T/s} = 8 \\times 10^{-3} \\text{ V} = 8 \\text{ mV}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2298,7 +2300,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "For any vector $\\vec{a} = a_1 \\hat{i} + a_2 \\hat{j} + a_3 \\hat{k}$, with $10a_i < 1, i = 1, 2, 3$, consider the following statements:\n$A : \\max{a_1, a_2, a_3} \\le \\vec{a}$\n$B : |\\vec{a}| \\le 3\\max{a_1, a_2, a_3}$",
-      "explanation": "Given $a_i < 0.1$. Let $M = \\max(a_1, a_2, a_3)$. Then $a_i \\le M$. Thus $\\vec{a} = \\sqrt{a_1^2 + a_2^2 + a_3^2} \\le \\sqrt{3M^2} = \\sqrt{3}M$. Since $\\sqrt{3} < 3$, $|\\vec{a}| \\le 3M$ is true. Also, $M \\le \\sqrt{a_1^2 + a_2^2 + a_3^2} = |\\vec{a}|$ is true as $M^2 \\le a_1^2 + a_2^2 + a_3^2$. Both statements are true.",
+      "explanation": "Given $a_i < 0.1$. Let $M = \\max(a_1, a_2, a_3)$. Then $a_i \\le M$. Thus $\\vec{a} = \\sqrt{a_1^2 + a_2^2 + a_3^2} \\le \\sqrt{3M^2} = \\sqrt{3}M$. Since $\\sqrt{3} < 3$, $\\vec{a}| \\le 3M$ is true. Also, $M \\le \\sqrt{a_1^2 + a_2^2 + a_3^2} = |\\vec{a}|$ is true as $M^2 \\le a_1^2 + a_2^2 + a_3^2$. Both statements are true.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2329,7 +2331,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Let $\\vec{a}$ be a non-zero vector parallel to the line of intersection of the two planes described by $\\hat{i} + \\hat{j}, \\hat{i} + \\hat{k}$ and $\\hat{i} - \\hat{j}, \\hat{j} - \\hat{k}$. If $\\theta$ is the angle between the vector $\\vec{a}$ and the vector $\\vec{b} = 2\\hat{i} - 2\\hat{j} + \\hat{k}$ and $\\vec{a} \\cdot \\vec{b} = 6$, then the ordered pair $\\theta, |\\vec{a} \\times \\vec{b}|$ is equal to",
-      "explanation": "The line of intersection is parallel to the cross product of the normals of the two planes. Calculating the normals and their cross product gives $\\vec{a}$. Using $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}| \\cos \\theta = 6$, we find $\\theta = \\pi/4$ and $|\\vec{a} \\times \\vec{b}| = 6$.",
+      "explanation": "The line of intersection is parallel to the cross product of the normals of the two planes. Calculating the normals and their cross product gives $\\vec{a}$. Using $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}| \\cos \\theta = 6$, we find $\\theta = \\pi/4$ and $\\vec{a} \\times \\vec{b}| = 6$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

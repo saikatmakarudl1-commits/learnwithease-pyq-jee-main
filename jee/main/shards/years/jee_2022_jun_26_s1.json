@@ -313,7 +313,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_26_s1_q10.webp"
     },
     {
       "id": "JEE_2022_JUN_26_S1_Q11",
@@ -737,7 +738,8 @@
         "max": 25.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_26_s1_q24.webp"
     },
     {
       "id": "JEE_2022_JUN_26_S1_Q25",
@@ -756,7 +758,7 @@
       "topicSlug": "fluid-mechanics",
       "topicName": "Fluid Mechanics",
       "difficulty": "medium",
-      "question": "An ideal fluid of density $800 \\text{ kg m}^{-3}$, flows smoothly through a bent pipe (as shown in figure) that tapers in cross-sectional area from $a$ to $a/2$. The pressure difference between the wide and narrow sections of pipe is $4100 \\text{ Pa}$. At wider section, the velocity of fluid is $\\frac{\\sqrt{x}}{6} \\text{ m s}^{-1}$ for $x = \\text{_____}$. (Given $g = 10 \\text{ m s}^{-2}$)",
+      "question": "An ideal fluid of density $800 \\text{ kg m}^{-3}$, flows smoothly through a bent pipe (as shown in figure) that tapers in cross-sectional area from $a$ to $a/2$. The pressure difference between the wide and narrow sections of pipe is $4100 \\text{ Pa}$. At wider section, the velocity of fluid is $\\frac{\\sqrt{x}}{6} \\text{ m s}^{-1}$ for $x = \\underline{\\hspace{2.5em}}$. (Given $g = 10 \\text{ m s}^{-2}$)",
       "explanation": "Using the equation of continuity, $A_1 v_1 = A_2 v_2 \\Rightarrow a v_1 = (a/2) v_2 \\Rightarrow v_2 = 2v_1$. Applying Bernoulli's equation: $P_1 + \\frac{1}{2} \\rho v_1^2 + \\rho g h_1 = P_2 + \\frac{1}{2} \\rho v_2^2 + \\rho g h_2$. Given $P_1 - P_2 = 4100$, $h_1 - h_2 = 1 \\text{ m}$, $\\rho = 800$. $4100 + 800(10)(1) = \\frac{1}{2}(800)(4v_1^2 - v_1^2) \\Rightarrow 12100 = 400(3v_1^2) \\Rightarrow 12100 = 1200 v_1^2 \\Rightarrow v_1^2 = \\frac{121}{12} = \\frac{363}{36}$. Thus $v_1 = \\frac{\\sqrt{363}}{6}$, so $x = 363$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -880,7 +882,8 @@
         "max": 1.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_26_s1_q29.webp"
     },
     {
       "id": "JEE_2022_JUN_26_S1_Q30",
@@ -2079,8 +2082,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A$ be a $3 \\times 3$ invertible matrix. If $|\\text{adj}(24A)| = |\\text{adj}(3 \\text{adj}(2A))|$, then $|A|^2$ is equal to",
-      "explanation": "For an $n \\times n$ matrix, $|\\text{adj}(X)| = |X|^{n-1}$. Here $n = 3$.\nLHS: $|\\text{adj}(24A)| = |24A|^{3-1} = |24A|^2 = (24^3 |A|)^2 = (24^6) |A|^2$.\nRHS: $|\\text{adj}(3 \\text{adj}(2A))| = |3 \\text{adj}(2A)|^2 = (3^3 |\\text{adj}(2A)|)^2 = (27 \\cdot |2A|^{3-1})^2 = (27 \\cdot |2A|^2)^2 = (27 \\cdot 2^6 |A|^2)^2$.\nEquating LHS and RHS:\n$$(24^6) |A|^2 = (27 \\cdot 64 |A|^2)^2 \\implies (8^6 \\cdot 3^6) |A|^2 = 27^2 \\cdot 64^2 |A|^4$$\n$$(2^{18} \\cdot 3^6) |A|^2 = (3^6 \\cdot 2^{12}) |A|^4 \\implies |A|^2 = \\frac{2^{18} \\cdot 3^6}{3^6 \\cdot 2^{12}} = 2^6.$$",
+      "question": "Let $A$ be a $3 \\times 3$ invertible matrix. If $\\text{adj}(24A)| = |\\text{adj}(3 \\text{adj}(2A))|$, then $A|^2$ is equal to",
+      "explanation": "For an $n \\times n$ matrix, $\\text{adj}(X)| = |X|^{n-1}$. Here $n = 3$.\nLHS: $|\\text{adj}(24A)| = |24A|^{3-1} = |24A|^2 = (24^3 |A|)^2 = (24^6) |A|^2$.\nRHS: $|\\text{adj}(3 \\text{adj}(2A))| = |3 \\text{adj}(2A)|^2 = (3^3 |\\text{adj}(2A)|)^2 = (27 \\cdot |2A|^{3-1})^2 = (27 \\cdot |2A|^2)^2 = (27 \\cdot 2^6 |A|^2)^2$.\nEquating LHS and RHS:\n$$(24^6) |A|^2 = (27 \\cdot 64 |A|^2)^2 \\implies (8^6 \\cdot 3^6) |A|^2 = 27^2 \\cdot 64^2 |A|^4$$\n$$(2^{18} \\cdot 3^6) |A|^2 = (3^6 \\cdot 2^{12}) |A|^4 \\implies |A|^2 = \\frac{2^{18} \\cdot 3^6}{3^6 \\cdot 2^{12}} = 2^6.$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2147,7 +2150,7 @@
       "source": "PYQ",
       "options": [
         "7",
-        "6 - \\frac{3}{2}",
+        "$6 - \\frac{3}{2}$",
         "$\\frac{7}{6}$",
         "$-\\frac{11}{12}$"
       ],
@@ -2620,7 +2623,7 @@
       "topicName": "Calculus",
       "difficulty": "medium",
       "question": "Let $f(x) = \\max\\{|x + 1|, |x + 2|, \\dots, |x + 5|\\}$. Then $\\int_{-6}^{0} f(x)dx$ is equal to ________.",
-      "explanation": "The function $f(x) = \\max\\{|x+1|, |x+2|, |x+3|, |x+4|, |x+5|\\}$. For $x \\in [-6, 0]$, the maximum value is $|x+5|$ when $x \\in [-6, -3]$ and $|x+1|$ when $x \\in [-3, 0]$. Integrating these piecewise gives the result 21.",
+      "explanation": "The function $f(x) = \\max\\{|x+1|, |x+2|, |x+3|, |x+4|, |x+5|\\}$. For $x \\in [-6, 0]$, the maximum value is $x+5|$ when $x \\in [-6, -3]$ and $x+1|$ when $x \\in [-3, 0]$. Integrating these piecewise gives the result 21.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

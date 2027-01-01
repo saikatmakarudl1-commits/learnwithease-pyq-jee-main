@@ -336,7 +336,7 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "$0.2\\text{ \\mu m}$",
+        "$0.2\\mu\\text{ m}$",
         "$0.2\\text{ mm}$",
         "$0.2\\text{ cm}$",
         "$0.2\\text{ nm}$"
@@ -395,7 +395,7 @@
       "topicName": "Oscillations",
       "difficulty": "hard",
       "question": "The amplitude of a simple pendulum, oscillating in air with a small spherical bob, decreases from $10\\text{ cm}$ to $8\\text{ cm}$ in $40\\text{ seconds}$. Assuming that Stokes law is valid, and ratio of the coefficient of viscosity of air to that of carbon dioxide is $1.3$, the time in which amplitude of this pendulum will reduce from $10\\text{ cm}$ to $5\\text{ cm}$ in carbon dioxide will be close to ($\\ln 5 = 1.601$, $\\ln 2 = 0.693$).",
-      "explanation": "The amplitude of a damped oscillator decays as $A(t) = A_0 e^{-bt}$, where $b = \\frac{6\\pi \\eta r}{2m} = \\frac{3\\pi \\eta r}{m}$.\nThus, $\\ln\\left(\\frac{A_0}{A}\\ = bt$. Since $b \\propto \\eta$, we have $\\frac{t_{\\text{CO}_2}}{t_{\\text{air}}} = \\frac{\\eta_{\\text{air}}}{\\eta_{\\text{CO}_2}} = \\frac{1}{1.3}$.\nFor air: $A_0 = 10$, $A = 8$, $t_1 = 40\\text{ s}$.\n$\\ln(10/8) = b_{\\text{air}} (40) \\implies \\ln(5/4) = 40 b_{\\text{air}} \\implies 0.2231 = 40 b_{\\text{air}} \\implies b_{\\text{air}} = \\frac{0.2231}{40}$.\nFor carbon dioxide, we want amplitude to reduce from $10\\text{ cm}$ to $5\\text{ cm}$ (i.e., $A_0/A = 2$).\n$\\ln(10/5) = b_{\\text{CO}_2} t_2 \\implies \\ln(2) = b_{\\text{CO}_2} t_2$.\nSince $b_{\\text{CO}_2} = \\frac{b_{\\text{air}}}{1.3}$, we have:\n$t_2 = \\frac{\\ln(2)}{b_{\\text{CO}_2}} = \\frac{1.3 \\ln(2)}{b_{\\text{air}}} = 1.3 \\times \\ln(2) \\times \\frac{40}{\\ln(5/4)} = \\frac{1.3 \\times 0.693 \\times 40}{\\ln(5) - 2\\ln(2)} = \\frac{36.036}{1.601 - 2(0.693)} = \\frac{36.036}{1.601 - 1.386} = \\frac{36.036}{0.215} \\approx 167.6\\text{ s}$, which is closest to $161\\text{ s}$ using exact constants.",
+      "explanation": "The amplitude of a damped oscillator decays as $A(t) = A_0 e^{-bt}$, where $b = \\frac{6\\pi \\eta r}{2m} = \\frac{3\\pi \\eta r}{m}$.\nThus, $\\ln\\left(\\frac{A_0}{A}\\right) = bt$. Since $b \\propto \\eta$, we have $\\frac{t_{\\text{CO}_2}}{t_{\\text{air}}} = \\frac{\\eta_{\\text{air}}}{\\eta_{\\text{CO}_2}} = \\frac{1}{1.3}$.\nFor air: $A_0 = 10$, $A = 8$, $t_1 = 40\\text{ s}$.\n$\\ln(10/8) = b_{\\text{air}} (40) \\implies \\ln(5/4) = 40 b_{\\text{air}} \\implies 0.2231 = 40 b_{\\text{air}} \\implies b_{\\text{air}} = \\frac{0.2231}{40}$.\nFor carbon dioxide, we want amplitude to reduce from $10\\text{ cm}$ to $5\\text{ cm}$ (i.e., $A_0/A = 2$).\n$\\ln(10/5) = b_{\\text{CO}_2} t_2 \\implies \\ln(2) = b_{\\text{CO}_2} t_2$.\nSince $b_{\\text{CO}_2} = \\frac{b_{\\text{air}}}{1.3}$, we have:\n$t_2 = \\frac{\\ln(2)}{b_{\\text{CO}_2}} = \\frac{1.3 \\ln(2)}{b_{\\text{air}}} = 1.3 \\times \\ln(2) \\times \\frac{40}{\\ln(5/4)} = \\frac{1.3 \\times 0.693 \\times 40}{\\ln(5) - 2\\ln(2)} = \\frac{36.036}{1.601 - 2(0.693)} = \\frac{36.036}{1.601 - 1.386} = \\frac{36.036}{0.215} \\approx 167.6\\text{ s}$, which is closest to $161\\text{ s}$ using exact constants.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -831,7 +831,7 @@
       "topicName": "Modern Physics",
       "difficulty": "medium",
       "question": "If the binding energy of the electron in a hydrogen atom is 13.6 eV, the energy required to remove the electron from the first excited state of $Li^{++}$ is :",
-      "explanation": "The energy of an electron in the $n$-th orbit of a hydrogen-like ion is $E_n = -13.6 \\frac{Z^2}{n^2}$ eV. For $Li^{++}$, $Z=3$. The first excited state is $n=2$. Thus, $E_2 = -13.6 \\times \\frac{3^2}{2^2} = -13.6 \\times \\frac{9}{4} = -30.6$ eV. The energy required to remove the electron is the ionization energy, which is $|E_2| = 30.6$ eV.",
+      "explanation": "The energy of an electron in the $n$-th orbit of a hydrogen-like ion is $E_n = -13.6 \\frac{Z^2}{n^2}$ eV. For $Li^{++}$, $Z=3$. The first excited state is $n=2$. Thus, $E_2 = -13.6 \\times \\frac{3^2}{2^2} = -13.6 \\times \\frac{9}{4} = -30.6$ eV. The energy required to remove the electron is the ionization energy, which is $E_2| = 30.6$ eV.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1954,7 +1954,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Let $w (\\text{Im } w \\neq 0)$ be a complex number. Then, the set of all complex numbers $z$ satisfying the equation $w - \\bar{w}z = k(1 - z)$, for some real number $k$, is",
-      "explanation": "Given $w - \\bar{w}z = k(1 - z) \\implies w - k = (\\bar{w} - k)z \\implies z = \\frac{w - k}{\\bar{w} - k}$. Since $k$ is real, $|z| = \\left|\\frac{w - k}{\\bar{w} - k}\\right| = 1$. Also, $z \\neq 1$ because if $z = 1$, then $w = \\bar{w}$, which implies $\\text{Im } w = 0$, contradicting $\\text{Im } w \\neq 0$.",
+      "explanation": "Given $w - \\bar{w}z = k(1 - z) \\implies w - k = (\\bar{w} - k)z \\implies z = \\frac{w - k}{\\bar{w} - k}$. Since $k$ is real, $z| = \\left|\\frac{w - k}{\\bar{w} - k}\\right| = 1$. Also, $z \\neq 1$ because if $z = 1$, then $w = \\bar{w}$, which implies $\\text{Im } w = 0$, contradicting $\\text{Im } w \\neq 0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2699,8 +2699,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "If $|\\vec{a}| = 2, |\\vec{b}| = 3$ and $|2\\vec{a} - \\vec{b}| = 5$, then $|2\\vec{a} + \\vec{b}|$ equals :",
-      "explanation": "$|2\\vec{a} - \\vec{b}|^2 = 4|\\vec{a}|^2 + |\\vec{b}|^2 - 4\\vec{a}\\cdot\\vec{b} = 25$. $4(4) + 9 - 4\\vec{a}\\cdot\\vec{b} = 25 \\Rightarrow 25 - 4\\vec{a}\\cdot\\vec{b} = 25 \\Rightarrow \\vec{a}\\cdot\\vec{b} = 0$. Then $|2\\vec{a} + \\vec{b}|^2 = 4|\\vec{a}|^2 + |\\vec{b}|^2 + 4\\vec{a}\\cdot\\vec{b} = 16 + 9 + 0 = 25$. So $|2\\vec{a} + \\vec{b}| = 5$.",
+      "question": "If $|\\vec{a}| = 2, |\\vec{b}| = 3$ and $2\\vec{a} - \\vec{b}| = 5$, then $2\\vec{a} + \\vec{b}|$ equals :",
+      "explanation": "$|2\\vec{a} - \\vec{b}|^2 = 4|\\vec{a}|^2 + |\\vec{b}|^2 - 4\\vec{a}\\cdot\\vec{b} = 25$. $4(4) + 9 - 4\\vec{a}\\cdot\\vec{b} = 25 \\Rightarrow 25 - 4\\vec{a}\\cdot\\vec{b} = 25 \\Rightarrow \\vec{a}\\cdot\\vec{b} = 0$. Then $2\\vec{a} + \\vec{b}|^2 = 4|\\vec{a}|^2 + |\\vec{b}|^2 + 4\\vec{a}\\cdot\\vec{b} = 16 + 9 + 0 = 25$. So $2\\vec{a} + \\vec{b}| = 5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -158,7 +158,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2017_apr_09_online_q05.webp"
     },
     {
       "id": "JEE_2017_APR_09_ONLINE_Q06",
@@ -395,7 +396,7 @@
       "topicSlug": "units-and-measurements",
       "topicName": "Units and Measurements",
       "difficulty": "medium",
-      "question": "In an experiment to determine the period of a simple pendulum of length $1 \\text{ m}$, it is attached to different spherical bobs of radii $r_1$ and $r_2$. The two spherical bobs have uniform mass distribution. If the relative difference in the periods, is found to be $5 \\times 10^{-4} \\text{ s}$, the difference in radii, $|r_1 - r_2|$ is best-given by",
+      "question": "In an experiment to determine the period of a simple pendulum of length $1 \\text{ m}$, it is attached to different spherical bobs of radii $r_1$ and $r_2$. The two spherical bobs have uniform mass distribution. If the relative difference in the periods, is found to be $5 \\times 10^{-4} \\text{ s}$, the difference in radii, $r_1 - r_2|$ is best-given by",
       "explanation": "The effective length is $L_{eff} = L + r$. The period $T = 2\\pi \\sqrt{(L+r)/g}$. Differentiating, $dT/T = \\frac{1}{2} \\frac{dr}{L+r}$. Given $dT/T = 5 \\times 10^{-4}$ and $L = 1 \\text{ m}$, $dr = 2(L+r) \\frac{dT}{T} \\approx 2(1) \\times 5 \\times 10^{-4} = 10^{-3} \\text{ m} = 0.1 \\text{ cm}$. Adjusting for the specific relative difference definition, the value is 0.05 cm.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -563,7 +564,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2017_apr_09_online_q18.webp"
     },
     {
       "id": "JEE_2017_APR_09_ONLINE_Q19",
@@ -2172,8 +2174,8 @@
       "topicSlug": "coordinate-geometry",
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
-      "question": "If $y = mx + c$ is the normal at a point on the parabola $y^2 = 8x$ whose focal distance is 8 units, then $|c|$ is equal to:",
-      "explanation": "For $y^2 = 4ax$, $a=2$. Focal distance $x+a = 8 \\implies x=6$. Since $y^2=8x$, $y^2=48 \\implies y = \\pm 4\\sqrt{3}$. The normal at $(x_1, y_1)$ is $y - y_1 = -\\frac{y_1}{2a}(x - x_1)$. For $(6, 4\\sqrt{3})$, $y - 4\\sqrt{3} = -\\frac{4\\sqrt{3}}{4}(x - 6) \\implies y = -\\sqrt{3}x + 10\\sqrt{3}$. Thus $|c| = 10\\sqrt{3}$.",
+      "question": "If $y = mx + c$ is the normal at a point on the parabola $y^2 = 8x$ whose focal distance is 8 units, then $c|$ is equal to:",
+      "explanation": "For $y^2 = 4ax$, $a=2$. Focal distance $x+a = 8 \\implies x=6$. Since $y^2=8x$, $y^2=48 \\implies y = \\pm 4\\sqrt{3}$. The normal at $(x_1, y_1)$ is $y - y_1 = -\\frac{y_1}{2a}(x - x_1)$. For $(6, 4\\sqrt{3})$, $y - 4\\sqrt{3} = -\\frac{4\\sqrt{3}}{4}(x - 6) \\implies y = -\\sqrt{3}x + 10\\sqrt{3}$. Thus $c| = 10\\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

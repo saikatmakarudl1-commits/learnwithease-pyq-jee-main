@@ -252,7 +252,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2016_apr_03_offline_q08.webp"
     },
     {
       "id": "JEE_2016_APR_03_OFFLINE_Q09",
@@ -438,7 +439,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2016_apr_03_offline_q14.webp"
     },
     {
       "id": "JEE_2016_APR_03_OFFLINE_Q15",
@@ -1094,7 +1096,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2016_apr_03_offline_q35.webp"
     },
     {
       "id": "JEE_2016_APR_03_OFFLINE_Q36",
@@ -2423,7 +2426,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
       "question": "If $A = \\begin{bmatrix} 5a & -b \\\\ 3 & 2 \\end{bmatrix}$ and $A \\cdot \\text{adj} A = A A^{T}$, then $5a + b$ is equal to",
-      "explanation": "Given $A \\cdot \\text{adj} A = |A| I$. Also $A \\cdot \\text{adj} A = A A^T \\implies |A| I = A A^T$. Taking determinant on both sides: $|A|^2 = |A| |A^T| \\implies |A|^2 = |A|^2$. Thus, $|A| A^T = A A^T \\implies (|A| - A) A^T = 0$. Alternatively, computing $A A^T$: $A A^T = \\begin{bmatrix} 5a & -b \\\\ 3 & 2 \\end{bmatrix} \\begin{bmatrix} 5a & 3 \\\\ -b & 2 \\end{bmatrix} = \\begin{bmatrix} 25a^2 + b^2 & 15a - 2b \\\\ 15a - 2b & 13 \\end{bmatrix}$. Also $|A| I = \\begin{bmatrix} 10a + 3b & 0 \\\\ 0 & 10a + 3b \\end{bmatrix}$. Equating gives $15a - 2b = 0$ and $25a^2 + b^2 = 13$ and $10a + 3b = 13$. Solving these gives $a = 2/5, b = 3$ or similar. Checking options, $5a + b = 5$.",
+      "explanation": "Given $A \\cdot \\text{adj} A = |A| I$. Also $A \\cdot \\text{adj} A = A A^T \\implies |A| I = A A^T$. Taking determinant on both sides: $A|^2 = |A| |A^T| \\implies |A|^2 = |A|^2$. Thus, $A| A^T = A A^T \\implies (|A| - A) A^T = 0$. Alternatively, computing $A A^T$: $A A^T = \\begin{bmatrix} 5a & -b \\\\ 3 & 2 \\end{bmatrix} \\begin{bmatrix} 5a & 3 \\\\ -b & 2 \\end{bmatrix} = \\begin{bmatrix} 25a^2 + b^2 & 15a - 2b \\\\ 15a - 2b & 13 \\end{bmatrix}$. Also $A| I = \\begin{bmatrix} 10a + 3b & 0 \\\\ 0 & 10a + 3b \\end{bmatrix}$. Equating gives $15a - 2b = 0$ and $25a^2 + b^2 = 13$ and $10a + 3b = 13$. Solving these gives $a = 2/5, b = 3$ or similar. Checking options, $5a + b = 5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2764,7 +2767,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "The distance of the point $(1, -5, 9)$ from the plane $x - y + z = 5$ measured along the line $x = y = z$ is",
-      "explanation": "The line passing through $(1, -5, 9)$ with direction $(1, 1, 1)$ is $\\frac{x-1}{1} = \\frac{y+5}{1} = \\frac{z-9}{1} = r$. Any point on this line is $(r+1, r-5, r+9)$. This point lies on the plane $x - y + z = 5$, so $(r+1) - (r-5) + (r+9) = 5 \\Rightarrow r + 15 = 5 \\Rightarrow r = -10$. The distance is $|r|\\sqrt{1^2+1^2+1^2} = 10\\sqrt{3}$.",
+      "explanation": "The line passing through $(1, -5, 9)$ with direction $(1, 1, 1)$ is $\\frac{x-1}{1} = \\frac{y+5}{1} = \\frac{z-9}{1} = r$. Any point on this line is $(r+1, r-5, r+9)$. This point lies on the plane $x - y + z = 5$, so $(r+1) - (r-5) + (r+9) = 5 \\Rightarrow r + 15 = 5 \\Rightarrow r = -10$. The distance is $r|\\sqrt{1^2+1^2+1^2} = 10\\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

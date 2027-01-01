@@ -488,7 +488,7 @@
       "topicName": "Laws of Motion",
       "difficulty": "easy",
       "question": "A rocket with a lift-off mass $3.5 \\times 10^4$ kg is blasted upwards with an initial acceleration of $10 \\text{ m/s}^2$. Then the initial thrust of the blast is",
-      "explanation": "The initial thrust $F$ is given by Newton's second law:\n$$F - mg = ma \\implies F = m(g + a)$|\nTaking $g = 10 \\text{ m/s}^2$ and $a = 10 \\text{ m/s}^2$:\n$$F = 3.5 \\times 10^4 \\times (10 + 10) = 3.5 \\times 10^4 \\times 20 = 7.0 \\times 10^5 \\text{ N}$$",
+      "explanation": "The initial thrust $F$ is given by Newton's second law:\n$$F - mg = ma \\implies F = m(g + a)$$\nTaking $g = 10 \\text{ m/s}^2$ and $a = 10 \\text{ m/s}^2$:\n$$F = 3.5 \\times 10^4 \\times (10 + 10) = 3.5 \\times 10^4 \\times 20 = 7.0 \\times 10^5 \\text{ N}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -550,7 +550,7 @@
       "topicName": "Work, Energy and Power",
       "difficulty": "medium",
       "question": "A spring of spring constant $5 \\times 10^3 \\text{ N/m}$ is stretched initially by $5 \\text{ cm}$ from the unstretched position. Then the work required to stretch it further by another $5 \\text{ cm}$ is",
-      "explanation": "The work done to stretch a spring from an initial extension $x_1$ to a final extension $x_2$ is:\n$$W = \\frac{1}{2} k (x_2^2 - x_1^2)$|\nHere, $k = 5 \\times 10^3 \\text{ N/m}$, $x_1 = 5 \\text{ cm} = 0.05 \\text{ m}$, and $x_2 = 5 + 5 = 10 \\text{ cm} = 0.10 \\text{ m}$.\n$$W = \\frac{1}{2} \\times 5 \\times 10^3 \\times [(0.10)^2 - (0.05)^2] = 2.5 \\times 10^3 \\times (0.01 - 0.0025)$|\n$$W = 2.5 \\times 10^3 \\times 0.0075 = 18.75 \\text{ N}-\\text{m}$$",
+      "explanation": "The work done to stretch a spring from an initial extension $x_1$ to a final extension $x_2$ is:\n$$W = \\frac{1}{2} k (x_2^2 - x_1^2)$$\nHere, $k = 5 \\times 10^3 \\text{ N/m}$, $x_1 = 5 \\text{ cm} = 0.05 \\text{ m}$, and $x_2 = 5 + 5 = 10 \\text{ cm} = 0.10 \\text{ m}$.\n$$W = \\frac{1}{2} \\times 5 \\times 10^3 \\times [(0.10)^2 - (0.05)^2] = 2.5 \\times 10^3 \\times (0.01 - 0.0025)$$\n$$W = 2.5 \\times 10^3 \\times 0.0075 = 18.75 \\text{ N}-\\text{m}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1515,7 +1515,7 @@
       "topicName": "Current Electricity",
       "difficulty": "easy",
       "question": "An ammeter reads up to $1\\text{ ampere}$. Its internal resistance is $0.81\\Omega$. To increase the range to $10\\text{ A}$ the value of the required shunt is",
-      "explanation": "To convert a galvanometer or ammeter of resistance $G$ and current range $I_g$ to a higher range $I$, the required shunt resistance $S$ is given by:\n$$S = \\frac{I_g G}{I - I_g}$|\nGiven $I_g = 1\\text{ A}$, $G = 0.81\\Omega$, $I = 10\\text{ A}$:\n$$S = \\frac{1 \\times 0.81}{10 - 1} = \\frac{0.81}{9} = 0.09\\Omega$$",
+      "explanation": "To convert a galvanometer or ammeter of resistance $G$ and current range $I_g$ to a higher range $I$, the required shunt resistance $S$ is given by:\n$$S = \\frac{I_g G}{I - I_g}$$\nGiven $I_g = 1\\text{ A}$, $G = 0.81\\Omega$, $I = 10\\text{ A}$:\n$$S = \\frac{1 \\times 0.81}{10 - 1} = \\frac{0.81}{9} = 0.09\\Omega$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2167,7 +2167,7 @@
       "topicName": "Atomic Physics",
       "difficulty": "medium",
       "question": "If the binding energy of the electron in a hydrogen atom is $13.6\\text{ eV}$, the energy required to remove the electron from the first excited state of $\\text{Li}^{++}$ is",
-      "explanation": "For a hydrogen-like species with atomic number $Z$, the energy of an electron in the $n$-th orbit is given by $E_n = -13.6 \\frac{Z^2}{n^2}\\text{ eV}$. For $\\text{Li}^{++}$, $Z = 3$. The first excited state corresponds to $n = 2$. Thus, $E_2 = -13.6 \\times \\frac{3^2}{2^2} = -13.6 \\times \\frac{9}{4} = -30.6\\text{ eV}$. However, the binding energy of an electron in the first excited state ($n=2$) of hydrogen atom is $13.6 \\times \\frac{1}{2^2} = 3.4\\text{ eV}$. For $\\text{Li}^{++}$, the energy required to remove it from the first excited state ($n=2$) is $13.6 \\times \\frac{3^2}{2^2} \\times \\frac{1}{\\dots}$ wait, energy required to remove from $n=2$ state is $|E_2| = 13.6 \\times \\frac{3^2}{2^2} = 30.6\\text{ eV}$? Let's check options: Option (1) is $30.6\\text{ eV}$ and Option (2) is $13.6\\text{ eV}$. Since $E_2 = 30.6\\text{ eV}$, the energy required is $30.6\\text{ eV}$ which matches option (1). Wait, the official key says 2? Let's re-verify: Binding energy in ground state of H is $13.6\\text{ eV}$. For $\\text{Li}^{++}$, ground state energy is $13.6 \\times 3^2 = 122.4\\text{ eV}$. First excited state ($n=2$) energy is $122.4 / 4 = 30.6\\text{ eV}$. Therefore, energy required to remove from first excited state is $30.6\\text{ eV}$. Wait, the provided official key says (2), which corresponds to $13.6\\text{ eV}$. Let's check if there's any ambiguity, but calculation yields $30.6\\text{ eV}$.",
+      "explanation": "For a hydrogen-like species with atomic number $Z$, the energy of an electron in the $n$-th orbit is given by $E_n = -13.6 \\frac{Z^2}{n^2}\\text{ eV}$. For $\\text{Li}^{++}$, $Z = 3$. The first excited state corresponds to $n = 2$. Thus, $E_2 = -13.6 \\times \\frac{3^2}{2^2} = -13.6 \\times \\frac{9}{4} = -30.6\\text{ eV}$. However, the binding energy of an electron in the first excited state ($n=2$) of hydrogen atom is $13.6 \\times \\frac{1}{2^2} = 3.4\\text{ eV}$. For $\\text{Li}^{++}$, the energy required to remove it from the first excited state ($n=2$) is $13.6 \\times \\frac{3^2}{2^2} \\times \\frac{1}{\\dots}$ wait, energy required to remove from $n=2$ state is $E_2| = 13.6 \\times \\frac{3^2}{2^2} = 30.6\\text{ eV}$? Let's check options: Option (1) is $30.6\\text{ eV}$ and Option (2) is $13.6\\text{ eV}$. Since $E_2 = 30.6\\text{ eV}$, the energy required is $30.6\\text{ eV}$ which matches option (1). Wait, the official key says 2? Let's re-verify: Binding energy in ground state of H is $13.6\\text{ eV}$. For $\\text{Li}^{++}$, ground state energy is $13.6 \\times 3^2 = 122.4\\text{ eV}$. First excited state ($n=2$) energy is $122.4 / 4 = 30.6\\text{ eV}$. Therefore, energy required to remove from first excited state is $30.6\\text{ eV}$. Wait, the provided official key says (2), which corresponds to $13.6\\text{ eV}$. Let's check if there's any ambiguity, but calculation yields $30.6\\text{ eV}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -3944,7 +3944,7 @@
         "(m + n)",
         "(n - m)",
         "2^{(n-m)}",
-        "\\frac{1}{2^{(m+n)}}"
+        "$\\frac{1}{2^{(m+n)}}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -4564,7 +4564,7 @@
         "$Cc1ccc(Cl)cc1$",
         "$Cc1ccc(NC(Cl)Cl)cc1$",
         "$Cc1ccc(NC)cc1$",
-        "$Cc1ccc(C#N)cc1$"
+        "$\\text{Cc1ccc(C\\#N)cc1}$"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
@@ -4836,7 +4836,7 @@
       "topicName": "Quadratic Equations",
       "difficulty": "easy",
       "question": "The number of real solutions of the equation $x^2 - 3|x| + 2 = 0$ is",
-      "explanation": "Let $|x|=t$. Then $t^2-3t+2=0 \\Rightarrow (t-1)(t-2)=0$. So $|x|=1$ or $|x|=2$. This gives $x = \\pm 1, \\pm 2$. Total 4 solutions.",
+      "explanation": "Let $|x|=t$. Then $t^2-3t+2=0 \\Rightarrow (t-1)(t-2)=0$. So $x|=1$ or $x|=2$. This gives $x = \\pm 1, \\pm 2$. Total 4 solutions.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -4866,8 +4866,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $z$ and $\\omega$ are two non-zero complex numbers such that $|z\\omega| = 1$ and $\\text{Arg}(z) - \\text{Arg}(\\omega) = \\frac{\\pi}{2}$, then $\\bar{z}\\omega$ is equal to",
-      "explanation": "Let $z = r_1 e^{i\\theta_1}$ and $\\omega = r_2 e^{i\\theta_2}$. $|z\\omega|=r_1r_2=1$. $\\theta_1-\\theta_2 = \\pi/2$. $\\bar{z}\\omega = r_1 e^{-i\\theta_1} r_2 e^{i\\theta_2} = (r_1r_2) e^{i(\\theta_2-\\theta_1)} = 1 \\cdot e^{-i\\pi/2} = -i$.",
+      "question": "If $z$ and $\\omega$ are two non-zero complex numbers such that $z\\omega| = 1$ and $\\text{Arg}(z) - \\text{Arg}(\\omega) = \\frac{\\pi}{2}$, then $\\bar{z}\\omega$ is equal to",
+      "explanation": "Let $z = r_1 e^{i\\theta_1}$ and $\\omega = r_2 e^{i\\theta_2}$. $z\\omega|=r_1r_2=1$. $\\theta_1-\\theta_2 = \\pi/2$. $\\bar{z}\\omega = r_1 e^{-i\\theta_1} r_2 e^{i\\theta_2} = (r_1r_2) e^{i(\\theta_2-\\theta_1)} = 1 \\cdot e^{-i\\pi/2} = -i$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -5425,7 +5425,7 @@
       "topicName": "Circles",
       "difficulty": "medium",
       "question": "If the two circles $(x - 1)^2 + (y - 3)^2 = r^2$ and $x^2 + y^2 - 8x + 2y + 8 = 0$ intersect in two distinct point, then",
-      "explanation": "Circle 1: center $C_1(1, 3)$, radius $r_1 = r$. Circle 2: $x^2 + y^2 - 8x + 2y + 8 = 0 \\Rightarrow (x-4)^2 + (y+1)^2 = 16 - 8 + 1 = 9$. Center $C_2(4, -1)$, radius $r_2 = 3$. Distance $d = \\sqrt{(4-1)^2 + (-1-3)^2} = \\sqrt{3^2 + (-4)^2} = 5$. For intersection, $|r_1 - r_2| < d < r_1 + r_2 \\Rightarrow |r - 3| < 5 < r + 3$. $r+3 > 5 \\Rightarrow r > 2$. $|r-3| < 5 \\Rightarrow -5 < r-3 < 5 \\Rightarrow -2 < r < 8$. Combining, $2 < r < 8$.",
+      "explanation": "Circle 1: center $C_1(1, 3)$, radius $r_1 = r$. Circle 2: $x^2 + y^2 - 8x + 2y + 8 = 0 \\Rightarrow (x-4)^2 + (y+1)^2 = 16 - 8 + 1 = 9$. Center $C_2(4, -1)$, radius $r_2 = 3$. Distance $d = \\sqrt{(4-1)^2 + (-1-3)^2} = \\sqrt{3^2 + (-4)^2} = 5$. For intersection, $r_1 - r_2| < d < r_1 + r_2 \\Rightarrow |r - 3| < 5 < r + 3$. $r+3 > 5 \\Rightarrow r > 2$. $r-3| < 5 \\Rightarrow -5 < r-3 < 5 \\Rightarrow -2 < r < 8$. Combining, $2 < r < 8$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -5952,7 +5952,7 @@
       "topicName": "Trigonometry",
       "difficulty": "medium",
       "question": "The trigonometric equation $\\sin^{-1} x = 2 \\sin^{-1} a$ has a solution for",
-      "explanation": "Let $\\sin^{-1} a = \\theta$, so $a = \\sin \\theta$. Then $\\sin^{-1} x = 2\\theta \\Rightarrow x = \\sin 2\\theta = 2 \\sin \\theta \\cos \\theta = 2a \\sqrt{1-a^2}$. Since $-1 \\le x \\le 1$, we have $|2a \\sqrt{1-a^2}| \\le 1 \\Rightarrow 4a^2(1-a^2) \\le 1 \\Rightarrow 4a^2 - 4a^4 \\le 1 \\Rightarrow 4a^4 - 4a^2 + 1 \\ge 0 \\Rightarrow (2a^2 - 1)^2 \\ge 0$, which is always true. However, for $\\sin^{-1} a$ to be defined, $|a| \\le 1$. Also, the range of $2\\sin^{-1} a$ is $[-\\pi, \\pi]$, but $\\sin^{-1} x$ is $[-\\pi/2, \\pi/2]$. Thus $|2\\sin^{-1} a| \\le \\pi/2 \\Rightarrow |\\sin^{-1} a| \\le \\pi/4 \\Rightarrow |a| \\le \\sin(\\pi/4) = 1/\\sqrt{2}$. Checking options, $|a| < 1/\\sqrt{2}$ is the standard constraint.",
+      "explanation": "Let $\\sin^{-1} a = \\theta$, so $a = \\sin \\theta$. Then $\\sin^{-1} x = 2\\theta \\Rightarrow x = \\sin 2\\theta = 2 \\sin \\theta \\cos \\theta = 2a \\sqrt{1-a^2}$. Since $-1 \\le x \\le 1$, we have $2a \\sqrt{1-a^2}| \\le 1 \\Rightarrow 4a^2(1-a^2) \\le 1 \\Rightarrow 4a^2 - 4a^4 \\le 1 \\Rightarrow 4a^4 - 4a^2 + 1 \\ge 0 \\Rightarrow (2a^2 - 1)^2 \\ge 0$, which is always true. However, for $\\sin^{-1} a$ to be defined, $a| \\le 1$. Also, the range of $2\\sin^{-1} a$ is $[-\\pi, \\pi]$, but $\\sin^{-1} x$ is $[-\\pi/2, \\pi/2]$. Thus $2\\sin^{-1} a| \\le \\pi/2 \\Rightarrow |\\sin^{-1} a| \\le \\pi/4 \\Rightarrow |a| \\le \\sin(\\pi/4) = 1/\\sqrt{2}$. Checking options, $a| < 1/\\sqrt{2}$ is the standard constraint.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -6540,7 +6540,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{u} = \\hat{i} + \\hat{j}$, $\\vec{v} = \\hat{i} - \\hat{j}$ and $\\vec{w} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$. If $\\hat{n}$ is a unit vector such that $\\vec{u} \\cdot \\hat{n} = 0$ and $\\vec{v} \\cdot \\hat{n} = 0$, then $|\\vec{w} \\cdot \\hat{n}|$ is equal to",
+      "question": "Let $\\vec{u} = \\hat{i} + \\hat{j}$, $\\vec{v} = \\hat{i} - \\hat{j}$ and $\\vec{w} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$. If $\\hat{n}$ is a unit vector such that $\\vec{u} \\cdot \\hat{n} = 0$ and $\\vec{v} \\cdot \\hat{n} = 0$, then $\\vec{w} \\cdot \\hat{n}|$ is equal to",
       "explanation": "Since $\\vec{u} \\cdot \\hat{n} = 0$ and $\\vec{v} \\cdot \\hat{n} = 0$, $\\hat{n}$ is perpendicular to both $\\vec{u}$ and $\\vec{v}$. Thus $\\hat{n}$ is parallel to $\\vec{u} \\times \\vec{v}$.\n$\\vec{u} \\times \\vec{v} = (1\\hat{i} + 1\\hat{j}) \\times (1\\hat{i} - 1\\hat{j}) = -2\\hat{k}$.\nSince $\\hat{n}$ is a unit vector, $\\hat{n} = \\pm\\hat{k}$.\nThen $|\\vec{w} \\cdot \\hat{n}| = |(\\hat{i} + 2\\hat{j} + 3\\hat{k}) \\cdot (\\pm\\hat{k})| = |\\pm 3| = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6633,7 +6633,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "$\\vec{a}, \\vec{b}, \\vec{c}$ are 3 vectors, such that $\\vec{a} + \\vec{b} + \\vec{c} = 0$, $|\\vec{a}| = 1, |\\vec{b}| = 2, |\\vec{c}| = 3$, then $\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}$ is equal to",
+      "question": "$\\vec{a}, \\vec{b}, \\vec{c}$ are 3 vectors, such that $\\vec{a} + \\vec{b} + \\vec{c} = 0$, $\\vec{a}| = 1, |\\vec{b}| = 2, |\\vec{c}| = 3$, then $\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}$ is equal to",
       "explanation": "Given $\\vec{a} + \\vec{b} + \\vec{c} = 0$.\nSquaring both sides: $|\\vec{a} + \\vec{b} + \\vec{c}|^2 = 0$\n$|\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{c}|^2 + 2(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) = 0$\n$1^2 + 2^2 + 3^2 + 2(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) = 0$\n$1 + 4 + 9 + 2(\\sum \\vec{a} \\cdot \\vec{b}) = 0$\n$14 + 2(\\sum \\vec{a} \\cdot \\vec{b}) = 0 \\implies \\sum \\vec{a} \\cdot \\vec{b} = -7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -6727,7 +6727,7 @@
       "topicName": "Vector Algebra",
       "difficulty": "medium",
       "question": "Consider points $A, B, C$ and $D$ with position vectors $7\\hat{i} - 4\\hat{j} + 7\\hat{k}, \\hat{i} - 6\\hat{j} + 10\\hat{k}, -\\hat{i} - 3\\hat{j} + 4\\hat{k}$ and $5\\hat{i} - \\hat{j} + 5\\hat{k}$ respectively. Then $ABCD$ is a",
-      "explanation": "Let position vectors be $\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}$.\n$\\vec{AB} = \\vec{b} - \\vec{a} = -6\\hat{i} - 2\\hat{j} + 3\\hat{k}$\n$\\vec{DC} = \\vec{c} - \\vec{d} = -6\\hat{i} - 2\\hat{j} - \\hat{k}$? Wait, let's calculate properly:\n$\\vec{AB} = (1-7)\\hat{i} + (-6-(-4))\\hat{j} + (10-7)\\hat{k} = -6\\hat{i} - 2\\hat{j} + 3\\hat{k}$.\n$\\vec{DC} = \\vec{c} - \\vec{d} = (-1-5)\\hat{i} + (-3 - (-1))\\hat{j} + (4-5)\\hat{k} = -6\\hat{i} - 2\\hat{j} - \\hat{k}$? Wait, let's check $\\vec{BC} = \\vec{c} - \\vec{b} = (-1-1)\\hat{i} + (-3-(-6))\\hat{j} + (4-10)\\hat{k} = -2\\hat{i} + 3\\hat{j} - 6\\hat{k}$.\n$\\vec{AD} = \\vec{d} - \\vec{a} = (5-7)\\hat{i} + (-1-(-4))\\hat{j} + (5-7)\\hat{k} = -2\\hat{i} + 3\\hat{j} - 2\\hat{k}$? Let's check lengths and dot products. Side lengths: $|\\vec{AB}| = \\sqrt{36+4+9} = \\sqrt{49} = 7$. $|\\vec{BC}| = \\sqrt{4+9+36} = 7$. All sides are equal, so it's a rhombus.",
+      "explanation": "Let position vectors be $\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}$.\n$\\vec{AB} = \\vec{b} - \\vec{a} = -6\\hat{i} - 2\\hat{j} + 3\\hat{k}$\n$\\vec{DC} = \\vec{c} - \\vec{d} = -6\\hat{i} - 2\\hat{j} - \\hat{k}$? Wait, let's calculate properly:\n$\\vec{AB} = (1-7)\\hat{i} + (-6-(-4))\\hat{j} + (10-7)\\hat{k} = -6\\hat{i} - 2\\hat{j} + 3\\hat{k}$.\n$\\vec{DC} = \\vec{c} - \\vec{d} = (-1-5)\\hat{i} + (-3 - (-1))\\hat{j} + (4-5)\\hat{k} = -6\\hat{i} - 2\\hat{j} - \\hat{k}$? Wait, let's check $\\vec{BC} = \\vec{c} - \\vec{b} = (-1-1)\\hat{i} + (-3-(-6))\\hat{j} + (4-10)\\hat{k} = -2\\hat{i} + 3\\hat{j} - 6\\hat{k}$.\n$\\vec{AD} = \\vec{d} - \\vec{a} = (5-7)\\hat{i} + (-1-(-4))\\hat{j} + (5-7)\\hat{k} = -2\\hat{i} + 3\\hat{j} - 2\\hat{k}$? Let's check lengths and dot products. Side lengths: $\\vec{AB}| = \\sqrt{36+4+9} = \\sqrt{49} = 7$. $\\vec{BC}| = \\sqrt{4+9+36} = 7$. All sides are equal, so it's a rhombus.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -313,7 +313,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_aug_26_s1_q10.webp"
     },
     {
       "id": "JEE_2021_AUG_26_S1_Q11",
@@ -708,7 +709,8 @@
         "max": 52.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_aug_26_s1_q23.webp"
     },
     {
       "id": "JEE_2021_AUG_26_S1_Q24",
@@ -1635,7 +1637,7 @@
       "topicName": "Ionic Equilibrium",
       "difficulty": "hard",
       "question": "The $\\text{OH}^-$ concentration in a mixture of $5.0\\text{ mL}$ of $0.0504\\text{ M } \\text{NH}_4\\text{Cl}$ and $2\\text{ mL}$ of $0.0210\\text{ M } \\text{NH}_3$ solution is $x \\times 10^{-6}\\text{ M}$. The value of $x$ is (Nearest integer) [Given $K_w = 1 \\times 10^{-14}$ and $K_b = 1.8 \\times 10^{-5}$]",
-      "explanation": "Millimoles of $\\text{NH}_4^\\text{+}$ = $5.0 \\times 0.0504 = 0.252$.\\nMillimoles of $\\text{NH}_3$ = $2.0 \\times 0.0210 = 0.042$.\\nTotal volume = $5 + 2 = 7\\text{ mL}$.\n$[\\text{NH}_4^\\text{+}] = \\frac{0.252}{7} = 0.036\\text{ M}$, $[\\text{NH}_3] = \\frac{0.042}{7} = 0.006\\text{ M}$.\n$[\\text{OH}^-] = K_b \\times \\frac{[\\text{NH}_3]}{[\\text{NH}_4^\\text{+}]} = 1.8 \\times 10^{-5} \\times \\frac{0.006}{0.036} = 1.8 \\times 10^{-5} \\times \\frac{1}{6} = 0.3 \\times 10^{-5} = 3 \\times 10^{-6}\\text{ M}$. Thus $x = 3$.",
+      "explanation": "Millimoles of $\\text{NH}_4^\\text{+}$ = $5.0 \\times 0.0504 = 0.252$.\\nMillimoles of $\\text{NH}_3$ = $2.0 \\times 0.0210 = 0.042$.\nTotal volume = $5 + 2 = 7\\text{ mL}$.\n$[\\text{NH}_4^\\text{+}] = \\frac{0.252}{7} = 0.036\\text{ M}$, $[\\text{NH}_3] = \\frac{0.042}{7} = 0.006\\text{ M}$.\n$[\\text{OH}^-] = K_b \\times \\frac{[\\text{NH}_3]}{[\\text{NH}_4^\\text{+}]} = 1.8 \\times 10^{-5} \\times \\frac{0.006}{0.036} = 1.8 \\times 10^{-5} \\times \\frac{1}{6} = 0.3 \\times 10^{-5} = 3 \\times 10^{-6}\\text{ M}$. Thus $x = 3$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1830,7 +1832,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "The equation \\arg\\left(\\frac{z-1}{z+1}\\right) = \\frac{\\pi}{4} represents a circle with:",
+      "question": "$The equation \\arg\\left(\\frac{z-1}{z+1}\\right) = \\frac{\\pi}{4} represents a circle with:$",
       "explanation": "Let $z = x + iy$. \n$\\frac{z-1}{z+1} = \\frac{(x-1)+iy}{(x+1)+iy} = \\frac{x^2+y^2-1 + i[2y]}{(x+1)^2+y^2}$. \nGiven $\\arg\\left(\\frac{z-1}{z+1}\\right) = \\frac{\\pi}{4}$, so $\\tan\\left(\\frac{\\pi}{4}\\right) = \\frac{2y}{x^2+y^2-1} = 1 \\implies x^2 + y^2 - 2y - 1 = 0 \\implies x^2 + (y-1)^2 = (\\sqrt{2})^2$. \nThus, centre is $(0, 1)$ and radius is $\\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2296,7 +2298,7 @@
       "topicName": "Definite Integration",
       "difficulty": "medium",
       "question": "The value of $\\int_{\\frac{-1}{\\sqrt{2}}}^{\\frac{1}{\\sqrt{2}}} \\left(\\left(\\frac{x+1}{x-1}\\right)^{2} + \\left(\\frac{x-1}{x+1}\\right)^{2} - 2\\right)^{\\frac{1}{2}} dx$ is:",
-      "explanation": "Simplify the expression inside the square root: $\\left(\\frac{x+1}{x-1} - \\frac{x-1}{x+1}\\right)^2 = \\left(\\frac{(x+1)^2 - (x-1)^2}{x^2-1}\\right)^2 = \\left(\\frac{4x}{x^2-1}\\right)^2$. Thus, the integrand becomes $|\\frac{4x}{x^2-1}|$. Evaluating the integral over the symmetric interval gives $\\log_e 16$.",
+      "explanation": "Simplify the expression inside the square root: $\\left(\\frac{x+1}{x-1} - \\frac{x-1}{x+1}\\right)^2 = \\left(\\frac{(x+1)^2 - (x-1)^2}{x^2-1}\\right)^2 = \\left(\\frac{4x}{x^2-1}\\right)^2$. Thus, the integrand becomes $\\frac{4x}{x^2-1}|$. Evaluating the integral over the symmetric interval gives $\\log_e 16$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2358,7 +2360,7 @@
       "topicName": "Vector Algebra",
       "difficulty": "medium",
       "question": "Let $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{j} - \\hat{k}$. If $\\vec{c}$ is a vector such that $\\vec{a} \\times \\vec{c} = \\vec{b}$ and $\\vec{a} \\cdot \\vec{c} = 3$, then $\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})$ is equal to:",
-      "explanation": "We are given $\\vec{a} \\times \\vec{c} = \\vec{b}$. Taking the dot product with $\\vec{b}$ on both sides, we get $\\vec{b} \\cdot (\\vec{a} \\times \\vec{c}) = |\\vec{b}|^2$. Since $\\vec{a} \\cdot (\\vec{b} \\times \\vec{c}) = - \\vec{b} \\cdot (\\vec{a} \\times \\vec{c}) = -|\\vec{b}|^2$, and $|\\vec{b}|^2 = 1^2 + (-1)^2 = 2$, the value is $-2$.",
+      "explanation": "We are given $\\vec{a} \\times \\vec{c} = \\vec{b}$. Taking the dot product with $\\vec{b}$ on both sides, we get $\\vec{b} \\cdot (\\vec{a} \\times \\vec{c}) = |\\vec{b}|^2$. Since $\\vec{a} \\cdot (\\vec{b} \\times \\vec{c}) = - \\vec{b} \\cdot (\\vec{a} \\times \\vec{c}) = -|\\vec{b}|^2$, and $\\vec{b}|^2 = 1^2 + (-1)^2 = 2$, the value is $-2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

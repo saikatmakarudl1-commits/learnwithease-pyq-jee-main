@@ -125,7 +125,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_25_s2_q04.webp"
     },
     {
       "id": "JEE_2023_JAN_25_S2_Q05",
@@ -1433,7 +1434,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2023_jan_25_s2_q47.webp"
     },
     {
       "id": "JEE_2023_JAN_25_S2_Q48",
@@ -1861,8 +1863,8 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $z$ be a complex number such that $|\\frac{z-2i}{z+i}| = 2, z \\neq -i$. Then $z$ lies on the circle of radius 2 and centre",
-      "explanation": "Let $z = x+iy$. $|x+i(y-2)| = 2|x+i(y+1)| \\implies x^2 + (y-2)^2 = 4(x^2 + (y+1)^2) \\implies x^2 + y^2 - 4y + 4 = 4x^2 + 4y^2 + 8y + 4 \\implies 3x^2 + 3y^2 + 12y = 0 \\implies x^2 + y^2 + 4y = 0$. Center is $(0, -2)$.",
+      "question": "Let $z$ be a complex number such that $\\frac{z-2i}{z+i}| = 2, z \\neq -i$. Then $z$ lies on the circle of radius 2 and centre",
+      "explanation": "Let $z = x+iy$. $x+i(y-2)| = 2|x+i(y+1)| \\implies x^2 + (y-2)^2 = 4(x^2 + (y+1)^2) \\implies x^2 + y^2 - 4y + 4 = 4x^2 + 4y^2 + 8y + 4 \\implies 3x^2 + 3y^2 + 12y = 0 \\implies x^2 + y^2 + 4y = 0$. Center is $(0, -2)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -52,7 +52,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Two vectors $\\vec{A}$ and $\\vec{B}$ have equal magnitudes. The magnitude of $(\\vec{A} + \\vec{B})$ is '$n$' times the magnitude of $(\\vec{A} - \\vec{B})$. The angle between $\\vec{A}$ and $\\vec{B}$ is:",
-      "explanation": "Let $|\\vec{A}| = |\\vec{B}| = A$. Given $|\\vec{A} + \\vec{B}| = n |\\vec{A} - \\vec{B}|$. Squaring both sides: $2A^2 + 2A^2\\cos\\theta = n^2 (2A^2 - 2A^2\\cos\\theta)$, which simplifies to $1 + \\cos\\theta = n^2(1 - \\cos\\theta)$. Solving for $\\cos\\theta$ yields $\\cos\\theta = \\frac{n^2 - 1}{n^2 + 1}$, so $\\theta = \\cos^{-1}\\left[\\frac{n^2-1}{n^2+1}\\right]$.",
+      "explanation": "Let $|\\vec{A}| = |\\vec{B}| = A$. Given $\\vec{A} + \\vec{B}| = n |\\vec{A} - \\vec{B}|$. Squaring both sides: $2A^2 + 2A^2\\cos\\theta = n^2 (2A^2 - 2A^2\\cos\\theta)$, which simplifies to $1 + \\cos\\theta = n^2(1 - \\cos\\theta)$. Solving for $\\cos\\theta$ yields $\\cos\\theta = \\frac{n^2 - 1}{n^2 + 1}$, so $\\theta = \\cos^{-1}\\left[\\frac{n^2-1}{n^2+1}\\right]$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -246,7 +246,7 @@
       "options": [
         "$2.4 \\times 10^4 \\text{ m s}^{-1}$",
         "$3.8 \\times 10^4 \\text{ m s}^{-1}$",
-        "$2.8 \\text{ \\times 10}^5 \\text{ m s}^{-1}$",
+        "$2.8 \\times 10^5 \\text{ m s}^{-1}$",
         "$1.4 \\times 10^5 \\text{ m s}^{-1}$"
       ],
       "correctIndex": 2,
@@ -625,7 +625,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_10_s2_q20.webp"
     },
     {
       "id": "JEE_2019_JAN_10_S2_Q21",
@@ -1082,7 +1083,7 @@
       "topicName": "Chemical Equilibrium",
       "difficulty": "hard",
       "question": "$5.1 \\text{ g}$ of $\\text{NH}_4\\text{SH}$ is introduced in $3.0 \\text{ L}$ evacuated flask at $327^\\circ\\text{C}$. $30\\%$ of the solid $\\text{NH}_4\\text{SH}$ is decomposed to $\\text{NH}_3$ and $\\text{H}_2\\text{S}$ as gases. The $K_p$ of the reaction at $327^\\circ\\text{C}$ is:\n($R = 0.082 \\text{ L atm mol}^{-1}\\text{K}^{-1}$, Molar mass of $\\text{S} = 32 \\text{ g mol}^{-1}$, Molar mass of $\\text{N} = 14 \\text{ g mol}^{-1}$)",
-      "explanation": "Molar mass of $\\text{NH}_4\\text{SH} = 14 + 4 + 32 = 51 \\text{ g/mol}$.\nMoles of $\\text{NH}_4\\text{SH}$ initially = $\\frac{5.1}{51} = 0.1 \\text{ mol}$.\n$30\\%$ decomposed means $0.03 \\text{ mol}$ dissociates.\nVolume of flask $V = 3.0 \\text{ L}$.\nReaction: $\\text{NH}_4\\text{SH(s)} \\rightleftharpoons \\text{NH}_3\\text{(g)} + \\text{H}_2\\text{S(g)}$\nMoles of $\\text{NH}_3$ at equilibrium = $0.03 \\text{ mol}$.\nMoles of $\\text{H}_2\\text{S}$ at equilibrium = $0.03 \\text{ mol}$.\nPartial pressures:\n$$P_{\\text{NH}_3} = \\frac{n_{\\text{NH}_3} RT}{V} = \\frac{0.03 \\times 0.082 \\times 600}{3.0} = 0.492 \\text{ atm}$$\n$$P_{\\text{H}_2\\text{S}} = 0.492 \\text{ atm}$$\n$$K_p = P_{\\text{NH}_3} \\cdot P_{\\text{H}_2\\text{S}} = (0.492)^2 = 0.242 \\text{ atm}^2$.",
+      "explanation": "Molar mass of $\\text{NH}_4\\text{SH} = 14 + 4 + 32 = 51 \\text{ g/mol}$.\nMoles of $\\text{NH}_4\\text{SH}$ initially = $\\frac{5.1}{51} = 0.1 \\text{ mol}$.\n$30\\%$ decomposed means $0.03 \\text{ mol}$ dissociates.\nVolume of flask $V = 3.0 \\text{ L}$.\nReaction: $\\text{NH}_4\\text{SH(s)} \\rightleftharpoons \\text{NH}_3\\text{(g)} + \\text{H}_2\\text{S(g)}$\nMoles of $\\text{NH}_3$ at equilibrium = $0.03 \\text{ mol}$.\nMoles of $\\text{H}_2\\text{S}$ at equilibrium = $0.03 \\text{ mol}$.\nPartial pressures:\n$$P_{\\text{NH}_3} = \\frac{n_{\\text{NH}_3} RT}{V} = \\frac{0.03 \\times 0.082 \\times 600}{3.0} = 0.492 \\text{ atm}$$\n$$P_{\\text{H}_2\\text{S}} = 0.492 \\text{ atm}$$\n$$K_p = P_{\\text{NH}_3} \\cdot P_{\\text{H}_2\\text{S}} = (0.492)^2 = 0.242 \\text{ atm}^2$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2143,7 +2144,7 @@
       "topicName": "Parabola",
       "difficulty": "medium",
       "question": "The length of the chord of the parabola $x^2 = 4y$ having equation $x - \\sqrt{2}y + 4\\sqrt{2} = 0$ is",
-      "explanation": "The given line is $x - \\sqrt{2}y + 4\\sqrt{2} = 0$, which can be written as $\\sqrt{2}y = x + 4\\sqrt{2} \\implies y = \\frac{x}{/\\sqrt{2}} + 4$. Substitute $y$ into the parabola equation $x^2 = 4y$: $x^2 = 4\\left(\\frac{x}{\\sqrt{2}} + 4\\right) = 2\\sqrt{2}x + 16 \\implies x^2 - 2\\sqrt{2}x - 16 = 0$. Let the roots be $x_1$ and $x_2$. Then $x_1 + x_2 = 2\\sqrt{2}$ and $x_1 x_2 = -16$. The difference of the roots is $|x_1 - x_2| = \\sqrt{(x_1 + x_2)^2 - 4x_1 x_2} = \\sqrt{(2\\sqrt{2})^2 - 4(-16)} = \\sqrt{8 + 64} = \\sqrt{72} = 6\\sqrt{2}$. The length of the chord is $\\sqrt{1 + m^2} |x_1 - x_2|$, where $m$ is the slope of the line. The line equation is $y = \\frac{1}{\\sqrt{2}}x + 4$, so $m = \\frac{1}{\\sqrt{2}}$. Thus, $\\sqrt{1 + m^2} = \\sqrt{1 + \\frac{1}{2}} = \\sqrt{\\frac{3}{2}}$. The length of the chord is $\\sqrt{\\frac{3}{2}} \\times 6\\sqrt{2} = 6\\sqrt{3}$.",
+      "explanation": "The given line is $x - \\sqrt{2}y + 4\\sqrt{2} = 0$, which can be written as $\\sqrt{2}y = x + 4\\sqrt{2} \\implies y = \\frac{x}{/\\sqrt{2}} + 4$. Substitute $y$ into the parabola equation $x^2 = 4y$: $x^2 = 4\\left(\\frac{x}{\\sqrt{2}} + 4\\right) = 2\\sqrt{2}x + 16 \\implies x^2 - 2\\sqrt{2}x - 16 = 0$. Let the roots be $x_1$ and $x_2$. Then $x_1 + x_2 = 2\\sqrt{2}$ and $x_1 x_2 = -16$. The difference of the roots is $x_1 - x_2| = \\sqrt{(x_1 + x_2)^2 - 4x_1 x_2} = \\sqrt{(2\\sqrt{2})^2 - 4(-16)} = \\sqrt{8 + 64} = \\sqrt{72} = 6\\sqrt{2}$. The length of the chord is $\\sqrt{1 + m^2} |x_1 - x_2|$, where $m$ is the slope of the line. The line equation is $y = \\frac{1}{\\sqrt{2}}x + 4$, so $m = \\frac{1}{\\sqrt{2}}$. Thus, $\\sqrt{1 + m^2} = \\sqrt{1 + \\frac{1}{2}} = \\sqrt{\\frac{3}{2}}$. The length of the chord is $\\sqrt{\\frac{3}{2}} \\times 6\\sqrt{2} = 6\\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2453,7 +2454,7 @@
       "topicName": "Calculus",
       "difficulty": "hard",
       "question": "Let $f : (-1, 1) \\rightarrow R$ be a function defined by $f(x) = \\max\\{-|x|, -\\sqrt{1-x^2}\\}$. If $K$ be the set of all points at which $f$ is not differentiable, then $K$ has exactly:",
-      "explanation": "The curves $y = -|x|$ and $y = -\\sqrt{1-x^2}$ intersect where $|x| = \\sqrt{1-x^2} \\Rightarrow x^2 = 1-x^2 \\Rightarrow 2x^2 = 1 \\Rightarrow x = \\pm \\frac{1}{\\sqrt{2}}$. The function $f(x)$ is not differentiable at the intersection points $x = \\pm \\frac{1}{\\sqrt{2}}$ and at the cusp of $-|x|$ at $x=0$. Thus, there are 3 points.",
+      "explanation": "The curves $y = -|x|$ and $y = -\\sqrt{1-x^2}$ intersect where $x| = \\sqrt{1-x^2} \\Rightarrow x^2 = 1-x^2 \\Rightarrow 2x^2 = 1 \\Rightarrow x = \\pm \\frac{1}{\\sqrt{2}}$. The function $f(x)$ is not differentiable at the intersection points $x = \\pm \\frac{1}{\\sqrt{2}}$ and at the cusp of $-|x|$ at $x=0$. Thus, there are 3 points.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2670,7 +2671,7 @@
       "topicName": "Limits, Continuity and Differentiability",
       "difficulty": "hard",
       "question": "Let $f(x)$ be a differentiable function such that $f'(x) = 7 - \\frac{3}{4}\\frac{f(x)}{x}$, $(x > 0)$ and $f(1) \\neq 4$. Then $\\lim_{x \\to 0^+} x f\\left(\\frac{1}{x}\\right)$",
-      "explanation": "Given differential equation:\n$$f'(x) + \\frac{3}{4x}f(x) = 7$$<br>\nThis is a linear differential equation of first order with integrating factor (I.F.):\n$$\\text{I.F.} = e^{\\int \\frac{3}{4x} dx} = e^{\\frac{3}{4}\\ln x} = x^{3/4}$<br>\nSolution of the differential equation is:\n$$f(x) \\cdot x^{3/4} = \\int 7 \\cdot x^{3/4} dx + C = 7 \\left(\\frac{x^{7/4}}{7/4}\\right) + C = 4x^{7/4} + C$$\n$$f(x) = 4x + \\frac{C}{x^{3/4}}$$<br>\nGiven $f(1) \\neq 4$, which means $4 + C \\neq 4 \\implies C \\neq 0$.\nNow we need to find $\\lim_{x \\to 0^+} x f\\left(\\frac{1}{x}\\right)$:\n$$f\\left(\\frac{1}{x}\\right) = 4\\left(\\frac{1}{x}\\right) + \\frac{C}{(1/x)^{3/4}} = \\frac{4}{x} + C x^{3/4}$$\n$$x f\\left(\\frac{1}{x}\\right) = x \\left(\\frac{4}{x} + C x^{3/4}\\right) = 4 + C x^{7/4}$$\nTaking limit as $x \\to 0^+$:\n$$\\lim_{x \\to 0^+} \\left(4 + C x^{7/4}\\right) = 4 + 0 = 4$$.",
+      "explanation": "Given differential equation:\n$$f'(x) + \\frac{3}{4x}f(x) = 7$$\nThis is a linear differential equation of first order with integrating factor (I.F.):\n$$\\text{I.F.} = e^{\\int \\frac{3}{4x} dx} = e^{\\frac{3}{4}\\ln x} = x^{3/4}$$\nSolution of the differential equation is:\n$$f(x) \\cdot x^{3/4} = \\int 7 \\cdot x^{3/4} dx + C = 7 \\left(\\frac{x^{7/4}}{7/4}\\right) + C = 4x^{7/4} + C$$\n$$f(x) = 4x + \\frac{C}{x^{3/4}}$$\nGiven $f(1) \\neq 4$, which means $4 + C \\neq 4 \\implies C \\neq 0$.\nNow we need to find $\\lim_{x \\to 0^+} x f\\left(\\frac{1}{x}\\right)$:\n$$f\\left(\\frac{1}{x}\\right) = 4\\left(\\frac{1}{x}\\right) + \\frac{C}{(1/x)^{3/4}} = \\frac{4}{x} + C x^{3/4}$$\n$$x f\\left(\\frac{1}{x}\\right) = x \\left(\\frac{4}{x} + C x^{3/4}\\right) = 4 + C x^{7/4}$$\nTaking limit as $x \\to 0^+$:\n$$\\lim_{x \\to 0^+} \\left(4 + C x^{7/4}\\right) = 4 + 0 = 4$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2701,7 +2702,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "Let $\\vec{\\alpha} = (\\lambda - 2)\\vec{a} + \\vec{b}$ and $\\vec{\\beta} = (4\\lambda - 2)\\vec{a} + 3\\vec{b}$ be two given vectors where vectors $\\vec{a}$ and $\\vec{b}$ are non-collinear. The value of $\\lambda$ for which vectors $\\vec{\\alpha}$ and $\\vec{\\beta}$ are collinear, is:",
-      "explanation": "Since $\\vec{\\alpha}$ and $\\vec{\\beta}$ are collinear and $\\vec{a}, \\vec{b}$ are non-collinear, we can write:\n$$\\vec{\\beta} = k \\vec{\\alpha}$$<br>\n$$(4\\lambda - 2)\\vec{a} + 3\\vec{b} = k[(\\lambda - 2)\\vec{a} + \\vec{b}]$$<br>\n$$(4\\lambda - 2)\\vec{a} + 3\\vec{b} = k(\\lambda - 2)\\vec{a} + k\\vec{b}$$<br>\nComparing the coefficients of $\\vec{a}$ and $\\vec{b}$ since they are non-collinear:\n$$k = 3$$\n$$4\\lambda - 2 = k(\\lambda - 2) = 3(\\lambda - 2)$$<br>\n$$4\\lambda - 2 = 3\\lambda - 6$$\n$$\\lambda = -6 + 2 = -4$$.",
+      "explanation": "Since $\\vec{\\alpha}$ and $\\vec{\\beta}$ are collinear and $\\vec{a}, \\vec{b}$ are non-collinear, we can write:\n$$\\vec{\\beta} = k \\vec{\\alpha}$$\n$$(4\\lambda - 2)\\vec{a} + 3\\vec{b} = k[(\\lambda - 2)\\vec{a} + \\vec{b}]$$\n$$(4\\lambda - 2)\\vec{a} + 3\\vec{b} = k(\\lambda - 2)\\vec{a} + k\\vec{b}$$\nComparing the coefficients of $\\vec{a}$ and $\\vec{b}$ since they are non-collinear:\n$$k = 3$$\n$$4\\lambda - 2 = k(\\lambda - 2) = 3(\\lambda - 2)$$\n$$4\\lambda - 2 = 3\\lambda - 6$$\n$$\\lambda = -6 + 2 = -4$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2732,7 +2733,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "The plane which bisects the line segment joining the points $(-3, -3, 4)$ and $(3, 7, 6)$ at right angles, passes through which one of the following points?",
-      "explanation": "Let the two points be $A(-3, -3, 4)$ and $B(3, 7, 6)$.\nThe midpoint $M$ of $AB$ is:\n$$M = \\left(\\frac{-3+3}{2}, \\frac{-3+7}{2}, \\frac{4+6}{2}\\right) = (0, 2, 5)$$<br>\nThe direction ratios of line $AB$ (which acts as the normal to the plane) are:\n$$<3 - (-3), 7 - (-3), 6 - 4> = <6, 10, 2> = <3, 5, 1>$$<br>\nThe equation of the plane passing through $M(0, 2, 5)$ with normal vector $\\vec{n} = 3\\hat{i} + 5\\hat{j} + \\hat{k}$ is:\n$$3(x - 0) + 5(y - 2) + 1(z - 5) = 0$$\n$$3x + 5y + z - 15 = 0$$<br>\nTesting the given options in the plane equation:\nOption (1): $(2, 1, 3) \\implies 3(2) + 5(1) + 3 - 15 = 6 + 5 + 3 - 15 = -1 \\neq 0$\nOption (2): $(4, 1, -2) \\implies 3(4) + 5(1) + (-2) - 15 = 12 + 5 - 2 - 15 = 0$ (Satisfies)\nThus, the plane passes through $(4, 1, -2)$.",
+      "explanation": "Let the two points be $A(-3, -3, 4)$ and $B(3, 7, 6)$.\nThe midpoint $M$ of $AB$ is:\n$$M = \\left(\\frac{-3+3}{2}, \\frac{-3+7}{2}, \\frac{4+6}{2}\\right) = (0, 2, 5)$$\nThe direction ratios of line $AB$ (which acts as the normal to the plane) are:\n$$<3 - (-3), 7 - (-3), 6 - 4> = <6, 10, 2> = <3, 5, 1>$$\nThe equation of the plane passing through $M(0, 2, 5)$ with normal vector $\\vec{n} = 3\\hat{i} + 5\\hat{j} + \\hat{k}$ is:\n$$3(x - 0) + 5(y - 2) + 1(z - 5) = 0$$\n$$3x + 5y + z - 15 = 0$$\nTesting the given options in the plane equation:\nOption (1): $(2, 1, 3) \\implies 3(2) + 5(1) + 3 - 15 = 6 + 5 + 3 - 15 = -1 \\neq 0$\nOption (2): $(4, 1, -2) \\implies 3(4) + 5(1) + (-2) - 15 = 12 + 5 - 2 - 15 = 0$ (Satisfies)\nThus, the plane passes through $(4, 1, -2)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2763,7 +2764,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "On which of the following lines lies the point of intersection of the line, $\\frac{x-4}{2} = \\frac{y-5}{2} = \\frac{z-3}{1}$ and the plane, $x + y + z = 2$?",
-      "explanation": "Any general point on the given line is:\n$$\\frac{x-4}{2} = \\frac{y-5}{2} = \\frac{z-3}{1} = \\lambda$$\n$$x = 2\\lambda + 4, \\quad y = 2\\lambda + 5, \\quad z = \\lambda + 3$$<br>\nSince this point lies on the plane $x + y + z = 2$:\n$$(2\\lambda + 4) + (2\\lambda + 5) + (\\lambda + 3) = 2$$\n$$5\\lambda + 12 = 2 \\implies 5\\lambda = -10 \\implies \\lambda = -2$$<br>\nSubstituting $\\lambda = -2$ to find the point of intersection:\n$$x = 2(-2) + 4 = 0$$\n$$y = 2(-2) + 5 = 1$$\n$$z = -2 + 3 = 1$$\nSo, the point of intersection is $(0, 1, 1)$.<br>\nNow, check which of the given lines passes through $(0, 1, 1)$:\nOption (2): $\\frac{x-1}{1} = \\frac{y-3}{2} = \\frac{z+4}{-5}$\nSubstitute $(0, 1, 1)$:\n$$\\frac{0-1}{1} = -1, \\quad \\frac{1-3}{2} = -1, \\quad \\frac{1+4}{-5} = -1$$\nSince all ratios are equal ($=-1$), the point lies on this line.",
+      "explanation": "Any general point on the given line is:\n$$\\frac{x-4}{2} = \\frac{y-5}{2} = \\frac{z-3}{1} = \\lambda$$\n$$x = 2\\lambda + 4, \\quad y = 2\\lambda + 5, \\quad z = \\lambda + 3$$\nSince this point lies on the plane $x + y + z = 2$:\n$$(2\\lambda + 4) + (2\\lambda + 5) + (\\lambda + 3) = 2$$\n$$5\\lambda + 12 = 2 \\implies 5\\lambda = -10 \\implies \\lambda = -2$$\nSubstituting $\\lambda = -2$ to find the point of intersection:\n$$x = 2(-2) + 4 = 0$$\n$$y = 2(-2) + 5 = 1$$\n$$z = -2 + 3 = 1$$\nSo, the point of intersection is $(0, 1, 1)$.\n\nNow, check which of the given lines passes through $(0, 1, 1)$:\nOption (2): $\\frac{x-1}{1} = \\frac{y-3}{2} = \\frac{z+4}{-5}$\nSubstitute $(0, 1, 1)$:\n$$\\frac{0-1}{1} = -1, \\quad \\frac{1-3}{2} = -1, \\quad \\frac{1+4}{-5} = -1$$\nSince all ratios are equal ($=-1$), the point lies on this line.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2794,7 +2795,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "If the probability of hitting a target by a shooter, in any shot is $\\frac{1}{3}$, then the minimum number of independent shots at the target required by him so that the probability of hitting the target at least once is greater than $\\frac{5}{6}$, is:",
-      "explanation": "Let $p$ be the probability of hitting the target in a single shot $= \\frac{1}{3}$.\nThe probability of missing the target in a single shot is $q = 1 - \\frac{1}{3} = \\frac{2}{3}$.\nLet $n$ be the number of independent shots. The probability of hitting the target at least once in $n$ shots is given by:\n$$P(\\text{at least one hit}) = 1 - P(\\text{no hit}) = 1 - q^n = 1 - \\left(\\frac{2}{3}\\right)^n$$\nWe are given that this probability is greater than $\\frac{5}{6}$:\n$$1 - \\left(\\frac{2}{3}\\right)^n > \\frac{5}{6}$$\n$$\\left(\\frac{2}{3}\\right)^n < 1 - \\frac{5}{6}$$\n$$\\left(\\frac{2}{3}\\right)^n < \\frac{1}{6}$$<br>\nTesting values for $n$:\n- For $n = 1$: $\\frac{2}{3} \\approx 0.667 \\not< 0.167$\n- For $n = 2$: $\\frac{4}{9} \\approx 0.444 \\not< 0.167$\n- For $n = 3$: $\\frac{8}{27} \\approx 0.296 \\not< 0.167$\n- For $n = 4$: $\\frac{16}{81} \\approx 0.1975 \\not< 0.167$\n- For $n = 5$: $\\frac{32}{243} \\approx 0.1316 < 0.167$ (Satisfies)\nThus, the minimum number of shots required is $5$.",
+      "explanation": "Let $p$ be the probability of hitting the target in a single shot $= \\frac{1}{3}$.\nThe probability of missing the target in a single shot is $q = 1 - \\frac{1}{3} = \\frac{2}{3}$.\nLet $n$ be the number of independent shots. The probability of hitting the target at least once in $n$ shots is given by:\n$$P(\\text{at least one hit}) = 1 - P(\\text{no hit}) = 1 - q^n = 1 - \\left(\\frac{2}{3}\\right)^n$$\nWe are given that this probability is greater than $\\frac{5}{6}$:\n$$1 - \\left(\\frac{2}{3}\\right)^n > \\frac{5}{6}$$\n$$\\left(\\frac{2}{3}\\right)^n < 1 - \\frac{5}{6}$$\n$$\\left(\\frac{2}{3}\\right)^n < \\frac{1}{6}$$\nTesting values for $n$:\n- For $n = 1$: $\\frac{2}{3} \\approx 0.667 \\not< 0.167$\n- For $n = 2$: $\\frac{4}{9} \\approx 0.444 \\not< 0.167$\n- For $n = 3$: $\\frac{8}{27} \\approx 0.296 \\not< 0.167$\n- For $n = 4$: $\\frac{16}{81} \\approx 0.1975 \\not< 0.167$\n- For $n = 5$: $\\frac{32}{243} \\approx 0.1316 < 0.167$ (Satisfies)\nThus, the minimum number of shots required is $5$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

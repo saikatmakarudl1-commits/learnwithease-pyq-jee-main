@@ -697,7 +697,7 @@
       "topicSlug": "alternating-current",
       "topicName": "Alternating Current",
       "difficulty": "medium",
-      "question": "An oscillating $LC$ circuit consists of a $75 \\text{ mH}$ inductor and a $1.2 \\text{ \\mu F}$ capacitor. If the maximum charge to the capacitor is $2.7 \\text{ \\mu C}$. The maximum current in the circuit will be ______ $\\text{mA}$.",
+      "question": "An oscillating $LC$ circuit consists of a $75 \\text{ mH}$ inductor and a $1.2 \\mu\\text{ F}$ capacitor. If the maximum charge to the capacitor is $2.7 \\mu\\text{ C}$. The maximum current in the circuit will be ______ $\\text{mA}$.",
       "explanation": "In an LC circuit, maximum current $I_0 = \\omega q_0 = \\frac{q_0}{\\sqrt{LC}}$. Given $q_0 = 2.7 \\times 10^{-6} \\text{ C}$, $L = 75 \\times 10^{-3} \\text{ H}$, $C = 1.2 \\times 10^{-6} \\text{ F}$. Substituting these values gives $I_0 = \\frac{2.7 \\times 10^{-6}}{\\sqrt{75 \\times 10^{-3} \\times 1.2 \\times 10^{-6}}} = 10 \\text{ mA}$ approx.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1173,7 +1173,7 @@
       "topicName": "Redox Reactions",
       "difficulty": "medium",
       "question": "What is the value of $x$ in the following balanced redox reaction?\n$$2\\text{IO}_3^{-} + x\\text{I}^{-} + 12\\text{H}^{+} \\rightarrow 6\\text{I}_2 + 6\\text{H}_2\\text{O}$$",
-      "explanation": "Given reaction: $2\\text{IO}_3^{-} + x\\text{I}^{-} + 12\\text{H}^{+} \\rightarrow 6\\text{I}_2 + 6\\text{H}_2\\text{O}$\nIn $\\text{IO}_3^{-}$, oxidation state of I is $+5$. In $\\text{I}^{-}$, it is $-1$. In $\\text{I}_2$, it is $0$.\\nChange in oxidation state for $\\text{I}$ from $\\text{IO}_3^{-}$ to $\\text{I}_2$: $2 \\times (0 - 5) = -10$ (reduction).\\nTotal decrease in oxidation number is $10$.\\nTo balance, total increase in oxidation number from $\\text{I}^{-}$ to $\\text{I}_2$ must be $10$.\\nEach $\\text{I}^{-}$ goes from $-1$ to $0$ (increase of 1 per atom, or $2$ per $\\text{I}_2$). Since $6\\text{I}_2$ are formed (total 12 iodine atoms), and 2 come from iodate, $10$ iodine atoms must come from $\\text{I}^{-}$. Thus $x = 10$.",
+      "explanation": "Given reaction: $2\\text{IO}_3^{-} + x\\text{I}^{-} + 12\\text{H}^{+} \\rightarrow 6\\text{I}_2 + 6\\text{H}_2\\text{O}$\nIn $\\text{IO}_3^{-}$, oxidation state of I is $+5$. In $\\text{I}^{-}$, it is $-1$. In $\\text{I}_2$, it is $0$.\\nChange in oxidation state for $\\text{I}$ from $\\text{IO}_3^{-}$ to $\\text{I}_2$: $2 \\times (0 - 5) = -10$ (reduction).\nTotal decrease in oxidation number is $10$.\\nTo balance, total increase in oxidation number from $\\text{I}^{-}$ to $\\text{I}_2$ must be $10$.\\nEach $\\text{I}^{-}$ goes from $-1$ to $0$ (increase of 1 per atom, or $2$ per $\\text{I}_2$). Since $6\\text{I}_2$ are formed (total 12 iodine atoms), and 2 come from iodate, $10$ iodine atoms must come from $\\text{I}^{-}$. Thus $x = 10$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1863,7 +1863,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "If for $z = \\alpha + i\\beta, |z+2| = z + 4(1+i)$, then $\\alpha + \\beta$ and $\\alpha\\beta$ are the roots of the equation",
-      "explanation": "Given $|\\alpha+i\\beta+2| = \\alpha+i\\beta+4+4i$. Since the LHS is real, the imaginary part of RHS must be zero: $\\beta+4=0 \\Rightarrow \\beta=-4$. Then $|\\alpha-4i+2| = \\alpha+4$. $\\sqrt{(\\alpha+2)^2 + (-4)^2} = \\alpha+4$. Squaring: $(\\alpha+2)^2 + 16 = (\\alpha+4)^2 \\Rightarrow \\alpha^2+4\\alpha+4+16 = \\alpha^2+8\\alpha+16 \\Rightarrow 4\\alpha = 4 \\Rightarrow \\alpha=1$. Roots are $\\alpha+\\beta = -3$ and $\\alpha\\beta = -4$. Equation is $x^2 - (-3)x + (-4) = 0 \\Rightarrow x^2+3x-4=0$.",
+      "explanation": "Given $|\\alpha+i\\beta+2| = \\alpha+i\\beta+4+4i$. Since the LHS is real, the imaginary part of RHS must be zero: $\\beta+4=0 \\Rightarrow \\beta=-4$. Then $\\alpha-4i+2| = \\alpha+4$. $\\sqrt{(\\alpha+2)^2 + (-4)^2} = \\alpha+4$. Squaring: $(\\alpha+2)^2 + 16 = (\\alpha+4)^2 \\Rightarrow \\alpha^2+4\\alpha+4+16 = \\alpha^2+8\\alpha+16 \\Rightarrow 4\\alpha = 4 \\Rightarrow \\alpha=1$. Roots are $\\alpha+\\beta = -3$ and $\\alpha\\beta = -4$. Equation is $x^2 - (-3)x + (-4) = 0 \\Rightarrow x^2+3x-4=0$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2327,8 +2327,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "Let $A = \\begin{bmatrix} 2 & 1 & 0 \\\\ 1 & 2 & -1 \\\\ 0 & -1 & 2 \\end{bmatrix}$. If $|adj(adj(adj 2A))| = (16)^n$, then $n$ is equal to",
-      "explanation": "$|A| = 2(4-1) - 1(2-0) = 6-2 = 4$. $|2A| = 2^3 |A| = 8 \\cdot 4 = 32$. $|adj(adj(adj 2A))| = |2A|^{(n-1)^3} = 32^{(3-1)^3} = 32^8 = (2^5)^8 = 2^{40} = (16)^{10}$. Wait, check formula $|adj(adj(adj A))| = |A|^{(n-1)^3}$. Here $n=3$, so $|A|^8$. $|2A|^8 = (32)^8 = (2^5)^8 = 2^{40} = (2^4)^{10} = 16^{10}$.",
+      "question": "Let $A = \\begin{bmatrix} 2 & 1 & 0 \\\\ 1 & 2 & -1 \\\\ 0 & -1 & 2 \\end{bmatrix}$. If $adj(adj(adj 2A))| = (16)^n$, then $n$ is equal to",
+      "explanation": "$|A| = 2(4-1) - 1(2-0) = 6-2 = 4$. $2A| = 2^3 |A| = 8 \\cdot 4 = 32$. $adj(adj(adj 2A))| = |2A|^{(n-1)^3} = 32^{(3-1)^3} = 32^8 = (2^5)^8 = 2^{40} = (16)^{10}$. Wait, check formula $adj(adj(adj A))| = |A|^{(n-1)^3}$. Here $n=3$, so $A|^8$. $2A|^8 = (32)^8 = (2^5)^8 = 2^{40} = (2^4)^{10} = 16^{10}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

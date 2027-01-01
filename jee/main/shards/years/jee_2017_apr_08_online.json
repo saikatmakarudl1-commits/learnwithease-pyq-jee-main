@@ -158,7 +158,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2017_apr_08_online_q05.webp"
     },
     {
       "id": "JEE_2017_APR_08_ONLINE_Q06",
@@ -313,7 +314,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2017_apr_08_online_q10.webp"
     },
     {
       "id": "JEE_2017_APR_08_ONLINE_Q11",
@@ -1145,7 +1147,7 @@
       "topicName": "Thermodynamics",
       "difficulty": "medium",
       "question": "For a reaction, $A(g) \\rightarrow A(l)$; $\\Delta H = -3RT$. The correct statement for the reaction is",
-      "explanation": "$\\Delta H = \\Delta U + \\Delta n_g RT$. Here $\\Delta n_g = 0 - 1 = -1$. So $\\Delta H = \\Delta U - RT$. Given $\\Delta H = -3RT$, then $-3RT = \\Delta U - RT \\Rightarrow \\Delta U = -2RT$. Comparing magnitudes, $|-3RT| > |-2RT|$, so $|\\Delta H| > |\\Delta U|$.",
+      "explanation": "$\\Delta H = \\Delta U + \\Delta n_g RT$. Here $\\Delta n_g = 0 - 1 = -1$. So $\\Delta H = \\Delta U - RT$. Given $\\Delta H = -3RT$, then $-3RT = \\Delta U - RT \\Rightarrow \\Delta U = -2RT$. Comparing magnitudes, $-3RT| > |-2RT|$, so $\\Delta H| > |\\Delta U|$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2144,7 +2146,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
       "question": "If the common tangents to the parabola, $x^2 = 4y$ and the circle, $x^2 + y^2 = 4$ intersect at the point $P$, then the distance of $P$ from the origin (units), is:",
-      "explanation": "The equation of a tangent to the parabola $x^2 = 4y$ is $x = my + \\frac{a}{m}$, where $a=1$, so $x = my + \\frac{1}{m}$. This can be written as $mx - m^2y - 1 = 0$. For this to be a tangent to the circle $x^2 + y^2 = 4$ (center $(0,0)$, radius $r=2$), the perpendicular distance from the origin must equal the radius: $\\frac{|-1|}{\\sqrt{m^2 + (-m^2)^2}} = 2$. Squaring both sides: $\\frac{1}{m^2 + m^4} = 4$, so $4m^4 + 4m^2 - 1 = 0$. Let $m^2 = t$, then $4t^2 + 4t - 1 = 0$. Solving for $t$, $t = \\frac{-4 \\pm \\sqrt{16 - 4(4)(-1)}}{8} = \\frac{-4 \\pm \\sqrt{32}}{8} = \\frac{-1 \\pm 2\\sqrt{2}}{2}$. Since $t = m^2 > 0$, we take $m^2 = \\sqrt{2} - 0.5$. However, it is easier to note that the common tangents intersect at a point $P(0, y_0)$ on the y-axis because the system is symmetric about the y-axis. For a tangent $y = mx - m^2$ to the parabola, the condition of tangency to the circle $x^2 + y^2 = 4$ is $c^2 = r^2(1+m^2)$, where $c = -m^2$. Thus $m^4 = 4(1+m^2)$. Let $m^2 = k$, $k^2 - 4k - 4 = 0$, $k = \\frac{4 \\pm \\sqrt{16+16}}{2} = 2 \\pm 2\\sqrt{2}$. Since $k > 0$, $k = 2 + 2\\sqrt{2}$. The tangent is $y = mx - k$. For the intersection point $P(0, y_0)$, we have $y_0 = -k = -(2 + 2\\sqrt{2})$. The distance from origin is $|y_0| = 2 + 2\\sqrt{2} = 2(1 + \\sqrt{2})$.",
+      "explanation": "The equation of a tangent to the parabola $x^2 = 4y$ is $x = my + \\frac{a}{m}$, where $a=1$, so $x = my + \\frac{1}{m}$. This can be written as $mx - m^2y - 1 = 0$. For this to be a tangent to the circle $x^2 + y^2 = 4$ (center $(0,0)$, radius $r=2$), the perpendicular distance from the origin must equal the radius: $\\frac{|-1|}{\\sqrt{m^2 + (-m^2)^2}} = 2$. Squaring both sides: $\\frac{1}{m^2 + m^4} = 4$, so $4m^4 + 4m^2 - 1 = 0$. Let $m^2 = t$, then $4t^2 + 4t - 1 = 0$. Solving for $t$, $t = \\frac{-4 \\pm \\sqrt{16 - 4(4)(-1)}}{8} = \\frac{-4 \\pm \\sqrt{32}}{8} = \\frac{-1 \\pm 2\\sqrt{2}}{2}$. Since $t = m^2 > 0$, we take $m^2 = \\sqrt{2} - 0.5$. However, it is easier to note that the common tangents intersect at a point $P(0, y_0)$ on the y-axis because the system is symmetric about the y-axis. For a tangent $y = mx - m^2$ to the parabola, the condition of tangency to the circle $x^2 + y^2 = 4$ is $c^2 = r^2(1+m^2)$, where $c = -m^2$. Thus $m^4 = 4(1+m^2)$. Let $m^2 = k$, $k^2 - 4k - 4 = 0$, $k = \\frac{4 \\pm \\sqrt{16+16}}{2} = 2 \\pm 2\\sqrt{2}$. Since $k > 0$, $k = 2 + 2\\sqrt{2}$. The tangent is $y = mx - k$. For the intersection point $P(0, y_0)$, we have $y_0 = -k = -(2 + 2\\sqrt{2})$. The distance from origin is $y_0| = 2 + 2\\sqrt{2} = 2(1 + \\sqrt{2})$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2330,7 +2332,7 @@
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
       "question": "Let $A$ be any $3 \\times 3$ invertible matrix. Then which one of the following is not always true?",
-      "explanation": "The property is $adj(adj(A)) = |A|^{n-2} A$. For $n=3$, $adj(adj(A)) = |A| A$. Option (2) states $adj(adj(A)) = |A| (adj(A))^{-1}$, which is incorrect as $(adj(A))^{-1} = \\frac{A}{|A|}$, so $|A| \\frac{A}{|A|} = A$, not $|A|A$.",
+      "explanation": "The property is $adj(adj(A)) = |A|^{n-2} A$. For $n=3$, $adj(adj(A)) = |A| A$. Option (2) states $adj(adj(A)) = |A| (adj(A))^{-1}$, which is incorrect as $(adj(A))^{-1} = \\frac{A}{|A|}$, so $A| \\frac{A}{|A|} = A$, not $A|A$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2422,7 +2424,7 @@
       "topicSlug": "inverse-trigonometric-functions",
       "topicName": "Inverse Trigonometric Functions",
       "difficulty": "medium",
-      "question": "The value of $\\tan^{-1} \\left[ \\frac{\\sqrt{1+x^2} + \\sqrt{1-x^2}}{\\sqrt{1+x^2} - \\sqrt{1-x^2}} \\right]$, $|x| < 1/2, x \\neq 0$, is equal to:",
+      "question": "The value of $\\tan^{-1} \\left[ \\frac{\\sqrt{1+x^2} + \\sqrt{1-x^2}}{\\sqrt{1+x^2} - \\sqrt{1-x^2}} \\right]$, $x| < 1/2, x \\neq 0$, is equal to:",
       "explanation": "Let $x^2 = \\cos 2\\theta$. Then $\\sqrt{1+x^2} = \\sqrt{1+\\cos 2\\theta} = \\sqrt{2}\\cos\\theta$ and $\\sqrt{1-x^2} = \\sqrt{1-\\cos 2\\theta} = \\sqrt{2}\\sin\\theta$. The expression becomes $\\tan^{-1} \\left( \\frac{\\cos\\theta + \\sin\\theta}{\\cos\\theta - \\sin\\theta} \\right) = \\tan^{-1} \\tan(\\pi/4 + \\theta) = \\pi/4 + \\theta = \\pi/4 + \\frac{1}{2} \\cos^{-1} x^2$.",
       "officialKeyVerified": true,
       "source": "PYQ",

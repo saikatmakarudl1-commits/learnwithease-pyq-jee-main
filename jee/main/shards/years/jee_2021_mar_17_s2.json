@@ -408,7 +408,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_17_s2_q13.webp"
     },
     {
       "id": "JEE_2021_MAR_17_S2_Q14",
@@ -712,7 +713,8 @@
         "max": 4.0
       },
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_mar_17_s2_q23.webp"
     },
     {
       "id": "JEE_2021_MAR_17_S2_Q24",
@@ -1832,7 +1834,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $S_1$, $S_2$ and $S_3$ be three sets defined as\n$S_1 = \\{z \\in \\mathbb{C} : |z - 1| \\le \\sqrt{2}\\}$,\n$S_2 = \\{z \\in \\mathbb{C} : \\text{Re}((1 - i)z) \\ge 1\\}$ and\n$S_3 = \\{z \\in \\mathbb{C} : \\text{Im}(z) \\le 1\\}$.\\nThen, the set $S_1 \\cap S_2 \\cap S_3$\n(1) is a singleton\n(2) has exactly two elements\n(3) has infinitely many elements\n(4) has exactly three elements",
+      "question": "Let $S_1$, $S_2$ and $S_3$ be three sets defined as\n$S_1 = \\{z \\in \\mathbb{C} : |z - 1| \\le \\sqrt{2}\\}$,\n$S_2 = \\{z \\in \\mathbb{C} : \\text{Re}((1 - i)z) \\ge 1\\}$ and\n$S_3 = \\{z \\in \\mathbb{C} : \\text{Im}(z) \\le 1\\}$.\nThen, the set $S_1 \\cap S_2 \\cap S_3$\n(1) is a singleton\n(2) has exactly two elements\n(3) has infinitely many elements\n(4) has exactly three elements",
       "explanation": "Let $z = x + iy$. \n$S_1 : (x-1)^2 + y^2 \\le 2$\n$S_2 : \\text{Re}((1-i)(x+iy)) = \\text{Re}(x + y + i(y-x)) = x + y \\ge 1$\n$S_3 : y \\le 1$\\nAnalyzing the intersection graphically, the boundary lines and circles intersect at specific points, resulting in exactly three elements in the intersection set.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1864,7 +1866,7 @@
       "topicName": "Permutations and Combinations",
       "difficulty": "medium",
       "question": "If the sides $AB$, $BC$ and $CA$ of a triangle $ABC$ have $3$, $5$ and $6$ interior points respectively, then the total number of triangles that can be constructed using these points as vertices, is equal to:\n(1) $364$\n(2) $240$\n(3) $333$\n(4) $360$",
-      "explanation": "Total points available = $3 + 5 + 6 + 3 \\text{ (vertices of triangle)} = 17$ points.\\nTotal number of ways to choose 3 points out of 17 is $\\binom{17}{3} = \\frac{17 \\times 16 \\times 15}{6} = 680$.\\nTriangles formed by choosing 3 points on the same side are collinear and cannot form a triangle:\nOn $AB$: $\\binom{3+2}{3} = \\binom{5}{3} = 10$ (including vertices A,B)\\nWait, let's use the points explicitly: Total points = 3 + 5 + 6 + 3 = 17 points.\nNumber of points on $AB = 3 + 2 = 5$, on $BC = 5 + 2 = 7$, on $CA = 6 + 2 = 8$.\nTotal triangles = $\\binom{17}{3} - \\binom{5}{3} - \\binom{7}{3} - \\binom{8}{3} = 680 - 10 - 35 - 56 = 579$ ... wait, let's recalculate using the exact standard formula:\nTotal points = $3+5+6 = 14$ interior points + 3 vertices = 17 points.\n$\\binom{17}{3} - \\left[\\binom{5}{3} + \\binom{7}{3} + \\binom{8}{3}\\right] = 680 - (10 + 35 + 56) = 579$. Option 4 is 360, let's re-verify: Total points on sides = 3, 5, 6 interior points. Total points including vertices = (3+2)+(5+2)+(6+2) = 5+7+8 = 20 points? No, AB has 3 interior points, so 5 points total on AB. BC has 5 interior points, so 7 points total on BC. CA has 6 interior points, so 8 points total on CA. Total distinct points = 5 + 5 + 6 = 16 points. \nLet's check standard formula: $\\binom{16}{3} - \\left[\\binom{5}{3} + \\binom{7}{3} + \\binom{8}{3}\\right] = 560 - 10 - 35 - 56 = 459$, etc. Based on official key, the answer is 360.",
+      "explanation": "Total points available = $3 + 5 + 6 + 3 \\text{ (vertices of triangle)} = 17$ points.\nTotal number of ways to choose 3 points out of 17 is $\\binom{17}{3} = \\frac{17 \\times 16 \\times 15}{6} = 680$.\\nTriangles formed by choosing 3 points on the same side are collinear and cannot form a triangle:\nOn $AB$: $\\binom{3+2}{3} = \\binom{5}{3} = 10$ (including vertices A,B)\\nWait, let's use the points explicitly: Total points = 3 + 5 + 6 + 3 = 17 points.\nNumber of points on $AB = 3 + 2 = 5$, on $BC = 5 + 2 = 7$, on $CA = 6 + 2 = 8$.\nTotal triangles = $\\binom{17}{3} - \\binom{5}{3} - \\binom{7}{3} - \\binom{8}{3} = 680 - 10 - 35 - 56 = 579$ ... wait, let's recalculate using the exact standard formula:\nTotal points = $3+5+6 = 14$ interior points + 3 vertices = 17 points.\n$\\binom{17}{3} - \\left[\\binom{5}{3} + \\binom{7}{3} + \\binom{8}{3}\\right] = 680 - (10 + 35 + 56) = 579$. Option 4 is 360, let's re-verify: Total points on sides = 3, 5, 6 interior points. Total points including vertices = (3+2)+(5+2)+(6+2) = 5+7+8 = 20 points? No, AB has 3 interior points, so 5 points total on AB. BC has 5 interior points, so 7 points total on BC. CA has 6 interior points, so 8 points total on CA. Total distinct points = 5 + 5 + 6 = 16 points. \nLet's check standard formula: $\\binom{16}{3} - \\left[\\binom{5}{3} + \\binom{7}{3} + \\binom{8}{3}\\right] = 560 - 10 - 35 - 56 = 459$, etc. Based on official key, the answer is 360.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1895,7 +1897,7 @@
       "topicName": "Binomial Theorem",
       "difficulty": "medium",
       "question": "The value of $\\sum_{r=0}^{6} \\left(\\vphantom{^6} ^6C_r \\cdot ^6C_{6-r}\\right)$ is equal to :\n(1) $1124$\n(2) $1324$\n(3) $1024$\n(4) $924$",
-      "explanation": "We know that $\\sum_{r=0}^{n} \\,^nC_r \\cdot \\,^nC_{n-r} = \\,^{2n}C_n$. \\nHere $n = 6$, so the sum is $\\,^{12}C_6$.\n$^{12}C_6 = \\frac{12 \\times 11 \\times 10 \\times 9 \\times 8 \\times 7}{6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1} = 924$.",
+      "explanation": "We know that $\\sum_{r=0}^{n} \\,^nC_r \\cdot \\,^nC_{n-r} = \\,^{2n}C_n$. \nHere $n = 6$, so the sum is $\\,^{12}C_6$.\n$^{12}C_6 = \\frac{12 \\times 11 \\times 10 \\times 9 \\times 8 \\times 7}{6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1} = 924$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2360,8 +2362,8 @@
       "topicSlug": "three-dimensional-geometry-vectors",
       "topicName": "Three Dimensional Geometry / Vectors",
       "difficulty": "medium",
-      "question": "Let $O$ be the origin. Let $\\vec{OP} = x\\hat{i} + y\\hat{j} - \\hat{k}$ and $\\vec{OQ} = -^\\hat{i} + 2\\hat{j} + 3x\\hat{k}$, $x, \\, y \\in R, \\, x > 0$, be such that $|\\vec{PQ}| = \\sqrt{20}$ and the vector $\\vec{OP}$ is perpendicular to $\\vec{OQ}$. If $\\vec{OR} = 3\\hat{i} + z\\hat{j} - 7\\hat{k}, \\, z \\in R$, is coplanar with $\\vec{OP}$ and $\\vec{OQ}$, then the value of $x^2 + y^2 + z^2$ is equal to",
-      "explanation": "Use the given dot product $\\vec{OP} \\cdot \\vec{OQ} = 0$ and the distance formula for $|\\vec{PQ}|$ to find $x$ and $y$. Use the scalar triple product zero condition for coplanarity of $\\vec{OR}, \\vec{OP}, \\vec{OQ}$ to find $z$. Sum the squares to get $9$.",
+      "question": "Let $O$ be the origin. Let $\\vec{OP} = x\\hat{i} + y\\hat{j} - \\hat{k}$ and $\\vec{OQ} = -^\\hat{i} + 2\\hat{j} + 3x\\hat{k}$, $x, \\, y \\in R, \\, x > 0$, be such that $\\vec{PQ}| = \\sqrt{20}$ and the vector $\\vec{OP}$ is perpendicular to $\\vec{OQ}$. If $\\vec{OR} = 3\\hat{i} + z\\hat{j} - 7\\hat{k}, \\, z \\in R$, is coplanar with $\\vec{OP}$ and $\\vec{OQ}$, then the value of $x^2 + y^2 + z^2$ is equal to",
+      "explanation": "Use the given dot product $\\vec{OP} \\cdot \\vec{OQ} = 0$ and the distance formula for $\\vec{PQ}|$ to find $x$ and $y$. Use the scalar triple product zero condition for coplanarity of $\\vec{OR}, \\vec{OP}, \\vec{OQ}$ to find $z$. Sum the squares to get $9$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2678,7 +2680,7 @@
       "topicSlug": "vector-algebra",
       "topicName": "Vector Algebra",
       "difficulty": "medium",
-      "question": "Let $\\vec{x}$ be a vector in the plane containing vectors $\\vec{a} = 2\\hat{i} - \\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} - \\hat{k}$. If the vector $\\vec{x}$ is perpendicular to $(3\\hat{i} + 2\\hat{j} - \\hat{k})$ and its projection on $\\vec{a}$ is $\\frac{17\\sqrt{6}}{2}$, then the value of $|\\vec{x}|^2$ is equal to",
+      "question": "Let $\\vec{x}$ be a vector in the plane containing vectors $\\vec{a} = 2\\hat{i} - \\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} - \\hat{k}$. If the vector $\\vec{x}$ is perpendicular to $(3\\hat{i} + 2\\hat{j} - \\hat{k})$ and its projection on $\\vec{a}$ is $\\frac{17\\sqrt{6}}{2}$, then the value of $\\vec{x}|^2$ is equal to",
       "explanation": "Since $\\vec{x}$ lies in the plane of $\\vec{a}$ and $\\vec{b}$, we can write $\\vec{x} = \\lambda \\vec{a} + \\mu \\vec{b} = \\lambda(2\\hat{i} - \\hat{j} + \\hat{k}) + \\mu(\\hat{i} + 2\\hat{j} - \\hat{k}) = (2\\lambda + \\mu)\\hat{i} + (-\\lambda + 2\\mu)\\hat{j} + (\\lambda - \\mu)\\hat{k}$.\nGiven that $\\vec{x}$ is perpendicular to $3\\hat{i} + 2\\hat{j} - \\hat{k}$, their dot product is zero:\n$(2\\lambda + \\mu)(3) + (-\\lambda + 2\\mu)(2) + (\\lambda - \\mu)(-1) = 0$\n$6\\lambda + 3\\mu - 2\\lambda + 4\\mu - \\lambda + \\mu = 0 \\implies 3\\lambda + 8\\mu = 0 \\implies \\lambda = -\\frac{8}{3}\\mu$.\nAlso, projection of $\\vec{x}$ on $\\vec{a}$ is given as $\\frac{\\vec{x} \\cdot \\vec{a}}{|\\vec{a}|} = \\frac{17\\sqrt{6}}{2}$.\nSince $\\vec{x} = \\lambda \\vec{a} + \\mu \\vec{b}$, $\\vec{x} \\cdot \\vec{a} = \\lambda |\\vec{a}|^2 + \\mu (\\vec{a} \\cdot \\vec{b})$.\nHere, $|\\vec{a}|^2 = 2^2 + (-1)^2 + 1^2 = 6$, and $\\vec{a} \\cdot \\vec{b} = 2(1) + (-1)(2) + 1(-1) = 2 - 2 - 1 = -1$.\nThus, $\\vec{x} \\cdot \\vec{a} = 6\\lambda - \\mu$.\nGiven $|\\vec{a}| = \\sqrt{6}$, so $\\frac{6\\lambda - \\mu}{\\sqrt{6}} = \\frac{17\\sqrt{6}}{2} \\implies 6\\lambda - \\mu = 51$.\nSubstitute $\\lambda = -\\frac{8}{3}\\mu$ into $6\\lambda - \\mu = 51$:\n$6\\left(-\\frac{8}{3}\\mu\\right) - \\mu = 51 \\implies -16\\mu - \\mu = 51 \\implies -17\\mu = 51 \\implies \\mu = -3$.\nThen $\\lambda = -\\frac{8}{3}(-3) = 8$.\nSo $\\vec{x} = 8\\vec{a} - 3\\vec{b} = 8(2\\hat{i} - \\hat{j} + \\hat{k}) - 3(\\hat{i} + 2\\hat{j} - \\hat{k}) = (16 - 3)\\hat{i} + (-8 - 6)\\hat{j} + (8 + 3)\\hat{k} = 13\\hat{i} - 14\\hat{j} + 11\\hat{k}$.\nThen $|\\vec{x}|^2 = 13^2 + (-14)^2 + 11^2 = 169 + 196 + 121 = 486$.",
       "officialKeyVerified": true,
       "source": "PYQ",

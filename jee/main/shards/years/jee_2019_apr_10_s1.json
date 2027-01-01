@@ -782,7 +782,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_apr_10_s1_q25.webp"
     },
     {
       "id": "JEE_2019_APR_10_S1_Q26",
@@ -2083,7 +2084,7 @@
       "topicName": "Trigonometry",
       "difficulty": "medium",
       "question": "All the pairs $(x, y)$, that satisfy the inequality $2^{\\sqrt{\\sin^2 x - 2\\sin x + 5}} \\cdot \\frac{1}{4^{\\sin^2 y}} \\le 1$ also satisfy the equation:",
-      "explanation": "Given $2^{\\sqrt{(\\sin x - 1)^2 + 4}} \\le 4^{\\sin^2 y} = 2^{2 \\sin^2 y}$.\nSince $\\sqrt{(\\sin x - 1)^2 + 4} \\ge \\sqrt{4} = 2$, we have $2^{\\sqrt{(\\sin x - 1)^2 + 4}} \\ge 2^2 = 4$.\nAlso, $2^{2 \\sin^2 y} \\le 4$ implies $2 \\sin^2 y \\le 2 \\implies \\sin^2 y \\le 1$, which is always true, but for equality to hold simultaneously, we must have $\\sqrt{(\\sin x - 1)^2 + 4} = 2$ and $2 \\sin^2 y = 2$.\nThis gives $\\sin x = 1$ and $\\sin^2 y = 1$, hence $|\\sin x| = |\\sin y|$.",
+      "explanation": "Given $2^{\\sqrt{(\\sin x - 1)^2 + 4}} \\le 4^{\\sin^2 y} = 2^{2 \\sin^2 y}$.\nSince $\\sqrt{(\\sin x - 1)^2 + 4} \\ge \\sqrt{4} = 2$, we have $2^{\\sqrt{(\\sin x - 1)^2 + 4}} \\ge 2^2 = 4$.\nAlso, $2^{2 \\sin^2 y} \\le 4$ implies $2 \\sin^2 y \\le 2 \\implies \\sin^2 y \\le 1$, which is always true, but for equality to hold simultaneously, we must have $\\sqrt{(\\sin x - 1)^2 + 4} = 2$ and $2 \\sin^2 y = 2$.\nThis gives $\\sin x = 1$ and $\\sin^2 y = 1$, hence $\\sin x| = |\\sin y|$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2641,7 +2642,7 @@
       "topicSlug": "coordinate-geometry",
       "topicName": "Coordinate Geometry",
       "difficulty": "easy",
-      "question": "The region represented by $|x - y| \\le 2$ and $|x + y| \\le 2$ is bounded by a",
+      "question": "The region represented by $|x - y| \\le 2$ and $x + y| \\le 2$ is bounded by a",
       "explanation": "The inequalities represent a square with vertices $(\\pm 2, 0)$ and $(0, \\pm 2)$. The side length of this square is $\\sqrt{2^2 + 2^2} = 2\\sqrt{2}$ units.",
       "officialKeyVerified": true,
       "source": "PYQ",

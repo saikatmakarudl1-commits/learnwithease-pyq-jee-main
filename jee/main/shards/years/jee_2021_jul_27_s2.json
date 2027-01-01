@@ -374,7 +374,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_27_s2_q12.webp"
     },
     {
       "id": "JEE_2021_JUL_27_S2_Q13",
@@ -625,7 +626,8 @@
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2021_jul_27_s2_q20.webp"
     },
     {
       "id": "JEE_2021_JUL_27_S2_Q21",
@@ -1865,7 +1867,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "hard",
-      "question": "Let $\\mathbb{C}$ be the set of all complex numbers. Let $S_1 = \\{z \\in \\mathbb{C} : |z-2| \\le 1\\}$ and $S_2 = \\{z \\in \\mathbb{C} : z(1+i) + \\bar{z}(1-i) \\ge 4\\}$. Then, the maximum value of $|z - \\frac{5}{2}|^2$ for $z \\in S_1 \\cap S_2$ is equal to :",
+      "question": "Let $\\mathbb{C}$ be the set of all complex numbers. Let $S_1 = \\{z \\in \\mathbb{C} : |z-2| \\le 1\\}$ and $S_2 = \\{z \\in \\mathbb{C} : z(1+i) + \\bar{z}(1-i) \\ge 4\\}$. Then, the maximum value of $z - \\frac{5}{2}|^2$ for $z \\in S_1 \\cap S_2$ is equal to :",
       "explanation": "S1 is a disk centered at (2,0) with radius 1. S2 simplifies to $x+y \\ge 2$. The intersection is a region in the complex plane. Calculating the distance from (5/2, 0) to the boundary points of the intersection yields the maximum value.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1896,8 +1898,8 @@
       "topicSlug": "trigonometry",
       "topicName": "Trigonometry",
       "difficulty": "medium",
-      "question": "If $\\tan(\\frac{\\pi}{9}), x, \\tan(\\frac{7\\pi}{18})$ are in arithmetic progression and $\\tan(\\frac{\\pi}{9}), y, \\tan(\\frac{5\\pi}{18})$ are also in arithmetic progression, then $|x-2y|$ is equal to :",
-      "explanation": "Using the property of AP, $2x = \\tan(\\frac{\\pi}{9}) + \\tan(\\frac{7\\pi}{18})$ and $2y = \\tan(\\frac{\\pi}{9}) + \\tan(\\frac{5\\pi}{18})$. Substituting these into $|x-2y|$ and using trigonometric identities leads to 0.",
+      "question": "If $\\tan(\\frac{\\pi}{9}), x, \\tan(\\frac{7\\pi}{18})$ are in arithmetic progression and $\\tan(\\frac{\\pi}{9}), y, \\tan(\\frac{5\\pi}{18})$ are also in arithmetic progression, then $x-2y|$ is equal to :",
+      "explanation": "Using the property of AP, $2x = \\tan(\\frac{\\pi}{9}) + \\tan(\\frac{7\\pi}{18})$ and $2y = \\tan(\\frac{\\pi}{9}) + \\tan(\\frac{5\\pi}{18})$. Substituting these into $x-2y|$ and using trigonometric identities leads to 0.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2362,7 +2364,7 @@
       "topicName": "Vector Algebra",
       "difficulty": "medium",
       "question": "Let $\\vec{a}, \\vec{b}$ and $\\vec{c}$ be three vectors such that $\\vec{a} = \\vec{b} \\times (\\vec{b} \\times \\vec{c})$. If magnitudes of the vectors $\\vec{a}, \\vec{b}$ and $\\vec{c}$ are $\\sqrt{2}, 1$ and $2$ respectively and the angle between $\\vec{b}$ and $\\vec{c}$ is $\\theta$ ($0 < \\theta < \\frac{\\pi}{2}$), then the value of $1 + \\tan \\theta$ is equal to :",
-      "explanation": "Given $\\vec{a} = \\vec{b} \\times (\\vec{b} \\times \\vec{c})$. Using the vector triple product formula $\\vec{A} \\times (\\vec{B} \\times \\vec{C}) = \\vec{B}(\\vec{A} \\cdot \\vec{C}) - \\vec{C}(\\vec{A} \\cdot \\vec{B})$, we have $\\vec{a} = \\vec{b}(\\vec{b} \\cdot \\vec{c}) - \\vec{c}(\\vec{b} \\cdot \\vec{b})$.\nSince $|\\vec{b}| = 1$, $\\vec{b} \\cdot \\vec{b} = 1$. Also $\\vec{b} \\cdot \\vec{c} = |\\vec{b}||\\vec{c}| \\cos \\theta = 1 \\cdot 2 \\cos \\theta = 2 \\cos \\theta$.\nSo, $\\vec{a} = (2 \\cos \\theta)\\vec{b} - \\vec{c}$.\nTaking the magnitude squared: $|\\vec{a}|^2 = |(2 \\cos \\theta)\\vec{b} - \\vec{c}|^2 = 4 \\cos^2 \\theta |\\vec{b}|^2 + |\\vec{c}|^2 - 4 \\cos \\theta (\\vec{b} \\cdot \\vec{c})$.\n$|\\vec{a}|^2 = 4 \\cos^2 \\theta (1) + 4 - 4 \\cos \\theta (2 \\cos \\theta) = 4 \\cos^2 \\theta + 4 - 8 \\cos^2 \\theta = 4 - 4 \\cos^2 \\theta = 4 \\sin^2 \\theta$.\nGiven $|\\vec{a}| = \\sqrt{2}$, so $|\\vec{a}|^2 = 2$.\n$4 \\sin^2 \\theta = 2 \\implies \\sin^2 \\theta = \\frac{1}{2} \\implies \\sin \\theta = \\frac{1}{\\sqrt{2}}$ (since $0 < \\theta < \\frac{\\pi}{2}$).\nThus $\\theta = \\frac{\\pi}{4}$.\nThen $1 + \\tan \\theta = 1 + \\tan(\\frac{\\pi}{4}) = 1 + 1 = 2$.",
+      "explanation": "Given $\\vec{a} = \\vec{b} \\times (\\vec{b} \\times \\vec{c})$. Using the vector triple product formula $\\vec{A} \\times (\\vec{B} \\times \\vec{C}) = \\vec{B}(\\vec{A} \\cdot \\vec{C}) - \\vec{C}(\\vec{A} \\cdot \\vec{B})$, we have $\\vec{a} = \\vec{b}(\\vec{b} \\cdot \\vec{c}) - \\vec{c}(\\vec{b} \\cdot \\vec{b})$.\nSince $|\\vec{b}| = 1$, $\\vec{b} \\cdot \\vec{b} = 1$. Also $\\vec{b} \\cdot \\vec{c} = |\\vec{b}||\\vec{c}| \\cos \\theta = 1 \\cdot 2 \\cos \\theta = 2 \\cos \\theta$.\nSo, $\\vec{a} = (2 \\cos \\theta)\\vec{b} - \\vec{c}$.\nTaking the magnitude squared: $|\\vec{a}|^2 = |(2 \\cos \\theta)\\vec{b} - \\vec{c}|^2 = 4 \\cos^2 \\theta |\\vec{b}|^2 + |\\vec{c}|^2 - 4 \\cos \\theta (\\vec{b} \\cdot \\vec{c})$.\n$|\\vec{a}|^2 = 4 \\cos^2 \\theta (1) + 4 - 4 \\cos \\theta (2 \\cos \\theta) = 4 \\cos^2 \\theta + 4 - 8 \\cos^2 \\theta = 4 - 4 \\cos^2 \\theta = 4 \\sin^2 \\theta$.\nGiven $|\\vec{a}| = \\sqrt{2}$, so $\\vec{a}|^2 = 2$.\n$4 \\sin^2 \\theta = 2 \\implies \\sin^2 \\theta = \\frac{1}{2} \\implies \\sin \\theta = \\frac{1}{\\sqrt{2}}$ (since $0 < \\theta < \\frac{\\pi}{2}$).\nThus $\\theta = \\frac{\\pi}{4}$.\nThen $1 + \\tan \\theta = 1 + \\tan(\\frac{\\pi}{4}) = 1 + 1 = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -156,7 +156,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_28_s2_q05.webp"
     },
     {
       "id": "JEE_2022_JUN_28_S2_Q06",
@@ -592,7 +593,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2022_jun_28_s2_q19.webp"
     },
     {
       "id": "JEE_2022_JUN_28_S2_Q20",
@@ -870,8 +872,8 @@
       "topicSlug": "semiconductors",
       "topicName": "Semiconductors",
       "difficulty": "medium",
-      "question": "A Zener of breakdown voltage $V_Z = 8\\text{ V}$ and maximum Zener current, $I_{ZM} = 10\\text{ mA}$ is subjected to an input voltage $V_i = 10\\text{ V}$ with series resistance $R = 100\\text{ \\Omega}$. In the given circuit $R_L$ represents the variable load resistance. The ratio of maximum and minimum value of $R_L$ is _____ .",
-      "explanation": "Current through series resistor $I = \\frac{V_i - V_Z}{R} = \\frac{10 - 8}{100} = 0.02\\text{ A} = 20\\text{ mA}$. $I = I_Z + I_L$. For $R_{L,min}$, $I_Z = I_{ZM} = 10\\text{ mA}$, so $I_L = 20 - 10 = 10\\text{ mA}$. $R_{L,min} = \\frac{V_Z}{I_L} = \\frac{8}{10\\text{ mA}} = 800\\text{ \\Omega}$. For $R_{L,max}$, $I_Z = 0$, so $I_L = 20\\text{ mA}$. $R_{L,max} = \\frac{8}{20\\text{ mA}} = 400\\text{ \\Omega}$. The ratio $R_{L,max}/R_{L,min}$ is $800/400 = 2$.",
+      "question": "A Zener of breakdown voltage $V_Z = 8\\text{ V}$ and maximum Zener current, $I_{ZM} = 10\\text{ mA}$ is subjected to an input voltage $V_i = 10\\text{ V}$ with series resistance $R = 100\\Omega$. In the given circuit $R_L$ represents the variable load resistance. The ratio of maximum and minimum value of $R_L$ is _____ .",
+      "explanation": "Current through series resistor $I = \\frac{V_i - V_Z}{R} = \\frac{10 - 8}{100} = 0.02\\text{ A} = 20\\text{ mA}$. $I = I_Z + I_L$. For $R_{L,min}$, $I_Z = I_{ZM} = 10\\text{ mA}$, so $I_L = 20 - 10 = 10\\text{ mA}$. $R_{L,min} = \\frac{V_Z}{I_L} = \\frac{8}{10\\text{ mA}} = 800\\Omega$. For $R_{L,max}$, $I_Z = 0$, so $I_L = 20\\text{ mA}$. $R_{L,max} = \\frac{8}{20\\text{ mA}} = 400\\Omega$. The ratio $R_{L,max}/R_{L,min}$ is $800/400 = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "jee/main/assets/jee_2022_jun_28_s2_q29.webp",
@@ -900,7 +902,7 @@
       "topicName": "Units and Measurements",
       "difficulty": "medium",
       "question": "A student in the laboratory measures thickness of a wire using screw gauge. The readings are $1.22\\text{ mm}, 1.23\\text{ mm}, 1.19\\text{ mm}$ and $1.20\\text{ mm}$. The percentage error is $\\frac{x}{121}\\%$. The value of $x$ is _____ .",
-      "explanation": "Mean value $\\bar{a} = \\frac{1.22+1.23+1.19+1.20}{4} = 1.21\\text{ mm}$. Absolute errors: $|1.22-1.21|=0.01, |1.23-1.21|=0.02, |1.19-1.21|=0.02, |1.20-1.21|=0.01$. Mean absolute error $\\Delta\\bar{a} = \\frac{0.01+0.02+0.02+0.01}{4} = 0.015\\text{ mm}$. Percentage error = $\\frac{0.015}{1.21} \\times 100 = \\frac{1.5}{121} \\times 100 = \\frac{150}{121}\\%$. Thus $x = 150$.",
+      "explanation": "Mean value $\\bar{a} = \\frac{1.22+1.23+1.19+1.20}{4} = 1.21\\text{ mm}$. Absolute errors: $1.22-1.21|=0.01, |1.23-1.21|=0.02, |1.19-1.21|=0.02, |1.20-1.21|=0.01$. Mean absolute error $\\Delta\\bar{a} = \\frac{0.01+0.02+0.02+0.01}{4} = 0.015\\text{ mm}$. Percentage error = $\\frac{0.015}{1.21} \\times 100 = \\frac{1.5}{121} \\times 100 = \\frac{150}{121}\\%$. Thus $x = 150$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1663,7 +1665,7 @@
       "topicSlug": "electrochemistry",
       "topicName": "Electrochemistry",
       "difficulty": "medium",
-      "question": "For the given reactions $\\text{Sn}^{2+} + 2e^{-} \\rightarrow \\text{Sn}$ and $\\text{Sn}^{4+} + 4e^{-} \\rightarrow \\text{Sn}$, the electrode potentials are $E^{\\circ}_{\\text{Sn}^{2+}/\\text{Sn}} = -0.140 \\text{ V}$ and $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}} = 0.010 \\text{ V}$. The magnitude of standard electrode potential for $\\text{Sn}^{4+}/\\text{Sn}^{2+}$ i.e. $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}^{2+}}$ is $\\text{____} \\times 10^{-2} \\text{ V}$ (Nearest integer)",
+      "question": "For the given reactions $\\text{Sn}^{2+} + 2e^{-} \\rightarrow \\text{Sn}$ and $\\text{Sn}^{4+} + 4e^{-} \\rightarrow \\text{Sn}$, the electrode potentials are $E^{\\circ}_{\\text{Sn}^{2+}/\\text{Sn}} = -0.140 \\text{ V}$ and $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}} = 0.010 \\text{ V}$. The magnitude of standard electrode potential for $\\text{Sn}^{4+}/\\text{Sn}^{2+}$ i.e. $E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}^{2+}}$ is $\\underline{\\hspace{2.5em}} \\times 10^{-2} \\text{ V}$ (Nearest integer)",
       "explanation": "Using the relation $\\Delta G^{\\circ}_{3} = \\Delta G^{\\circ}_{2} - \\Delta G^{\\circ}_{1}$, where $\\Delta G^{\\circ} = -nFE^{\\circ}$. For the reaction $\\text{Sn}^{4+} + 2e^{-} \\rightarrow \\text{Sn}^{2+}$, $n=2$. Thus, $2 \\times E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}^{2+}} = 4 \\times E^{\\circ}_{\\text{Sn}^{4+}/\\text{Sn}} - 2 \\times E^{\\circ}_{\\text{Sn}^{2+}/\\text{Sn}}$. Substituting values: $2 \\times E^{\\circ} = 4(0.010) - 2(-0.140) = 0.040 + 0.280 = 0.320$. So, $E^{\\circ} = 0.160 \\text{ V} = 16 \\times 10^{-2} \\text{ V}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1691,7 +1693,7 @@
       "topicSlug": "modern-physics",
       "topicName": "Modern Physics",
       "difficulty": "medium",
-      "question": "A radioactive element has a half life of 200 days. The percentage of original activity remaining after 83 days is $\\text{____}$ (Nearest integer) (Given : antilog $0.125 = 1.333$, antilog $0.693 = 4.93$)",
+      "question": "A radioactive element has a half life of 200 days. The percentage of original activity remaining after 83 days is $\\underline{\\hspace{2.5em}}$ (Nearest integer) (Given : antilog $0.125 = 1.333$, antilog $0.693 = 4.93$)",
       "explanation": "The activity $A$ at time $t$ is given by $A = A_{0} e^{-\\lambda t}$, where $\\lambda = \\frac{\\ln 2}{T_{1/2}}$. Thus, $A/A_{0} = e^{-(\\ln 2 \\cdot t) / T_{1/2}} = 2^{-t/T_{1/2}}$. Given $t=83$ and $T_{1/2}=200$, $t/T_{1/2} = 83/200 = 0.415$. $A/A_{0} = 2^{-0.415} = 1 / 2^{0.415}$. Using $\\ln 2 \\approx 0.693$, $2^{0.415} = e^{0.693 \\times 0.415} \\approx e^{0.287}$. Alternatively, using the provided antilog values, the calculation yields approximately $75\\\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1775,7 +1777,7 @@
       "topicSlug": "organic-chemistry",
       "topicName": "Organic Chemistry",
       "difficulty": "hard",
-      "question": "The major product of the following reaction contains $\\text{____}$ bromine atom(s).",
+      "question": "The major product of the following reaction contains $\\underline{\\hspace{2.5em}}$ bromine atom(s).",
       "explanation": "The reaction is a radical substitution (allylic bromination) using $\\text{Br}_{2}$ under UV light (hv). The substrate is 2-methyl-2H-chromene. The allylic position is the carbon adjacent to the double bond. Radical bromination at the allylic position results in the substitution of one hydrogen atom with one bromine atom. Thus, the major product contains 1 bromine atom.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2081,7 +2083,7 @@
       "topicName": "Sets, Relations and Functions",
       "difficulty": "easy",
       "question": "Let $R_1 = \\{(a, b) \\in \\mathbb{N} \\times \\mathbb{N} : |a - b| \\le 13\\}$ and $R_2 = \\{(a, b) \\in \\mathbb{N} \\times \\mathbb{N} : |a - b| \\neq 13\\}$. Then on $\\mathbb{N}$:",
-      "explanation": "For $R_1$: Reflexive and symmetric hold, but transitivity fails (e.g., $|15 - 3| = 12 \\le 13$ and $|3 - 0|$ not applicable, or take $a=14, b=1, c=14$, wait: $|14-1|=13$ and $|1-14|=13$, but transitivity fails for larger chains). For $R_2$: Reflexivity fails since $|a-a| = 0 \\neq 13$ is false (actually $|a-a| = 0$, so $(a,a) \\in R_2$ is true for $0 \\neq 13$). However, symmetry holds, but reflexivity fails because $(13, 13)$ is not in $R_2$ since $|13-13| = 0 \\neq 13$ is false. Thus neither is an equivalence relation.",
+      "explanation": "For $R_1$: Reflexive and symmetric hold, but transitivity fails (e.g., $15 - 3| = 12 \\le 13$ and $3 - 0|$ not applicable, or take $a=14, b=1, c=14$, wait: $14-1|=13$ and $1-14|=13$, but transitivity fails for larger chains). For $R_2$: Reflexivity fails since $a-a| = 0 \\neq 13$ is false (actually $a-a| = 0$, so $(a,a) \\in R_2$ is true for $0 \\neq 13$). However, symmetry holds, but reflexivity fails because $(13, 13)$ is not in $R_2$ since $13-13| = 0 \\neq 13$ is false. Thus neither is an equivalence relation.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2453,7 +2455,7 @@
       "topicName": "Complex Numbers",
       "difficulty": "medium",
       "question": "Sum of squares of modulus of all the complex numbers $z$ satisfying $\\bar{z} = iz^2 + z^2 - \\bar{z}$ is equal to",
-      "explanation": "Given equation is $\\bar{z} = iz^2 + z^2 - \\bar{z}$ or $2\\bar{z} = z^2(1+i)$. Taking modulus on both sides, $2|z| = |z^2||1+i| \\Rightarrow 2|z| = |z|^2\\sqrt{2}$. Since $|z| = 0$ is a trivial solution, for $|z| \\neq 0$ we get $|z| = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$. The sum of squares of modulus of all such non-zero complex numbers is $|z|^2 = (\\sqrt{2})^2 = 2$.",
+      "explanation": "Given equation is $\\bar{z} = iz^2 + z^2 - \\bar{z}$ or $2\\bar{z} = z^2(1+i)$. Taking modulus on both sides, $2|z| = |z^2||1+i| \\Rightarrow 2|z| = |z|^2\\sqrt{2}$. Since $z| = 0$ is a trivial solution, for $z| \\neq 0$ we get $z| = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$. The sum of squares of modulus of all such non-zero complex numbers is $z|^2 = (\\sqrt{2})^2 = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2648,8 +2650,8 @@
       "topicSlug": "matrices-and-determinants",
       "topicName": "Matrices and Determinants",
       "difficulty": "medium",
-      "question": "If the system of linear equations $2x - 3y = \\gamma + 5$, $\\alpha x + 5y = \\beta + 1$, where $\\alpha, \\beta, \\gamma \\in \\mathbb{R}$ has infinitely many solutions, then the value of $|9\\alpha + 3\\beta + 5\\gamma|$ is equal to",
-      "explanation": "For infinitely many solutions, the lines must be coincident, meaning $\\frac{2}{\\alpha} = \\frac{-3}{5} = \\frac{\\gamma + 5}{\\beta + 1}$. Solving this gives $\\alpha = -10/3$, and consistency relations yield the required value $|9\\alpha + 3\\beta + 5\\gamma| = 58$.",
+      "question": "If the system of linear equations $2x - 3y = \\gamma + 5$, $\\alpha x + 5y = \\beta + 1$, where $\\alpha, \\beta, \\gamma \\in \\mathbb{R}$ has infinitely many solutions, then the value of $9\\alpha + 3\\beta + 5\\gamma|$ is equal to",
+      "explanation": "For infinitely many solutions, the lines must be coincident, meaning $\\frac{2}{\\alpha} = \\frac{-3}{5} = \\frac{\\gamma + 5}{\\beta + 1}$. Solving this gives $\\alpha = -10/3$, and consistency relations yield the required value $9\\alpha + 3\\beta + 5\\gamma| = 58$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

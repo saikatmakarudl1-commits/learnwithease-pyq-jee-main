@@ -1920,7 +1920,7 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "Let $Z_1$ and $Z_2$ be any two complex number. Statement 1: $|Z_1 - Z_2| \\geq |Z_1| - |Z_2|$ Statement 2: $|Z_1 + Z_2| \\leq |Z_1| + |Z_2|$",
+      "question": "Let $Z_1$ and $Z_2$ be any two complex number. Statement 1: $Z_1 - Z_2| \\geq |Z_1| - |Z_2|$ Statement 2: $Z_1 + Z_2| \\leq |Z_1| + |Z_2|$",
       "explanation": "Both are standard triangle inequalities for complex numbers. They are independent properties.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2387,8 +2387,8 @@
       "topicSlug": "matrices",
       "topicName": "Matrices",
       "difficulty": "medium",
-      "question": "If $A = \\begin{pmatrix} \\alpha - 1 \\\\ 0 \\\\ 0 \\end{pmatrix}, B = \\begin{pmatrix} \\alpha + 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$ be two matrices, then $AB^T$ is a non-zero matrix for $|\\alpha|$ not equal to",
-      "explanation": "$AB^T = \\begin{pmatrix} \\alpha - 1 \\\\ 0 \\\\ 0 \\end{pmatrix} \\begin{pmatrix} \\alpha + 1 & 0 & 0 \\end{pmatrix} = \\begin{pmatrix} \\alpha^2 - 1 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. For this to be non-zero, $\\alpha^2 - 1 \\neq 0$, so $\\alpha \\neq \\pm 1$. Thus $|\\alpha| \\neq 1$.",
+      "question": "If $A = \\begin{pmatrix} \\alpha - 1 \\\\ 0 \\\\ 0 \\end{pmatrix}, B = \\begin{pmatrix} \\alpha + 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$ be two matrices, then $AB^T$ is a non-zero matrix for $\\alpha|$ not equal to",
+      "explanation": "$AB^T = \\begin{pmatrix} \\alpha - 1 \\\\ 0 \\\\ 0 \\end{pmatrix} \\begin{pmatrix} \\alpha + 1 & 0 & 0 \\end{pmatrix} = \\begin{pmatrix} \\alpha^2 - 1 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. For this to be non-zero, $\\alpha^2 - 1 \\neq 0$, so $\\alpha \\neq \\pm 1$. Thus $\\alpha| \\neq 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2698,7 +2698,7 @@
       "topicName": "Vectors",
       "difficulty": "medium",
       "question": "$ABCD$ is parallelogram. The position vectors of $A$ and $C$ are respectively, $3\\hat{i} + 3\\hat{j} + 5\\hat{k}$ and $\\hat{i} - 5\\hat{j} - 5\\hat{k}$. If $M$ is the midpoint of the diagonal $DB$, then the magnitude of the projection of $\\vec{OM}$ on $\\vec{OC}$, where $O$ is the origin, is",
-      "explanation": "In a parallelogram, diagonals bisect each other. $M$ is the midpoint of $AC$ as well. $\\vec{OM} = (A+C)/2 = (4\\hat{i} - 2\\hat{j} + 0\\hat{k})/2 = 2\\hat{i} - \\hat{j}$. $\\vec{OC} = \\hat{i} - 5\\hat{j} - 5\\hat{k}$. Projection = $|\\vec{OM} \\cdot \\vec{OC}| / |\\vec{OC}| = |2 + 5| / \\sqrt{1+25+25} = 7/\\sqrt{51}$.",
+      "explanation": "In a parallelogram, diagonals bisect each other. $M$ is the midpoint of $AC$ as well. $\\vec{OM} = (A+C)/2 = (4\\hat{i} - 2\\hat{j} + 0\\hat{k})/2 = 2\\hat{i} - \\hat{j}$. $\\vec{OC} = \\hat{i} - 5\\hat{j} - 5\\hat{k}$. Projection = $\\vec{OM} \\cdot \\vec{OC}| / |\\vec{OC}| = |2 + 5| / \\sqrt{1+25+25} = 7/\\sqrt{51}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2791,7 +2791,7 @@
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
       "question": "A line with positive direction cosines passes through the point $P(2, -1, 2)$ and makes equal angles with the coordinate axes. If the line meets the plane $2x + y + z = 9$ at point $Q$, then the length $PQ$ equals",
-      "explanation": "Since the line makes equal angles with the coordinate axes and has positive direction cosines, let the direction cosines be $(l, l, l)$.\nSince $l^2 + l^2 + l^2 = 1$, we have $3l^2 = 1 \\implies l = \\frac{1}{\\sqrt{3}}$ (taking positive value).\nThe equation of the line passing through $(2, -1, 2)$ with direction ratios $(1, 1, 1)$ is:\n$\\frac{x - 2}{1} = \\frac{y + 1}{1} = \\frac{z - 2}{1} = r$\nAny point on the line is given by $(r + 2, r - 1, r + 2)$.\nSince this point lies on the plane $2x + y + z = 9$, we substitute the coordinates into the plane equation:\n$2(r + 2) + (r - 1) + (r + 2) = 9$\n$2r + 4 + r - 1 + r + 2 = 9$\n$4r + 5 = 9 \\implies 4r = 4 \\implies r = 1$\nThe length $PQ$ is the distance between $(2, -1, 2)$ and the point corresponding to $r = 1$, which is $|r|\\sqrt{1^2+1^2+1^2} = 1 \\cdot \\sqrt{3} = \\sqrt{3}$.",
+      "explanation": "Since the line makes equal angles with the coordinate axes and has positive direction cosines, let the direction cosines be $(l, l, l)$.\nSince $l^2 + l^2 + l^2 = 1$, we have $3l^2 = 1 \\implies l = \\frac{1}{\\sqrt{3}}$ (taking positive value).\nThe equation of the line passing through $(2, -1, 2)$ with direction ratios $(1, 1, 1)$ is:\n$\\frac{x - 2}{1} = \\frac{y + 1}{1} = \\frac{z - 2}{1} = r$\nAny point on the line is given by $(r + 2, r - 1, r + 2)$.\nSince this point lies on the plane $2x + y + z = 9$, we substitute the coordinates into the plane equation:\n$2(r + 2) + (r - 1) + (r + 2) = 9$\n$2r + 4 + r - 1 + r + 2 = 9$\n$4r + 5 = 9 \\implies 4r = 4 \\implies r = 1$\nThe length $PQ$ is the distance between $(2, -1, 2)$ and the point corresponding to $r = 1$, which is $r|\\sqrt{1^2+1^2+1^2} = 1 \\cdot \\sqrt{3} = \\sqrt{3}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

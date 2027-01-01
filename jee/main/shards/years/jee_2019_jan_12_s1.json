@@ -239,7 +239,7 @@
       "topicName": "Heat Transfer",
       "difficulty": "medium",
       "question": "A cylinder of radius $R$ is surrounded by a cylindrical shell of inner radius $R$ and outer radius $2R$. The thermal conductivity ofправля material of the inner cylinder is $K_1$ and that of the outer cylinder is $K_2$. Assuming no loss of heat, the effective thermal conductivity of the system for heat flowing along the length of the cylinder is:",
-      "explanation": "For heat flowing along the length (parallel combination), the effective thermal conductivity $K_{eff}$ is given by:\n$$K_{eff} = \\frac{K_1 A_1 + K_2 A_2}{A_1 + A_2}$|\nHere, area of inner cylinder $A_1 = \\pi R^2$ and area of outer cylinder shell $A_2 = \\pi (2R)^2 - \\pi R^2 = 3\\pi R^2$.\nTotal area $A_1 + A_2 = 4\\pi R^2$.\nTherefore,\n$$K_{eff} = \\frac{K_1(\\pi R^2) + K_2(3\\pi R^2)}{4\\pi R^2} = \\frac{K_1 + 3K_2}{4}$$",
+      "explanation": "For heat flowing along the length (parallel combination), the effective thermal conductivity $K_{eff}$ is given by:\n$$K_{eff} = \\frac{K_1 A_1 + K_2 A_2}{A_1 + A_2}$$\nHere, area of inner cylinder $A_1 = \\pi R^2$ and area of outer cylinder shell $A_2 = \\pi (2R)^2 - \\pi R^2 = 3\\pi R^2$.\nTotal area $A_1 + A_2 = 4\\pi R^2$.\nTherefore,\n$$K_{eff} = \\frac{K_1(\\pi R^2) + K_2(3\\pi R^2)}{4\\pi R^2} = \\frac{K_1 + 3K_2}{4}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -344,7 +344,8 @@
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "diagramPath": "jee/main/assets/jee_2019_jan_12_s1_q11.webp"
     },
     {
       "id": "JEE_2019_JAN_12_S1_Q12",
@@ -901,8 +902,8 @@
       "topicSlug": "units-and-measurements",
       "topicName": "Units and Measurements",
       "difficulty": "medium",
-      "question": "The least count of the main scale of a screw gauge is $1\\text{ mm}$. The minimum number of divisions on its circular scale required to measure $5\\text{ \\mu m}$ diameter of a wire is:",
-      "explanation": "Least count (L.C.) of screw gauge = $\\frac{\\text{Pitch}}{\\text{Number of circular scale divisions } (N)}$.\nGiven L.C. $= 5\\text{ \\mu m} = 5 \\times 10^{-3}\\text{ mm}$.\nPitch = Main scale least count = $1\\text{ mm}$.\n$5 \\times 10^{-3} = \\frac{1}{N} \\implies N = \\frac{1}{5 \\times 10^{-3}} = \\frac{1000}{5} = 200$.",
+      "question": "The least count of the main scale of a screw gauge is $1\\text{ mm}$. The minimum number of divisions on its circular scale required to measure $5\\mu\\text{ m}$ diameter of a wire is:",
+      "explanation": "Least count (L.C.) of screw gauge = $\\frac{\\text{Pitch}}{\\text{Number of circular scale divisions } (N)}$.\nGiven L.C. $= 5\\mu\\text{ m} = 5 \\times 10^{-3}\\text{ mm}$.\nPitch = Main scale least count = $1\\text{ mm}$.\n$5 \\times 10^{-3} = \\frac{1}{N} \\implies N = \\frac{1}{5 \\times 10^{-3}} = \\frac{1000}{5} = 200$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1494,8 +1495,8 @@
       "topicSlug": "chemical-kinetics",
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
-      "question": "Decomposition of $\\text{X}$ exhibits a rate constant of $0.05\\text{ \\mu g/year}$. How many years are required for the decomposition of $5\\text{ \\mu g}$ of $\\text{X}$ into $2.5\\text{ \\mu g}$?",
-      "explanation": "The unit of the rate constant ($\\mu\\text{g/year}$) indicates a zero-order reaction.\nFor a zero-order reaction, $t = \\frac{[A]_0 - [A]_t}{k}$.\nGiven: $[A]_0 = 5\\text{ \\mu g}$, $[A]_t = 2.5\\text{ \\mu g}$, and $k = 0.05\\text{ \\mu g/year}$.\n$$t = \\frac{5 - 2.5}{0.05} = \\frac{2.5}{0.05} = 50\\text{ years}$$",
+      "question": "Decomposition of $\\text{X}$ exhibits a rate constant of $0.05\\mu\\text{ g/year}$. How many years are required for the decomposition of $5\\mu\\text{ g}$ of $\\text{X}$ into $2.5\\mu\\text{ g}$?",
+      "explanation": "The unit of the rate constant ($\\mu\\text{g/year}$) indicates a zero-order reaction.\nFor a zero-order reaction, $t = \\frac{[A]_0 - [A]_t}{k}$.\nGiven: $[A]_0 = 5\\mu\\text{ g}$, $[A]_t = 2.5\\mu\\text{ g}$, and $k = 0.05\\mu\\text{ g/year}$.\n$$t = \\frac{5 - 2.5}{0.05} = \\frac{2.5}{0.05} = 50\\text{ years}$$",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1906,7 +1907,7 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "-\\frac{1}{2}",
+        "$-\\frac{1}{2}$",
         "4",
         "2",
         "1"
@@ -1932,14 +1933,14 @@
       "topicSlug": "complex-numbers",
       "topicName": "Complex Numbers",
       "difficulty": "medium",
-      "question": "If $\\frac{z - \\alpha}{z + \\alpha} (\\alpha \\in R)$ is a purely imaginary number and $|z| = 2$, then a value of $\\alpha$ is :",
-      "explanation": "Let $w = \\frac{z-\\alpha}{z+\\alpha}$. Since $w$ is purely imaginary, $w + \\bar{w} = 0$. Thus $\\frac{z-\\alpha}{z+\\alpha} + \\frac{\\bar{z}-\\alpha}{\\bar{z}+\\alpha} = 0$. Simplifying gives $z\\bar{z} + \\alpha z - \\alpha \\bar{z} - \\alpha^2 + z\\bar{z} - \\alpha z + \\alpha \\bar{z} - \\alpha^2 = 0$, so $2|z|^2 - 2\\alpha^2 = 0$. Given $|z|=2$, $2(4) - 2\\alpha^2 = 0 \\implies \\alpha^2 = 4 \\implies \\alpha = 2$.",
+      "question": "If $\\frac{z - \\alpha}{z + \\alpha} (\\alpha \\in R)$ is a purely imaginary number and $z| = 2$, then a value of $\\alpha$ is :",
+      "explanation": "Let $w = \\frac{z-\\alpha}{z+\\alpha}$. Since $w$ is purely imaginary, $w + \\bar{w} = 0$. Thus $\\frac{z-\\alpha}{z+\\alpha} + \\frac{\\bar{z}-\\alpha}{\\bar{z}+\\alpha} = 0$. Simplifying gives $z\\bar{z} + \\alpha z - \\alpha \\bar{z} - \\alpha^2 + z\\bar{z} - \\alpha z + \\alpha \\bar{z} - \\alpha^2 = 0$, so $2|z|^2 - 2\\alpha^2 = 0$. Given $z|=2$, $2(4) - 2\\alpha^2 = 0 \\implies \\alpha^2 = 4 \\implies \\alpha = 2$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
         "1",
         "1/2",
-        "\\sqrt{2}",
+        "$\\sqrt{2}$",
         "2"
       ],
       "correctIndex": 3,
@@ -2057,7 +2058,7 @@
       "topicName": "Sequences and Series",
       "difficulty": "medium",
       "question": "Given that the product of three consecutive terms in a G.P. is $512$. When $4$ is added to both the first and the second terms, the resulting three numbers form an A.P. Determine the sum of the original three terms of the G.P.",
-      "explanation": "Let the three consecutive terms of the G.P. be $\\frac{a}{r}$, $a$, and $ar$.\n\n1. **Use the product of the terms:**\n$$\\left(\\frac{a}{r}\\right) \\cdot (a) \\cdot (ar) = 512$$\n$$a^3 = 512 \\implies a = 8$$\n\n2. **Form the new terms in A.P.:**\nAdding $4$ to the first and second terms gives:\n- First term: $\\frac{8}{r} + 4$\n- Second term: $8 + 4 = 12$\n- Third term: $8r$\n\nSince these three numbers form an A.P., twice the middle term equals the sum of the outer terms:\n$$2(12) = \\left(\\frac{8}{r} + 4\\right) + 8r$$\n$$24 = \\frac{8}{r} + 4 + 8r$$\n$$20 = 8\\left(\\frac{1}{r} + r\\right)$$\n$$\\frac{1}{r} + r = \\frac{20}{8} = \\frac{5}{2}$$<br>\n\n3. **Solve for $r$:**\n$$2r^2 - 5r + 2 = 0$$\n$$(2r - 1)(r - 2) = 0$$\nThus, $r = 2$ or $r = \\frac{1}{2}$. Both values yield the same set of terms: $4$, $8$, and $16$.\n\n4. **Find the sum of the original terms:**\n$$\\text{Sum} = 4 + 8 + 16 = 28$$\n\nTherefore, the correct option is (1).",
+      "explanation": "Let the three consecutive terms of the G.P. be $\\frac{a}{r}$, $a$, and $ar$.\n\n1. **Use the product of the terms:**\n$$\\left(\\frac{a}{r}\\right) \\cdot (a) \\cdot (ar) = 512$$\n$$a^3 = 512 \\implies a = 8$$\n\n2. **Form the new terms in A.P.:**\nAdding $4$ to the first and second terms gives:\n- First term: $\\frac{8}{r} + 4$\n- Second term: $8 + 4 = 12$\n- Third term: $8r$\n\nSince these three numbers form an A.P., twice the middle term equals the sum of the outer terms:\n$$2(12) = \\left(\\frac{8}{r} + 4\\right) + 8r$$\n$$24 = \\frac{8}{r} + 4 + 8r$$\n$$20 = 8\\left(\\frac{1}{r} + r\\right)$$\n$$\\frac{1}{r} + r = \\frac{20}{8} = \\frac{5}{2}$$\n\n3. **Solve for $r$:**\n$$2r^2 - 5r + 2 = 0$$\n$$(2r - 1)(r - 2) = 0$$\nThus, $r = 2$ or $r = \\frac{1}{2}$. Both values yield the same set of terms: $4$, $8$, and $16$.\n\n4. **Find the sum of the original terms:**\n$$\\text{Sum} = 4 + 8 + 16 = 28$$\n\nTherefore, the correct option is (1).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2093,8 +2094,8 @@
       "source": "PYQ",
       "options": [
         "$1 : 4(16)^{\\frac{1}{3}}$",
-        "$4(36)^{\\frac{1}{3}} : 1",
-        "$2(36)^{\\frac{1}{3}} : 1",
+        "$4(36)^{\\frac{1}{3}} : 1$",
+        "$2(36)^{\\frac{1}{3}} : 1$",
         "$1 : 2(6)^{\\frac{1}{3}}$"
       ],
       "correctIndex": 1,
@@ -2212,7 +2213,7 @@
       "topicName": "Coordinate Geometry",
       "difficulty": "medium",
       "question": "If a variable line $3x + 4y - \\lambda = 0$ is such that the two circles $x^2 + y^2 - 2x - 2y + 1 = 0$ and $x^2 + y^2 - 18x - 2y + 78 = 0$ are on its opposite sides, then the set of all values of $\\lambda$ is the interval :",
-      "explanation": "For the circles to be on opposite sides of the line $L(x, y) = 3x + 4y - \\lambda = 0$, the centers $C_1(1, 1)$ and $C_2(9, 1)$ must satisfy $L(C_1) \\cdot L(C_2) < 0$. $L(1, 1) = 3(1) + 4(1) - \\lambda = 7 - \\lambda$. $L(9, 1) = 3(9) + 4(1) - \\lambda = 31 - \\lambda$. Thus $(7 - \\lambda)(31 - \\lambda) < 0$, which gives $\\lambda \\in (7, 31)$. Additionally, the line must not intersect the circles. The distance from $C_1$ to the line must be greater than radius $r_1=1$: $|3(1)+4(1)-\\lambda|/5 > 1 \\Rightarrow |7-\\lambda| > 5 \\Rightarrow \\lambda < 2$ or $\\lambda > 12$. From $C_2$, radius $r_2=2$: $|3(9)+4(1)-\\lambda|/5 > 2 \\Rightarrow |31-\\lambda| > 10 \\Rightarrow \\lambda < 21$ or $\\lambda > 41$. Combining these, we get $\\lambda \\in [12, 21]$.",
+      "explanation": "For the circles to be on opposite sides of the line $L(x, y) = 3x + 4y - \\lambda = 0$, the centers $C_1(1, 1)$ and $C_2(9, 1)$ must satisfy $L(C_1) \\cdot L(C_2) < 0$. $L(1, 1) = 3(1) + 4(1) - \\lambda = 7 - \\lambda$. $L(9, 1) = 3(9) + 4(1) - \\lambda = 31 - \\lambda$. Thus $(7 - \\lambda)(31 - \\lambda) < 0$, which gives $\\lambda \\in (7, 31)$. Additionally, the line must not intersect the circles. The distance from $C_1$ to the line must be greater than radius $r_1=1$: $3(1)+4(1)-\\lambda|/5 > 1 \\Rightarrow |7-\\lambda| > 5 \\Rightarrow \\lambda < 2$ or $\\lambda > 12$. From $C_2$, radius $r_2=2$: $3(9)+4(1)-\\lambda|/5 > 2 \\Rightarrow |31-\\lambda| > 10 \\Rightarrow \\lambda < 21$ or $\\lambda > 41$. Combining these, we get $\\lambda \\in [12, 21]$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

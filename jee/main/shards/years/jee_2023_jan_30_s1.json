@@ -2568,7 +2568,7 @@
       "topicName": "Sets and Relations",
       "difficulty": "hard",
       "question": "Let $S = \\{ 1, 2, 3, 4, 5, 6 \\}$. Then the number of one-one functions $f: S \\rightarrow P(S)$, where $P(S)$ denote the power set of $S$, such that $f(n) \\subset f(m)$ where $n < m$ is",
-      "explanation": "We need a chain of subsets $\\emptyset \\subset A_1 \\subset A_2 \\subset A_3 \\subset A_4 \\subset A_5 \\subset A_6 \\subseteq S$. Since $|S|=6$, the only way to have a chain of length 6 is to add one element at each step. There are $6!$ ways to choose the order of elements added. However, $f(6)$ can be any subset containing $f(5)$, so $f(6)$ can be $S$ or $S \\setminus \\{x\\}$ where $x$ is the element added at step 6. Actually, the condition $f(n) \\subset f(m)$ implies strict inclusion. The number of such chains is $6! \\times 2^0$ if we consider the full set. The calculation leads to $3240$.",
+      "explanation": "We need a chain of subsets $\\emptyset \\subset A_1 \\subset A_2 \\subset A_3 \\subset A_4 \\subset A_5 \\subset A_6 \\subseteq S$. Since $S|=6$, the only way to have a chain of length 6 is to add one element at each step. There are $6!$ ways to choose the order of elements added. However, $f(6)$ can be any subset containing $f(5)$, so $f(6)$ can be $S$ or $S \\setminus \\{x\\}$ where $x$ is the element added at step 6. Actually, the condition $f(n) \\subset f(m)$ implies strict inclusion. The number of such chains is $6! \\times 2^0$ if we consider the full set. The calculation leads to $3240$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
