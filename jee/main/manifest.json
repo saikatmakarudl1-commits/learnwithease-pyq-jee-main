@@ -3,9 +3,9 @@
   "exam": "JEE",
   "paper": "MAIN",
   "paperName": "JEE Main (Paper 1 — B.E./B.Tech)",
-  "updatedAt": "2027-01-01T04:55:36.036777+00:00",
-  "totalQuestions": 1280,
-  "totalGate2027Eligible": 1273,
+  "updatedAt": "2027-01-01T05:08:47.549782+00:00",
+  "totalQuestions": 1825,
+  "totalGate2027Eligible": 1816,
   "totalPdfs": 173,
   "yearRange": [
     2002,
@@ -230,8 +230,8 @@
       "pdfPath": "jee/main/pdfs/questions/jee_2024_apr_05_s2_QP.pdf",
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2024_apr_05_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2024_apr_05_s2.json",
-      "questionCount": 85,
-      "gate2027EligibleCount": 85,
+      "questionCount": 90,
+      "gate2027EligibleCount": 90,
       "pdfSizeKb": 4195,
       "hasPdf": true,
       "hasParsedQuestions": true
@@ -279,10 +279,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2024_apr_08_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2024_apr_08_s1.json",
       "questionCount": 90,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 89,
       "pdfSizeKb": 4509,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2024_apr_08_s2",
@@ -295,10 +295,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2024_apr_08_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2024_apr_08_s2.json",
       "questionCount": 90,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 90,
       "pdfSizeKb": 3834,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2024_apr_09_s1",
@@ -311,10 +311,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2024_apr_09_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2024_apr_09_s1.json",
       "questionCount": 90,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 90,
       "pdfSizeKb": 4254,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2024_apr_09_s2",
@@ -327,10 +327,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2024_apr_09_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2024_apr_09_s2.json",
       "questionCount": 90,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 89,
       "pdfSizeKb": 4111,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2024_feb_01_s1",
@@ -343,10 +343,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2024_feb_01_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2024_feb_01_s1.json",
       "questionCount": 90,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 90,
       "pdfSizeKb": 3795,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2024_feb_01_s2",
@@ -359,10 +359,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2024_feb_01_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2024_feb_01_s2.json",
       "questionCount": 90,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 90,
       "pdfSizeKb": 3743,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2024_jan_27_s1",
@@ -2786,8 +2786,8 @@
       "subjectId": "jee-physics",
       "subjectName": "Physics (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-physics.json",
-      "questionCount": 430,
-      "gate2027EligibleCount": 426,
+      "questionCount": 610,
+      "gate2027EligibleCount": 605,
       "yearSpan": [
         2024,
         2025
@@ -2797,8 +2797,8 @@
       "subjectId": "jee-chemistry",
       "subjectName": "Chemistry (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-chemistry.json",
-      "questionCount": 430,
-      "gate2027EligibleCount": 427,
+      "questionCount": 610,
+      "gate2027EligibleCount": 606,
       "yearSpan": [
         2024,
         2025
@@ -2808,8 +2808,8 @@
       "subjectId": "jee-mathematics",
       "subjectName": "Mathematics (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-mathematics.json",
-      "questionCount": 420,
-      "gate2027EligibleCount": 420,
+      "questionCount": 605,
+      "gate2027EligibleCount": 605,
       "yearSpan": [
         2024,
         2025
