@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2027-01-01T15:29:04.533184+00:00",
+  "updatedAt": "2027-01-01T16:00:49.929033+00:00",
   "windowYears": [
     2019,
     2025
   ],
   "shiftCount": 14,
-  "sampleQuestions": 11285,
+  "sampleQuestions": 11292,
   "typeCounts": {
-    "MCQ": 8217,
-    "NAT": 3068
+    "MCQ": 8218,
+    "NAT": 3074
   },
   "subjectCounts": {
-    "jee-physics": 3761,
+    "jee-physics": 3763,
     "jee-chemistry": 3748,
-    "jee-mathematics": 3776
+    "jee-mathematics": 3781
   }
 }

@@ -1696,7 +1696,7 @@
       "topicName": "Solutions",
       "difficulty": "medium",
       "question": "A solute A dimerizes in water. The boiling point of a 2 molal solution of A is $100.52^\\circ C$. The percentage association of A is ___. (Round off to the Nearest integer) Use : $K_b$ for water = $0.52 \\text{ K kg mol}^{-1}$, Boiling point of water = $100^\\circ C$",
-      "explanation": "$\\\\Delta T_b = i K_b m$. $0.52 = i \\times 0.52 \\times 2 \\implies i = 0.5$. For dimerization, $i = 1 + (1/n - 1)\\alpha$. $0.5 = 1 + (1/2 - 1)\\alpha \\implies -0.5 = -0.5\\alpha \\implies \\alpha = 1$. Percentage association = 100%.",
+      "explanation": "$\\Delta T_b = i K_b m$. $0.52 = i \\times 0.52 \\times 2 \\implies i = 0.5$. For dimerization, $i = 1 + (1/n - 1)\\alpha$. $0.5 = 1 + (1/2 - 1)\\alpha \\implies -0.5 = -0.5\\alpha \\implies \\alpha = 1$. Percentage association = 100%.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

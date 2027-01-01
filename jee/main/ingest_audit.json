@@ -1,31 +1,153 @@
 {
-  "totalShards": 158,
-  "completeShards": 152,
-  "totalQuestions": 13804,
+  "totalShards": 173,
+  "completeShards": 173,
+  "totalQuestions": 15825,
+  "totalJee2027Eligible": 15309,
+  "totalDiagramsLinked": 1665,
   "brokenDiagrams": [],
   "papers": [
     {
-      "id": "jee_2013_apr_07_offline",
-      "year": 2013,
+      "id": "jee_2002",
+      "year": 2002,
+      "got": 225,
+      "target": 225,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2003",
+      "year": 2003,
+      "got": 225,
+      "target": 225,
+      "diagrams": 5,
+      "complete": true
+    },
+    {
+      "id": "jee_2004",
+      "year": 2004,
+      "got": 225,
+      "target": 225,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2005",
+      "year": 2005,
+      "got": 225,
+      "target": 225,
+      "diagrams": 16,
+      "complete": true
+    },
+    {
+      "id": "jee_2006",
+      "year": 2006,
+      "got": 150,
+      "target": 150,
+      "diagrams": 13,
+      "complete": true
+    },
+    {
+      "id": "jee_2007",
+      "year": 2007,
+      "got": 120,
+      "target": 120,
+      "diagrams": 8,
+      "complete": true
+    },
+    {
+      "id": "jee_2008",
+      "year": 2008,
+      "got": 105,
+      "target": 105,
+      "diagrams": 14,
+      "complete": true
+    },
+    {
+      "id": "jee_2009",
+      "year": 2009,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2010",
+      "year": 2010,
+      "got": 90,
+      "target": 90,
+      "diagrams": 12,
+      "complete": true
+    },
+    {
+      "id": "jee_2011",
+      "year": 2011,
+      "got": 90,
+      "target": 90,
+      "diagrams": 0,
+      "complete": true
+    },
+    {
+      "id": "jee_2012_may_07_online",
+      "year": 2012,
       "got": 90,
       "target": 90,
       "diagrams": 9,
       "complete": true
     },
     {
+      "id": "jee_2012_may_12_online",
+      "year": 2012,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2012_may_19_online",
+      "year": 2012,
+      "got": 90,
+      "target": 90,
+      "diagrams": 8,
+      "complete": true
+    },
+    {
+      "id": "jee_2012_may_26_online",
+      "year": 2012,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2012_offline",
+      "year": 2012,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2013_apr_07_offline",
+      "year": 2013,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
       "id": "jee_2013_apr_09_online",
       "year": 2013,
-      "got": 85,
+      "got": 90,
       "target": 90,
-      "diagrams": 9,
-      "complete": false
+      "diagrams": 10,
+      "complete": true
     },
     {
       "id": "jee_2013_apr_22_online",
       "year": 2013,
       "got": 90,
       "target": 90,
-      "diagrams": 9,
+      "diagrams": 11,
       "complete": true
     },
     {
@@ -33,7 +155,7 @@
       "year": 2013,
       "got": 90,
       "target": 90,
-      "diagrams": 6,
+      "diagrams": 7,
       "complete": true
     },
     {
@@ -41,7 +163,7 @@
       "year": 2013,
       "got": 90,
       "target": 90,
-      "diagrams": 7,
+      "diagrams": 9,
       "complete": true
     },
     {
@@ -49,7 +171,7 @@
       "year": 2014,
       "got": 90,
       "target": 90,
-      "diagrams": 7,
+      "diagrams": 9,
       "complete": true
     },
     {
@@ -57,7 +179,7 @@
       "year": 2014,
       "got": 90,
       "target": 90,
-      "diagrams": 5,
+      "diagrams": 7,
       "complete": true
     },
     {
@@ -65,7 +187,7 @@
       "year": 2014,
       "got": 90,
       "target": 90,
-      "diagrams": 11,
+      "diagrams": 13,
       "complete": true
     },
     {
@@ -73,7 +195,7 @@
       "year": 2014,
       "got": 90,
       "target": 90,
-      "diagrams": 4,
+      "diagrams": 6,
       "complete": true
     },
     {
@@ -81,7 +203,7 @@
       "year": 2014,
       "got": 90,
       "target": 90,
-      "diagrams": 7,
+      "diagrams": 11,
       "complete": true
     },
     {
@@ -89,7 +211,7 @@
       "year": 2015,
       "got": 90,
       "target": 90,
-      "diagrams": 8,
+      "diagrams": 12,
       "complete": true
     },
     {
@@ -97,7 +219,7 @@
       "year": 2015,
       "got": 90,
       "target": 90,
-      "diagrams": 10,
+      "diagrams": 14,
       "complete": true
     },
     {
@@ -105,7 +227,7 @@
       "year": 2015,
       "got": 90,
       "target": 90,
-      "diagrams": 12,
+      "diagrams": 15,
       "complete": true
     },
     {
@@ -311,10 +433,10 @@
     {
       "id": "jee_2019_jan_12_s1",
       "year": 2019,
-      "got": 85,
+      "got": 90,
       "target": 90,
-      "diagrams": 16,
-      "complete": false
+      "diagrams": 17,
+      "complete": true
     },
     {
       "id": "jee_2019_jan_12_s2",
@@ -807,10 +929,10 @@
     {
       "id": "jee_2022_jun_28_s1",
       "year": 2022,
-      "got": 85,
+      "got": 90,
       "target": 90,
       "diagrams": 11,
-      "complete": false
+      "complete": true
     },
     {
       "id": "jee_2022_jun_28_s2",
@@ -927,10 +1049,10 @@
     {
       "id": "jee_2023_apr_15_s1",
       "year": 2023,
-      "got": 89,
+      "got": 90,
       "target": 90,
       "diagrams": 9,
-      "complete": false
+      "complete": true
     },
     {
       "id": "jee_2023_feb_01_s1",
@@ -991,10 +1113,10 @@
     {
       "id": "jee_2023_jan_29_s2",
       "year": 2023,
-      "got": 85,
+      "got": 90,
       "target": 90,
-      "diagrams": 5,
-      "complete": false
+      "diagrams": 6,
+      "complete": true
     },
     {
       "id": "jee_2023_jan_30_s1",
@@ -1247,10 +1369,10 @@
     {
       "id": "jee_2025_jan_28_s2",
       "year": 2025,
-      "got": 70,
+      "got": 75,
       "target": 75,
       "diagrams": 12,
-      "complete": false
+      "complete": true
     },
     {
       "id": "jee_2025_jan_29_s1",

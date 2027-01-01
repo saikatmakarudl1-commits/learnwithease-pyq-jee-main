@@ -1936,10 +1936,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "{0}",
+        "$\\{0\\}$",
         "an empty set",
-        "{0, 1/4, -1/4}",
-        "equal to R"
+        "$\\{0, 1/4, -1/4\\}$",
+        "equal to $\\mathbb{R}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,

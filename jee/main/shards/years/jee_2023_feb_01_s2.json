@@ -2099,29 +2099,27 @@
       "year": 2023,
       "shift": "Shift 2",
       "questionNumber": 70,
-      "type": "MCQ",
+      "type": "NAT",
       "marks": 4,
       "negativeMarks": 1,
       "sectionId": "CORE",
-      "sectionName": "Mathematics (JEE) — Sec A (MCQ)",
+      "sectionName": "Mathematics (JEE) — Sec B (Numerical)",
       "subjectId": "jee-mathematics",
       "subjectName": "Mathematics (JEE)",
       "topicSlug": "ellipse",
       "topicName": "Ellipse",
       "difficulty": "hard",
       "question": "The line $x = 8$ is the directrix of the ellipse $E : \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ with the corresponding focus $(2, 0)$. If the tangent to $E$ at the point $P$ in the first quadrant passes through the point $(0, 4\\sqrt{3})$ and intersects the $x$-axis at $Q$, then $(3PQ)^2$ is equal to _____ .",
-      "explanation": "",
-      "officialKeyVerified": true,
+      "explanation": "With focus $(2,0)$ and directrix $x=8$, we have $ae=2$ and $a/e=8$, so $a=4$, $e=\\frac{1}{2}$, and $b^2=a^2(1-e^2)=12$. Let $P(4\\cos\\theta, 2\\sqrt{3}\\sin\\theta)$ lie in the first quadrant. The tangent $\\frac{x\\cos\\theta}{4} + \\frac{y\\sin\\theta}{2\\sqrt{3}} = 1$ passes through $(0, 4\\sqrt{3})$, giving $\\sin\\theta = \\frac{1}{2}$, so $\\theta = 30^\\circ$. Thus $P(2\\sqrt{3}, \\sqrt{3})$ and $Q(\\frac{8}{\\sqrt{3}}, 0)$. Then $(PQ)^2 = \\left(2\\sqrt{3}-\\frac{8}{\\sqrt{3}}\\right)^2 + 3 = \\frac{4}{3} + 3 = \\frac{13}{3}$, so $(3PQ)^2 = 9 \\cdot \\frac{13}{3} = 39$.",
+      "officialKeyVerified": false,
       "source": "PYQ",
-      "options": [
-        "None of these",
-        "None of these",
-        "None of these",
-        "None of these"
-      ],
-      "correctIndex": 2,
       "gate2027InSyllabus": true,
-      "jee2027InSyllabus": true
+      "jee2027InSyllabus": true,
+      "natRange": {
+        "min": 39.0,
+        "max": 39.0
+      },
+      "mtaRemark": "Source PDF printed this numerical item inside an MCQ slot; graded numerically."
     },
     {
       "id": "JEE_2023_FEB_01_S2_Q71",

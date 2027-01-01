@@ -2167,7 +2167,7 @@
       "topicSlug": "functions",
       "topicName": "Functions",
       "difficulty": "medium",
-      "question": "If the domain of the function $f(x) = \\frac{\\sqrt{x^2 - 25}}{4 - x^2} + \\log_{10}(x^2 + 2x - 15)$ is $(-\\\\infty, \\alpha] \\cup [\\beta, \\infty)$, then $\\alpha^2 + \\beta^3$ is equal to:",
+      "question": "If the domain of the function $f(x) = \\frac{\\sqrt{x^2 - 25}}{4 - x^2} + \\log_{10}(x^2 + 2x - 15)$ is $(-\\infty, \\alpha] \\cup [\\beta, \\infty)$, then $\\alpha^2 + \\beta^3$ is equal to:",
       "explanation": "Solving the inequalities for the domain: $x^2 - 25 \\ge 0 \\implies x \\in (-\\infty, -5] \\cup [5, \\infty)$, $4 - x^2 \\neq 0 \\implies x \\neq \\pm 2$, and $x^2 + 2x - 15 > 0 \\implies x \\in (-\\infty, -5) \\cup (3, \\infty)$. Combining these yields the domain as $(-\\infty, -5] \\cup [5, \\infty)$. Thus $\\alpha = -5$ and $\\beta = 5$, so $\\alpha^2 + \\beta^3 = (-5)^2 + 5^3 = 25 + 125 = 150$.",
       "officialKeyVerified": true,
       "source": "PYQ",

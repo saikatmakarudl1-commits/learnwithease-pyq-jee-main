@@ -2040,6 +2040,37 @@
       "jee2027InSyllabus": true
     },
     {
+      "id": "JEE_2019_JAN_12_S1_Q66",
+      "exam": "JEE",
+      "paper": "MAIN",
+      "year": 2019,
+      "shift": "Shift 1",
+      "questionNumber": 66,
+      "type": "MCQ",
+      "marks": 4,
+      "negativeMarks": 1,
+      "sectionId": "CORE",
+      "sectionName": "Mathematics (JEE) — Sec A (MCQ)",
+      "subjectId": "jee-mathematics",
+      "subjectName": "Mathematics (JEE)",
+      "topicSlug": "sequences-and-series",
+      "topicName": "Sequences and Series",
+      "difficulty": "medium",
+      "question": "Given that the product of three consecutive terms in a G.P. is $512$. When $4$ is added to both the first and the second terms, the resulting three numbers form an A.P. Determine the sum of the original three terms of the G.P.",
+      "explanation": "Let the three consecutive terms of the G.P. be $\\frac{a}{r}$, $a$, and $ar$.\n\n1. **Use the product of the terms:**\n$$\\left(\\frac{a}{r}\\right) \\cdot (a) \\cdot (ar) = 512$$\n$$a^3 = 512 \\implies a = 8$$\n\n2. **Form the new terms in A.P.:**\nAdding $4$ to the first and second terms gives:\n- First term: $\\frac{8}{r} + 4$\n- Second term: $8 + 4 = 12$\n- Third term: $8r$\n\nSince these three numbers form an A.P., twice the middle term equals the sum of the outer terms:\n$$2(12) = \\left(\\frac{8}{r} + 4\\right) + 8r$$\n$$24 = \\frac{8}{r} + 4 + 8r$$\n$$20 = 8\\left(\\frac{1}{r} + r\\right)$$\n$$\\frac{1}{r} + r = \\frac{20}{8} = \\frac{5}{2}$$<br>\n\n3. **Solve for $r$:**\n$$2r^2 - 5r + 2 = 0$$\n$$(2r - 1)(r - 2) = 0$$\nThus, $r = 2$ or $r = \\frac{1}{2}$. Both values yield the same set of terms: $4$, $8$, and $16$.\n\n4. **Find the sum of the original terms:**\n$$\\text{Sum} = 4 + 8 + 16 = 28$$\n\nTherefore, the correct option is (1).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$28$",
+        "$24$",
+        "$32$",
+        "$36$"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true,
+      "jee2027InSyllabus": true
+    },
+    {
       "id": "JEE_2019_JAN_12_S1_Q67",
       "exam": "JEE",
       "paper": "MAIN",

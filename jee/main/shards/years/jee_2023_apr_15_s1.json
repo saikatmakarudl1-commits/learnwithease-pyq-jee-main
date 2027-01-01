@@ -2436,6 +2436,34 @@
       "jee2027InSyllabus": true
     },
     {
+      "id": "JEE_2023_APR_15_S1_Q81",
+      "exam": "JEE",
+      "paper": "MAIN",
+      "year": 2023,
+      "shift": "Shift 1",
+      "questionNumber": 81,
+      "type": "NAT",
+      "marks": 4,
+      "negativeMarks": 1,
+      "sectionId": "CORE",
+      "sectionName": "Mathematics (JEE) — Sec B (Numerical)",
+      "subjectId": "jee-mathematics",
+      "subjectName": "Mathematics (JEE)",
+      "topicSlug": "permutations-and-combinations",
+      "topicName": "Permutations and Combinations",
+      "difficulty": "medium",
+      "question": "A person has forgotten their 4-digit ATM PIN. They recall three conditions: all four digits are distinct, the largest digit is $7$, and the sum of the first two digits equals the sum of the last two digits. What is the maximum number of trials required to determine the correct PIN?",
+      "explanation": "Let the 4-digit code be $d_1 d_2 d_3 d_4$. The digits are distinct, chosen from $\\{0, 1, 2, 3, 4, 5, 6, 7\\}$, with $7$ always included. Let $S = d_1 + d_2 = d_3 + d_4$. Since $7$ is the largest digit and all digits are distinct, the possible sets of 4 distinct digits containing $7$ that can be partitioned into two pairs with equal sums are: \n1. $\\{7, 0, 6, 1\\} \\rightarrow S=7$: Pairs are $(7,0)$ and $(6,1)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n2. $\\{7, 0, 5, 2\\} \\rightarrow S=7$: Pairs are $(7,0)$ and $(5,2)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n3. $\\{7, 0, 4, 3\\} \\rightarrow S=7$: Pairs are $(7,0)$ and $(4,3)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n4. $\\{7, 1, 6, 2\\} \\rightarrow S=8$: Pairs are $(7,1)$ and $(6,2)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n5. $\\{7, 1, 5, 3\\} \\rightarrow S=8$: Pairs are $(7,1)$ and $(5,3)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n6. $\\{7, 2, 6, 3\\} \\rightarrow S=9$: Pairs are $(7,2)$ and $(6,3)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n7. $\\{7, 2, 5, 4\\} \\rightarrow S=9$: Pairs are $(7,2)$ and $(5,4)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n8. $\\{7, 3, 6, 4\\} \\rightarrow S=10$: Pairs are $(7,3)$ and $(6,4)$. Permutations: $2! \\times 2! \\times 2 = 8$. \n9. $\\{7, 4, 5, 6\\} \\rightarrow S=11$: Pairs are $(7,4)$ and $(6,5)$. Permutations: $2! \\times 2! \\times 2 = 8$. \\nTotal trials = $9 \\times 8 = 72$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 72.0,
+        "max": 72.0
+      },
+      "gate2027InSyllabus": true,
+      "jee2027InSyllabus": true
+    },
+    {
       "id": "JEE_2023_APR_15_S1_Q82",
       "exam": "JEE",
       "paper": "MAIN",

@@ -1614,7 +1614,7 @@
       "topicName": "Coordination Compounds",
       "difficulty": "medium",
       "question": "Three complexes, $[CoCl(NH_3)_5]^{2+}(I)$, $[Co(NH_3)_5H_2O]^{3+}(II)$ and $[Co(NH_3)_6]^{3+}(III)$ absorb light in the visible region. The correct order of the wavelength of light absorbed by them is:",
-      "explanation": "The wavelength of light absorbed ($\\\\lambda$) is inversely proportional to the crystal field splitting energy ($\\\\Delta_o$). According to the spectrochemical series, the field strength of ligands is $Cl^- < H_2O < NH_3$. Therefore, the splitting energy order is $[CoCl(NH_3)_5]^{2+} < [Co(NH_3)_5H_2O]^{3+} < [Co(NH_3)_6]^{3+}$. Consequently, the wavelength of absorbed light follows the reverse order: $(I) > (II) > (III)$.",
+      "explanation": "The wavelength of light absorbed ($\\lambda$) is inversely proportional to the crystal field splitting energy ($\\Delta_o$). According to the spectrochemical series, the field strength of ligands is $Cl^- < H_2O < NH_3$. Therefore, the splitting energy order is $[CoCl(NH_3)_5]^{2+} < [Co(NH_3)_5H_2O]^{3+} < [Co(NH_3)_6]^{3+}$. Consequently, the wavelength of absorbed light follows the reverse order: $(I) > (II) > (III)$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

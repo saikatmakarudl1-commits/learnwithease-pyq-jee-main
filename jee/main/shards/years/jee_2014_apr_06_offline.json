@@ -1610,7 +1610,7 @@
       "topicName": "Coordination Compounds",
       "difficulty": "medium",
       "question": "The octahedral complex of a metal ion $M^{3+}$ with four monodentate ligands $L_1, L_2, L_3$ and $L_4$ absorb wavelengths in the region of red, green, yellow and blue, respectively. The increasing order of ligand strength of the four ligands is",
-      "explanation": "Ligand strength is inversely proportional to the wavelength of light absorbed ($\\\\Delta_o = hc/\\\\lambda$). The order of wavelengths is Red > Yellow > Green > Blue. Therefore, the order of energy (ligand strength) is Red < Yellow < Green < Blue, which corresponds to $L_1 < L_3 < L_2 < L_4$.",
+      "explanation": "Ligand strength is inversely proportional to the wavelength of light absorbed ($\\Delta_o = hc/\\lambda$). The order of wavelengths is Red > Yellow > Green > Blue. Therefore, the order of energy (ligand strength) is Red < Yellow < Green < Blue, which corresponds to $L_1 < L_3 < L_2 < L_4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

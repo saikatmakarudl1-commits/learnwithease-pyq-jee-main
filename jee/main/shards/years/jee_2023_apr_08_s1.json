@@ -2591,8 +2591,8 @@
       "topicSlug": "vectors",
       "topicName": "Vectors",
       "difficulty": "medium",
-      "question": "Let $\\\\vec{a} = 6\\\\hat{i} + 9\\\\hat{j} + 12\\\\hat{k}$, $\\\\vec{b} = \\\\alpha\\\\hat{i} + 11\\\\hat{j} - 2\\\\hat{k}$ and $\\\\vec{c}$ be vectors such that $\\\\vec{a} \\\\times \\\\vec{c} = \\\\vec{a} \\\\times \\\\vec{b}$. If $\\\\vec{a} \\\\cdot \\\\vec{c} = -12$, and $\\\\vec{c} \\\\cdot (\\\\hat{i} - 2\\\\hat{j} + \\\\hat{k}) = 5$ then $\\\\vec{c} \\\\cdot (\\\\hat{i} + \\\\hat{j} + \\\\hat{k})$ is equal to ________",
-      "explanation": "Given $\\\\vec{a} \\\\times \\\\vec{c} = \\\\vec{a} \\\\times \\\\vec{b} \\\\implies \\\\vec{a} \\\\times (\\\\vec{c} - \\\\vec{b}) = 0$. Thus $\\\\vec{c} - \\\\vec{b} = k\\\\vec{a}$, so $\\\\vec{c} = \\\\vec{b} + k\\\\vec{a} = (\\\\alpha + 6k)\\\\hat{i} + (11 + 9k)\\\\hat{j} + (-2 + 12k)\\\\hat{k}$. Using $\\\\vec{a} \\\\cdot \\\\vec{c} = -12$, we find $k$. Then using $\\\\vec{c} \\\\cdot (\\\\hat{i} - 2\\\\hat{j} + \\\\hat{k}) = 5$, we solve for $\\\\alpha$ and $k$. Finally, calculate the dot product.",
+      "question": "Let $\\vec{a} = 6\\hat{i} + 9\\hat{j} + 12\\hat{k}$, $\\vec{b} = \\alpha\\hat{i} + 11\\hat{j} - 2\\hat{k}$ and $\\vec{c}$ be vectors such that $\\vec{a} \\times \\vec{c} = \\vec{a} \\times \\vec{b}$. If $\\vec{a} \\cdot \\vec{c} = -12$, and $\\vec{c} \\cdot (\\hat{i} - 2\\hat{j} + \\hat{k}) = 5$ then $\\vec{c} \\cdot (\\hat{i} + \\hat{j} + \\hat{k})$ is equal to ________",
+      "explanation": "Given $\\vec{a} \\times \\vec{c} = \\vec{a} \\times \\vec{b} \\\\implies \\vec{a} \\times (\\vec{c} - \\vec{b}) = 0$. Thus $\\vec{c} - \\vec{b} = k\\vec{a}$, so $\\vec{c} = \\vec{b} + k\\vec{a} = (\\alpha + 6k)\\hat{i} + (11 + 9k)\\hat{j} + (-2 + 12k)\\hat{k}$. Using $\\vec{a} \\cdot \\vec{c} = -12$, we find $k$. Then using $\\vec{c} \\cdot (\\hat{i} - 2\\hat{j} + \\hat{k}) = 5$, we solve for $\\alpha$ and $k$. Finally, calculate the dot product.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2619,8 +2619,8 @@
       "topicSlug": "three-dimensional-geometry",
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
-      "question": "The shortest distance between the lines $\\\\frac{x-4}{4} = \\\\frac{y+2}{5} = \\\\frac{z+3}{3}$ and $\\\\frac{x-1}{3} = \\\\frac{y-3}{4} = \\\\frac{z-4}{2}$ is",
-      "explanation": "The shortest distance between two lines $\\\\frac{x-x_1}{l_1} = \\\\frac{y-y_1}{m_1} = \\\\frac{z-z_1}{n_1}$ and $\\\\frac{x-x_2}{l_2} = \\\\frac{y-y_2}{m_2} = \\\\frac{z-z_2}{n_2}$ is given by $d = \\\\frac{|(\\\\vec{r}_2 - \\\\vec{r}_1) \\\\cdot (\\\\vec{v}_1 \\\\times \\\\vec{v}_2)|}{|\\\\vec{v}_1 \\\\times \\\\vec{v}_2|}$. Here $\\\\vec{r}_1 = (4, -2, -3)$, $\\\\vec{r}_2 = (1, 3, 4)$, $\\\\vec{v}_1 = (4, 5, 3)$, $\\\\vec{v}_2 = (3, 4, 2)$. Calculating the cross product and dot product yields 14.",
+      "question": "The shortest distance between the lines $\\frac{x-4}{4} = \\frac{y+2}{5} = \\frac{z+3}{3}$ and $\\frac{x-1}{3} = \\frac{y-3}{4} = \\frac{z-4}{2}$ is",
+      "explanation": "The shortest distance between two lines $\\frac{x-x_1}{l_1} = \\frac{y-y_1}{m_1} = \\frac{z-z_1}{n_1}$ and $\\frac{x-x_2}{l_2} = \\frac{y-y_2}{m_2} = \\frac{z-z_2}{n_2}$ is given by $d = \\frac{|(\\vec{r}_2 - \\vec{r}_1) \\cdot (\\vec{v}_1 \\times \\vec{v}_2)|}{|\\vec{v}_1 \\times \\vec{v}_2|}$. Here $\\vec{r}_1 = (4, -2, -3)$, $\\vec{r}_2 = (1, 3, 4)$, $\\vec{v}_1 = (4, 5, 3)$, $\\vec{v}_2 = (3, 4, 2)$. Calculating the cross product and dot product yields 14.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2647,8 +2647,8 @@
       "topicSlug": "three-dimensional-geometry",
       "topicName": "Three Dimensional Geometry",
       "difficulty": "hard",
-      "question": "If the equation of the plane containing the line $x + 2y + 3z - 4 = 0 = 2x + y - z + 5$ and perpendicular to the plane $\\\\vec{r} = (\\\\hat{i} - \\\\hat{j}) + \\\\lambda(\\\\hat{i} + \\\\hat{j} + \\\\hat{k}) + \\\\mu(\\\\hat{i} - 2\\\\hat{j} + 3\\\\hat{k})$ is $ax + by + cz = 4$ then $(a - b + c)$ is equal to",
-      "explanation": "Find the family of planes passing through the intersection of the two given planes: $(x + 2y + 3z - 4) + \\\\lambda(2x + y - z + 5) = 0$. The normal vector is $(1+2\\\\lambda, 2+\\\\lambda, 3-\\\\lambda)$. This plane is perpendicular to the plane defined by the two vectors $\\\\vec{v}_1 = (1, 1, 1)$ and $\\\\vec{v}_2 = (1, -2, 3)$. The normal to the second plane is $\\\\vec{n}_2 = \\\\vec{v}_1 \\\\times \\\\vec{v}_2 = (5, -2, -3)$. Since the planes are perpendicular, the dot product of their normals is zero. Solve for $\\\\lambda$ and find the equation.",
+      "question": "If the equation of the plane containing the line $x + 2y + 3z - 4 = 0 = 2x + y - z + 5$ and perpendicular to the plane $\\vec{r} = (\\hat{i} - \\hat{j}) + \\lambda(\\hat{i} + \\hat{j} + \\hat{k}) + \\mu(\\hat{i} - 2\\hat{j} + 3\\hat{k})$ is $ax + by + cz = 4$ then $(a - b + c)$ is equal to",
+      "explanation": "Find the family of planes passing through the intersection of the two given planes: $(x + 2y + 3z - 4) + \\lambda(2x + y - z + 5) = 0$. The normal vector is $(1+2\\lambda, 2+\\lambda, 3-\\lambda)$. This plane is perpendicular to the plane defined by the two vectors $\\vec{v}_1 = (1, 1, 1)$ and $\\vec{v}_2 = (1, -2, 3)$. The normal to the second plane is $\\vec{n}_2 = \\vec{v}_1 \\times \\vec{v}_2 = (5, -2, -3)$. Since the planes are perpendicular, the dot product of their normals is zero. Solve for $\\lambda$ and find the equation.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2676,8 +2676,8 @@
       "topicSlug": "three-dimensional-geometry",
       "topicName": "Three Dimensional Geometry",
       "difficulty": "medium",
-      "question": "Let $\\\\lambda_1, \\\\lambda_2$ be the values of $\\\\lambda$ for which the points $(\\\\frac{5}{2}, 1, \\\\lambda)$ and $(-2, 0, 1)$ are at equal distance from the plane $2x + 3y - 6z + 7$ If $\\\\lambda_1 > \\\\lambda_2$ then the distance of the point $(\\\\lambda_1 - \\\\lambda_2, \\\\lambda_2, \\\\lambda_1)$ from the line $\\\\frac{x-5}{1} = \\\\frac{y-1}{2} = \\\\frac{z+7}{2}$ is",
-      "explanation": "Use the distance formula from a point to a plane: $d = \\\\frac{|ax_0 + by_0 + cz_0 + d|}{\\\\sqrt{a^2 + b^2 + c^2}}$. Equating the distances for the two points gives a linear equation in $\\\\lambda$, but since it's an absolute value, it yields two values for $\\\\lambda$. Solve for $\\\\lambda_1, \\\\lambda_2$, then find the distance of the resulting point from the given line.",
+      "question": "Let $\\lambda_1, \\lambda_2$ be the values of $\\lambda$ for which the points $(\\frac{5}{2}, 1, \\lambda)$ and $(-2, 0, 1)$ are at equal distance from the plane $2x + 3y - 6z + 7$ If $\\lambda_1 > \\lambda_2$ then the distance of the point $(\\lambda_1 - \\lambda_2, \\lambda_2, \\lambda_1)$ from the line $\\frac{x-5}{1} = \\frac{y-1}{2} = \\frac{z+7}{2}$ is",
+      "explanation": "Use the distance formula from a point to a plane: $d = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$. Equating the distances for the two points gives a linear equation in $\\lambda$, but since it's an absolute value, it yields two values for $\\lambda$. Solve for $\\lambda_1, \\lambda_2$, then find the distance of the resulting point from the given line.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2705,7 +2705,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "In a bolt factory, machines $A, B$ and $C$ manufacture respectively $20\\\\%, 30\\\\%$ and $50\\\\%$ of the total bolts. Of their output $3, 4$ and $2$ percent are respectively defective bolts. A bolt is drawn at random from the product. If the bolt drawn is found the defective then the probability that it is manufactured by the machine $C$ is",
-      "explanation": "Use Bayes' Theorem. Let $E$ be the event that the bolt is defective. $P(A) = 0.2, P(B) = 0.3, P(C) = 0.5$. $P(E|A) = 0.03, P(E|B) = 0.04, P(E|C) = 0.02$. $P(C|E) = \\\\frac{P(C)P(E|C)}{P(A)P(E|A) + P(B)P(E|B) + P(C)P(E|C)} = \\\\frac{0.5 \\\\times 0.02}{0.2 \\\\times 0.03 + 0.3 \\\\times 0.04 + 0.5 \\\\times 0.02} = \\\\frac{0.01}{0.006 + 0.012 + 0.01} = \\\\frac{0.01}{0.028} = \\\\frac{10}{28} = \\\\frac{5}{14}$. Wait, re-evaluating calculation: $0.006+0.012+0.010 = 0.028$. $0.01/0.028 = 10/28 = 5/14$. The question asks for the value, checking provided key.",
+      "explanation": "Use Bayes' Theorem. Let $E$ be the event that the bolt is defective. $P(A) = 0.2, P(B) = 0.3, P(C) = 0.5$. $P(E|A) = 0.03, P(E|B) = 0.04, P(E|C) = 0.02$. $P(C|E) = \\frac{P(C)P(E|C)}{P(A)P(E|A) + P(B)P(E|B) + P(C)P(E|C)} = \\frac{0.5 \\times 0.02}{0.2 \\times 0.03 + 0.3 \\times 0.04 + 0.5 \\times 0.02} = \\frac{0.01}{0.006 + 0.012 + 0.01} = \\frac{0.01}{0.028} = \\frac{10}{28} = \\frac{5}{14}$. Wait, re-evaluating calculation: $0.006+0.012+0.010 = 0.028$. $0.01/0.028 = 10/28 = 5/14$. The question asks for the value, checking provided key.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

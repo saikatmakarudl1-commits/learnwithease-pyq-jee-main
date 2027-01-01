@@ -2653,6 +2653,37 @@
       "jee2027InSyllabus": true
     },
     {
+      "id": "JEE_2013_APR_09_ONLINE_Q86",
+      "exam": "JEE",
+      "paper": "MAIN",
+      "year": 2013,
+      "shift": "Online",
+      "questionNumber": 86,
+      "type": "MCQ",
+      "marks": 4,
+      "negativeMarks": 1,
+      "sectionId": "CORE",
+      "sectionName": "Mathematics (JEE) — Sec A (MCQ)",
+      "subjectId": "jee-mathematics",
+      "subjectName": "Mathematics (JEE)",
+      "topicSlug": "vector-algebra",
+      "topicName": "Vector Algebra",
+      "difficulty": "medium",
+      "question": "Given the vectors $\\vec{a} = 2\\hat{i} - \\hat{j} + \\hat{k}$, $\\vec{b} = \\hat{i} + 2\\hat{j} - \\hat{k}$, and $\\vec{c} = \\hat{i} + \\hat{j} - 2\\hat{k}$, find a vector of the form $\\vec{b} + \\lambda\\vec{c}$ such that its projection onto $\\vec{a}$ has a magnitude of $\\sqrt{\\frac{2}{3}}$.",
+      "explanation": "1. Define the vector $\\vec{v} = \\vec{b} + \\lambda\\vec{c} = (1+\\lambda)\\hat{i} + (2+\\lambda)\\hat{j} + (-1-2\\lambda)\\hat{k}$.\\\n2. The projection of $\\vec{v}$ on $\\vec{a}$ is given by $\\frac{|\\vec{v} \\cdot \\vec{a}|}{|\\vec{a}|} = \\sqrt{\\frac{2}{3}}$.\\\n3. Calculate $\\vec{v} \\cdot \\vec{a} = 2(1+\\lambda) - 1(2+\\lambda) + 1(-1-2\\lambda) = 2 + 2\\lambda - 2 - \\lambda - 1 - 2\\lambda = -\\lambda - 1$.\\\n4. Calculate $|\\vec{a}| = \\sqrt{2^2 + (-1)^2 + 1^2} = \\sqrt{6}$.\\\n5. Set up the equation: $\\frac{|-\\lambda - 1|}{\\sqrt{6}} = \\sqrt{\\frac{2}{3}} \\\\implies |\\lambda + 1| = \\sqrt{6} \\cdot \\frac{\\sqrt{2}}{\\sqrt{3}} = \\sqrt{4} = 2$.\\\n6. This gives two cases: $\\lambda + 1 = 2 \\\\implies \\lambda = 1$, or $\\lambda + 1 = -2 \\\\implies \\lambda = -3$.\\\n7. For $\\lambda = 1$, $\\vec{v} = \\vec{b} + 1\\vec{c} = (1+1)\\hat{i} + (2+1)\\hat{j} + (-1-2)\\hat{k} = 2\\hat{i} + 3\\hat{j} - 3\\hat{k}$. This matches option (2).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$2\\hat{i} + \\hat{j} + 5\\hat{k}$",
+        "$2\\hat{i} + 3\\hat{j} - 3\\hat{k}$",
+        "$2\\hat{i} - \\hat{j} + 5\\hat{k}$",
+        "$2\\hat{i} + 3\\hat{j} + 3\\hat{k}$"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true,
+      "jee2027InSyllabus": true
+    },
+    {
       "id": "JEE_2013_APR_09_ONLINE_Q87",
       "exam": "JEE",
       "paper": "MAIN",

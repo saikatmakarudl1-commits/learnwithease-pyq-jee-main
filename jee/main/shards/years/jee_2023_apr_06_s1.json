@@ -1331,7 +1331,7 @@
       "topicName": "Coordination Compounds",
       "difficulty": "medium",
       "question": "Given below are two statements, one is labelled as Assertion A and the other is labelled as Reason R.\nAssertion A: The spin only magnetic moment value for $[Fe(CN)_6]^{3-}$ is $1.74$ BM, whereas for $[Fe(H_2O)_6]^{3+}$ is $5.92$ BM.\nReason B: In both complexes, Fe is present in $+3$ oxidation state.\nIn the light of the above statements, choose the correct answer from the options given below:",
-      "explanation": "In $[Fe(CN)_6]^{3-}$, Fe is in $+3$ state ($d^5$). $CN^-$ is a strong field ligand, causing pairing, resulting in 1 unpaired electron ($\\\\mu = \\\\sqrt{1(1+2)} = 1.732$ BM). In $[Fe(H_2O)_6]^{3+}$, Fe is in $+3$ state ($d^5$). $H_2O$ is a weak field ligand, no pairing, resulting in 5 unpaired electrons ($\\\\mu = \\\\sqrt{5(5+2)} = 5.916$ BM). Both statements are true, but the oxidation state does not explain the difference in magnetic moment; the nature of the ligand (field strength) does.",
+      "explanation": "In $[Fe(CN)_6]^{3-}$, Fe is in $+3$ state ($d^5$). $CN^-$ is a strong field ligand, causing pairing, resulting in 1 unpaired electron ($\\mu = \\sqrt{1(1+2)} = 1.732$ BM). In $[Fe(H_2O)_6]^{3+}$, Fe is in $+3$ state ($d^5$). $H_2O$ is a weak field ligand, no pairing, resulting in 5 unpaired electrons ($\\mu = \\sqrt{5(5+2)} = 5.916$ BM). Both statements are true, but the oxidation state does not explain the difference in magnetic moment; the nature of the ligand (field strength) does.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

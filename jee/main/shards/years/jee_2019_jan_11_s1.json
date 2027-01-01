@@ -2181,8 +2181,8 @@
       "options": [
         "1",
         "2",
-        "2\\\\sqrt{2}",
-        "\\\\sqrt{2}"
+        "2\\sqrt{2}",
+        "\\sqrt{2}"
       ],
       "correctIndex": 1,
       "gate2027InSyllabus": true,
@@ -2210,10 +2210,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\\\frac{\\\\sqrt{5}}{2}",
-        "2\\\\sqrt{5}",
-        "\\\\frac{\\\\sqrt{5}}{4}",
-        "4\\\\sqrt{5}"
+        "\\frac{\\sqrt{5}}{2}",
+        "2\\sqrt{5}",
+        "\\frac{\\sqrt{5}}{4}",
+        "4\\sqrt{5}"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true,
@@ -2241,10 +2241,10 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "\\\\frac{1}{4x^2} + \\\\frac{1}{2y^2} = 1",
-        "\\\\frac{x^2}{4} + \\\\frac{y^2}{2} = 1",
-        "\\\\frac{1}{2x^2} + \\\\frac{1}{4y^2} = 1",
-        "\\\\frac{x^2}{2} + \\\\frac{y^2}{4} = 1"
+        "\\frac{1}{4x^2} + \\frac{1}{2y^2} = 1",
+        "\\frac{x^2}{4} + \\frac{y^2}{2} = 1",
+        "\\frac{1}{2x^2} + \\frac{1}{4y^2} = 1",
+        "\\frac{x^2}{2} + \\frac{y^2}{4} = 1"
       ],
       "correctIndex": 2,
       "gate2027InSyllabus": true,

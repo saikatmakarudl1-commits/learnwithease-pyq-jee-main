@@ -2521,6 +2521,34 @@
       "jee2027InSyllabus": true
     },
     {
+      "id": "JEE_2022_JUN_28_S1_Q84",
+      "exam": "JEE",
+      "paper": "MAIN",
+      "year": 2022,
+      "shift": "Shift 1",
+      "questionNumber": 84,
+      "type": "NAT",
+      "marks": 4,
+      "negativeMarks": 1,
+      "sectionId": "CORE",
+      "sectionName": "Mathematics (JEE) — Sec B (Numerical)",
+      "subjectId": "jee-mathematics",
+      "subjectName": "Mathematics (JEE)",
+      "topicSlug": "coordinate-geometry",
+      "topicName": "Coordinate Geometry",
+      "difficulty": "medium",
+      "question": "A light ray originating from $P(2, 3)$ reflects off the $X$-axis at point $A$ and travels through $Q(5, 4)$. Let $R$ be the point dividing the segment $AQ$ in the ratio $2:1$ internally. If $M(\\alpha, \\beta)$ is the foot of the perpendicular dropped from $R$ onto the angle bisector of $\\angle PAQ$, find the value of $7\\alpha + 3\\beta$.",
+      "explanation": "1. Find $A$: Reflect $P(2, 3)$ across the $X$-axis to get $P'(2, -3)$. The line $P'Q$ passes through $A(x, 0)$. The slope of $P'Q$ is $\\frac{4 - (-3)}{5 - 2} = \\frac{7}{3}$. The equation is $y + 3 = \\frac{7}{3}(x - 2)$. Setting $y=0$, we get $3 = \\frac{7}{3}(x - 2) \\Rightarrow x = \\frac{9}{7} + 2 = \\frac{23}{7}$. Thus, $A = (\\frac{23}{7}, 0)$.\n2. Find $R$: $R$ divides $AQ$ in $2:1$. $A=(\\frac{23}{7}, 0)$, $Q=(5, 4)$. $R = (\\frac{2(5) + 1(23/7)}{3}, \\frac{2(4) + 1(0)}{3}) = (\\frac{93/7}{3}, \\frac{8}{3}) = (\\frac{31}{7}, \\frac{8}{3})$.\n3. Angle Bisector: The angle bisector of $\\angle PAQ$ is the normal to the $X$-axis at $A$, which is the vertical line $x = \\frac{23}{7}$.\n4. Foot of Perpendicular $M$: Since $M$ is the foot of the perpendicular from $R(\\frac{31}{7}, \\frac{8}{3})$ to $x = \\frac{23}{7}$, $M = (\\frac{23}{7}, \\frac{8}{3})$. Thus, $\\alpha = \\frac{23}{7}$ and $\\beta = \\frac{8}{3}$.\n5. Calculate $7\\alpha + 3\\beta$: $7(\\frac{23}{7}) + 3(\\frac{8}{3}) = 23 + 8 = 31$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 31.0,
+        "max": 31.0
+      },
+      "gate2027InSyllabus": true,
+      "jee2027InSyllabus": true
+    },
+    {
       "id": "JEE_2022_JUN_28_S1_Q85",
       "exam": "JEE",
       "paper": "MAIN",
