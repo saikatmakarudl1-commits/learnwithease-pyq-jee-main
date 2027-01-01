@@ -1,9 +1,113 @@
 {
-  "totalShards": 145,
-  "completeShards": 140,
-  "totalQuestions": 12640,
+  "totalShards": 158,
+  "completeShards": 152,
+  "totalQuestions": 13804,
   "brokenDiagrams": [],
   "papers": [
+    {
+      "id": "jee_2013_apr_07_offline",
+      "year": 2013,
+      "got": 90,
+      "target": 90,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2013_apr_09_online",
+      "year": 2013,
+      "got": 85,
+      "target": 90,
+      "diagrams": 9,
+      "complete": false
+    },
+    {
+      "id": "jee_2013_apr_22_online",
+      "year": 2013,
+      "got": 90,
+      "target": 90,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2013_apr_23_online",
+      "year": 2013,
+      "got": 90,
+      "target": 90,
+      "diagrams": 6,
+      "complete": true
+    },
+    {
+      "id": "jee_2013_apr_25_online",
+      "year": 2013,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2014_apr_06_offline",
+      "year": 2014,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2014_apr_09_online",
+      "year": 2014,
+      "got": 90,
+      "target": 90,
+      "diagrams": 5,
+      "complete": true
+    },
+    {
+      "id": "jee_2014_apr_11_online",
+      "year": 2014,
+      "got": 90,
+      "target": 90,
+      "diagrams": 11,
+      "complete": true
+    },
+    {
+      "id": "jee_2014_apr_12_online",
+      "year": 2014,
+      "got": 90,
+      "target": 90,
+      "diagrams": 4,
+      "complete": true
+    },
+    {
+      "id": "jee_2014_apr_19_online",
+      "year": 2014,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2015_apr_04_offline",
+      "year": 2015,
+      "got": 90,
+      "target": 90,
+      "diagrams": 8,
+      "complete": true
+    },
+    {
+      "id": "jee_2015_apr_10_online",
+      "year": 2015,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2015_apr_11_online",
+      "year": 2015,
+      "got": 90,
+      "target": 90,
+      "diagrams": 12,
+      "complete": true
+    },
     {
       "id": "jee_2016_apr_03_offline",
       "year": 2016,
@@ -1143,7 +1247,7 @@
     {
       "id": "jee_2025_jan_28_s2",
       "year": 2025,
-      "got": 71,
+      "got": 70,
       "target": 75,
       "diagrams": 12,
       "complete": false
