@@ -3,9 +3,9 @@
   "exam": "JEE",
   "paper": "MAIN",
   "paperName": "JEE Main (Paper 1 — B.E./B.Tech)",
-  "updatedAt": "2027-01-01T03:31:33.451773+00:00",
-  "totalQuestions": 300,
-  "totalGate2027Eligible": 298,
+  "updatedAt": "2027-01-01T03:59:05.788456+00:00",
+  "totalQuestions": 583,
+  "totalGate2027Eligible": 579,
   "totalPdfs": 173,
   "yearRange": [
     2002,
@@ -87,10 +87,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2025_jan_24_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2025_jan_24_s1.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 600,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2025_jan_24_s2",
@@ -103,10 +103,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2025_jan_24_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2025_jan_24_s2.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 75,
       "pdfSizeKb": 1725,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2025_jan_28_s1",
@@ -119,10 +119,10 @@
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2025_jan_28_s1_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2025_jan_28_s1.json",
       "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "gate2027EligibleCount": 73,
       "pdfSizeKb": 1054,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2025_jan_28_s2",
@@ -134,11 +134,11 @@
       "pdfPath": "jee/main/pdfs/questions/jee_2025_jan_28_s2_QP.pdf",
       "answerKeyPdfPath": "jee/main/pdfs/keys/jee_2025_jan_28_s2_Key.pdf",
       "shardPath": "jee/main/shards/years/jee_2025_jan_28_s2.json",
-      "questionCount": 75,
-      "gate2027EligibleCount": 0,
+      "questionCount": 58,
+      "gate2027EligibleCount": 58,
       "pdfSizeKb": 1140,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "jee_2025_jan_29_s1",
@@ -2786,8 +2786,8 @@
       "subjectId": "jee-physics",
       "subjectName": "Physics (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-physics.json",
-      "questionCount": 100,
-      "gate2027EligibleCount": 98,
+      "questionCount": 200,
+      "gate2027EligibleCount": 197,
       "yearSpan": [
         2025,
         2025
@@ -2797,8 +2797,8 @@
       "subjectId": "jee-chemistry",
       "subjectName": "Chemistry (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-chemistry.json",
-      "questionCount": 100,
-      "gate2027EligibleCount": 100,
+      "questionCount": 198,
+      "gate2027EligibleCount": 197,
       "yearSpan": [
         2025,
         2025
@@ -2808,8 +2808,8 @@
       "subjectId": "jee-mathematics",
       "subjectName": "Mathematics (JEE)",
       "shardPath": "jee/main/shards/subjects/jee-mathematics.json",
-      "questionCount": 100,
-      "gate2027EligibleCount": 100,
+      "questionCount": 185,
+      "gate2027EligibleCount": 185,
       "yearSpan": [
         2025,
         2025

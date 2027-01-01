@@ -1,7 +1,7 @@
 {
-  "totalShards": 4,
-  "completeShards": 4,
-  "totalQuestions": 300,
+  "totalShards": 8,
+  "completeShards": 7,
+  "totalQuestions": 583,
   "brokenDiagrams": [],
   "papers": [
     {
@@ -35,6 +35,38 @@
       "target": 75,
       "diagrams": 7,
       "complete": true
+    },
+    {
+      "id": "jee_2025_jan_24_s1",
+      "year": 2025,
+      "got": 75,
+      "target": 75,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2025_jan_24_s2",
+      "year": 2025,
+      "got": 75,
+      "target": 75,
+      "diagrams": 11,
+      "complete": true
+    },
+    {
+      "id": "jee_2025_jan_28_s1",
+      "year": 2025,
+      "got": 75,
+      "target": 75,
+      "diagrams": 12,
+      "complete": true
+    },
+    {
+      "id": "jee_2025_jan_28_s2",
+      "year": 2025,
+      "got": 58,
+      "target": 75,
+      "diagrams": 12,
+      "complete": false
     }
   ]
 }
