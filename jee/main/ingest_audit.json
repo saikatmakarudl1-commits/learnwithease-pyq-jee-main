@@ -1,7 +1,7 @@
 {
-  "totalShards": 105,
-  "completeShards": 101,
-  "totalQuestions": 9239,
+  "totalShards": 118,
+  "completeShards": 114,
+  "totalQuestions": 10214,
   "brokenDiagrams": [],
   "papers": [
     {
@@ -26,6 +26,110 @@
       "got": 75,
       "target": 75,
       "diagrams": 11,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_jan_08_s2",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_jan_09_s1",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 12,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_jan_09_s2",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 8,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_02_s1",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_02_s2",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 13,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_03_s1",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 5,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_03_s2",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_04_s1",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_04_s2",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 6,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_05_s1",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 8,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_05_s2",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_06_s1",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2020_sep_06_s2",
+      "year": 2020,
+      "got": 75,
+      "target": 75,
+      "diagrams": 4,
       "complete": true
     },
     {
