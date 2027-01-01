@@ -1,9 +1,97 @@
 {
-  "totalShards": 134,
-  "completeShards": 129,
-  "totalQuestions": 11649,
+  "totalShards": 145,
+  "completeShards": 140,
+  "totalQuestions": 12640,
   "brokenDiagrams": [],
   "papers": [
+    {
+      "id": "jee_2016_apr_03_offline",
+      "year": 2016,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2016_apr_09_online",
+      "year": 2016,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2016_apr_10_online",
+      "year": 2016,
+      "got": 90,
+      "target": 90,
+      "diagrams": 12,
+      "complete": true
+    },
+    {
+      "id": "jee_2017_apr_02_offline",
+      "year": 2017,
+      "got": 90,
+      "target": 90,
+      "diagrams": 16,
+      "complete": true
+    },
+    {
+      "id": "jee_2017_apr_08_online",
+      "year": 2017,
+      "got": 90,
+      "target": 90,
+      "diagrams": 12,
+      "complete": true
+    },
+    {
+      "id": "jee_2017_apr_09_online",
+      "year": 2017,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2018_apr_08_offline",
+      "year": 2018,
+      "got": 90,
+      "target": 90,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2018_apr_15_online",
+      "year": 2018,
+      "got": 90,
+      "target": 90,
+      "diagrams": 16,
+      "complete": true
+    },
+    {
+      "id": "jee_2018_apr_15_s1",
+      "year": 2018,
+      "got": 90,
+      "target": 90,
+      "diagrams": 18,
+      "complete": true
+    },
+    {
+      "id": "jee_2018_apr_15_s2",
+      "year": 2018,
+      "got": 90,
+      "target": 90,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2018_apr_16_online",
+      "year": 2018,
+      "got": 90,
+      "target": 90,
+      "diagrams": 9,
+      "complete": true
+    },
     {
       "id": "jee_2019_apr_08_s1",
       "year": 2019,
@@ -1055,7 +1143,7 @@
     {
       "id": "jee_2025_jan_28_s2",
       "year": 2025,
-      "got": 70,
+      "got": 71,
       "target": 75,
       "diagrams": 12,
       "complete": false

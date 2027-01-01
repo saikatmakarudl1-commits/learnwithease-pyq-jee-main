@@ -4,6 +4,37 @@
   "shift": "Shift 2",
   "questions": [
     {
+      "id": "JEE_2025_JAN_28_S2_Q01",
+      "exam": "JEE",
+      "paper": "MAIN",
+      "year": 2025,
+      "shift": "Shift 2",
+      "questionNumber": 1,
+      "type": "MCQ",
+      "marks": 4,
+      "negativeMarks": 1,
+      "sectionId": "CORE",
+      "sectionName": "Mathematics (JEE) — Sec A (MCQ)",
+      "subjectId": "jee-mathematics",
+      "subjectName": "Mathematics (JEE)",
+      "topicSlug": "topic",
+      "topicName": "Topic",
+      "difficulty": "medium",
+      "question": "... (LaTeX $...$)",
+      "explanation": "Concise accurate step-by-step solution",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "...",
+        "...",
+        "...",
+        "..."
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true,
+      "jee2027InSyllabus": true
+    },
+    {
       "id": "JEE_2025_JAN_28_S2_Q06",
       "exam": "JEE",
       "paper": "MAIN",
