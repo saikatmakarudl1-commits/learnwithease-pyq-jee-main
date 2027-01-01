@@ -1,9 +1,65 @@
 {
-  "totalShards": 118,
-  "completeShards": 114,
-  "totalQuestions": 10214,
+  "totalShards": 125,
+  "completeShards": 120,
+  "totalQuestions": 10835,
   "brokenDiagrams": [],
   "papers": [
+    {
+      "id": "jee_2019_apr_08_s1",
+      "year": 2019,
+      "got": 90,
+      "target": 90,
+      "diagrams": 12,
+      "complete": true
+    },
+    {
+      "id": "jee_2019_apr_08_s2",
+      "year": 2019,
+      "got": 90,
+      "target": 90,
+      "diagrams": 13,
+      "complete": true
+    },
+    {
+      "id": "jee_2019_apr_09_s1",
+      "year": 2019,
+      "got": 90,
+      "target": 90,
+      "diagrams": 12,
+      "complete": true
+    },
+    {
+      "id": "jee_2019_apr_09_s2",
+      "year": 2019,
+      "got": 90,
+      "target": 90,
+      "diagrams": 9,
+      "complete": true
+    },
+    {
+      "id": "jee_2019_apr_10_s1",
+      "year": 2019,
+      "got": 90,
+      "target": 90,
+      "diagrams": 11,
+      "complete": true
+    },
+    {
+      "id": "jee_2019_apr_10_s2",
+      "year": 2019,
+      "got": 90,
+      "target": 90,
+      "diagrams": 7,
+      "complete": true
+    },
+    {
+      "id": "jee_2019_apr_12_s1",
+      "year": 2019,
+      "got": 81,
+      "target": 90,
+      "diagrams": 16,
+      "complete": false
+    },
     {
       "id": "jee_2020_jan_07_s1",
       "year": 2020,
