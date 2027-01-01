@@ -1,0 +1,32 @@
+{
+  "totalShards": 3,
+  "completeShards": 3,
+  "totalQuestions": 225,
+  "brokenDiagrams": [],
+  "papers": [
+    {
+      "id": "jee_2025_jan_22_s1",
+      "year": 2025,
+      "got": 75,
+      "target": 75,
+      "diagrams": 10,
+      "complete": true
+    },
+    {
+      "id": "jee_2025_jan_22_s2",
+      "year": 2025,
+      "got": 75,
+      "target": 75,
+      "diagrams": 8,
+      "complete": true
+    },
+    {
+      "id": "jee_2025_jan_23_s1",
+      "year": 2025,
+      "got": 75,
+      "target": 75,
+      "diagrams": 5,
+      "complete": true
+    }
+  ]
+}
