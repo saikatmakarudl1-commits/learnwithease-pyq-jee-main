@@ -326,7 +326,13 @@ def ingest_2026_paper(
 
             diag_rel = None
             if raw_q.get("hasDiagram") and isinstance(raw_q.get("diagramBbox"), list) and len(raw_q["diagramBbox"]) == 4:
-                pidx = int(raw_q.get("pageIndex", 0) or 0)
+                raw_pi = raw_q.get("pageIndex", 0)
+                if isinstance(raw_pi, list):
+                    raw_pi = raw_pi[0] if raw_pi else 0
+                try:
+                    pidx = int(raw_pi or 0)
+                except (TypeError, ValueError):
+                    pidx = 0
                 if 0 <= pidx < len(c_imgs):
                     rel = f"jee/main/assets/{pid}_q{qno:02d}.webp"
                     ok, pil = crop_exam_ready_diagram(c_imgs[pidx], raw_q["diagramBbox"], repo_root / rel, scanned_mode=False, pad=0.02)

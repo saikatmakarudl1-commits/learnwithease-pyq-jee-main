@@ -401,7 +401,13 @@ def crop_exam_ready_diagram(
 ) -> Tuple[bool, Optional[Image.Image]]:
     """Produces publication-crisp exam-ready diagrams with watermark/QR eradication & clean white margins."""
     w, h = page_img.size
-    x1, y1, x2, y2 = [float(v) for v in bbox]
+    try:
+        x1, y1, x2, y2 = [float(v) for v in bbox]
+    except (TypeError, ValueError):
+        return False, None
+    # Auto-normalize [0..1000] Gemini pixel coordinates to [0..1]
+    if max(abs(x1), abs(y1), abs(x2), abs(y2)) > 1.5:
+        x1, y1, x2, y2 = x1 / 1000.0, y1 / 1000.0, x2 / 1000.0, y2 / 1000.0
     if x2 <= x1 or y2 <= y1:
         return False, None
     left, top = max(0, int((x1 - pad) * w)), max(0, int((y1 - pad) * h))
