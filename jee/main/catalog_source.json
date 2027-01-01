@@ -1,5 +1,6 @@
 {
-  "totalDiscovered": 173,
+  "totalDiscovered": 192,
+  "quarantined2026": [],
   "papers": [
     {
       "id": "jee_2025_jan_22_s1",
@@ -3286,6 +3287,215 @@
       "keySizeKb": 66,
       "qpPath": "jee/main/pdfs/questions/jee_2002_QP.pdf",
       "keyPath": "jee/main/pdfs/keys/jee_2002_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_02_s1",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "02 Apr",
+      "shift": "02 Apr \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 02 Apr \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_02_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_02_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_02_s2",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "02 Apr",
+      "shift": "02 Apr \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 02 Apr \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_02_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_02_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_04_s1",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "04 Apr",
+      "shift": "04 Apr \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 04 Apr \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_04_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_04_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_04_s2",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "04 Apr",
+      "shift": "04 Apr \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 04 Apr \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_04_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_04_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_05_s1",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "05 Apr",
+      "shift": "05 Apr \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 05 Apr \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_05_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_05_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_05_s2",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "05 Apr",
+      "shift": "05 Apr \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 05 Apr \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_05_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_05_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_06_s1",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "06 Apr",
+      "shift": "06 Apr \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 06 Apr \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_06_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_06_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_06_s2",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "06 Apr",
+      "shift": "06 Apr \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 06 Apr \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_06_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_06_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_apr_08_s2",
+      "year": 2026,
+      "session": "Apr",
+      "dateLabel": "08 Apr",
+      "shift": "08 Apr \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 08 Apr \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_apr_08_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_apr_08_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_21_s1",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "21 Jan",
+      "shift": "21 Jan \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 21 Jan \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_21_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_21_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_21_s2",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "21 Jan",
+      "shift": "21 Jan \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 21 Jan \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_21_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_21_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_22_s1",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "22 Jan",
+      "shift": "22 Jan \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 22 Jan \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_22_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_22_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_22_s2",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "22 Jan",
+      "shift": "22 Jan \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 22 Jan \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_22_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_22_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_23_s1",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "23 Jan",
+      "shift": "23 Jan \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 23 Jan \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_23_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_23_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_23_s2",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "23 Jan",
+      "shift": "23 Jan \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 23 Jan \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_23_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_23_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_24_s1",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "24 Jan",
+      "shift": "24 Jan \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 24 Jan \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_24_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_24_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_24_s2",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "24 Jan",
+      "shift": "24 Jan \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 24 Jan \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_24_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_24_s2_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_28_s1",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "28 Jan",
+      "shift": "28 Jan \u00b7 Shift 1",
+      "title": "JEE Main 2026 \u00b7 28 Jan \u00b7 Shift 1",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_28_s1_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_28_s1_Key.pdf",
+      "status": "split_ok"
+    },
+    {
+      "id": "jee_2026_jan_28_s2",
+      "year": 2026,
+      "session": "Jan",
+      "dateLabel": "28 Jan",
+      "shift": "28 Jan \u00b7 Shift 2",
+      "title": "JEE Main 2026 \u00b7 28 Jan \u00b7 Shift 2",
+      "qpPath": "jee/main/pdfs/questions/jee_2026_jan_28_s2_QP.pdf",
+      "keyPath": "jee/main/pdfs/keys/jee_2026_jan_28_s2_Key.pdf",
       "status": "split_ok"
     }
   ]

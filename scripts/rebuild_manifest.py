@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 LearnWithEase v5.0 — Rebuilds JEE Main Subject Shards, `jee/main/manifest.json`
-(2002–2025+ · 105 Ready-Made JEE Main 2027 Tests), and `jee/main/pattern_2027.json`
-(self-learning rolling pattern from 2019–2025, auto-including 2026+ whenever added!).
+(2002–2026 · 111 Ready-Made JEE Main 2027 Tests), and `jee/main/pattern_2027.json`
+(self-learning rolling pattern from 2019–2026, auto-including 2026+ whenever added!).
 """
 import json
 import re
@@ -18,12 +18,13 @@ JEE_SUBJECTS = [
 ]
 
 FULL_MOCK_TIERS = [
-    ("Foundation Series", 1, 5, "Balanced 2002–2025 pool strictly filtered to NTA JEE Main 2027 54-unit syllabus (75 Qs · 300M · +4/−1)."),
+    ("Foundation Series", 1, 5, "Balanced 2002–2026 pool strictly filtered to NTA JEE Main 2027 54-unit syllabus (75 Qs · 300M · +4/−1)."),
     ("Session 1 (Jan) Target", 6, 10, "Calibrated to January NTA shift pacing: 20 MCQ + 5 Compulsory Numericals per subject."),
     ("Session 2 (Apr) Target", 11, 15, "Calibrated to April NTA shift rigor with multi-concept numerical problem sets."),
-    ("2019–2025 High-Yield", 16, 20, "Concentrated on recent NTA CBT shifts (2019–2025+) matching modern framing."),
+    ("2019–2026 High-Yield", 16, 20, "Concentrated on recent NTA CBT shifts (2019–2026) matching modern framing."),
     ("99+ Percentile Ranker", 21, 25, "High-difficulty conceptual & calculation tests designed to push past 200+/300."),
     ("Grand Final 2027 Series", 26, 30, "Full-dress NTA JEE Main 2027 final simulations (75 Compulsory Qs · 300 Marks · 180 Mins)."),
+    ("2026 Pattern Mirror Series", 31, 36, "Built directly from the latest 2026 NTA Jan & Apr shift trends (75 Compulsory Qs · 300 Marks · +4/−1 · 2027 Syllabus)."),
 ]
 
 UNIT_COMBO_SERIES = [
@@ -81,7 +82,7 @@ def main():
     unique_qs = list({q["id"]: q for q in all_qs}.values())
     all_yrs = [int(q.get("year", 2025)) for q in unique_qs]
     min_yr = min(2002, min(all_yrs)) if all_yrs else 2002
-    max_yr = max(2025, max(all_yrs)) if all_yrs else 2025
+    max_yr = max(2026, max(all_yrs)) if all_yrs else 2026
 
     subjects_meta = []
     for sid, sname in JEE_SUBJECTS:
@@ -118,7 +119,6 @@ def main():
         years_list.append({
             "id": pid,
             "year": yr,
-            "session": p.get("session") or ("AIEEE" if yr <= 2012 else "Main"),
             "shift": p.get("shift") or p.get("dateLabel") or "Single Shift",
             "title": p.get("title") or f"JEE Main {yr}",
             "organizingInstitute": "NTA" if yr >= 2019 else "CBSE (AIEEE)" if yr <= 2012 else "CBSE",
@@ -132,7 +132,7 @@ def main():
             "hasParsedQuestions": st["count"] > 0,
         })
 
-    # 30 Full-Length Mocks + 45 Subject Sets + 30 Unit Combos = 105 Ready-Made Tests!
+    # 30 Full-Length Mocks + 45 Subject Sets + 30 Unit Combos = 111 Ready-Made Tests!
     ready_full = []
     for tier, s_n, e_n, desc in FULL_MOCK_TIERS:
         for i in range(s_n, e_n + 1):
@@ -205,12 +205,12 @@ def main():
     }
     (ROOT / "jee/main/manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    # Self-learning empirical pattern JSON (2019–2025, automatically grows to 2026+ when added!)
+    # Self-learning empirical pattern JSON (2019–2026, automatically grows to 2026+ when added!)
     modern = [q for q in unique_qs if int(q.get("year", 0)) >= 2019 and q.get("jee2027InSyllabus", True) is not False]
     shifts = sorted({f"{q['year']}_{q.get('shift', 's1')}" for q in modern})
     pattern_doc = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "windowYears": [2019, max(2025, max_yr)],
+        "windowYears": [2019, max(2026, max_yr)],
         "shiftCount": len(shifts),
         "sampleQuestions": len(modern),
         "typeCounts": {t: sum(1 for q in modern if q.get("type") == t) for t in ("MCQ", "NAT")},
@@ -219,7 +219,7 @@ def main():
     (ROOT / "jee/main/pattern_2027.json").write_text(json.dumps(pattern_doc, indent=2, ensure_ascii=False), encoding="utf-8")
     print(
         f"[OK] Rebuilt jee/main/manifest.json ({min_yr}–{max_yr} · {len(years_list)} shifts · "
-        f"105 Ready-Made Tests): {len(unique_qs)} Qs ({total_elig} 2027-eligible), {total_pdfs} PDFs."
+        f"111 Ready-Made Tests): {len(unique_qs)} Qs ({total_elig} 2027-eligible), {total_pdfs} PDFs."
     )
 
 
