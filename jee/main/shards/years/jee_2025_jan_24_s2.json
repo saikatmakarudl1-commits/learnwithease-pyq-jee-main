@@ -725,7 +725,7 @@
       "topicName": "Functions & Set Theory",
       "difficulty": "medium",
       "question": "Number of functions $f: \\{1, 2, \\dots, 100\\} \\rightarrow \\{0, 1\\}$, that assign $1$ to exactly one of the positive integers less than or equal to $98$, is equal to ______.",
-      "explanation": "The domain is $A = \\{1, 2, \\dots, 100\\}$ and the codomain is $\\{0, 1\\}$. We are looking for the number of functions such that $f(x) = 1$ for exactly one element $x$ where $1 \\le x \\le 98$. \\nThere are $98$ choices for the element $x \\in \\{1, 2, \\dots, 98\\}$ for which $f(x) = 1$. For this chosen $x$, $f(x) = 1$. \\nFor the remaining $99$ elements of the domain (including $99$ and $100$), the function value can either be $0$ or $1$. Wait, let's re-read carefully: \"assign $1$ to exactly one of the positive integers less than or equal to $98$\". This means among the subset $\\{1, 2, \\dots, 98\\}$, exactly one element gets mapped to $1$, and the other $97$ elements in this subset must get mapped to $0$. \\nWhat about the elements $99$ and $100$? They can be mapped to either $0$ or $1$ freely, because the condition only restricts the integers $\\le 98$. \\nSo, the number of ways to choose which element in $\\{1, \\dots, 98\\}$ gets $1$ is $\\binom{98}{1} = 98$. \\nFor each of the elements $99$ and $100$, there are $2$ choices each (either $0$ or $1$). \\nThus, the total number of such functions is $98 \\times 2 \\times 2 = 98 \\times 4 = 392$.",
+      "explanation": "The domain is $A = \\{1, 2, \\dots, 100\\}$ and the codomain is $\\{0, 1\\}$. We are looking for the number of functions such that $f(x) = 1$ for exactly one element $x$ where $1 \\le x \\le 98$. \\nThere are $98$ choices for the element $x \\in \\{1, 2, \\dots, 98\\}$ for which $f(x) = 1$. For this chosen $x$, $f(x) = 1$. \nFor the remaining $99$ elements of the domain (including $99$ and $100$), the function value can either be $0$ or $1$. Wait, let's re-read carefully: \"assign $1$ to exactly one of the positive integers less than or equal to $98$\". This means among the subset $\\{1, 2, \\dots, 98\\}$, exactly one element gets mapped to $1$, and the other $97$ elements in this subset must get mapped to $0$. \\nWhat about the elements $99$ and $100$? They can be mapped to either $0$ or $1$ freely, because the condition only restricts the integers $\\le 98$. \nSo, the number of ways to choose which element in $\\{1, \\dots, 98\\}$ gets $1$ is $\\binom{98}{1} = 98$. \nFor each of the elements $99$ and $100$, there are $2$ choices each (either $0$ or $1$). \nThus, the total number of such functions is $98 \\times 2 \\times 2 = 98 \\times 4 = 392$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1671,7 +1671,7 @@
       "topicSlug": "periodic-table",
       "topicName": "Periodic Table",
       "difficulty": "medium",
-      "question": "Given below are two statements :\\nStatement (I) : The first ionization energy of Pb is greater than that of Sn .\\nStatement (II) : The first ionization energy of Ge is greater than that of Si .\\nIn the light of the above statements, choose the correct answer from the options given below :",
+      "question": "Given below are two statements :\\nStatement (I) : The first ionization energy of Pb is greater than that of Sn .\\nStatement (II) : The first ionization energy of Ge is greater than that of Si .\nIn the light of the above statements, choose the correct answer from the options given below :",
       "explanation": "Due to poor shielding of d and f electrons (lanthanide/actinide contraction / relativistic effects in 6p block), the first ionization enthalpy of Pb is slightly greater than that of Sn. In group 14, IE usually decreases down the group (Ge > Si is false, Si > Ge). Thus Statement I is true and Statement II is false.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -2140,8 +2140,8 @@
       "topicSlug": "thermodynamics",
       "topicName": "Thermodynamics",
       "difficulty": "medium",
-      "question": "Given:\\n(i) $\\text{S(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_3\\text{(g)} + 2x \\text{ kcal}$ \\n(ii) $\\text{SO}_2\\text{(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_3\\text{(g)} + y \\text{ kcal}$ \\n\\nThe heat of formation of $\\text{SO}_2\\text{(g)}$ is given by :",
-      "explanation": "Heat of formation of $\\text{SO}_2\\text{(g)}$ corresponds to the reaction: $\\text{S(s/g)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_2\\text{(g)}$.\\nSubtracting equation (ii) from equation (i):\\n$\\text{S(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} - \\text{SO}_2\\text{(g)} - \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_3\\text{(g)} - \\text{SO}_3\\text{(g)} + 2x - y$\\n$\\Rightarrow \\text{S(g)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_2\\text{(g)} + (2x - y) \\text{ kcal}$ (as heat released is $\\Delta H = -(2x-y)$ depending on convention, but heat of formation is $y - 2x$).",
+      "question": "Given:\n(i) $\\text{S(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_3\\text{(g)} + 2x \\text{ kcal}$ \n(ii) $\\text{SO}_2\\text{(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_3\\text{(g)} + y \\text{ kcal}$ \n\nThe heat of formation of $\\text{SO}_2\\text{(g)}$ is given by :",
+      "explanation": "Heat of formation of $\\text{SO}_2\\text{(g)}$ corresponds to the reaction: $\\text{S(s/g)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_2\\text{(g)}$.\\nSubtracting equation (ii) from equation (i):\n$\\text{S(g)} + \\frac{3}{2}\\text{O}_2\\text{(g)} - \\text{SO}_2\\text{(g)} - \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_3\\text{(g)} - \\text{SO}_3\\text{(g)} + 2x - y$\n$\\Rightarrow \\text{S(g)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{SO}_2\\text{(g)} + (2x - y) \\text{ kcal}$ (as heat released is $\\Delta H = -(2x-y)$ depending on convention, but heat of formation is $y - 2x$).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -2200,7 +2200,7 @@
       "topicName": "Solutions",
       "difficulty": "medium",
       "question": "The observed and normal molar masses of compound $\\text{MX}_2$ are $65.6$ and $164$ respectively. The percent degree of ionisation of $\\text{MX}_2$ is $\\dots\\dots \\%$. (Nearest integer)",
-      "explanation": "Van't Hoff factor $i = \\frac{\\text{Normal Molar Mass}}{\\text{Observed Molar Mass}} = \\frac{164}{65.6} = 2.5$.\\nFor $\\text{MX}_2 \\rightarrow \\text{M}^{2+} + 2\\text{X}^-$ ($n = 3$), $i = 1 + (n - 1)\\alpha = 1 + 2\\alpha$.\\n$2.5 = 1 + 2\\alpha \\Rightarrow 2\\alpha = 1.5 \\Rightarrow \\alpha = 0.75$, i.e., $75\\%$.",
+      "explanation": "Van't Hoff factor $i = \\frac{\\text{Normal Molar Mass}}{\\text{Observed Molar Mass}} = \\frac{164}{65.6} = 2.5$.\nFor $\\text{MX}_2 \\rightarrow \\text{M}^{2+} + 2\\text{X}^-$ ($n = 3$), $i = 1 + (n - 1)\\alpha = 1 + 2\\alpha$.\n$2.5 = 1 + 2\\alpha \\Rightarrow 2\\alpha = 1.5 \\Rightarrow \\alpha = 0.75$, i.e., $75\\%$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -2228,7 +2228,7 @@
       "topicName": "Chemical Kinetics",
       "difficulty": "medium",
       "question": "Consider a complex reaction taking place in three steps with rate constants $k_1, k_2$ and $k_3$ respectively. The overall rate constant $k$ is given by the expression $k = \\sqrt{\\frac{k_1k_3}{k_2}}$. If the activation energies of the three steps are $60, 30$ and $10\\text{ kJ mol}^{-1}$ respectively, then the overall energy of activation in $\\text{kJmol}^{-1}$ is $\\dots\\dots$. (Nearest integer)",
-      "explanation": "Given $k = \\sqrt{\\frac{k_1k_3}{k_2}} = \\left(\\frac{k_1k_3}{k_2}\\right)^{1/2}$.\\nTaking $\\ln$ on both sides: $\\ln k = \\frac{1}{2}(\\ln k_1 + \\ln k_3 - \\ln k_2)$.\\nDifferentiating with respect to temperature $T$:\\n$\\frac{E_a}{RT^2} = \\frac{1}{2}\\left(\\frac{E_{a1}}{RT^2} + \\frac{E_{a3}}{RT^2} - \\frac{E_{a2}}{RT^2}\\right)$ \\n$\\Rightarrow E_a = \\frac{1}{2}(E_{a1} + E_{a3} - E_{a2}) = \\frac{1}{2}(60 + 10 - 30) = \\frac{40}{2} = 20\\text{ kJ mol}^{-1}$.",
+      "explanation": "Given $k = \\sqrt{\\frac{k_1k_3}{k_2}} = \\left(\\frac{k_1k_3}{k_2}\\right)^{1/2}$.\\nTaking $\\ln$ on both sides: $\\ln k = \\frac{1}{2}(\\ln k_1 + \\ln k_3 - \\ln k_2)$.\\nDifferentiating with respect to temperature $T$:\n$\\frac{E_a}{RT^2} = \\frac{1}{2}\\left(\\frac{E_{a1}}{RT^2} + \\frac{E_{a3}}{RT^2} - \\frac{E_{a2}}{RT^2}\\right)$ \n$\\Rightarrow E_a = \\frac{1}{2}(E_{a1} + E_{a3} - E_{a2}) = \\frac{1}{2}(60 + 10 - 30) = \\frac{40}{2} = 20\\text{ kJ mol}^{-1}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
